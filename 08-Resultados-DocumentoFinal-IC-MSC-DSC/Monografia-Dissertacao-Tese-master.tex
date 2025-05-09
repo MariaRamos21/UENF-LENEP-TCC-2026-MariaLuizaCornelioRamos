@@ -1,0 +1,117 @@
+%% LyX 2.4.3 created this file.  For more info, see https://www.lyx.org/.
+%% Do not edit unless you really know what you are doing.
+\documentclass[12pt,english,brazil,normaltoc, sumariocompleto]{abnt}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage[latin1]{inputenc}
+\setcounter{tocdepth}{1}
+\usepackage{color}
+\usepackage{babel}
+\usepackage{array}
+\usepackage{float}
+\usepackage{amstext}
+\usepackage{makeidx}
+\makeindex
+\usepackage{graphicx}
+\usepackage[a4paper]{geometry}
+\geometry{verbose,tmargin=25mm,bmargin=20mm,lmargin=30mm,rmargin=20mm}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\usepackage{rotfloat}
+\usepackage{setspace}
+\usepackage{nomencl}
+% Needed with nomencl < v4.1
+\providecommand{\printnomenclature}{\printglossary}
+\providecommand{\makenomenclature}{\makeglossary}
+\makenomenclature
+\onehalfspacing
+\usepackage[unicode=true,
+ bookmarks=true,bookmarksnumbered=true,bookmarksopen=true,bookmarksopenlevel=1,
+ breaklinks=true,pdfborder={0 0 0},pdfborderstyle={},backref=page,colorlinks=false]
+ {hyperref}
+\hypersetup{pdftitle={Título da Monografia - Dissertação - Tese},
+ pdfauthor={Nome do Autor},
+ pdfsubject={Descrever assunto},
+ pdfkeywords={Copiar do resumo}}
+
+\makeatletter
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% LyX specific LaTeX commands.
+\providecommand{\LyX}{\texorpdfstring{\ensureascii{%
+  L\kern-.1667em\lower.25em\hbox{Y}\kern-.125emX\@}}{LyX}}
+%% Because html converters don't know tabularnewline
+\providecommand{\tabularnewline}{\\}
+%% A simple dot to overcome graphicx limitations
+\newcommand{\lyxdot}{.}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% User specified LaTeX commands.
+\usepackage {graphicx}
+\usepackage {longtable}
+\usepackage {indentfirst}
+\renewenvironment{center}{\par\centering}{\par}
+
+%DICA: Para instalar abntex no Fedora
+% yum install texlive-abntex2.noarch texlive-abntex2-doc.noarch
+% Comentar linhas abaixo se não estiver usando pacote abntex
+% ou se o pacote ainda não foi instalado.
+% Neste caso sugere-se usar citações no padrão apalike (lembra o da anbt).
+%O comando abaixo especifica alguns detalhes, maiores detalhes no site do http://www.alessandroduarte.com.br/?page_id=552
+\usepackage[alf ,abnt-etal-cite=2 , abnt-year-extra-label=yes , abnt-etal-list=0, abnt-etal-text=it]{abntcite}
+\usepackage {helvet}
+\renewcommand {\familydefault}{\sfdefault}
+%\usepackage[abnt-etal-text=emph,......]{abntcite} ou \usepackage[abnt-etal-text=it,......]{abntcite} 
+
+\usepackage{color}
+\definecolor{azulclaro}{rgb}{0.6,1,1}%   rgb color model
+% Informa que vai usar o pacote listings, 
+% disponibilizado em /usr/share/texmf/doc/latex/styles/listings.dvi
+\usepackage{listings}
+
+\ifdefined\showcaptionsetup
+ % Caption package is used. Advise subfig not to load it again.
+ \PassOptionsToPackage{caption=false}{subfig}
+\fi
+\usepackage{subfig}
+\makeatother
+
+\begin{document}
+\include{Cap0-Capa}\lhead{Sumário} \chead{} \rhead{}
+
+\tableofcontents{}\lhead{Lista de Figuras} \chead{} \rhead{}
+
+\listoffigures
+\lhead{Lista de Tabelas} \chead{} \rhead{}
+
+\listoftables
+\include{Cap-Nomenclatura}
+
+\include{Cap-ResumoAbstract}
+
+\include{Cap1-Introducao}
+
+\include{Cap2-RevisaoBibliografica}
+
+\include{Cap3-RevisaoDeModelos}
+
+\include{Cap4-Metodologia}
+
+\include{Cap5-Desenvolvimento}
+
+\include{Cap6-Resultados}
+
+\include{Cap7-Conclusoes}
+
+\noindent\lhead{Referências} \chead{} \rhead{}
+
+\noindent\bibliographystyle{abntex2-alf}
+\bibliography{bibliografia}
+
+
+\appendix
+\noindent\include{Cap-Apendice_A}
+
+\noindent\include{Cap-Apendice_B}
+
+\printindex
+\end{document}

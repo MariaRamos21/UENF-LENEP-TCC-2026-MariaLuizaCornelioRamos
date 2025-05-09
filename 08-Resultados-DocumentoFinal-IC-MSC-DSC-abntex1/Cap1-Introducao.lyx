@@ -1,7 +1,9 @@
-#LyX 2.1 created this file. For more info see http://www.lyx.org/
-\lyxformat 474
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
 \begin_document
 \begin_header
+\save_transient_properties true
+\origin unavailable
 \textclass abnt
 \begin_preamble
 \usepackage {graphicx}
@@ -18,21 +20,25 @@
 \end_preamble
 \options normaltoc, sumarioincompleto
 \use_default_options false
-\maintain_unincluded_children false
+\maintain_unincluded_children no
 \language brazilian
 \language_package default
 \inputencoding iso8859-1
-\fontencoding global
-\font_roman default
-\font_sans default
-\font_typewriter default
-\font_math auto
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
 \font_default_family default
 \use_non_tex_fonts false
 \font_sc false
-\font_osf false
-\font_sf_scale 100
-\font_tt_scale 100
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
 \graphics default
 \default_output_format default
 \output_sync 0
@@ -54,7 +60,7 @@
 \pdf_colorlinks false
 \pdf_backref page
 \pdf_pdfusetitle true
-\papersize a4paper
+\papersize a4
 \use_geometry true
 \use_package amsmath 1
 \use_package amssymb 1
@@ -75,6 +81,9 @@
 \suppress_date false
 \justification true
 \use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
 \index Índice
 \shortcut idx
 \color #008000
@@ -89,15 +98,23 @@
 \tocdepth 1
 \paragraph_separation indent
 \paragraph_indentation default
-\quotes_language english
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
 \papercolumns 1
 \papersides 1
 \paperpagestyle fancy
+\tablestyle default
 \tracking_changes false
 \output_changes false
+\change_bars false
+\postpone_fragile_content false
 \html_math_output 0
 \html_css_as_file 0
 \html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
 \end_header
 
 \begin_body
@@ -105,6 +122,8 @@
 \begin_layout Chapter
 Introdução
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -148,19 +167,21 @@ pagenumbering{arabic}
 \end_layout
 
 \begin_layout Standard
-No presente trabalho desenvolve-se um estudo das representações reconstruídas
- em 3D, um novo algoritmo para
+No presente trabalho desenvolve-se um estudo das representações reconstruídas em 3D,
+ um novo algoritmo para
 \emph on
  
 \emph default
-determinação das configurações de equilíbrio em processos bifásicos de invasão
- de fluidos e um método para determinação da permeabilidade através do Modelo
- do Grafo de Conexão Serial;
+determinação das configurações de equilíbrio em processos bifásicos de invasão de fluidos e um método para determinação da permeabilidade através do Modelo do Grafo de Conexão Serial;
+
 \emph on
  
 \emph default
-Valida-se os modelos e algoritmos desenvolvidos contra dados experimentais
- de intrusão de mercúrio e de permeabilidade de rochas reservatório de petróleo.
+Valida-se os modelos e algoritmos desenvolvidos contra dados experimentais de intrusão de mercúrio e de permeabilidade de rochas reservatório de petróleo.
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_layout Itemize
@@ -170,12 +191,14 @@ O primeiro parágrafo da introdução pode ser um super resumo de sua
 \end_inset
 
 monografia/dissertação/tese - veja o exemplo acima.
- A ideia é fazer um resumo do resumo.
+ A ideia é fazer um resumo do resumo.teste
 \end_layout
 
 \begin_layout Section
 Escopo do Problema
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -199,7 +222,8 @@ name "sec:Escopo-do-Problema"
 \end_layout
 
 \begin_layout Itemize
-Definir o escopo do problema, a ideia geral.
+Definir o escopo do problema,
+ a ideia geral.
  Acentuar a sua importância.
  Situá-lo nos aspectos econômicos e sociais.
 \end_layout
@@ -219,19 +243,20 @@ Descrição do problema científico associado.
 \end_layout
 
 \begin_layout Itemize
-Citar os 2-3 principais trabalhos relacionados e fazer uma breve crítica
- aos mesmos.
+Citar os 2-3 principais trabalhos relacionados e fazer uma breve crítica aos mesmos.
  
 \end_layout
 
 \begin_layout Itemize
-Neste capítulo podem entrar uma e no máximo duas figuras, bem ilustrativas
- (quase leigas).
+Neste capítulo podem entrar uma e no máximo duas figuras,
+ bem ilustrativas (quase leigas).
 \end_layout
 
 \begin_layout Section
 Objetivos
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -256,11 +281,18 @@ Os objetivos deste trabalho são:
 
 \begin_layout Itemize
 Objetivo geral:
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-[.....descrever de forma clara, direta, objetiva, o objetivo geral da 
+[.....descrever de forma clara,
+ direta,
+ objetiva,
+ o objetivo geral da 
 \begin_inset Newline newline
 \end_inset
 
@@ -268,31 +300,44 @@ monografia/dissertação/tese].
 \end_layout
 
 \begin_layout Itemize
-Note que esta diretamente relacionado ao escopo do problema, a solução do
- problema apresentado.
+Note que esta diretamente relacionado ao escopo do problema,
+ a solução do problema apresentado.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
 Objetivos específicos:
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-[.....descrever de forma clara, direta, objetiva, cada objetivo específico].
+[.....descrever de forma clara,
+ direta,
+ objetiva,
+ cada objetivo específico].
 \end_layout
 
 \begin_layout Itemize
-[.....descrever de forma clara, direta, objetiva, cada objetivo específico].
+[.....descrever de forma clara,
+ direta,
+ objetiva,
+ cada objetivo específico].
 \end_layout
 
 \begin_layout Itemize
-Note que não são as etapas a serem realizadas no trabalho, as etapas aparecem
- no capítulo de metodologia, aqui você deve colocar, por exemplo, questões
- da física do problema, da matemática do problema, da modelagem numérica
- computacional (ou experimental) e que serão resolvidas com seu trabalho.
- Ou seja, são as coisas específicas que serão resolvidas para resolver o
- problema geral.
+Note que não são as etapas a serem realizadas no trabalho,
+ as etapas aparecem no capítulo de metodologia,
+ aqui você deve colocar,
+ por exemplo,
+ questões da física do problema,
+ da matemática do problema,
+ da modelagem numérica computacional (ou experimental) e que serão resolvidas com seu trabalho.
+ Ou seja,
+ são as coisas específicas que serão resolvidas para resolver o problema geral.
  
 \end_layout
 
@@ -303,13 +348,15 @@ A
 originalidade do tema
 \emph default
  esta associada à ....
- [descrever o que é inovador em seu trabalho, aquilo que você fez e que
- se destaca]...
+ [descrever o que é inovador em seu trabalho,
+ aquilo que você fez e que se destaca]...
 \end_layout
 
 \begin_layout Section
 Organização do Documento
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -329,29 +376,33 @@ name "sec:Organizacao-do-Documento"
 \end_layout
 
 \begin_layout Itemize
-Lembre-se, cada capítulo deve iniciar com uma descrição do que vai ser visto.
+Lembre-se,
+ cada capítulo deve iniciar com uma descrição do que vai ser visto.
  Você deve copiar para seção 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "sec:Organizacao-do-Documento"
+nolink "false"
 
 \end_inset
 
  exatamente o mesmo texto do início de cada capítulo.
- A ideia é ajudar o leitor: lembre-se, hoje em dia a maioria das pessoas
- irá ler seu trabalho aos poucos, as vezes um capítulo por dia, assim, a
- descrição no início do capítulo ajuda o leitor a se situar.
+ A ideia é ajudar o leitor:
+ lembre-se,
+ hoje em dia a maioria das pessoas irá ler seu trabalho aos poucos,
+ as vezes um capítulo por dia,
+ assim,
+ a descrição no início do capítulo ajuda o leitor a se situar.
  
 \end_layout
 
 \begin_layout Itemize
-A descrição da organização do documento auxilia o leitor, além de ajudar
- o autor a organizar seu trabalho.
+A descrição da organização do documento auxilia o leitor,
+ além de ajudar o autor a organizar seu trabalho.
 \end_layout
 
 \begin_layout Itemize
-Esta parte deve ser feita logo no início do trabalho e tem como objetivo
- ajudar a organizar as ideias.
+Esta parte deve ser feita logo no início do trabalho e tem como objetivo ajudar a organizar as ideias.
 \end_layout
 
 \begin_layout Itemize
@@ -363,7 +414,8 @@ Apresenta-se nesta seção a organização do documento.
 \end_layout
 
 \begin_layout Standard
-No Capítulo 2, 
+No Capítulo 2,
+ 
 \begin_inset Quotes eld
 \end_inset
 
@@ -371,12 +423,15 @@ Revisão Bibliográfica
 \begin_inset Quotes erd
 \end_inset
 
-, apresenta-se uma revisão bibliográfica detalhada dos trabalhos, técnicos
- e científicos, que estão diretamente relacionados ao presente trabalho.
+,
+ apresenta-se uma revisão bibliográfica detalhada dos trabalhos,
+ técnicos e científicos,
+ que estão diretamente relacionados ao presente trabalho.
 \end_layout
 
 \begin_layout Standard
-No Capítulo 3, 
+No Capítulo 3,
+ 
 \begin_inset Quotes eld
 \end_inset
 
@@ -384,15 +439,20 @@ Metodologia
 \begin_inset Quotes erd
 \end_inset
 
-, apresenta-se a metodologia científica a ser utilizada no desenvolvimento
- deste trabalho.
- Inclui-se informações sobre motivação, área da pesquisa, intrumentos (materiais
-, equipamentos, softwares) utilizados, dados e formas de análise e interpretação.
+,
+ apresenta-se a metodologia científica a ser utilizada no desenvolvimento deste trabalho.
+ Inclui-se informações sobre motivação,
+ área da pesquisa,
+ intrumentos (materiais,
+ equipamentos,
+ softwares) utilizados,
+ dados e formas de análise e interpretação.
  
 \end_layout
 
 \begin_layout Standard
-No Capítulo 4, 
+No Capítulo 4,
+ 
 \begin_inset Quotes eld
 \end_inset
 
@@ -400,14 +460,14 @@ Revisão dos Conceitos e Modelos a Serem Utilizados
 \begin_inset Quotes erd
 \end_inset
 
-, apresenta-se um conjunto de conceitos e modelos desenvolvidos por outros
- autores mas que estão diretamente relacionados a este trabalho e que serão
- amplamente utilizados.
+,
+ apresenta-se um conjunto de conceitos e modelos desenvolvidos por outros autores mas que estão diretamente relacionados a este trabalho e que serão amplamente utilizados.
  Especialistas da área poderão pular a leitura deste capítulo.
 \end_layout
 
 \begin_layout Standard
-No Capítulo 5, 
+No Capítulo 5,
+ 
 \begin_inset Quotes eld
 \end_inset
 
@@ -415,11 +475,13 @@ Desenvolvimento
 \begin_inset Quotes erd
 \end_inset
 
-, apresenta-se os modelos/métodos/algoritmos/ensaios que foram desenvolvidos.
+,
+ apresenta-se os modelos/métodos/algoritmos/ensaios que foram desenvolvidos.
 \end_layout
 
 \begin_layout Standard
-No Capítulo 6, 
+No Capítulo 6,
+ 
 \begin_inset Quotes eld
 \end_inset
 
@@ -427,11 +489,13 @@ Resultados e Análises
 \begin_inset Quotes erd
 \end_inset
 
-, apresenta-se os resultados obtidos e análises desenvolvidas.
+,
+ apresenta-se os resultados obtidos e análises desenvolvidas.
 \end_layout
 
 \begin_layout Standard
-No Capítulo 7, 
+No Capítulo 7,
+ 
 \begin_inset Quotes eld
 \end_inset
 
@@ -439,7 +503,8 @@ Conclusões
 \begin_inset Quotes erd
 \end_inset
 
-, apresenta-se neste capítulo as conclusões e sugestões para trabalhos futuros.
+,
+ apresenta-se neste capítulo as conclusões e sugestões para trabalhos futuros.
 \end_layout
 
 \begin_layout Standard
@@ -463,7 +528,8 @@ Apêndices
 \end_layout
 
 \begin_layout Standard
-Apêndice_A: 
+Apêndice_A:
+ 
 \begin_inset Quotes eld
 \end_inset
 
@@ -471,11 +537,13 @@ XXX
 \begin_inset Quotes erd
 \end_inset
 
-, ...
+,
+ ...
 \end_layout
 
 \begin_layout Standard
-Apêndice_B: 
+Apêndice_B:
+ 
 \begin_inset Quotes eld
 \end_inset
 
@@ -483,11 +551,13 @@ XXX
 \begin_inset Quotes erd
 \end_inset
 
-, ...
+,
+ ...
 \end_layout
 
 \begin_layout Standard
-Apêndice_C: 
+Apêndice_C:
+ 
 \begin_inset Quotes eld
 \end_inset
 
@@ -495,41 +565,49 @@ XXX
 \begin_inset Quotes erd
 \end_inset
 
-, ...
+,
+ ...
 \end_layout
 
 \begin_layout Itemize
-Nota: Todo material auxiliar, não diretamente relacionado ao trabalho deve
- estar nos apêndices! 
+Nota:
+ Todo material auxiliar,
+ não diretamente relacionado ao trabalho deve estar nos apêndices!
+ 
 \begin_inset Newline newline
 \end_inset
 
-Ou seja, nos capítulos COLOCAR SOMENTE MATERIAL DIRETAMENTE RELACIONADO
- AO SEU TRABALHO! 
+Ou seja,
+ nos capítulos COLOCAR SOMENTE MATERIAL DIRETAMENTE RELACIONADO AO SEU TRABALHO!
+ 
 \begin_inset Newline newline
 \end_inset
 
-Isto faz com a linha de raciocínio se desenvolva naturalmente, fazendo com
- que a leitura do material fique gostosa.
+Isto faz com a linha de raciocínio se desenvolva naturalmente,
+ fazendo com que a leitura do material fique gostosa.
 \begin_inset Newline newline
 \end_inset
 
-Um documento que tem layout e formatação adequada (como este modelo - não
- mude!), e cuja leitura é fluida (gostosa), é meio caminho andado para uma
- boa defesa.
+Um documento que tem layout e formatação adequada (como este modelo - não mude!),
+ e cuja leitura é fluida (gostosa),
+ é meio caminho andado para uma boa defesa.
 \begin_inset Newline newline
 \end_inset
 
-Some aí um bom documento de apresentação, com apresentação bem ensaiada
- e teremos 50% do sucesso garantido.
+Some aí um bom documento de apresentação,
+ com apresentação bem ensaiada e teremos 50% do sucesso garantido.
  Os outros 50% referem-se a importância e qualidade do trabalho desenvolvido!
 \end_layout
 
 \begin_layout Itemize
-Nota: 
+Nota:
+ 
 \color red
-Lembre-se que se a figura, foto, esquemas, etc, for colorido o mesmo deve
- obrigatoriamente impresso em cores.
+Lembre-se que se a figura,
+ foto,
+ esquemas,
+ etc,
+ for colorido o mesmo deve obrigatoriamente impresso em cores.
 \end_layout
 
 \end_body

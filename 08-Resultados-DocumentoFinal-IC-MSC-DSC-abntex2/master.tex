@@ -1,0 +1,119 @@
+%% LyX 2.4.3 created this file.  For more info, see https://www.lyx.org/.
+%% Do not edit unless you really know what you are doing.
+\documentclass[11pt,a4paper,english,brazil,oldfontcommands,openright]{abntex2}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage[latin9]{inputenc}
+\usepackage{babel}
+\usepackage{array}
+\makeindex
+\usepackage{nomencl}
+% Needed with nomencl < v4.1
+\providecommand{\printnomenclature}{\printglossary}
+\providecommand{\makenomenclature}{\makeglossary}
+\makenomenclature
+\usepackage[unicode=true]
+ {hyperref}
+
+\makeatletter
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% LyX specific LaTeX commands.
+\pdfpageheight\paperheight
+\pdfpagewidth\paperwidth
+
+\providecommand{\LyX}{\texorpdfstring{\ensureascii{%
+  L\kern-.1667em\lower.25em\hbox{Y}\kern-.125emX\@}}{LyX}}
+%% Because html converters don't know tabularnewline
+\providecommand{\tabularnewline}{\\}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% User specified LaTeX commands.
+%\usepackage{fancyhdr}  % Permite uso de cabeçalhos e rodapés com mais recursos
+%\pagestyle{fancyplain} % Define estilo de página
+
+% ---
+% Pacotes básicos 
+% ---
+%Fontes
+%\usepackage{lmodern}	% Usa a fonte Latin Modern	
+%\usepackage {helvet}
+%\renewcommand {\familydefault}{\sfdefault}
+%\renewenvironment{center}{\par\centering}{\par}		
+
+
+\usepackage[T1]{fontenc}	% Selecao de codigos de fonte.
+%\usepackage[utf8]{inputenc}	% Codificacao do documento (conversão automática dos acentos)
+%\usepackage{hyph-pt-br} % pacote hyphenação
+%\usepackage{hyph-utf8}
+%\usepackage{hyphen-pt-BR}
+\usepackage{lastpage}	% Usado pela Ficha catalográfica
+\usepackage{indentfirst}	% Indenta o primeiro parágrafo de cada seção.
+\usepackage{color}	% Controle das cores
+\usepackage{graphicx}	% Inclusão de gráficos
+% ---
+%\usepackage[brazil]{babel}
+
+% ---
+% Pacotes de citações
+% ---
+%\usepackage[brazilian,hyperpageref]{backref}	 % Paginas com as citações na bibl
+%\usepackage[brazilian,hyperpageref]{backref}	 % Paginas com as citações na bibl
+%\usepackage[brazilian]{backref}	 % Paginas com as citações na bibl
+%\usepackage[alf ,abnt-etal-cite=2 , abnt-year-extra-label=yes , abnt-etal-list=0, abnt-etal-text=it]{abntex2cite}	% Citações padrão ABNT
+% --- 
+% CONFIGURAÇÕES DE PACOTES
+% --- 
+
+% --- 
+% Espaçamentos entre linhas e parágrafos 
+% --- 
+
+% O tamanho do parágrafo é dado por:
+%\setlength{\parindent}{1.3cm}
+
+% Controle do espaçamento entre um parágrafo e outro:
+%\setlength{\parskip}{0.2cm}  % tente também \onelineskip
+
+\makeatother
+
+\begin{document}
+\include{Cap0-Capa}
+
+%\lhead{Sumário} \chead{} \rhead{}
+
+\tableofcontents{}
+
+%\lhead{Lista de Figuras} \chead{} \rhead{}
+
+\listoffigures
+
+%\lhead{Lista de Tabelas} \chead{} \rhead{}
+
+\listoftables
+
+\include{Cap-Nomenclatura}
+
+\include{Cap-ResumoAbstract}
+
+\include{Cap1-Introducao}
+
+\include{Cap2-RevisaoBibliografica}
+
+\include{Cap4-Metodologia}
+
+\include{Cap5-Desenvolvimento}
+
+\include{Cap6-Resultados}
+
+\include{Cap7-Conclusoes}
+
+\noindent %\lhead{Referências} \chead{} \rhead{}
+
+\bibliographystyle{abntex2-alf}
+\bibliography{bibliografia}
+
+
+\appendix
+\noindent\include{Cap-Apendice_A}\include{Cap-Apendice_B}
+
+\printindex
+\end{document}

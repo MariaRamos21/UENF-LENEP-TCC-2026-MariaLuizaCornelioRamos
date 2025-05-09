@@ -1,16 +1,16 @@
 
-Nome Completo: 		
-Data nascimento: 	
-CPF: 			
-Telefone Casa: 
-Celular: 
-E-mail_1: 
-E-mail_2: 
-Endereço:	
-Rua: 		
-Bairro:			
-Cidade:		
-CEP:		
+Nome Completo: Maria Luiza Cornélio Ramos	
+Data nascimento: 21/05/2002
+CPF: 195.472.447-01
+Telefone Casa:
+Celular: (22) 98835-6947
+E-mail_1: mariaramos@lenep.uenf.br
+E-mail_2: mariacorneliocr@gmail.com
+Endereço: Alameda da Lagoa, 190 - Granja dos Cavaleiros – Macaé – RJ, CEP: 27930-000
+Rua: Alameda da Lagoa, 190	
+Bairro: Granja dos Cavaleiros	
+Cidade: Macaé
+CEP: 27930-000
  
 Meu lattes já está preenchido e atualizado. O link para ele é: 
  

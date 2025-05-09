@@ -1,0 +1,93 @@
+
+\chapter{Título do Apêndice}
+
+%\lhead{Apêndice \thechapter: Titulo do apêndice}\rhead{\thepage}Descreve-se
+neste apêndice ...
+
+{[}tudo aquilo que for importante para a tese mas não essencial, deve
+ser colocado em apêndices{]}
+
+{[}como exemplo, revisão de metodologias, técnicas, modelos matemáticos,
+ítens desenvolvidos por terceiros{]}
+
+{[}algoritmos e programas devem ser colocados no apêndice{]}
+
+{[}imagens de programas desenvolvidos/utilizados devem ser colocados
+no apêndice{]}
+
+\pagebreak{}
+
+\section{Roteiro\index{Citações} Para Uso do Sistema de Citações Com Banco
+de Dados .bib}
+
+O sistema de referências usando bibtex é extremamente simples e muito
+prático. O mesmo é composto de uma base de dados (um arquivo .bib
+que contém a lista de referencias a ser utilizada). Por exemplo, o
+arquivo andre.bib, inclui referencias bibliograficas no formato bib
+(de uma olhada agora no arquivo andre.bib usando um editor de texto
+como o emacs). A seguir, você deve incluir no arquivo do lyx, o nome
+de sua base de dados. Finalmente, você precisa incluir as referencias
+cruzadas.
+
+Veja a seguir um roteiro:
+\begin{enumerate}
+\item Você deve fazer uma copia do arquivo andre.bib com seu nome, e a seguir
+usar um editor qualquer (mas preferencialmente o emacs) para incluir
+suas referências bibliográficas. Ou seja, inclua no arquivo seuNome.bib
+todas as citações e referências bibliográficas a serem incluídas em
+sua tese (tudo que você leu, e que pode ser incluído na citação da
+tese e de outros artigos. É sua base de dados de citações).
+
+\begin{enumerate}
+\item Você pode incluir ítens no arquivo .bib que não irão fazer parte da
+tese, mas poderão ser citadas em artigos futuros.
+\end{enumerate}
+\item Para fazer uma citação é necessário incluir no arquivo do lyx um ''Insert->
+Lists \& Toc->Bibtex reference''. Vai aparecer um diálogo pedindo
+para você incluir o nome do arquivo com a base de dados de citações
+(digite seuNome.bib).
+\item Finalmente, faça referencias cruzadas usando o ítem de menu ``Insert
+Cross-Reference''.
+\item Aqui um exemplo, vou citar material sobre \LyX{} e Latex. 
+\end{enumerate}
+\begin{itemize}
+\item Outras dicas:
+\begin{itemize}
+\item Veja maiores informações sobre latex em \cite{SL-latex-companion,SL-latex-donald,SL-latex-demo,SL-latex-Guide2e,SL-latex-lamport,SL-latex-lyxEF,SL-latex-lyxtut,SL-latex-lyxUG}. 
+\item Informações sobre citações usando abntex, pacote latex para abnt,
+veja \href{https://www.abntex.net.br/}{https://www.abntex.net.br/}. 
+\item Instalação do abntex no github - \href{https://github.com/abntex/abntex2/wiki/Instalacao}{https://github.com/abntex/abntex2/wiki/Instalacao}.
+\end{itemize}
+\end{itemize}
+\pagebreak{}
+
+\subsection{Citações no meio do texto\index{Citações no meio do texto}}
+
+Segundo \cite{SL-latex-companion} asldkjasldkajsdlkajsdlaksjd
+
+Segundo \cite{SL-latex-companion,SL-latex-donald,SL-latex-demo,SL-latex-Guide2e,SL-latex-lamport,SL-latex-lyxEF,SL-latex-lyxtut,SL-latex-lyxUG}
+asldkjasldkajsdlkajsdlaksjd
+
+\subsection{Citações no início do texto\index{Citações no início do texto}}
+
+
+\subsection{Citações tipo apud\index{Citações tipo apud}}
+
+
+\subsection{Incluir nas referências bibliográficas (fim do documento), mas não
+citar}
+
+asldkja\nocite{SL-latex-companion}sldkajsdlkajsdlaksjd
+
+asldkjasl\nocite{SL-latex-companion,SL-latex-donald,SL-latex-demo,SL-latex-Guide2e,SL-latex-lamport,SL-latex-lyxEF,SL-latex-lyxtut,SL-latex-lyxUG}dkajsdlkajsdlaksjd
+
+
+\section{Informações adicionais}
+\begin{itemize}
+\item Manuais do \LyX{} (precisa ler!)
+\item \href{http://chem-e.org/comando-cite-e-citeonline-no-abntex/}{http://chem-e.org/comando-cite-e-citeonline-no-abntex/}
+\item \href{http://win.ua.ac.be/~nschloe/content/bibtex-how-cite-website}{http://win.ua.ac.be/$\sim$nschloe/content/bibtex-how-cite-website}.
+\item \href{http://chem-e.org/comando-apud-e-apudonline-no-abntex/}{http://chem-e.org/comando-apud-e-apudonline-no-abntex/}.
+\item \href{http://en.wikibooks.org/wiki/LaTeX/Bibliography_Management}{http://en.wikibooks.org/wiki/LaTeX/Bibliography\_Management}
+\end{itemize}
+

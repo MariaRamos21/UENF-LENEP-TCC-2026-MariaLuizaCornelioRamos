@@ -1,25 +1,31 @@
-#LyX 2.1 created this file. For more info see http://www.lyx.org/
-\lyxformat 474
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
 \begin_document
 \begin_header
+\save_transient_properties true
+\origin unavailable
 \textclass abnt
 \options normaltoc, sumarioincompleto
 \use_default_options false
-\maintain_unincluded_children false
+\maintain_unincluded_children no
 \language brazilian
 \language_package default
 \inputencoding iso8859-1
-\fontencoding global
-\font_roman default
-\font_sans default
-\font_typewriter default
-\font_math auto
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
 \font_default_family default
 \use_non_tex_fonts false
 \font_sc false
-\font_osf false
-\font_sf_scale 100
-\font_tt_scale 100
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
 \graphics default
 \default_output_format default
 \output_sync 0
@@ -41,7 +47,7 @@
 \pdf_colorlinks false
 \pdf_backref page
 \pdf_pdfusetitle true
-\papersize a4paper
+\papersize a4
 \use_geometry true
 \use_package amsmath 1
 \use_package amssymb 1
@@ -62,6 +68,9 @@
 \suppress_date false
 \justification true
 \use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
 \index Índice
 \shortcut idx
 \color #008000
@@ -76,15 +85,23 @@
 \tocdepth 1
 \paragraph_separation indent
 \paragraph_indentation default
-\quotes_language english
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
 \papercolumns 1
 \papersides 1
 \paperpagestyle headings
+\tablestyle default
 \tracking_changes false
 \output_changes false
+\change_bars false
+\postpone_fragile_content false
 \html_math_output 0
 \html_css_as_file 0
 \html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
 \end_header
 
 \begin_body
@@ -131,8 +148,8 @@ TÍTULO DO(A) TCC/DISSERTAÇÃO/TESE
 status open
 
 \begin_layout Plain Layout
-O título deve ser o mais claro possível, não deixando dúvidas sobre o assunto
- em questão.
+O título deve ser o mais claro possível,
+ não deixando dúvidas sobre o assunto em questão.
  O uso de vírgula ou dois pontos pode deixar o título com mais impacto.
 \end_layout
 
@@ -152,7 +169,7 @@ O título deve ser o mais claro possível, não deixando dúvidas sobre o assunt
 \align center
 
 \size large
-NOME COMPLETO DO AUTOR(A)
+MARIA LUIZA CORNELIO RAMOS
 \begin_inset Newline newline
 \end_inset
 
@@ -192,11 +209,15 @@ MACAÉ - RJ
 \begin_inset Newline newline
 \end_inset
 
-MAIO - 2018
+JULHO - 2026
 \end_layout
 
 \begin_layout Standard
 \begin_inset Newpage newpage
+\end_inset
+
+
+\begin_inset Separator latexpar
 \end_inset
 
 
@@ -235,6 +256,10 @@ thispagestyle{empty}
 
 \begin_layout Standard
 \begin_inset Newpage newpage
+\end_inset
+
+
+\begin_inset Separator latexpar
 \end_inset
 
 
@@ -277,8 +302,11 @@ thispagestyle{empty}
 \align center
 
 \size large
-TÍTULO DA DISSERTAÇÃO / TESE; TÍTULO DA DISSERTAÇÃO / TESE; TÍTULO DA DISSERTAÇÃ
-O / TESE; TÍTULO DA DISSERTAÇÃO / TESE; TÍTULO DA DISSERTAÇÃO / TESE
+TÍTULO DA DISSERTAÇÃO / TESE;
+ TÍTULO DA DISSERTAÇÃO / TESE;
+ TÍTULO DA DISSERTAÇÃO / TESE;
+ TÍTULO DA DISSERTAÇÃO / TESE;
+ TÍTULO DA DISSERTAÇÃO / TESE
 \end_layout
 
 \begin_layout Standard
@@ -290,9 +318,7 @@ O / TESE; TÍTULO DA DISSERTAÇÃO / TESE; TÍTULO DA DISSERTAÇÃO / TESE
 
 \begin_layout Standard
 \align center
-
-\size large
-NOME COMPLETO DO AUTOR(A)
+MARIA LUIZA CORNELIO RAMOS
 \end_layout
 
 \begin_layout Standard
@@ -315,29 +341,17 @@ width "50text%"
 special "none"
 height "1in"
 height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
 status open
 
 \begin_layout Plain Layout
 \align block
-Monografia/Dissertação/Tese apresentada ao Centro de Ciências e Tecnologia
- da Universidade Estadual do Norte Fluminense, como parte das exigências
- para obtenção do título de Mestre/Doutor em Engenharia de Reservatório
- e de Exploração.
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-manter esta linha apenas nas dissertações/teses
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\align block
-título de Engenheiro de Exploração e Produção de Petróleo.
+Monografia/Dissertação/Tese apresentada ao Centro de Ciências e Tecnologia da Universidade Estadual do Norte Fluminense,
+ como parte das exigências para obtenção do título de Engenheiro de Exploração e Produção de Petróleo.
 \begin_inset Note Note
 status open
 
@@ -364,8 +378,10 @@ manter esta linha apenas nas monografias
 
 \begin_layout Standard
 \align center
-Orientador: Prof.
- Fulano de Tal, D.Sc.
+Orientador:
+ Prof.
+ Carlos Enrique Pico Ortiz,
+ D.Sc.
 \end_layout
 
 \begin_layout Standard
@@ -383,7 +399,7 @@ MACAÉ - RJ
 \begin_inset Newline newline
 \end_inset
 
-MAIO - 2018
+JULHO - 2026
 \begin_inset Newline newline
 \end_inset
 
@@ -434,7 +450,7 @@ noindent
 
 \begin_inset Tabular
 <lyxtabular version="3" rows="1" columns="3">
-<features rotate="0" tabularvalignment="middle">
+<features tabularvalignment="middle">
 <column alignment="center" valignment="top">
 <column alignment="center" valignment="top">
 <column alignment="center" valignment="top">
@@ -544,8 +560,11 @@ pagenumbering{roman}
 \align center
 
 \size large
-TÍTULO DA DISSERTAÇÃO / TESE; TÍTULO DA DISSERTAÇÃO / TESE; TÍTULO DA DISSERTAÇÃ
-O / TESE; TÍTULO DA DISSERTAÇÃO / TESE; TÍTULO DA DISSERTAÇÃO / TESE
+TÍTULO DA DISSERTAÇÃO / TESE;
+ TÍTULO DA DISSERTAÇÃO / TESE;
+ TÍTULO DA DISSERTAÇÃO / TESE;
+ TÍTULO DA DISSERTAÇÃO / TESE;
+ TÍTULO DA DISSERTAÇÃO / TESE
 \end_layout
 
 \begin_layout Standard
@@ -581,14 +600,17 @@ width "50text%"
 special "none"
 height "1in"
 height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
 status open
 
 \begin_layout Plain Layout
 \align block
-Monografia/Dissertação/Tese apresentada ao Centro de Ciências e Tecnologia
- da Universidade Estadual do Norte Fluminense, como parte das exigências
- para obtenção do título de Mestre/Doutor em Engenharia de Reservatório
- e de Exploração.
+Monografia/Dissertação/Tese apresentada ao Centro de Ciências e Tecnologia da Universidade Estadual do Norte Fluminense,
+ como parte das exigências para obtenção do título de Mestre/Doutor em Engenharia de Reservatório e de Exploração.
 \begin_inset Note Note
 status open
 
@@ -687,7 +709,8 @@ baselineskip}
 \noindent
 \align left
 Prof.
- Fulano de Tal (Título, FormaçãoMaisElevada) - INSTITUIÇÃO/EMPRESA
+ Fulano de Tal (Título,
+ FormaçãoMaisElevada) - INSTITUIÇÃO/EMPRESA
 \begin_inset Newline newline
 \end_inset
 
@@ -731,7 +754,8 @@ baselineskip}
 \noindent
 \align left
 Prof.
- Um Dois Três de Oliveira Quatro (D.Sc, Ciências da Computação) - PURO/UFF
+ Um Dois Três de Oliveira Quatro (D.Sc,
+ Ciências da Computação) - PURO/UFF
 \begin_inset Newline newline
 \end_inset
 
@@ -775,7 +799,8 @@ baselineskip}
 \noindent
 \align left
 Prof.
- Fulano de Tal (Ph.D, Matemática) - LENEP/CCT/UENF
+ Fulano de Tal (Ph.D,
+ Matemática) - LENEP/CCT/UENF
 \begin_inset Newline newline
 \end_inset
 
@@ -818,7 +843,8 @@ baselineskip}
 \noindent
 \align left
 Prof.
- Fulano de Tal (Ms.C, Engenharia) - LENEP/CCT/UENF - (Orientador)
+ Fulano de Tal (Ms.C,
+ Engenharia) - LENEP/CCT/UENF - (Orientador)
 \end_layout
 
 \begin_layout Standard
@@ -855,7 +881,9 @@ lhead{Biografia}
 status open
 
 \begin_layout Plain Layout
-São informações pessoais, sobre você, sua formação.
+São informações pessoais,
+ sobre você,
+ sua formação.
 \end_layout
 
 \begin_layout Plain Layout
@@ -900,20 +928,26 @@ lhead{Prefácio}
 status open
 
 \begin_layout Plain Layout
-Diz respeito ao trabalho em si, é onde você coloca as dificuldades e problemas
- a realização do trabalho.
+Diz respeito ao trabalho em si,
+ é onde você coloca as dificuldades e problemas a realização do trabalho.
  
 \end_layout
 
 \begin_layout Plain Layout
-Define a origem, características e finalidades do trabalho.
+Define a origem,
+ características e finalidades do trabalho.
  
 \end_layout
 
 \begin_layout Plain Layout
-Público a que se dirige, trabalhos já realizados.
+Público a que se dirige,
+ trabalhos já realizados.
 \end_layout
 
+\end_inset
+
+
+\begin_inset Separator latexpar
 \end_inset
 
 
@@ -963,6 +997,8 @@ lhead{Dedicatória}
 \align right
 coloque aqui a dedicação
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -1006,6 +1042,8 @@ lhead{Agradecimentos}
 \align left
 Ao ...
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -1026,7 +1064,8 @@ Aos amigos ....
 \end_layout
 
 \begin_layout Standard
-Aos membros da banca, professores ...
+Aos membros da banca,
+ professores ...
 \end_layout
 
 \begin_layout Standard
@@ -1035,20 +1074,29 @@ Aos professores e funcionários do LENEP/CCT/UENF....
 
 \begin_layout Standard
 Ao CENPES/PETROBRAS pelo fornecimento de material....
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_layout Itemize
 \paragraph_spacing onehalf
 \align left
-Reconhecer que teve ajuda e apoio é uma característica importante para todo
- profissional e pesquisador.
+Reconhecer que teve ajuda e apoio é uma característica importante para todo profissional e pesquisador.
  
 \end_layout
 
 \begin_layout Itemize
 \align left
-Lembre-se dos amigos, dos professores, dos funcionários, dos colaboradores.
- Lembre-se de quem emprestou/cedeu material, dados, informações, amostras.
+Lembre-se dos amigos,
+ dos professores,
+ dos funcionários,
+ dos colaboradores.
+ Lembre-se de quem emprestou/cedeu material,
+ dados,
+ informações,
+ amostras.
  
 \end_layout
 
@@ -1059,13 +1107,13 @@ Lembre-se de quem lhe ajudou nos algoritmos/programas;
 
 \begin_layout Itemize
 \align left
-Lembre-se de quem lhe ajudou na preparação e realização de experimentos
- de laboratório.
+Lembre-se de quem lhe ajudou na preparação e realização de experimentos de laboratório.
  
 \end_layout
 
 \begin_layout Itemize
-Não economize, seja generoso nos agradecimentos.
+Não economize,
+ seja generoso nos agradecimentos.
 \end_layout
 
 \begin_layout Itemize
@@ -1074,8 +1122,7 @@ Cada agradecimento deve ser curto e objetivo.
 \end_layout
 
 \begin_layout Itemize
-Troque o genérico "aos amigos" pelo nome completo dos seus amigos e nome
- completo das pessoas que colaboraram com seu trabalho.
+Troque o genérico "aos amigos" pelo nome completo dos seus amigos e nome completo das pessoas que colaboraram com seu trabalho.
  Os nomes das pessoas devem ser completos (não ambíguos).
 \end_layout
 
@@ -1091,11 +1138,10 @@ status open
 
 \end_inset
 
-Ao comitê gestor do PRH20-ANP-CTPETRO/LENEP/CCT/UENF, a Agência Nacional
- do Petróleo, Gás Natural e Biocombustíveis – ANP, a Financiadora de Estudos
- e Projetos – FINEP e ao Ministério da Ciência e Tecnologia – MCT pelo fornecime
-nto de bolsa de estudos e taxa de bancada por meio do Programa de Recursos
- Humanos da ANP para o Setor Petróleo e Gás – PRH-ANP/MCT.
+Ao comitê gestor do PRH20-ANP-CTPETRO/LENEP/CCT/UENF,
+ a Agência Nacional do Petróleo,
+ Gás Natural e Biocombustíveis – ANP,
+ a Financiadora de Estudos e Projetos – FINEP e ao Ministério da Ciência e Tecnologia – MCT pelo fornecimento de bolsa de estudos e taxa de bancada por meio do Programa de Recursos Humanos da ANP para o Setor Petróleo e Gás – PRH-ANP/MCT.
 \end_layout
 
 \begin_layout Standard
@@ -1108,9 +1154,9 @@ status open
 
 \end_inset
 
-Ao comitê gestor do PRH20-ANP-PETROBRAS/LENEP/CCT/UENF, e a Universidade
- Petrobras pelo fornecimento de bolsa de estudos e taxa de bancada por meio
- do PFRH-PETROBRAS, Programa de Formação de Recursos Humanos da Petrobras.
+Ao comitê gestor do PRH20-ANP-PETROBRAS/LENEP/CCT/UENF,
+ e a Universidade Petrobras pelo fornecimento de bolsa de estudos e taxa de bancada por meio do PFRH-PETROBRAS,
+ Programa de Formação de Recursos Humanos da Petrobras.
  
 \end_layout
 
@@ -1157,7 +1203,8 @@ lhead{Epígrafe}
 \align right
 
 \emph on
-[Opcional e a escolha do autor(a) Ex: ]
+[Opcional e a escolha do autor(a) Ex:
+ ]
 \end_layout
 
 \begin_layout Standard
