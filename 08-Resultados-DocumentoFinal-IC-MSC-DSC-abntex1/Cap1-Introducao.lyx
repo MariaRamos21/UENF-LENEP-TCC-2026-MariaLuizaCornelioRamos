@@ -218,29 +218,142 @@ name "sec:Escopo-do-Problema"
 \end_layout
 
 \begin_layout Standard
-.....
-\end_layout
-
-\begin_layout Itemize
-Definir o escopo do problema,
- a ideia geral.
- Acentuar a sua importância.
- Situá-lo nos aspectos econômicos e sociais.
-\end_layout
-
-\begin_layout Itemize
-Descrição do problema tecnológico.
- Delimitar o problema tecnológico.
- Situá-lo no tempo e no espaço.
+O efeito estufa é um fenômeno natural responsável pela manutenção da temperatura do planeta,
+ onde parte da radiação solar incidente na superfície terrestre é absorvida,
+ e parte retorna ao espaço.
+ A presença de determinados gases na atmosfera,
+ chamados de gases de efeito estufa (GEE),
+ provoca a reflexão desta radiação em forma de radiação infravermelha de volta à superfície,
+ contribuindo para a manutenção da temperatura do planeta.
  
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Houghton_2005"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
-\begin_layout Itemize
-Descrição do problema científico associado.
- Delimitar o problema científico.
- Situá-lo em relação ao desenvolvimento científico.
+\begin_layout Standard
+Atividades antropogênicas,
+ como a queima de combustíveis fósseis em alta escala e desmatamento,
+ são responsáveis pelo crescimento da emissão de GEE,
+ tendo como consequência o aumento da temperatura da superfície da Terra como forma de recuperar o balanço de radiação,
+ efeito chamado de aquecimento global.
+ Este efeito traz consigo impactos negativos tanto para os ecossistemas quanto para a comunidade,
+ como a elevação substancial do nível do mar,
+ ondas de calor mais frequentes,
+ aumento na intensidade de diversos eventos climáticos extremos,
+ aumento da precipitação e entre outros.
  
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Houghton_2005"
+literal "false"
+
+\end_inset
+
+
 \end_layout
+
+\begin_layout Standard
+O aquecimento global vem sendo amplamente debatido nas pautas ambientais devido ao seu agravamento causado pelo aumento das emissões dos GEE ao longo dos anos,
+ principalmente do dióxido de carbono (CO₂),
+ representando 79% dos gases causadores do efeito estufa.
+ Desde 1750,
+ observou-se crescimento contínuo,
+ onde a emissão global de CO₂ passou de 6 bilhões de toneladas,
+ em 1950,
+ para mais de 34 bilhões de toneladas por ano,
+ atualmente.
+ Considerando que o gás natural,
+ óleo e carvão são as principais fontes de emissão de gás carbônico,
+ cuja porcentagem de carbono nessas fontes são de 87%,
+ 82–85% e 60–80%,
+ respectivamente,
+ a busca por soluções para reduzir a pegada de carbono é um desafio global de empresas,
+ governos,
+ instituições,
+ etc.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Bello_2023"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Em 2005 entrou em vigor o Protocolo de Kyoto,
+ um acordo internacional envolvendo os países signatários da Convenção-Quadro das Nações Unidas sobre Mudança do Clima (UNFCCC) com o objetivo de diminuir as emissões de gases de efeito estufa para limitação da temperatura média global a 1,5°C em relação ao período pré-industrial.
+ Conforme relatado no Sexto Relatório de Avaliação do Painel Intergovernamental sobre Mudanças Climáticas (IPCC - Intergovernmental Panel on Climate Change),
+ isto é necessário para que os impactos do aquecimento global não se tornem irreversíveis,
+ visto que chegaria a 3,2°C sem o fortalecimento de ações climáticas.
+ Já em 2015,
+ o Acordo de Paris foi adotado durante a Conferência das Partes da ONU (COP21),
+ com a adesão dos países da UNFCCC e da União Europeia.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "IPCC_2023"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A maioria dos países ricos e em desenvolvimento sinalizaram interesse em reduzir as emissões líquidas de CO₂ até 2050,
+ a partir de iniciativas como o reflorestamento e investimentos em tecnologias de baixo carbono,
+ incluindo o uso de biocombustíveis,
+ geração de eletricidade por fontes renováveis,
+ utilização de hidrogênio como vetor energético,
+ adoção de processos industriais que incorporem a Captura e Armazenamento de Dióxido de Carbono (CCUS),
+ e entre outros.
+ Reservatórios de petróleo são estruturas adequadas para aplicação desta última estratégia devido à sua alta capacidade de retenção de fluidos,
+ além de a injeção de gás carbônico poder ser utilizada como método de recuperação avançada para aumento da eficiência de produção (CO₂-RAP).
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "IPCC_2023"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A captura compreende à coleta do gás diretamente das fontes,
+ que podem ser plantas industriais,
+ usinas termelétricas a gás natural ou carvão,
+ ou diretamente de campos petrolíferos com alto teor de CO₂.
+ Após isso ele é comprimido e transportado para utilização em processos industriais,
+ como na produção de materiais químicos,
+ fertilizantes e bebidas carbonatadas ou confinamento geológico em formações subterrâneas profundas,
+ dentre elas reservatórios de petróleo e gás esgotados ou aquíferos salinos.
+ O armazenamento é assegurado por mecanismos de aprisionamento capilar e estrutural,
+ dissolução do gás na água e adsorção na superfície das rochas.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Cailly_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status open
 
 \begin_layout Itemize
 Citar os 2-3 principais trabalhos relacionados e fazer uma breve crítica aos mesmos.
@@ -250,6 +363,11 @@ Citar os 2-3 principais trabalhos relacionados e fazer uma breve crítica aos me
 \begin_layout Itemize
 Neste capítulo podem entrar uma e no máximo duas figuras,
  bem ilustrativas (quase leigas).
+\end_layout
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Section
