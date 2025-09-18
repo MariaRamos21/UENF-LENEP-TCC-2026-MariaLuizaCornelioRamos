@@ -167,31 +167,17 @@ pagenumbering{arabic}
 \end_layout
 
 \begin_layout Standard
-No presente trabalho desenvolve-se um estudo das representações reconstruídas em 3D,
- um novo algoritmo para
-\emph on
- 
-\emph default
-determinação das configurações de equilíbrio em processos bifásicos de invasão de fluidos e um método para determinação da permeabilidade através do Modelo do Grafo de Conexão Serial;
-
-\emph on
- 
-\emph default
-Valida-se os modelos e algoritmos desenvolvidos contra dados experimentais de intrusão de mercúrio e de permeabilidade de rochas reservatório de petróleo.
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-\align block
-O primeiro parágrafo da introdução pode ser um super resumo de sua 
-\begin_inset Newline newline
-\end_inset
-
-monografia/dissertação/tese - veja o exemplo acima.
- A ideia é fazer um resumo do resumo.teste
+Este estudo tem o intuito de utilizar o modelo black oil em simulações numéricas,
+ através do software de código aberto OPM Flow,
+ para avaliar o desempenho do gás carbônico como agente injetante na recuperação de petróleo e,
+ concomitante,
+ a eficiência de retenção deste gás em um reservatório petrolífero.
+ Com este objetivo,
+ os parâmetros com maior influência no processo serão identificados,
+ além da determinação dos critérios para a avaliação do desempenho do processo.
+ Assim,
+ o trabalho visa realizar e avaliar simulações numéricas realizadas sob diferentes estratégias de injeção a fim de otimizar a produção e mitigar as mudanças climáticas,
+ ao contribuir para a redução da pegada de carbono na Indústria de Óleo e Gás.
 \end_layout
 
 \begin_layout Section

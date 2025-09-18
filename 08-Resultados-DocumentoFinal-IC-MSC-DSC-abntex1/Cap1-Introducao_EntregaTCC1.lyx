@@ -1,0 +1,952 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass abnt
+\begin_preamble
+\usepackage {graphicx}
+\usepackage {longtable}
+\usepackage {indentfirst}
+\renewenvironment{center}{\par\centering}{\par}
+
+% Comentar linhas abaixo se não estiver usando pacote abntex
+% ou se o pacote ainda não foi instalado.
+% neste caso sugere-se usar citações no padrão apalike (lembra o da anbt).
+\usepackage[alf ,abnt-etal-cite=2 , abnt-year-extra-label=yes , abnt-etal-list=0]{abntcite}
+\usepackage {helvet}
+\renewcommand {\familydefault}{\sfdefault}
+\end_preamble
+\options normaltoc, sumarioincompleto
+\use_default_options false
+\maintain_unincluded_children no
+\language brazilian
+\language_package default
+\inputencoding iso8859-1
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 12
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Título da Monografia - Dissertação - Tese"
+\pdf_author "Nome do Autor"
+\pdf_subject "Descrever assunto"
+\pdf_keywords "Copiar do resumo"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered true
+\pdf_bookmarksopen true
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks true
+\pdf_pdfborder true
+\pdf_colorlinks false
+\pdf_backref page
+\pdf_pdfusetitle true
+\papersize a4
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 0
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Índice
+\shortcut idx
+\color #008000
+\end_index
+\paperwidth 210mm
+\paperheight 297mm
+\leftmargin 30mm
+\topmargin 25mm
+\rightmargin 20mm
+\bottommargin 20mm
+\secnumdepth 2
+\tocdepth 1
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle fancy
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\align center
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Capa
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+thispagestyle{empty} 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+SIMULAÇÃO NUMÉRICA DE PROCESSOS DE RECUPERAÇÃO AVANÇADA E ARMAZENAMENTO DE CARBONO EM RESERVATÓRIOS
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+O título deve ser o mais claro possível,
+ não deixando dúvidas sobre o assunto em questão.
+ O uso de vírgula ou dois pontos pode deixar o título com mais impacto.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 5cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MARIA LUIZA CORNELIO RAMOS
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 6cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+UNIVERSIDADE ESTADUAL DO NORTE FLUMINENSE
+\begin_inset Newline newline
+\end_inset
+
+LABORATÓRIO DE ENGENHARIA E EXPLORAÇÃO DE PETRÓLEO
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 7cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MACAÉ - RJ
+\begin_inset Newline newline
+\end_inset
+
+AGOSTO - 2025
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\begin_inset Separator latexpar
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Página de Guarda
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+thispagestyle{empty}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\begin_inset Separator latexpar
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Página de rosto
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+thispagestyle{empty} 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+SIMULAÇÃO NUMÉRICA DE PROCESSOS DE RECUPERAÇÃO AVANÇADA E ARMAZENAMENTO DE CARBONO EM RESERVATÓRIOS
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MARIA LUIZA CORNELIO RAMOS
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align right
+\begin_inset Box Frameless
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "50text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+\align block
+Monografia apresentada ao Centro de Ciências e Tecnologia da Universidade Estadual do Norte Fluminense,
+ como parte das exigências para obtenção do título de Engenheiro de Exploração e Produção de Petróleo.
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+manter esta linha apenas nas monografias
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+Orientador:
+ Prof.
+ Carlos Enrique Pico Ortiz,
+ Ph.D.
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MACAÉ - RJ
+\begin_inset Newline newline
+\end_inset
+
+AGOSTO - 2025
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Chapter
+Introdução
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Introdução
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "cha:Introdução"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lhead{
+\backslash
+thechapter
+\backslash
+space - Introdução}
+\backslash
+rhead{}
+\backslash
+pagenumbering{arabic}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Este estudo tem o intuito de utilizar o modelo black oil em simulações numéricas,
+ através do software de código aberto OPM Flow,
+ para avaliar o desempenho do gás carbônico como agente injetante na recuperação de petróleo e,
+ concomitante,
+ a eficiência de retenção deste gás em um reservatório petrolífero.
+ Com este objetivo,
+ os parâmetros com maior influência no processo serão identificados,
+ além da determinação dos critérios para a avaliação do desempenho do processo.
+ Assim,
+ o trabalho visa realizar e avaliar simulações numéricas realizadas sob diferentes estratégias de injeção a fim de otimizar a produção e mitigar as mudanças climáticas,
+ ao contribuir para a redução da pegada de carbono na Indústria de Óleo e Gás.
+\end_layout
+
+\begin_layout Section
+Escopo do Problema
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Escopo do Problema
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Escopo-do-Problema"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O efeito estufa é um fenômeno natural responsável pela manutenção da temperatura do planeta,
+ onde parte da radiação solar incidente na superfície terrestre é absorvida,
+ e parte retorna ao espaço.
+ A presença de determinados gases na atmosfera,
+ chamados de gases de efeito estufa (GEE),
+ provoca a reflexão desta radiação em forma de radiação infravermelha de volta à superfície,
+ contribuindo para a manutenção da temperatura do planeta.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Houghton_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Atividades antropogênicas,
+ como a queima de combustíveis fósseis em alta escala e desmatamento,
+ são responsáveis pelo crescimento da emissão de GEE,
+ tendo como consequência o aumento da temperatura da superfície da Terra como forma de recuperar o balanço de radiação,
+ efeito chamado de aquecimento global.
+ Este efeito traz consigo impactos negativos tanto para os ecossistemas quanto para a comunidade,
+ como a elevação substancial do nível do mar,
+ ondas de calor mais frequentes,
+ aumento na intensidade de diversos eventos climáticos extremos,
+ aumento da precipitação e entre outros.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Houghton_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O aquecimento global vem sendo amplamente debatido nas pautas ambientais devido ao seu agravamento causado pelo aumento das emissões dos GEE ao longo dos anos,
+ principalmente do dióxido de carbono (CO₂),
+ representando 79% dos gases causadores do efeito estufa.
+ Desde 1750,
+ observou-se crescimento contínuo,
+ onde a emissão global de CO₂ passou de 6 bilhões de toneladas,
+ em 1950,
+ para mais de 34 bilhões de toneladas por ano,
+ atualmente.
+ Considerando que o gás natural,
+ óleo e carvão são as principais fontes de emissão de gás carbônico,
+ cuja porcentagem de carbono nessas fontes são de 87%,
+ 82–85% e 60–80%,
+ respectivamente,
+ a busca por soluções para reduzir a pegada de carbono é um desafio global de empresas,
+ governos,
+ instituições,
+ etc.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Bello_2023"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Em 2005 entrou em vigor o Protocolo de Kyoto,
+ um acordo internacional envolvendo os países signatários da Convenção-Quadro das Nações Unidas sobre Mudança do Clima (UNFCCC) com o objetivo de diminuir as emissões de gases de efeito estufa para limitação da temperatura média global a 1,5°C em relação ao período pré-industrial.
+ Conforme relatado no Sexto Relatório de Avaliação do Painel Intergovernamental sobre Mudanças Climáticas (IPCC - Intergovernmental Panel on Climate Change),
+ isto é necessário para que os impactos do aquecimento global não se tornem irreversíveis,
+ visto que chegaria a 3,2°C sem o fortalecimento de ações climáticas.
+ Já em 2015,
+ o Acordo de Paris foi adotado durante a Conferência das Partes da ONU (COP21),
+ com a adesão dos países da UNFCCC e da União Europeia.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "IPCC_2023"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A maioria dos países ricos e em desenvolvimento sinalizaram interesse em reduzir as emissões líquidas de CO₂ até 2050,
+ a partir de iniciativas como o reflorestamento e investimentos em tecnologias de baixo carbono,
+ incluindo o uso de biocombustíveis,
+ geração de eletricidade por fontes renováveis,
+ utilização de hidrogênio como vetor energético,
+ adoção de processos industriais que incorporem a Captura e Armazenamento de Dióxido de Carbono (CCUS),
+ e entre outros.
+ Reservatórios de petróleo são estruturas adequadas para aplicação desta última estratégia devido à sua alta capacidade de retenção de fluidos,
+ além de a injeção de gás carbônico poder ser utilizada como método de recuperação avançada para aumento da eficiência de produção (CO₂-RAP).
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "IPCC_2023"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A captura compreende à coleta do gás diretamente das fontes,
+ que podem ser plantas industriais,
+ usinas termelétricas a gás natural ou carvão,
+ ou diretamente de campos petrolíferos com alto teor de CO₂.
+ Após isso ele é comprimido e transportado para utilização em processos industriais,
+ como na produção de materiais químicos,
+ fertilizantes e bebidas carbonatadas ou confinamento geológico em formações subterrâneas profundas,
+ dentre elas reservatórios de petróleo e gás esgotados ou aquíferos salinos.
+ O armazenamento é assegurado por mecanismos de aprisionamento capilar e estrutural,
+ dissolução do gás na água e adsorção na superfície das rochas.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Cailly_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Quando a CCUS é combinada a técnicas de injeção à alta pressão e estratégias adequadas de miscibilidade,
+ a quantidade de petróleo extraído aumenta,
+ uma vez que o incremento da pressão interna do reservatório e a diminuição da viscosidade do óleo ao se misturar com o dióxido de carbono facilitam o deslocamento do recurso até os poços produtores.
+ Devido ao aumento da demanda aliado à baixa produção,
+ e dada a alta miscibilidade do CO₂ com o óleo,
+ o uso deste gás como agente de injeção da RAP é considerado um método eficaz.
+ Foi comprovado um incremento adicional de 4 a 12% do óleo originalmente presente no reservatório em projetos de campo em que a CO₂-RAP foi aplicada,
+ como no oeste do Texas,
+ na Bacia do Permiano,
+ em que o acréscimo foi acima de 8%.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+No Brasil,
+ as bacias de Campos e Santos apresentam um bom potencial para armazenamento geológico de carbono,
+ com histórico comprovado de projetos bem-sucedidos 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Iglesias_2015"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rockett_2013"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Ciotta_2021"
+literal "false"
+
+\end_inset
+
+.
+ Na bacia de Santos,
+ em alguns campos do pré-sal que apresentam produção de gás com alto teor de CO₂,
+ este gás que de outra forma deveria ser comprimido e processado a um alto custo,
+ está sendo injetado no reservatório com a finalidade dupla de servir como agente de recuperação avançada e ser armazenado permanentemente na formação,
+ sendo o maior projeto de recuperação avançada por injeção de dióxido de carbono do mundo 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Petrobras_2025"
+literal "false"
+
+\end_inset
+
+.
+ Já na bacia de Campos,
+ a maioria dos campos são campos maduros ou serão maduros em um futuro próximo 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rockett_2013"
+literal "false"
+
+\end_inset
+
+,
+ o que os torna possíveis candidatos para projetos de CCUS.
+ Em ambos os cenários,
+ é fundamental compreender e quantificar os efeitos da injeção de CO₂ e sua interação com os fluidos e rochas presentes nos reservatórios.
+\end_layout
+
+\begin_layout Standard
+O estudo de métodos que permitam uma CO₂-RAP segura e rentável pode ser feito na escala de campo,
+ na forma de projetos piloto;
+ em laboratório,
+ em modelos a escala representativos do problema em escala real;
+ e,
+ mais frequentemente,
+ por meio da simulação numérica.
+ Através desta última ferramenta teórica,
+ versátil e econômica,
+ consegue-se estudar,
+ por exemplo,
+ as interações entre o gás carbônico injetado e os fluidos presentes na formação geológica,
+ como as alterações das propriedades PVT e a tensão interfacial gerada.
+ Da mesma maneira,
+ os riscos de fuga do gás através de fraturas,
+ falhas geológicas ou poços com problemas de completação podem ser avaliados através da simulação,
+ antecipando o comportamento do sistema em escalas de tempo de décadas ou centenas de anos.
+ Logo,
+ o uso da simulação numérica de reservatórios permite otimizar o uso do gás e aumentar a recuperação de óleo.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Cailly_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Existem dois tipos principais de simuladores de reservatórios,
+ os composicionais e os nomeados black oil.
+ Eles se diferenciam quanto ao nível de detalhamento na descrição termodinâmica do comportamento dos fluidos.
+ A modelagem do primeiro tipo é dada por equações de estado,
+ requerendo uma descrição detalhada da composição dos fluidos simulados.
+ Já o segundo,
+ considera os fluidos do reservatório como sendo apenas 3 pseudocomponentes com propriedades determinadas experimentalmente como função,
+ somente,
+ da pressão:
+ o gás,
+ a água e o óleo.
+ A ferramenta indicada para a análise de processos de recuperação avançada é a simulação composicional,
+ por causa da grande mudança da composição dos fluidos e da dificuldade que existe em prever as propriedades da mistura de CO₂ e óleo através de relações simples.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Aziz_1979"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Em contrapartida,
+ devido ao nível de detalhamento exigido e ao grande número e complexidade dos cálculos requeridos,
+ a simulação composicional se torna inviável para análises em escala de campo,
+ além de consumir recursos computacionais mais complexos do que o modelo black oil.
+ Trabalhos recentes 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Sandve"
+literal "false"
+
+\end_inset
+
+ mostram que,
+ levando em consideração os efeitos da mudança de composição nas propriedades do óleo,
+ de forma simplificada,
+ os simuladores black-oil podem ser empregados para modelar alguns aspectos da CCUS em reservatórios de petróleo,
+ apresentando uma alternativa à simulação composicional.
+ Logo,
+ essa mesma abordagem será utilizada ao longo deste trabalho a fim de viabilizar o estudo.
+\end_layout
+
+\begin_layout Standard
+O simulador eleito para utilização foi o “Open Porous Media Flow” 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "OPMFlow2025"
+literal "false"
+
+\end_inset
+
+,
+ software gratuito e de código aberto que possui todas as funcionalidades de um simulador black oil e que permite essa adaptação necessária para efetividade do projeto.
+ Ele é uma plataforma de prototipagem e pesquisa de novos métodos computacionais e de novos modelos,
+ integrando cenários realistas e relevantes para a indústria.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status open
+
+\begin_layout Itemize
+Citar os 2-3 principais trabalhos relacionados e fazer uma breve crítica aos mesmos.
+ 
+\end_layout
+
+\begin_layout Itemize
+Neste capítulo podem entrar uma e no máximo duas figuras,
+ bem ilustrativas (quase leigas).
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Objetivos
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Objetivos
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Objetivos"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Dentre os objetivos desta monografia,
+ encontram-se:
+\end_layout
+
+\begin_layout Itemize
+Objetivo geral:
+\begin_inset Separator latexpar
+\end_inset
+
+
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Utilizar a simulação numérica de reservatórios,
+ a partir do modelo black oil,
+ para avaliar o desempenho de diferentes estratégias de injeção de CO₂ na recuperação de óleo e retenção de carbono em reservatórios petrolíferos.
+\end_layout
+
+\end_deeper
+\begin_layout Itemize
+Objetivos específicos:
+\begin_inset Separator latexpar
+\end_inset
+
+
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Estudo do dióxido de carbono como agente deslocante na recuperação avançada.
+ 
+\end_layout
+
+\begin_layout Itemize
+Identificação dos parâmetros com maior influência no processo,
+ como a relação de vazões de injeção,
+ pressão de injeção,
+ tamanho dos bancos de fluidos injetados,
+ etc.
+\end_layout
+
+\begin_layout Itemize
+Determinação dos critérios para a avaliação do desempenho da RAP e da CCUS,
+ avaliados separadamente e simultaneamente.
+\end_layout
+
+\begin_layout Itemize
+Análise das simulações quando realizadas com estratégias de injeção diferentes:
+ injeção contínua de gás,
+ injeção intermitente e injeção alternada de água e gás.
+\end_layout
+
+\begin_layout Itemize
+Comparar várias condições de operação com um caso base de recuperação secundária imiscível por injeção de gás.
+\end_layout
+
+\begin_layout Itemize
+Interpretação da eficiência de recuperação de petróleo e retenção geológica de gás a partir das simulações.
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+\noindent
+\begin_inset CommandInset bibtex
+LatexCommand bibtex
+btprint "btPrintCited"
+bibfiles "bibliografia"
+options "abntex2-alf"
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document
