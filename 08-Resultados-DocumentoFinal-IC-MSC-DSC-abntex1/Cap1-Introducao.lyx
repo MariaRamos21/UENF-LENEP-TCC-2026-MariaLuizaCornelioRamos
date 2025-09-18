@@ -565,7 +565,8 @@ name "sec:Objetivos"
 \end_layout
 
 \begin_layout Standard
-Os objetivos deste trabalho são:
+Dentre os objetivos desta monografia,
+ encontram-se:
 \end_layout
 
 \begin_layout Itemize
@@ -578,19 +579,9 @@ Objetivo geral:
 
 \begin_deeper
 \begin_layout Itemize
-[.....descrever de forma clara,
- direta,
- objetiva,
- o objetivo geral da 
-\begin_inset Newline newline
-\end_inset
-
-monografia/dissertação/tese].
-\end_layout
-
-\begin_layout Itemize
-Note que esta diretamente relacionado ao escopo do problema,
- a solução do problema apresentado.
+Utilizar a simulação numérica de reservatórios,
+ a partir do modelo black oil,
+ para avaliar o desempenho de diferentes estratégias de injeção de CO₂ na recuperação de óleo e retenção de carbono em reservatórios petrolíferos.
 \end_layout
 
 \end_deeper
@@ -604,43 +595,38 @@ Objetivos específicos:
 
 \begin_deeper
 \begin_layout Itemize
-[.....descrever de forma clara,
- direta,
- objetiva,
- cada objetivo específico].
-\end_layout
-
-\begin_layout Itemize
-[.....descrever de forma clara,
- direta,
- objetiva,
- cada objetivo específico].
-\end_layout
-
-\begin_layout Itemize
-Note que não são as etapas a serem realizadas no trabalho,
- as etapas aparecem no capítulo de metodologia,
- aqui você deve colocar,
- por exemplo,
- questões da física do problema,
- da matemática do problema,
- da modelagem numérica computacional (ou experimental) e que serão resolvidas com seu trabalho.
- Ou seja,
- são as coisas específicas que serão resolvidas para resolver o problema geral.
+Estudo do dióxido de carbono como agente deslocante na recuperação avançada.
  
 \end_layout
 
-\end_deeper
-\begin_layout Standard
-A 
-\emph on
-originalidade do tema
-\emph default
- esta associada à ....
- [descrever o que é inovador em seu trabalho,
- aquilo que você fez e que se destaca]...
+\begin_layout Itemize
+Identificação dos parâmetros com maior influência no processo,
+ como a relação de vazões de injeção,
+ pressão de injeção,
+ tamanho dos bancos de fluidos injetados,
+ etc.
 \end_layout
 
+\begin_layout Itemize
+Determinação dos critérios para a avaliação do desempenho da RAP e da CCUS,
+ avaliados separadamente e simultaneamente.
+\end_layout
+
+\begin_layout Itemize
+Análise das simulações quando realizadas com estratégias de injeção diferentes:
+ injeção contínua de gás,
+ injeção intermitente e injeção alternada de água e gás.
+\end_layout
+
+\begin_layout Itemize
+Comparar várias condições de operação com um caso base de recuperação secundária imiscível por injeção de gás.
+\end_layout
+
+\begin_layout Itemize
+Interpretação da eficiência de recuperação de petróleo e retenção geológica de gás a partir das simulações.
+\end_layout
+
+\end_deeper
 \begin_layout Section
 Organização do Documento
 \begin_inset Index idx
@@ -662,6 +648,10 @@ name "sec:Organizacao-do-Documento"
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+SERÁ FEITO AO FINAL
 \end_layout
 
 \begin_layout Itemize
@@ -897,6 +887,48 @@ Lembre-se que se a figura,
  esquemas,
  etc,
  for colorido o mesmo deve obrigatoriamente impresso em cores.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\noindent
+\align block
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lhead{Referências} 
+\backslash
+chead{} 
+\backslash
+rhead{}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\noindent
+\begin_inset CommandInset bibtex
+LatexCommand bibtex
+btprint "btPrintCited"
+bibfiles "bibliografia"
+options "abntex2-alf"
+
+\end_inset
+
+
 \end_layout
 
 \end_body
