@@ -1,23 +1,25 @@
-#LyX 2.3 created this file. For more info see http://www.lyx.org/
-\lyxformat 544
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
 \begin_document
 \begin_header
 \save_transient_properties true
 \origin unavailable
-\textclass ../../../../../../Dropbox/05-Gestao/Modelos/1-ModelosDiretorios/ModeloDiretorio-Aluno-Bolsista-TCC-IC-MSC-DSC-Projeto-GIT/08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/abnt
+\textclass abnt
 \begin_preamble
 \usepackage {graphicx}
 \usepackage {longtable}
 \usepackage {indentfirst}
+\usepackage{tabularx}
+\usepackage{graphicx}
 \renewenvironment{center}{\par\centering}{\par}
 \end_preamble
 \use_default_options false
 \master ../../../../../../Dropbox/05-Gestao/Modelos/1-ModelosDiretorios/ModeloDiretorio-Aluno-Bolsista-TCC-IC-MSC-DSC-Projeto-GIT/08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/Monografia-Dissertacao-Tese-master.lyx
-\maintain_unincluded_children false
+\maintain_unincluded_children no
 \language brazilian
 \language_package default
 \inputencoding iso8859-1
-\fontencoding global
+\fontencoding auto
 \font_roman "default" "default"
 \font_sans "default" "default"
 \font_typewriter "default" "default"
@@ -25,7 +27,9 @@
 \font_default_family default
 \use_non_tex_fonts false
 \font_sc false
-\font_osf false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
 \font_sf_scale 100 100
 \font_tt_scale 100 100
 \use_microtype false
@@ -36,10 +40,11 @@
 \bibtex_command default
 \index_command default
 \float_placement ph
+\float_alignment class
 \paperfontsize 12
 \spacing onehalf
 \use_hyperref false
-\papersize a4paper
+\papersize a4
 \use_geometry true
 \use_package amsmath 1
 \use_package amssymb 1
@@ -60,7 +65,9 @@
 \suppress_date false
 \justification true
 \use_refstyle 0
+\use_formatted_ref 0
 \use_minted 0
+\use_lineno 0
 \index Índice
 \shortcut idx
 \color #008000
@@ -82,11 +89,16 @@
 \papercolumns 1
 \papersides 1
 \paperpagestyle fancy
+\tablestyle default
 \tracking_changes false
 \output_changes false
+\change_bars false
+\postpone_fragile_content false
 \html_math_output 0
 \html_css_as_file 0
 \html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
 \end_header
 
 \begin_body
@@ -116,6 +128,8 @@ rhead{}
 \begin_layout Chapter
 Revisão Bibliográfica
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -134,96 +148,1079 @@ name "cha:Revisão-Bibliográfica"
 
 \end_layout
 
-\begin_layout Standard
-No escopo do problema, apresentou-se uma breve revisão dos trabalhos relacionado
-s a tese; Apresenta-se neste capítulo uma revisão bibliográfica detalhada
- dos trabalhos, técnicos e científicos, que estão diretamente relacionados
- ao trabalho.
+\begin_layout Section
+Modelagem Numérica em Engenharia de Reservatórios
 \end_layout
 
-\begin_layout Itemize
-Ou seja, entram citações de trabalhos tecnológicos e científicos desenvolvidos
- por terceiros - os outros.
- Principalmente artigos científicos.
+\begin_layout Standard
+- Recuperação Avançada de Petróleo
+\end_layout
+
+\begin_layout Standard
+- conceitos básicos de simulação numérica:
+ discretização,
+ malhas,
+ condições de contorno,
+ propriedades envolvidas.
+\end_layout
+
+\begin_layout Standard
+- Papel dos simuladores na previsão de desempenho de reservatórios.
+\end_layout
+
+\begin_layout Section
+Modelo Black-Oil
+\end_layout
+
+\begin_layout Standard
+1- Origem e conceito —
+ cite autores clássicos.
+ (viabilizar simulações em escala de campo,
+ era computacionalmente inviável na época as equações para o modelo composicional,
+ dados experimentais disponíveis eram limitados,
+ permitindo prever a produção ao longo do tempo,
+ a variação de pressão,
+ e o movimento das frentes de fluido dentro do reservatório.)
+\end_layout
+
+\begin_layout Standard
+*Um modelo matemático amplamente utilizado na simulação de reservatórios devido à sua simplicidade e alcance suficientemente preciso de resultados para estudos em escala de campo é o modelo Black-Oil.
+ Ele foi criado em...
+ por tal tal e tal...
+ porque na epoca...*
+\end_layout
+
+\begin_layout Standard
+2- Premissas e equações —
+ mostre as simplificações e variáveis principais.
+\end_layout
+
+\begin_layout Standard
+Neste modelo,
+ os constituintes elementares dos fluidos do reservatório (C₁,
+ C₂,
+ CO₂,
+ etc) não são tratados individualmente.
+ Em contrapartida,
+ são considerados apenas 3 pseudocomponentes nas fases,
+ com propriedades provenientes de correlações empíricas como função,
+ somente,
+ da pressão.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Aziz_1979"
+literal "false"
+
+\end_inset
+
+ À fase aquosa pertence apenas um componente,
+ a água,
+ assim como na fase gasosa,
+ onde há apenas gás.
+ Na fase oleosa podem conter dois componentes:
+ gás dissolvido e óleo.
+ Admitem-se as premissas de que não há transferência entre as fases água e óleo,
+ e água e gás,
+ mas há transferência entre óleo e gás.
+ Apenas o gás se solubiliza na fase oleosa,
+ mas o óleo não se vaporiza na fase gasosa,
+ não havendo,
+ então,
+ gás condensado ou óleo vaporizado no modelo black oil.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "thomas_1982"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Estas premissas conduzem ao seguinte:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+C_{ww}=1;C_{ow}=0;C_{gw}=0;C_{wo}=0;C_{oo}=\frac{m_{o}}{m_{o}+m_{g}};C_{go}=\frac{m_{g}}{m_{o}+m_{g}};C_{wg}=0;C_{og}=0;C_{gg}=1\label{eq:4.41}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+no qual 
+\begin_inset Formula $C_{ij}$
+\end_inset
+
+ representa a fração mássica do componente i presente na fase j,
+ onde os subscritos 
+\begin_inset Formula $w$
+\end_inset
+
+,
+ 
+\begin_inset Formula $o$
+\end_inset
+
+ e 
+\begin_inset Formula $g$
+\end_inset
+
+ estão relacionados à água,
+ óleo e ao gás,
+ respectivamente,
+ e 
+\begin_inset Formula $m_{o}$
+\end_inset
+
+ e 
+\begin_inset Formula $m_{g}$
+\end_inset
+
+ representam as massas do óleo e do gás.
+\end_layout
+
+\begin_layout Standard
+Considerando que o subscrito 
+\begin_inset Formula $s$
+\end_inset
+
+ se refere às condições de superfície,
+ 
+\begin_inset Formula $R_{s}$
+\end_inset
+
+ é a razão de solubilidade,
+ 
+\begin_inset Formula $B_{o}$
+\end_inset
+
+ 
+\begin_inset Formula $,B_{w}$
+\end_inset
+
+ e 
+\begin_inset Formula $B_{g}$
+\end_inset
+
+ são os fatores volumes de formação,
+ 
+\begin_inset Formula $V_{o}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $V_{w}$
+\end_inset
+
+e 
+\begin_inset Formula $V_{g}$
+\end_inset
+
+ são os volumes,
+ 
+\begin_inset Formula $ρ_{o}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $ρ_{w}$
+\end_inset
+
+e 
+\begin_inset Formula $ρ_{g}$
+\end_inset
+
+são as massas específicas e que 
+\begin_inset Formula $B_{o}=\frac{V_{o}}{V_{os}}=\frac{V_{o}ρ_{os}}{m_{o}}$
+\end_inset
+
+,
+ em que
+\begin_inset Formula $V_{o}=\frac{m_{o}+m_{g}}{\rho_{o}}$
+\end_inset
+
+,
+ então 
+\begin_inset Formula $B_{o}=\frac{(m_{o}+m_{g})\rho_{os}}{m_{o}\rho_{o}}$
+\end_inset
+
+,
+ assim:
+\begin_inset Formula 
+\begin{equation}
+C_{oo}=\frac{\rho_{os}}{\rho_{o}B_{o}}\label{eq:4.42}
+\end{equation}
+
+\end_inset
+
+De mesma maneira,
+ como 
+\begin_inset Formula $R_{s}=\frac{V_{gs}}{V_{os}}=\frac{(m_{g}/\rho_{gs})}{(m_{o}/\rho_{os})}=\frac{m_{g}\rho_{os}}{m_{o}\rho_{gs}}$
+\end_inset
+
+,
+ então 
+\begin_inset Formula $C_{go}=\frac{m_{o}}{m_{o}+m_{g}}\frac{m_{g}}{m_{o}}=\frac{C_{oo}V_{g}ρ_{gs}}{V_{o}ρ_{os}}=\frac{C_{oo}R_{s}\rho_{gs}}{\rho_{os}}$
+\end_inset
+
+.
+ Consequentemente:
+\begin_inset Formula 
+\begin{equation}
+C_{go}=\frac{R_{s}\rho_{gs}}{\rho_{o}B_{o}}\label{eq:4.43}
+\end{equation}
+
+\end_inset
+
+A equação de balanço de massa de um componente químico 
+\begin_inset Formula $i$
+\end_inset
+
+ em um sistema trifásico é representada pela equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:4.38"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ onde 
+\begin_inset Formula $k$
+\end_inset
+
+ é a permeabilidade absoluta do meio poroso,
+ 
+\begin_inset Formula $k_{rj}$
+\end_inset
+
+ é a permeabilidade relativa da fase,
+ 
+\begin_inset Formula $\nabla p_{j}$
+\end_inset
+
+ é o gradiente de pressão,
+ 
+\begin_inset Formula $γ_{j}\nabla d$
+\end_inset
+
+ é o termo gravitacional,
+ 
+\begin_inset Formula $g\text{̃}_{j}$
+\end_inset
+
+ é o termo de geração ou consumo do componente 
+\begin_inset Formula $i$
+\end_inset
+
+ na fase,
+ 
+\begin_inset Formula $\phi$
+\end_inset
+
+ é a porosidade e 
+\begin_inset Formula $S_{j}$
+\end_inset
+
+ é a saturação.
+\begin_inset Formula 
+\begin{equation}
+\nabla\cdot\left[\sum_{j=1}^{3}C_{ij}\rho_{j}\frac{kk_{rj}}{\mu_{j}}(\nabla p_{j}-γ_{j}\nabla d)\right]\pm\sum_{j=1}^{3}C_{ij}g\text{̃}_{j}=\frac{\partial}{\partial t}\left(\phi\sum_{j=1}^{3}C_{ij}\rho_{j}S_{j}\right)\label{eq:4.38}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Utilizando a equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:4.38"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ os conceitos de que 
+\begin_inset Formula $B_{w}=\frac{\rho_{ws}}{\rho_{w}}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $B_{g}=\frac{\rho_{gs}}{\rho_{g}}$
+\end_inset
+
+ e as equações 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:4.41"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+-
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:4.43"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ chegamos nas equações de conservação de massa para cada fase do modelo black-oil.
+\end_layout
+
+\begin_layout Standard
+Equação da água:
+ 
+\begin_inset Formula 
+\begin{equation}
+\nabla\cdot\left[\frac{[k]k_{rw}}{\mu_{w}B_{w}}(\nabla p_{w}-\gamma_{w}\nabla d)\right]\pm Q_{w}=\phi\frac{\partial}{\partial t}\left(\frac{S_{w}}{B_{w}}\right)\label{eq:4.44}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Equação do óleo:
+ 
+\begin_inset Formula 
+\begin{equation}
+\nabla\cdot\left[\frac{[k]k_{ro}}{\mu_{o}B_{o}}(\nabla p_{o}-\gamma_{o}\nabla d)\right]\pm Q_{o}=\phi\frac{\partial}{\partial t}\left(\frac{S_{o}}{B_{o}}\right)\label{eq:4.45}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Equação do gás:
+ 
+\begin_inset Formula 
+\begin{equation}
+\nabla\cdot\left[\frac{[k]k_{ro}R_{s}}{\mu_{o}B_{o}}(\nabla p_{o}-\gamma_{o}\nabla d)\right]+\nabla\cdot\left[\frac{[k]k_{rg}}{\mu_{g}B_{g}}(\nabla p_{g}-\gamma_{g}\nabla d)\right]\pm(R_{s}Q_{o}+Q_{g})=\phi\frac{\partial}{\partial t}\left(\frac{S_{g}}{B_{g}}+\frac{S_{o}R_{s}}{B_{o}}\right)\label{eq:4.46}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+3- Aplicações típicas —
+ cite exemplos (injeção de água,
+ gás,
+ CO₂,
+ etc).,
+ focar com CO2,
+ oq muda na simulação,
+ etc.
+\end_layout
+
+\begin_layout Standard
+4- Limitações —
+ quando o modelo não é indicado.
+\end_layout
+
+\begin_layout Standard
+5- (Conexão leve com o seu trabalho) —
+ finalize o tópico mostrando que,
+ de acordo com a literatura,
+ ele é adequado ao seu caso.
+ 'ex:
+ De acordo com Aziz e Settari (1979),
+ o modelo black oil é amplamente utilizado em estudos de simulação de reservatórios por simplificar a representação das fases sem comprometer a precisão em sistemas de composição estável.
+ Assim,
+ seu uso tem se mostrado adequado inclusive em análises de processos de injeção de gás,
+ como o CO₂,
+ quando o efeito composicional é pouco significativo.Propriedades Termodinâmicas do CO₂ e Interações com o Reservatório
+\end_layout
+
+\begin_layout Standard
+1.2 CAPACIDADE DE ARMAZENAMENTO DE CO2 NO RESERVATÓRIO
+\end_layout
+
+\begin_layout Standard
+O potencial global aproximadamente estimado de armazenamento de CO₂ em reservatórios de petróleo está na faixa de 41 a 191 Gt.
+\end_layout
+
+\begin_layout Standard
+A capacidade de armazenamento de gás carbônico dentro de um reservatório corresponde à porcentagem do gás que permaneceu retido ...
+ após o EOR e qualquer gas que ainda podda ser injetado após o EOR.
+\end_layout
+
+\begin_layout Standard
+A massa de dióxido de carbônico armazenada na formação geológica após a RAP quando o CO₂ injetado atinge o primeiro poço produtor (breakthrough (BT)) pode ser caculada a partir da equação 1.
+ Já a quantidade de massa retida em qualquer estágio,
+ em função da quantidade de CO₂ já injetada,
+ pela equação 2.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+M_{CO_{2}}=\rho_{CO_{2res}}\cdot RF_{BT}\cdot OOIP/S_{h}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+M_{CO_{2}}=\rho_{CO_{2res}}\cdot\left[RF_{BT}+0.6\cdot\left(RF_{\%HCPV}-RF_{BT}\right)\right]\cdot OOIP/S_{h}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde 
+\begin_inset Formula $\rho_{CO_{2res}}$
+\end_inset
+
+é a densidade de CO₂ em condições de reservatório,
+ 
+\begin_inset Formula $RF_{BT}$
+\end_inset
+
+ e 
+\begin_inset Formula $RF_{\%HCPV}$
+\end_inset
+
+ são,
+ respectivamente,
+ o fator de recuperação no momento do breakthrough do CO₂ e no percentual assumido do volume de poros de hidrocarbonetos (HCPV) de CO₂ injetado,
+ 
+\begin_inset Formula $OOIP$
+\end_inset
+
+ é o volume de óleo original no reservatório e 
+\begin_inset Formula $S_{h}$
+\end_inset
+
+é o fator de encolhimento do óleo (
+\begin_inset Formula $=1/Bo$
+\end_inset
+
+,
+ onde 
+\begin_inset Formula $Bo$
+\end_inset
+
+ é o fator de volume de formação do óleo.
  
 \end_layout
 
-\begin_layout Itemize
-É comum a gente ampliar ou melhorar uma metodologia existente, neste caso,
- a metodologia existente precisa ser detalhada.
- Faça uma citação curta da metodologia existente neste capítulo; e uma descrição
- detalhada da metodologia que vai ser modificada no capítulo de "Revisão
- de Modelos"; As melhorias/ampliações que você fizer, devem entrar no capítulo
- de desenvolvimento.
- Separando o que os outros fizeram do que você fez.
+\begin_layout Standard
+Métodos volumétricos semelhantes foram usados pela ECL Technology (UK) para calcular o CO₂ líquido retido no reservatório para diferentes operações de recuperação avançada de petróleo (EOR) (ECL Report 5,
+ 2001).
 \end_layout
 
-\begin_layout Itemize
-Lembre-se, cada capítulo deve iniciar com uma breve descrição do que vai
- ser visto.
- A ideia é ajudar o leitor a se situar.
- Você deve copiar a breve descrição para seção 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "sec:Organizacao-do-Documento"
+\begin_layout Standard
+Para injeção alternada de água e gás (WAG):
+\end_layout
 
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+Net\ CO_{2_{retained}}=WAG_{IOR\ efficiency}\times WAG_{score\ efficiency}\times OOIP\times WAG_{CO_{2}\ factor\ alpha}\times\frac{B_{o}}{B_{g}}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde 
+\begin_inset Formula $WAG_{IOR\ efficiency}$
+\end_inset
+
+ é o fator de recuperação de óleo incremental (%OOIP) esperado em uma operação de WAG com CO₂,
+ 
+\begin_inset Formula $WAG_{score\ efficiency}$
+\end_inset
+
+ é um fator entre 0 e 1 (igual a 1 em um projeto WAG totalmente eficiente e implementado),
+ 
+\begin_inset Formula $WAG_{CO_{2}\ factor\ alpha}$
+\end_inset
+
+varia entre 1 e 2 e está relacionado à eficiência líquida de utilização do CO₂ quando expressa em volumes do reservatório,
+ indicando que mais gás pode ser armazenado no reservatório do que o necessário para a operação WAG.
+ 
+\end_layout
+
+\begin_layout Standard
+Para injeção gravitacional estável de gás (GSGI):
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+Net\ CO_{2_{retained}}=(GSGI_{CO_{2}\ factor})\times(GSGI_{score\ CO_{2}\ factor})\times OOIP\times0.7\times\frac{B_{o}}{B_{g}}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde 
+\begin_inset Formula $GSGI_{CO_{2}\ factor}$
+\end_inset
+
+ é o fator de recuperação de óleo incremental esperado para operações GSGI,
+ 
+\begin_inset Formula $GSGI_{score\ CO_{2}\ factor}$
+\end_inset
+
+ permite ao usuário reduzir o volume potencial alvo de CO₂ injetado.
+ Para um projeto totalmente implementado,
+ 
+\begin_inset Formula $GSGI_{score\ CO_{2}\ factor}=1$
 \end_inset
 
 .
 \end_layout
 
-\begin_layout Itemize
-A organização deste capítulo precisa ser exatamente como colocado abaixo,
- mas você pode renomear os títulos das seções, usando um título mais adequado
- ao seu trabalho.
- O fundamental é não esquecer de citar alguns trabalhos tecnológicos, vários
- trabalhos científicos e de fazer uma crítica ao que existe, justificando
- seu trabalho.
-\end_layout
-
-\begin_layout Section
-Artigos Tecnológicos
-\begin_inset CommandInset label
-LatexCommand label
-name "sec:Artigos-Tecnologicos"
-
-\end_inset
-
- (+gerais)
+\begin_layout Standard
+O fator 0,7 é para a fração de OOIP deixada no formador no final da inundação de gás e uma pequena fração de CO₂ deixada na região de varrido do WAG.
 \end_layout
 
 \begin_layout Standard
-....
-\end_layout
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
 
-\begin_layout Itemize
-Desenvolver cronológica e conceitualmente os trabalhos relacionados a sua
- 
-\begin_inset Newline newline
 \end_inset
 
-monografia/dissertação/tese.
- 
+
 \end_layout
 
-\begin_layout Itemize
-Citar um a um os trabalhos lidos, descrevendo o que os outros autores fizeram
- e como fizerem.
- 
+\begin_layout Standard
+1.3 QUE RESERVATÓRIO É ADEQUADO PARA RECEBER CO2?
+ Triagem
 \end_layout
 
-\begin_layout Itemize
-Pode incluir várias figuras e tabelas dos trabalhos citados, mas todos devem
- ser claramente explicados, e devem ser diretamente relacionados ao problema
- a ser resolvido.
+\begin_layout Standard
+In practice,
+ other considerations need to be taken into account for CO2 storage,
+ such as reservoir type,
+ depth and size and the safety of the CO2 storage.
+ The low capacity of shallow reservoirs,
+ where CO2 would be in the gas phase,
+ makes them uneconomical for storage.
+ On the other hand,
+ CO2 storage in very deep reservoir may also be not economical due to the high cost of compression.
+ The reservoir depth window of 900-3500 m has been recommended for CO2 EOR and storage.
+ Table 2 lists a series of criteria recommended by various authors for the technical screening of CO2 EOR by miscible flood.
+ Application of these criteria allows for a rapid screening and evaluation of oil reservoirs suitable for CO2 EOR based on general reservoir and oil properties.
 \end_layout
 
-\begin_layout Itemize
-Revisão dos métodos utilizados por outros autores, artigos tecnológicos.
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{table}[ht]
 \end_layout
 
-\begin_layout Itemize
-Descrição do modelo...., citações, referências,.., vantagens/desvantagens...
+\begin_layout Plain Layout
+
+
+\backslash
+centering
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+caption{Critérios de triagem para aplicação de CO$_2$ miscível sugeridos por vários autores}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+resizebox{
+\backslash
+textwidth}{!}{%
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{tabular}{|l|c|c|c|c|}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{Parâmetro do reservatório} & 
+\backslash
+textbf{Carcoana (1982)} & 
+\backslash
+textbf{Taber 
+\backslash
+& Martin (1983)} & 
+\backslash
+textbf{Klins (1984)} & 
+\backslash
+textbf{Taber 
+\backslash
+textit{et al.} (1997)} 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Profundidade (m) & $<$ 3000 & $>$ 700 & $>$ 914 & i) $>$ 1219;
+ ii) $>$ 1006;
+ iii) $>$ 853;
+ iv) $>$ 762 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Temperatura (°C) & $<$ 90 &  &  &  
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Pressão (MPa) & $>$ 83 &  & $>$ 103 &  
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Permeabilidade (mD) & $>$ 1 &  &  &  
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Densidade do óleo (°API) & $>$ 40 & $>$ 26 & $>$ 30 & i) 22--27.9;
+ ii) 28--31.9;
+ iii) 32--39.9;
+ iv) $>$ 40 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Viscosidade (cP) & $<$ 2 & $<$ 15 & $<$ 12 & $<$ 10 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Fração de óleo remanescente & $>$ 0.30 & $>$ 0.30 & $>$ 0.25 & $>$ 0.20 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{tabular}
+\end_layout
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{table}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A parametric optimisation method was used for technical ranking of oil reservoir for CO2 EOR on the basis of intrinsic reservoir and oil characteristics.
+ Optimum values of reservoir and oil properties best suitable for CO2 EOR operation,
+ which are given in Table 3.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{table}[h!]
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+centering
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+caption{Parâmetros ótimos de reservatório e fatores de ponderação para classificação de reservatórios adequados ao CO$_2$ EOR}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{tabular}{|l|c|c|}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{Parâmetros do reservatório} & 
+\backslash
+textbf{Valores ótimos} & 
+\backslash
+textbf{Peso paramétrico} 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Densidade API ($^
+\backslash
+circ$API) & 37 & 0.24 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Saturação de óleo remanescente & 60
+\backslash
+% & 0.20 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Pressão acima da MMP (MPa) & 1,4 & 0.19 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Temperatura ($^
+\backslash
+circ$C) & 71 & 0.14 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Espessura líquida de óleo (m) & 15 & 0.11 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Permeabilidade (mD) & 300 & 0.07 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Inclinação do reservatório & 20 & 0.03 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Porosidade & 20
+\backslash
+% & 0.02 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{tabular}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{table}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+PROBLEMAS INTERAÇÕES CO2 E RESERVATORIO
+\end_layout
+
+\begin_layout Standard
+poor sweep efficiency due to early CO2 breakthrough as a result of mobility contrast,
+ gas override,
+ and reservoir heterogeneity.
+ Some of the causes of CO2 flood failure in previous projects in Permian Basin and North Dakota included reservoir heterogeneity,
+ low permeability,
+ high water cuts and early CO2 segregation and channelling through natural fractures.
+\end_layout
+
+\begin_layout Standard
+Very thick and high permeability can cause gravity segregation of injected CO2.
+\end_layout
+
+\begin_layout Standard
+It is suggested that fields or units in North Dakota region with well spacing greater than 80 acres (323 746 m2) would be less likely CO2 flooding candidates due to sweep efficiency reduction and the increased cost of infill drilling.
 \end_layout
 
 \begin_layout Section
@@ -242,23 +1239,26 @@ name "sec:Artigos-Cientificos"
 \end_layout
 
 \begin_layout Itemize
-Desenvolver cronológica e conceitualmente os trabalhos relacionados a sua
- monografia/dissertação/tese.
+Desenvolver cronológica e conceitualmente os trabalhos relacionados a sua monografia/dissertação/tese.
  
 \end_layout
 
 \begin_layout Itemize
-Citar um a um os trabalhos lidos, descrevendo o que os outros autores fizeram
- e como fizerem.
+Citar um a um os trabalhos lidos,
+ descrevendo o que os outros autores fizeram e como fizerem.
  
 \end_layout
 
 \begin_layout Itemize
-Revisão dos métodos utilizados por outros autores, artigos científicos.
+Revisão dos métodos utilizados por outros autores,
+ artigos científicos.
 \end_layout
 
 \begin_layout Itemize
-Descrição do modelo...., citações, referências,.., vantagens/desvantagens...
+Descrição do modelo....,
+ citações,
+ referências,..,
+ vantagens/desvantagens...
 \end_layout
 
 \begin_layout Section
@@ -277,20 +1277,20 @@ name "sec:Critica-aos-Trabalhos-Existentes"
 \end_layout
 
 \begin_layout Itemize
-Coloque aqui uma crítica aos trabalhos existentes; esta crítica deve ajudar
- a fundamentar/justificar seu trabalho.
- A ideia é, os outros não viram o que estou vendo e eu vou fazer!
+Coloque aqui uma crítica aos trabalhos existentes;
+ esta crítica deve ajudar a fundamentar/justificar seu trabalho.
+ A ideia é,
+ os outros não viram o que estou vendo e eu vou fazer!
 \end_layout
 
 \begin_layout Itemize
-Ao final da revisão bibliográfica ressaltar a necessidade e importância
- de seu trabalho.
+Ao final da revisão bibliográfica ressaltar a necessidade e importância de seu trabalho.
  Destacar as inovações de seu trabalho.
 \end_layout
 
 \begin_layout Itemize
-Ou seja, você precisa justificar - do ponto de vista tecnológico e científico
- - a necessidade do seu trabalho!
+Ou seja,
+ você precisa justificar - do ponto de vista tecnológico e científico - a necessidade do seu trabalho!
 \end_layout
 
 \begin_layout Standard
