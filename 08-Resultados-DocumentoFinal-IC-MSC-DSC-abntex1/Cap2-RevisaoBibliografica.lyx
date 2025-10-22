@@ -168,31 +168,548 @@ Modelagem Numérica em Engenharia de Reservatórios
 - Papel dos simuladores na previsão de desempenho de reservatórios.
 \end_layout
 
+\begin_layout Subsection
+Caracterização do Reservatório
+\end_layout
+
+\begin_layout Standard
+Na simulação,
+ o reservatório é representado a partir de um modelo tridimensional (3D) subdividido em volumes de controle a fim de refletir a heterogeneidade da matriz sólida,
+ chamados de volumes elementares representativos (REV).
+ Um REV deve ser pequeno o suficiente para representar bem as propriedades médias da rocha,
+ as propriedades elementares representativas (REP),
+ mas grande o bastante para permitir uma média estatisticamente significativa.
+ A figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:REV_e_REP"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ ilustra as definições de REV e REP,
+ demonstrando que o volume adequado para o elemento deve estar na faixa de 
+\begin_inset Formula $\Delta U_{0}$
+\end_inset
+
+ a 
+\begin_inset Formula $\Delta U_{1}$
+\end_inset
+
+ para que as propriedades elementares estejam estabilizadas.
+ ISLAM2010
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Definição do REV.png
+	lyxscale 50
+	width 100text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Definição de volume elementar representativo (REV) e propriedade elementar representativa (REP).
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:REV_e_REP"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para construção do modelo do reservatório,
+ uma avaliação eficaz da formação deve ser realizada para fornecer os principais parâmetros necessários para a modelagem do escoamento de fluidos na rocha.
+ como a pressão,
+ temperatura,
+ porosidade,
+ permeabilidade,
+ viscosidade e densidade.
+ Ela se dá a partir de dados básicos,
+ como a estrutura geológica,
+ análises de testemunhos,
+ dados sísmicos de amplitude,
+ perfis de poço e quaisquer outros dados que permitam sua correlação com as propriedades dos fluidos e da rocha.
+ ISLAM2010
+\end_layout
+
+\begin_layout Subsection
+Propriedade dos fluidos
+\end_layout
+
+\begin_layout Standard
+O fluido é considerado meio contínuo
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\gamma_{o}=\frac{\rho_{o}}{\rho_{w}}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\gamma_{o}$
+\end_inset
+
+ 
+\begin_inset Formula $\rho_{o}$
+\end_inset
+
+ 
+\begin_inset Formula $\rho_{w}$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\gamma_{g}$
+\end_inset
+
+
+\begin_inset Formula $R_{s}=f(P,T,\gamma_{o},\gamma_{g})$
+\end_inset
+
+ 
+\begin_inset Formula $R_{s}$
+\end_inset
+
+ 
+\begin_inset Formula $P_{b}=f(R_{s},T,\gamma_{o},\gamma_{g})$
+\end_inset
+
+ 
+\begin_inset Formula $P_{b}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $B_{o}=f(R_{s},T,\gamma_{o},\gamma_{g})$
+\end_inset
+
+ 
+\begin_inset Formula $B_{o}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+B_{o}=\frac{(V_{o})_{P,T}}{(V_{o})_{Std.}}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+c_{o}=\frac{1}{\rho_{o}}(\frac{\partial\rho_{o}}{\partial P})_{T}=-\frac{1}{B_{o}}(\frac{\partial B_{o}}{\partial P})_{T}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+c_{o}=-\frac{1}{B_{o}}(\frac{\partial B_{o}}{\partial P})_{T}+\frac{B_{g}}{B_{o}}\frac{\partial R_{s}}{\partial P}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\rho_{o}=\rho_{o0}\exp\left[c_{o}(P-P_{0})\right]
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\rho_{o}=\rho_{o0}\left[1+c_{o}(P-P_{0})\right]
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+M_{a}=\sum_{i=1}^{n}y_{i}M_{i}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\gamma_{g}=\frac{\rho_{g}}{\rho_{ar}},\gamma_{g}=\frac{M_{a}}{28,96}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+z=\frac{V_{atual}}{V_{ideal}},z=f(y_{i},P,T)
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+c_{g}=-\frac{1}{\nu}(\frac{\partial v}{\partial P})_{T},c_{g}=\frac{1}{P}-\frac{1}{z}(\frac{\partial z}{\partial P})_{T}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+B_{g}=\frac{V_{P,T}}{V_{Std}}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+E_{g}=\frac{1}{B_{g}}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\mu_{g}$
+\end_inset
+
+
+\begin_inset Formula $\mu_{g}=f(y_{i},P,T)$
+\end_inset
+
+ 
+\begin_inset Formula $B_{w}$
+\end_inset
+
+ 
+\begin_inset Formula $R_{sw}$
+\end_inset
+
+
+\begin_inset Formula $C_{w}$
+\end_inset
+
+
+\begin_inset Formula $\mu_{w}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Propriedade das rochas
+\end_layout
+
+\begin_layout Standard
+(ISLAM2010)
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\phi=\frac{V_{p}}{V_{T}}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\phi$
+\end_inset
+
+ 
+\begin_inset Formula $V_{p}$
+\end_inset
+
+ volume de poros interconectados
+\begin_inset Formula $V_{T}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+S_{o}=\frac{V_{o}}{\phi V_{T}},S_{g}=\frac{V_{g}}{\phi V_{T}},S_{o}=\frac{V_{w}}{\phi V_{T}}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $V_{o}$
+\end_inset
+
+ 
+\begin_inset Formula $V_{g}$
+\end_inset
+
+
+\begin_inset Formula $V_{w}$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+S_{o}+S_{g}+S_{w}=1
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+q=-\frac{k(x)}{\mu}\Delta\Phi
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $q$
+\end_inset
+
+ 
+\begin_inset Formula $k(x)$
+\end_inset
+
+
+\begin_inset Formula $\mu$
+\end_inset
+
+
+\begin_inset Formula $\Delta\Phi$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+k(\mathbf{x})=\begin{bmatrix}k_{xx} & k_{xy} & k_{xz}\\
+k_{yx} & k_{yy} & k_{yz}\\
+k_{zx} & k_{zy} & k_{zz}
+\end{bmatrix}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $k_{xx}$
+\end_inset
+
+ 
+\begin_inset Formula $k_{yy}$
+\end_inset
+
+
+\begin_inset Formula $k_{zz}$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+k_{ro}=\frac{k_{o}}{k},k_{rg}=\frac{k_{g}}{k},k_{rw}=\frac{k_{w}}{k}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $k_{ro}$
+\end_inset
+
+ 
+\begin_inset Formula $k_{rg}$
+\end_inset
+
+
+\begin_inset Formula $k_{rw}$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+k_{rw}=f(S_{w}),k_{rg}=f(S_{g}),k_{ro}=f(S_{w},S_{g})
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $S_{iw}$
+\end_inset
+
+
+\begin_inset Formula $S_{cw}$
+\end_inset
+
+ 
+\begin_inset Formula $S_{co}$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+P_{c}=P_{nwp}-P_{wp}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $P_{c}$
+\end_inset
+
+
+\begin_inset Formula $P_{nwp}$
+\end_inset
+
+ 
+\begin_inset Formula $P_{wp}$
+\end_inset
+
+
+\begin_inset Formula $P_{c}=P_{c}(S_{w})$
+\end_inset
+
+ 
+\end_layout
+
 \begin_layout Section
 Modelo Black-Oil
 \end_layout
 
 \begin_layout Standard
-1- Origem e conceito —
- cite autores clássicos.
- (viabilizar simulações em escala de campo,
- era computacionalmente inviável na época as equações para o modelo composicional,
- dados experimentais disponíveis eram limitados,
- permitindo prever a produção ao longo do tempo,
- a variação de pressão,
- e o movimento das frentes de fluido dentro do reservatório.)
-\end_layout
+Um modelo matemático amplamente utilizado na simulação de reservatórios devido à sua simplicidade e alcance suficientemente preciso de resultados para estudos em escala de campo é o modelo Black-Oil.
+ Ele foi criado com o intuito de se viabilizarem as simulações,
+ uma vez que os dados experimentais disponíveis para a simulação são limitados em muitas situações,
+ somado ao fato de que o aumento da quantidade de componentes utilizados na simulação gera um crescimento quase que exponencial da complexidade computacional.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Vardcharragosad_2014"
+literal "false"
 
-\begin_layout Standard
-*Um modelo matemático amplamente utilizado na simulação de reservatórios devido à sua simplicidade e alcance suficientemente preciso de resultados para estudos em escala de campo é o modelo Black-Oil.
- Ele foi criado em...
- por tal tal e tal...
- porque na epoca...*
-\end_layout
+\end_inset
 
-\begin_layout Standard
-2- Premissas e equações —
- mostre as simplificações e variáveis principais.
+
 \end_layout
 
 \begin_layout Standard
