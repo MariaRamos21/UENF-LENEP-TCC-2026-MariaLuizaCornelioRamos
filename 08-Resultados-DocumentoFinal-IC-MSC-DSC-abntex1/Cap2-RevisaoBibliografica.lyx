@@ -200,7 +200,15 @@ nolink "false"
 \end_inset
 
  para que as propriedades elementares estejam estabilizadas.
- ISLAM2010
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Islam_2010"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -261,7 +269,15 @@ Para construção do modelo do reservatório,
  análises de testemunhos,
  dados sísmicos de amplitude,
  perfis de poço e quaisquer outros dados que permitam sua correlação com as propriedades dos fluidos e da rocha.
- ISLAM2010
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Islam_2010"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Subsection
@@ -269,13 +285,184 @@ Propriedade dos fluidos
 \end_layout
 
 \begin_layout Standard
-O fluido é considerado meio contínuo
+Uma acumulação petrolífera é composta por três fluidos principais:
+ água,
+ óleo e gás.
+ Estes últimos são formados por moléculas complexas de hidrogênio (H) e carbono (C),
+ os hidrocarbonetos,
+ que por apresentarem componentes com diferentes pontos de ebulição,
+ são separados em diferentes frações.
+ O estado físico destas moléculas nas condições normais de temperatura e pressão (CNTP) varia a depender do número e arranjo dos átomos de carbono:
+ o estado gasoso é caracterizado por moléculas contendo de um a 4 átomos de carbono (C1-C4),
+ o estado líquido por moléculas de C4-C20,
+ e o sólido,
+ por moléculas contendo mais de 20 átomos de carbono.
+ Misturas na fase líquida,
+ como é o caso do petróleo bruto,
+ podem apresentar,
+ ainda,
+ componentes sólidos ou gasosos em solução,
+ como oxigênio (O),
+ nitrogênio (N) e enxofre (S).
+ Por estas particularidades,
+ as propriedades dos fluidos variam de reservatório para reservatório.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Islam_2010"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O comportamento das fases sob diferentes pressões (P) e temperaturas (T) depende da composição da mistura,
+ sendo representado pelo diagrama de fases,
+ figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:DiagramaDeFases"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ A curva dos pontos de bolha representa a divisão de uma área onde há apenas fase líquida,
+ à esquerda da curva,
+ com uma região contendo as fases líquida e gasosa,
+ onde linhas de qualidade determinam o percentual de líquido na mistura.
+ Já a curva dos pontos de orvalho representa o desaparecimento da última gota de líquido,
+ limitando a existência de apenas fase gasosa à sua direita.
+ Ambas curvas,
+ em conjunto,
+ representam a coexistência de duas fases líquida e gasosa em equilíbrio.
+ (ADALBERTO)
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Diagrama de Fases de uma mistura.png
+	lyxscale 50
+	width 100text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Diagrama de Fases de uma mistura de hidrocarbonetos.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DiagramaDeFases"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Propriedades do Petróleo Bruto
+\end_layout
+
+\begin_layout Standard
+As propriedades cruciais para a modelagem matemática de reservatórios serão apresentadas nesta sessão.
+ De acordo com 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Islam_2010"
+literal "false"
+
+\end_inset
+
+,
+ o volume de gás dissolvido,
+ 
+\begin_inset Formula $(V_{g})_{CNTP}$
+\end_inset
+
+,
+ no óleo,
+\begin_inset Formula $(V_{o})_{CNTP}$
+\end_inset
+
+,
+ é dado pela razão de solubilidade,
+ 
+\begin_inset Formula $R_{s}$
+\end_inset
+
+,
+ a qual é dependente da pressão,
+ temperatura e das gravidades específicas do óleo (
+\begin_inset Formula $\gamma_{o},$
+\end_inset
+
+representado pela fórmula 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Rs"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+) e do gás (
+\begin_inset Formula $\gamma_{g}$
+\end_inset
+
+) através da relação 
+\begin_inset Formula $R_{s}=f(P,T,\gamma_{o},\gamma_{g})$
+\end_inset
+
+ e da equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Rs"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Standard
 \begin_inset Formula 
 \begin{equation}
-\gamma_{o}=\frac{\rho_{o}}{\rho_{w}}
+\gamma_{o}=\frac{\rho_{o}}{\rho_{w}}\label{eq:mu_o}
 \end{equation}
 
 \end_inset
@@ -284,52 +471,24 @@ O fluido é considerado meio contínuo
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula $\gamma_{o}$
-\end_inset
+\begin_inset Formula 
+\begin{equation}
+R_{s}=\frac{(V_{g})_{CNTP}}{(V_{o})_{CNTP}}\label{eq:Rs}
+\end{equation}
 
- 
-\begin_inset Formula $\rho_{o}$
-\end_inset
-
- 
-\begin_inset Formula $\rho_{w}$
-\end_inset
-
- 
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $\gamma_{g}$
-\end_inset
-
-
-\begin_inset Formula $R_{s}=f(P,T,\gamma_{o},\gamma_{g})$
-\end_inset
-
- 
-\begin_inset Formula $R_{s}$
-\end_inset
-
- 
-\begin_inset Formula $P_{b}=f(R_{s},T,\gamma_{o},\gamma_{g})$
-\end_inset
-
- 
-\begin_inset Formula $P_{b}$
 \end_inset
 
 
 \end_layout
 
 \begin_layout Standard
+A mudança de volume do óleo gerada pela mudança de T e P do óleo ao este ser produzido do reservatório até a superfície é representada pelo fator volume de formação do óleo,
+ onde 
 \begin_inset Formula $B_{o}=f(R_{s},T,\gamma_{o},\gamma_{g})$
 \end_inset
 
+:
  
-\begin_inset Formula $B_{o}$
-\end_inset
-
-
 \end_layout
 
 \begin_layout Standard
@@ -344,6 +503,17 @@ B_{o}=\frac{(V_{o})_{P,T}}{(V_{o})_{Std.}}
 \end_layout
 
 \begin_layout Standard
+A sensibilidade volumétrica de um óleo,
+ de massa específica 
+\begin_inset Formula $\rho_{o}$
+\end_inset
+
+,
+ à pressão para reservatórios de óleo subsaturado é demonstrado pelo coeficiente de compressibilidade isotérmica do óleo:
+ 
+\end_layout
+
+\begin_layout Standard
 \begin_inset Formula 
 \begin{equation}
 c_{o}=\frac{1}{\rho_{o}}(\frac{\partial\rho_{o}}{\partial P})_{T}=-\frac{1}{B_{o}}(\frac{\partial B_{o}}{\partial P})_{T}
@@ -352,6 +522,10 @@ c_{o}=\frac{1}{\rho_{o}}(\frac{\partial\rho_{o}}{\partial P})_{T}=-\frac{1}{B_{o
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+Esta mesma relação para reservatórios de óleo saturado é dada pela seguinte equação:
 \end_layout
 
 \begin_layout Standard
@@ -366,9 +540,68 @@ c_{o}=-\frac{1}{B_{o}}(\frac{\partial B_{o}}{\partial P})_{T}+\frac{B_{g}}{B_{o}
 \end_layout
 
 \begin_layout Standard
+onde 
+\begin_inset Formula $B_{g}$
+\end_inset
+
+ é o fator volume de formação do gás,
+ dado pela equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Bg"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
 \begin_inset Formula 
 \begin{equation}
-\rho_{o}=\rho_{o0}\exp\left[c_{o}(P-P_{0})\right]
+B_{g}=\frac{(V_{g})_{P,T}}{(V_{g})_{Std.}}\label{eq:Bg}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A massa específica do óleo é representada pela equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:rho_o"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ podendo ser aproximada matematicamente para a equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:rho_o_c"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ ao considerar o óleo como sendo ligeiramente compressível.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\rho_{o}=\rho_{o0}\exp\left[c_{o}(P-P_{0})\right]\label{eq:rho_o}
 \end{equation}
 
 \end_inset
@@ -379,7 +612,7 @@ c_{o}=-\frac{1}{B_{o}}(\frac{\partial B_{o}}{\partial P})_{T}+\frac{B_{g}}{B_{o}
 \begin_layout Standard
 \begin_inset Formula 
 \begin{equation}
-\rho_{o}=\rho_{o0}\left[1+c_{o}(P-P_{0})\right]
+\rho_{o}=\rho_{o0}\left[1+c_{o}(P-P_{0})\right]\label{eq:rho_o_c}
 \end{equation}
 
 \end_inset
@@ -387,7 +620,12 @@ c_{o}=-\frac{1}{B_{o}}(\frac{\partial B_{o}}{\partial P})_{T}+\frac{B_{g}}{B_{o}
 
 \end_layout
 
+\begin_layout Subsubsection
+Propriedades do Gás Natural
+\end_layout
+
 \begin_layout Standard
+O peso molecular aparente do gás natural é dado por:
 \begin_inset Formula 
 \begin{equation}
 M_{a}=\sum_{i=1}^{n}y_{i}M_{i}
@@ -399,6 +637,19 @@ M_{a}=\sum_{i=1}^{n}y_{i}M_{i}
 \end_layout
 
 \begin_layout Standard
+onde 
+\begin_inset Formula $y_{i}$
+\end_inset
+
+ é a fração molar e 
+\begin_inset Formula $M_{i}$
+\end_inset
+
+ é o peso molecular do i-ésimo componente.
+\end_layout
+
+\begin_layout Standard
+A formulação da gravidade específica do gás é:
 \begin_inset Formula 
 \begin{equation}
 \gamma_{g}=\frac{\rho_{g}}{\rho_{ar}},\gamma_{g}=\frac{M_{a}}{28,96}
@@ -407,6 +658,10 @@ M_{a}=\sum_{i=1}^{n}y_{i}M_{i}
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+Já a do fator de compressibilidade:
 \end_layout
 
 \begin_layout Standard
@@ -421,6 +676,18 @@ z=\frac{V_{atual}}{V_{ideal}},z=f(y_{i},P,T)
 \end_layout
 
 \begin_layout Standard
+considerando que 
+\begin_inset Formula $V_{ideal}$
+\end_inset
+
+ é o volume do gás o tratando como ideal.
+\end_layout
+
+\begin_layout Standard
+O coeficiente de compressibilidade isotérmica do gás é dado pelas relações matemáticas abaixo:
+\end_layout
+
+\begin_layout Standard
 \begin_inset Formula 
 \begin{equation}
 c_{g}=-\frac{1}{\nu}(\frac{\partial v}{\partial P})_{T},c_{g}=\frac{1}{P}-\frac{1}{z}(\frac{\partial z}{\partial P})_{T}
@@ -432,9 +699,21 @@ c_{g}=-\frac{1}{\nu}(\frac{\partial v}{\partial P})_{T},c_{g}=\frac{1}{P}-\frac{
 \end_layout
 
 \begin_layout Standard
+sendo 
+\begin_inset Formula $\nu$
+\end_inset
+
+ o volume específico do gás.
+\end_layout
+
+\begin_layout Standard
+A equação para o fator volume formação do óleo é:
+\end_layout
+
+\begin_layout Standard
 \begin_inset Formula 
 \begin{equation}
-B_{g}=\frac{V_{P,T}}{V_{Std}}
+B_{g}=\frac{V_{P,T}}{V_{CNTP}}
 \end{equation}
 
 \end_inset
@@ -443,9 +722,26 @@ B_{g}=\frac{V_{P,T}}{V_{Std}}
 \end_layout
 
 \begin_layout Standard
+A variação de volume que o gás sofre ao ser expandido até a superfície é representada pelo fator de expansão,
+ formulado em 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq: Eg"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
 \begin_inset Formula 
 \begin{equation}
-E_{g}=\frac{1}{B_{g}}
+E_{g}=\frac{1}{B_{g}}\label{eq: Eg}
 \end{equation}
 
 \end_inset
@@ -454,27 +750,37 @@ E_{g}=\frac{1}{B_{g}}
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula $\mu_{g}$
-\end_inset
-
-
+Outra propriedade de grande importância neste estudo é a viscosidade do gás,
+ 
 \begin_inset Formula $\mu_{g}=f(y_{i},P,T)$
 \end_inset
 
+,
+ que mede a resistência do gás ao escoamento.
+\end_layout
+
+\begin_layout Subsubsection
+Propriedades da Água
+\end_layout
+
+\begin_layout Standard
+Os parâmetros fundamentais da água para a simulação são o fator volume de formação da água,
  
-\begin_inset Formula $B_{w}$
+\begin_inset Formula $B_{w},$
 \end_inset
 
+a razão de solubilidade,
  
-\begin_inset Formula $R_{sw}$
+\begin_inset Formula $R_{sw},$
 \end_inset
 
-
+o coeficiente de compressibilidade 
 \begin_inset Formula $C_{w}$
 \end_inset
 
-
-\begin_inset Formula $\mu_{w}$
+ e a viscosidade,
+ 
+\begin_inset Formula $\mu_{w}.$
 \end_inset
 
 
@@ -485,7 +791,14 @@ Propriedade das rochas
 \end_layout
 
 \begin_layout Standard
-(ISLAM2010)
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Islam_2010"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
