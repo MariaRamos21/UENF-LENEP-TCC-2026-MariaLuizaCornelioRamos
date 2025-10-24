@@ -153,6 +153,29 @@ Modelagem Numérica em Engenharia de Reservatórios
 \end_layout
 
 \begin_layout Standard
+A simulação de reservatórios tem como principal propósito a avaliação da performance de produção de um reservatório a partir da variação de seus parâmetros operacionais.
+ Estes parâmetros são modificados até uma situação de máxima recuperação de petróleo concomitante a um mínimo custo operacional ser encontrada,
+ sendo necessário,
+ para tal,
+ a disposição de dados relevantes da formação e dos fluidos,
+ além de um julgamento eficaz dos resultados utilizando-se da engenharia.
+ Portanto,
+ após a avaliação da influência das condições de produção no comportamento do reservatório ao longo dos anos,
+ haverá predições suficientemente perto da performance original do reservatório.
+ É tarefa do engenheiro monitorar periodicamente os resultados que foram previstos e compará-los com a performance atual,
+ a fim de efetuar ajustes e gerar uma previsão futura cada vez mais próxima da realidade.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "thomas_1982"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
 - Recuperação Avançada de Petróleo
 \end_layout
 
@@ -341,7 +364,15 @@ nolink "false"
  Ambas curvas,
  em conjunto,
  representam a coexistência de duas fases líquida e gasosa em equilíbrio.
- (ADALBERTO)
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -625,7 +656,16 @@ Propriedades do Gás Natural
 \end_layout
 
 \begin_layout Standard
-O peso molecular aparente do gás natural é dado por:
+Conforme descrito por 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Islam_2010"
+literal "false"
+
+\end_inset
+
+,
+ o peso molecular aparente do gás natural é dado por:
 \begin_inset Formula 
 \begin{equation}
 M_{a}=\sum_{i=1}^{n}y_{i}M_{i}
@@ -784,6 +824,14 @@ o coeficiente de compressibilidade
 \end_inset
 
 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Islam_2010"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Subsection
@@ -791,6 +839,26 @@ Propriedade das rochas
 \end_layout
 
 \begin_layout Standard
+A porosidade efetiva,
+ equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:porosidade"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ representa a fração de seu volume total que é ocupada por poros interconectados,
+ sendo dependente da pressão do reservatório e da compressibilidade do poro e da rocha.
+ Como a porosidade varia com a localização,
+ os reservatórios de petróleo apresentam,
+ normalmente,
+ uma distribuição de porosidade heterogênea.
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Islam_2010"
@@ -804,7 +872,7 @@ literal "false"
 \begin_layout Standard
 \begin_inset Formula 
 \begin{equation}
-\phi=\frac{V_{p}}{V_{T}}
+\phi=\frac{V_{p}}{V_{T}}\label{eq:porosidade}
 \end{equation}
 
 \end_inset
@@ -813,50 +881,57 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula $\phi$
+A fração do espaço poroso preenchida por um fluido 
+\begin_inset Formula $i$
 \end_inset
 
- 
-\begin_inset Formula $V_{p}$
+ é representada pela saturação 
+\begin_inset Formula $S_{i}$
 \end_inset
 
- volume de poros interconectados
-\begin_inset Formula $V_{T}$
+.
+ Assim,
+ as saturações de óleo,
+ gás e óleo estão formuladas,
+ respectivamente,
+ conforme equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:saturacoes"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
 \end_inset
 
+,
+ e a relação entre as saturações é dada por 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:soma_saturacoes"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
 
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Standard
 \begin_inset Formula 
 \begin{equation}
-S_{o}=\frac{V_{o}}{\phi V_{T}},S_{g}=\frac{V_{g}}{\phi V_{T}},S_{o}=\frac{V_{w}}{\phi V_{T}}
+S_{o}=\frac{V_{o}}{\phi V_{T}},S_{g}=\frac{V_{g}}{\phi V_{T}},S_{o}=\frac{V_{w}}{\phi V_{T}}\label{eq:saturacoes}
 \end{equation}
 
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $V_{o}$
-\end_inset
-
- 
-\begin_inset Formula $V_{g}$
-\end_inset
-
-
-\begin_inset Formula $V_{w}$
-\end_inset
-
- 
-\end_layout
-
-\begin_layout Standard
 \begin_inset Formula 
 \begin{equation}
-S_{o}+S_{g}+S_{w}=1
+S_{o}+S_{g}+S_{w}=1\label{eq:soma_saturacoes}
 \end{equation}
 
 \end_inset
@@ -865,33 +940,61 @@ S_{o}+S_{g}+S_{w}=1
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula 
-\begin{equation}
-q=-\frac{k(x)}{\mu}\Delta\Phi
-\end{equation}
+A Lei de Darcy,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:darcy"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Standard
+,
+ descreve o escoamento do fluido através do meio poroso,
+ onde 
 \begin_inset Formula $q$
 \end_inset
 
+ é a vazão,
  
 \begin_inset Formula $k(x)$
 \end_inset
 
+ é o tensor de permeabilidade (representado por 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:tensorperm"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
 
-\begin_inset Formula $\mu$
 \end_inset
 
-
-\begin_inset Formula $\Delta\Phi$
-\end_inset
-
+ ),
  
+\begin_inset Formula $x=(x,y,z)$
+\end_inset
+
+ e 
+\begin_inset Formula $\Delta\Phi=\nabla(P+\rho gz)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+q=-\frac{k(x)}{\mu}\Delta\Phi\label{eq:darcy}
+\end{equation}
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -900,7 +1003,7 @@ q=-\frac{k(x)}{\mu}\Delta\Phi
 k(\mathbf{x})=\begin{bmatrix}k_{xx} & k_{xy} & k_{xz}\\
 k_{yx} & k_{yy} & k_{yz}\\
 k_{zx} & k_{zy} & k_{zz}
-\end{bmatrix}
+\end{bmatrix}\label{eq:tensorperm}
 \end{equation}
 
 \end_inset
@@ -909,18 +1012,10 @@ k_{zx} & k_{zy} & k_{zz}
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula $k_{xx}$
-\end_inset
-
- 
-\begin_inset Formula $k_{yy}$
-\end_inset
-
-
-\begin_inset Formula $k_{zz}$
-\end_inset
-
- 
+Quando há mais de um fluido escoando em um meio,
+ a capacidade que a rocha tem de permitir o fluxo de um fluido é dado pela permeabilidade relativa do fluido.
+ As permeabilidades relativas do óleo,
+ gás e água são representadas por:
 \end_layout
 
 \begin_layout Standard
@@ -931,48 +1026,8 @@ k_{ro}=\frac{k_{o}}{k},k_{rg}=\frac{k_{g}}{k},k_{rw}=\frac{k_{w}}{k}
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $k_{ro}$
-\end_inset
-
- 
-\begin_inset Formula $k_{rg}$
-\end_inset
-
-
-\begin_inset Formula $k_{rw}$
-\end_inset
-
- 
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula 
-\begin{equation}
-k_{rw}=f(S_{w}),k_{rg}=f(S_{g}),k_{ro}=f(S_{w},S_{g})
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $S_{iw}$
-\end_inset
-
-
-\begin_inset Formula $S_{cw}$
-\end_inset
-
- 
-\begin_inset Formula $S_{co}$
-\end_inset
-
- 
+A pressão capilar representa a descontinuidade de pressão presente na interface entre dois fluidos miscíveis,
+ formulado conforme abaixo:
 \end_layout
 
 \begin_layout Standard
@@ -987,22 +1042,61 @@ P_{c}=P_{nwp}-P_{wp}
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula $P_{c}$
-\end_inset
-
-
+onde 
 \begin_inset Formula $P_{nwp}$
 \end_inset
 
- 
+ e 
 \begin_inset Formula $P_{wp}$
 \end_inset
 
+ são as pressões da fase não molhante e molhante,
+ recpectivamente.
+ 
+\end_layout
 
-\begin_inset Formula $P_{c}=P_{c}(S_{w})$
+\begin_layout Section
+Tipos de Injeção
+\end_layout
+
+\begin_layout Subsection
+Injeção Alternada de Água e Gás
+\end_layout
+
+\begin_layout Standard
+A injeção alternada de água e gás (WAG) é uma técnica que surgiu a partir da combinação de dois métodos convencionais de injeção:
+ injeção de gás (IG) em poços maduros de injeção de água (IW).
+ Sua implementação pioneira ocorreu em Alberta,
+ em 1957,
+ em um reservatório arenítico pela Mobil.
+ De acordo com 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Afzali_2018"
+literal "false"
+
 \end_inset
 
- 
+,
+ em 2018 foram constatadas operações de WAG em 59 campos petrolíferos nos Estados Unidos,
+ apresentando um aumento,
+ em média,
+ de 10% na recuperação de óleo.
+\end_layout
+
+\begin_layout Standard
+Dificuldades:
+ Processo complexo.
+\end_layout
+
+\begin_layout Standard
+Problemas envolvidos:
+ frentes de avanço instáveis devido aos problemas de segregação gravitacional,
+ à complexidade das condições operacionais e aos altos custos de completação.
+\end_layout
+
+\begin_layout Subsection
+Injeção Miscível de CO₂
 \end_layout
 
 \begin_layout Section
@@ -1117,7 +1211,16 @@ no qual
 \end_layout
 
 \begin_layout Standard
-Considerando que o subscrito 
+Com base em 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "thomas_1982"
+literal "false"
+
+\end_inset
+
+,
+ considerando que o subscrito 
 \begin_inset Formula $s$
 \end_inset
 
@@ -1263,6 +1366,7 @@ nolink "false"
 \end_inset
 
  é a saturação.
+ 
 \begin_inset Formula 
 \begin{equation}
 \nabla\cdot\left[\sum_{j=1}^{3}C_{ij}\rho_{j}\frac{kk_{rj}}{\mu_{j}}(\nabla p_{j}-γ_{j}\nabla d)\right]\pm\sum_{j=1}^{3}C_{ij}g\text{̃}_{j}=\frac{\partial}{\partial t}\left(\phi\sum_{j=1}^{3}C_{ij}\rho_{j}S_{j}\right)\label{eq:4.38}
@@ -1390,165 +1494,73 @@ Equação do gás:
  quando o efeito composicional é pouco significativo.Propriedades Termodinâmicas do CO₂ e Interações com o Reservatório
 \end_layout
 
-\begin_layout Standard
-1.2 CAPACIDADE DE ARMAZENAMENTO DE CO2 NO RESERVATÓRIO
+\begin_layout Section
+Interações do CO₂ com o Reservatório
 \end_layout
 
 \begin_layout Standard
-O potencial global aproximadamente estimado de armazenamento de CO₂ em reservatórios de petróleo está na faixa de 41 a 191 Gt.
-\end_layout
-
-\begin_layout Standard
-A capacidade de armazenamento de gás carbônico dentro de um reservatório corresponde à porcentagem do gás que permaneceu retido ...
- após o EOR e qualquer gas que ainda podda ser injetado após o EOR.
-\end_layout
-
-\begin_layout Standard
-A massa de dióxido de carbônico armazenada na formação geológica após a RAP quando o CO₂ injetado atinge o primeiro poço produtor (breakthrough (BT)) pode ser caculada a partir da equação 1.
- Já a quantidade de massa retida em qualquer estágio,
- em função da quantidade de CO₂ já injetada,
- pela equação 2.
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula 
-\begin{equation}
-M_{CO_{2}}=\rho_{CO_{2res}}\cdot RF_{BT}\cdot OOIP/S_{h}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula 
-\begin{equation}
-M_{CO_{2}}=\rho_{CO_{2res}}\cdot\left[RF_{BT}+0.6\cdot\left(RF_{\%HCPV}-RF_{BT}\right)\right]\cdot OOIP/S_{h}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-onde 
-\begin_inset Formula $\rho_{CO_{2res}}$
-\end_inset
-
-é a densidade de CO₂ em condições de reservatório,
+Os principais aspectos da modelagem dos processos de utilização e armazenamento de carbono incluem as interações entre o gás carbônico injetado,
+ os fluidos presentes na formação geológica escolhida e os minerais na superfície da matriz rochosa.
+ As interações com os minerais das rochas podem ser a dissolução e a mineralização,
+ enquanto que a interação com os fluidos provoca alterações nas suas propriedades PVT,
+ viscosidade e tensão interfacial.
+ Na recuperação avançada é importante a miscibilidade com os fluidos do reservatório,
+ pois desta resulta a diminuição ou eliminação da tensão interfacial entre a fase deslocante e deslocada e na redução da viscosidade da mistura resultante.
+ Do ponto de vista do armazenamento geológico em reservatórios de petróleo,
+ os principais aspectos a serem considerados são o aprisionamento estrutural e o aprisionamento capilar.
+ Com menor importância,
+ o dióxido de carbono pode ser retido também pela dissolução na água e possivelmente pela adsorção na superfície das rochas.
  
-\begin_inset Formula $RF_{BT}$
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+ (Green e Willhite,
+ 2018)
+\end_layout
+
+\begin_layout Subsection
+Capacidade de Armazenamento de CO₂
+\end_layout
+
+\begin_layout Standard
+Em nível global,
+ estima-se que a capacidade estimada de armazenamento de gás carbônico em formações geológicas petrolíferas encontra-se entre 41 e 191 gigatoneladas.
+ Este potencial está diretamente relacionado tanto à fração de gás aprisionada no reservatório após a recuperação avançada quanto à quantidade que ainda pode ser injetada após este processo.
+ A partir das equações 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:massa_co2_1"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
 \end_inset
 
  e 
-\begin_inset Formula $RF_{\%HCPV}$
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:massa_co2_2"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
 \end_inset
 
- são,
- respectivamente,
- o fator de recuperação no momento do breakthrough do CO₂ e no percentual assumido do volume de poros de hidrocarbonetos (HCPV) de CO₂ injetado,
+ calcula-se esta massa retida na formação quando o gás injetado atinge o primeiro poço produtor,
+ chamado de breakthrough (
+\begin_inset Formula $BT$
+\end_inset
+
+),
+ e em qualquer estágio em dependência da quantidade de CO₂ já injetado,
+ respectivamente.
  
-\begin_inset Formula $OOIP$
-\end_inset
-
- é o volume de óleo original no reservatório e 
-\begin_inset Formula $S_{h}$
-\end_inset
-
-é o fator de encolhimento do óleo (
-\begin_inset Formula $=1/Bo$
-\end_inset
-
-,
- onde 
-\begin_inset Formula $Bo$
-\end_inset
-
- é o fator de volume de formação do óleo.
- 
-\end_layout
-
-\begin_layout Standard
-Métodos volumétricos semelhantes foram usados pela ECL Technology (UK) para calcular o CO₂ líquido retido no reservatório para diferentes operações de recuperação avançada de petróleo (EOR) (ECL Report 5,
- 2001).
-\end_layout
-
-\begin_layout Standard
-Para injeção alternada de água e gás (WAG):
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula 
-\begin{equation}
-Net\ CO_{2_{retained}}=WAG_{IOR\ efficiency}\times WAG_{score\ efficiency}\times OOIP\times WAG_{CO_{2}\ factor\ alpha}\times\frac{B_{o}}{B_{g}}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-onde 
-\begin_inset Formula $WAG_{IOR\ efficiency}$
-\end_inset
-
- é o fator de recuperação de óleo incremental (%OOIP) esperado em uma operação de WAG com CO₂,
- 
-\begin_inset Formula $WAG_{score\ efficiency}$
-\end_inset
-
- é um fator entre 0 e 1 (igual a 1 em um projeto WAG totalmente eficiente e implementado),
- 
-\begin_inset Formula $WAG_{CO_{2}\ factor\ alpha}$
-\end_inset
-
-varia entre 1 e 2 e está relacionado à eficiência líquida de utilização do CO₂ quando expressa em volumes do reservatório,
- indicando que mais gás pode ser armazenado no reservatório do que o necessário para a operação WAG.
- 
-\end_layout
-
-\begin_layout Standard
-Para injeção gravitacional estável de gás (GSGI):
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula 
-\begin{equation}
-Net\ CO_{2_{retained}}=(GSGI_{CO_{2}\ factor})\times(GSGI_{score\ CO_{2}\ factor})\times OOIP\times0.7\times\frac{B_{o}}{B_{g}}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-onde 
-\begin_inset Formula $GSGI_{CO_{2}\ factor}$
-\end_inset
-
- é o fator de recuperação de óleo incremental esperado para operações GSGI,
- 
-\begin_inset Formula $GSGI_{score\ CO_{2}\ factor}$
-\end_inset
-
- permite ao usuário reduzir o volume potencial alvo de CO₂ injetado.
- Para um projeto totalmente implementado,
- 
-\begin_inset Formula $GSGI_{score\ CO_{2}\ factor}=1$
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-O fator 0,7 é para a fração de OOIP deixada no formador no final da inundação de gás e uma pequena fração de CO₂ deixada na região de varrido do WAG.
-\end_layout
-
-\begin_layout Standard
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Gozalpour_2005"
@@ -1560,23 +1572,165 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-1.3 QUE RESERVATÓRIO É ADEQUADO PARA RECEBER CO2?
- Triagem
+\begin_inset Formula 
+\begin{equation}
+M_{CO_{2}}=\rho_{CO_{2res}}\cdot RFR\cdot OOIP/S_{h}\label{eq:massa_co2_1}
+\end{equation}
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
-In practice,
- other considerations need to be taken into account for CO2 storage,
- such as reservoir type,
- depth and size and the safety of the CO2 storage.
- The low capacity of shallow reservoirs,
- where CO2 would be in the gas phase,
- makes them uneconomical for storage.
- On the other hand,
- CO2 storage in very deep reservoir may also be not economical due to the high cost of compression.
- The reservoir depth window of 900-3500 m has been recommended for CO2 EOR and storage.
- Table 2 lists a series of criteria recommended by various authors for the technical screening of CO2 EOR by miscible flood.
- Application of these criteria allows for a rapid screening and evaluation of oil reservoirs suitable for CO2 EOR based on general reservoir and oil properties.
+\begin_inset Formula 
+\begin{equation}
+M_{CO_{2}}=\rho_{CO_{2res}}\cdot\left[RF_{BT}+0.6\cdot\left(RF_{\%VPHC}-RF_{BT}\right)\right]\cdot OOIP/S_{h}\label{eq:massa_co2_2}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Nestas formulações,
+ 
+\begin_inset Formula $\rho_{CO_{2res}}$
+\end_inset
+
+representa a densidade de dióxido de carbono em condições de reservatório,
+ 
+\begin_inset Formula $RF_{BT}$
+\end_inset
+
+ é o fator de recuperação no momento do BT,
+ 
+\begin_inset Formula $RF_{\%HCPV}$
+\end_inset
+
+,
+ este fator no percentual assumido do volume de poros de hidrocarbonetos (VPHC) de CO₂ injetado,
+ 
+\begin_inset Formula $OOIP$
+\end_inset
+
+ é o volume original de óleo na formação e 
+\begin_inset Formula $S_{h}$
+\end_inset
+
+é o fator de encolhimento do óleo,
+ equivalente a 
+\begin_inset Formula $1/Bo$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+ mostrou que a ECL Technology (UK) utilizou métodos volumétricos semelhantes para calcular o dióxido de carbono líquido armazenado no reservatório para diferentes operações de RAP.
+ Para injeção alternada de água e gás (WAG):
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+Net\ CO_{2_{retido}}=WAG_{ROI}\times WAG_{eficiência\ de\ desempenho}\times OOIP\times WAG_{CO_{2}\ fator\ alfa}\times\frac{B_{o}}{B_{g}}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde 
+\begin_inset Formula $WAG_{ROI}$
+\end_inset
+
+ é o fator de recuperação de óleo incremental esperado,
+ 
+\begin_inset Formula $WAG_{eficiência\ de\ desempenho}$
+\end_inset
+
+ é um valor entre 0 e 1 que representa a eficiência de implementação do projeto e 
+\begin_inset Formula $WAG_{CO_{2}\ fator\ alfa}$
+\end_inset
+
+é um fator entre 1 e 2 relacionado à eficiência líquida de utilização do gás quando expressa em volumes do reservatório.
+\end_layout
+
+\begin_layout Standard
+Para injeção gravitacional estável de gás (GSGI):
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+Net\ CO_{2_{retido}}=(GSGI_{fator\ CO_{2}})\times(GSGI_{fator\ de\ desempenho\ CO_{2}})\times OOIP\times0.7\times\frac{B_{o}}{B_{g}}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde 
+\begin_inset Formula $GSGI_{fator\ CO_{2}}$
+\end_inset
+
+ é o fator de recuperação de óleo incremental esperado para operações GSGI e 
+\begin_inset Formula $GSGI_{fator\ de\ desempenho\ CO_{2}}$
+\end_inset
+
+ representa o desempenho de injeção,
+ permitindo ao usuário a redução do volume potencial alvo de gás carbônico injetado,
+ sendo equivalente a 1 no caso de um projeto totalmente implementado.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Triagem de Reservatórios
+\end_layout
+
+\begin_layout Standard
+Para o armazenamento geológico de dióxido de carbono,
+ parâmetros como a segurança de armazenamento de gás e o tipo,
+ profundidade e tamanho do reservatório petrolífero precisam ser avaliados.
+ A escolha e avaliação de reservatórios para um determinado processo é chamada de triagem.
+ Para os processos de CCUS,
+ existe uma faixa de profundidade recomendada para armazenamento,
+ por exemplo,
+ uma vez que esta aplicação em reservatórios rasos pode inviabilizar economicamente o processo por manter o CO₂ em estado gasoso,
+ e em profundidades maiores,
+ os preços da alta compressão necessária seria outro desafio.
+ Diversos autores apresentaram uma série de critérios recomendados para a triagem de reservatórios de petróleo para a aplicação da CCUS com CO₂ miscível,
+ apresentados na tabela a seguir.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -1602,6 +1756,13 @@ centering
 
 \backslash
 caption{Critérios de triagem para aplicação de CO$_2$ miscível sugeridos por vários autores}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+label{tab:criterios_triagem}
 \end_layout
 
 \begin_layout Plain Layout
@@ -1800,9 +1961,8 @@ end{table}
 \end_layout
 
 \begin_layout Standard
-A parametric optimisation method was used for technical ranking of oil reservoir for CO2 EOR on the basis of intrinsic reservoir and oil characteristics.
- Optimum values of reservoir and oil properties best suitable for CO2 EOR operation,
- which are given in Table 3.
+Os parâmetros ideais esperados de uma boa formação para esta técnica foram listados na próxima tabela,
+ os quais foram baseados em características intrínsecas do óleo e da rocha.
 \end_layout
 
 \begin_layout Standard
@@ -1827,7 +1987,7 @@ centering
 
 
 \backslash
-caption{Parâmetros ótimos de reservatório e fatores de ponderação para classificação de reservatórios adequados ao CO$_2$ EOR}
+caption{Parâmetros ideais de reservatório e fatores de ponderação para classificação de reservatórios adequados ao CO$_2$ EOR}
 \end_layout
 
 \begin_layout Plain Layout
@@ -2021,15 +2181,8 @@ end{table}
 
 \end_layout
 
-\begin_layout Standard
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Gozalpour_2005"
-literal "false"
-
-\end_inset
-
-
+\begin_layout Subsection
+Possíveis Problemas da Interação entre CO₂ e Reservatório 
 \end_layout
 
 \begin_layout Standard
@@ -2037,20 +2190,21 @@ PROBLEMAS INTERAÇÕES CO2 E RESERVATORIO
 \end_layout
 
 \begin_layout Standard
-poor sweep efficiency due to early CO2 breakthrough as a result of mobility contrast,
- gas override,
- and reservoir heterogeneity.
- Some of the causes of CO2 flood failure in previous projects in Permian Basin and North Dakota included reservoir heterogeneity,
- low permeability,
- high water cuts and early CO2 segregation and channelling through natural fractures.
+baixa eficiência de varrido devido à entrada prematura de CO₂,
+ resultante do contraste de mobilidade,
+ do avanço do gás por gravidade e da heterogeneidade do reservatório.
+ Algumas das causas de falha em projetos anteriores de injeção de CO₂ nas regiões do Permian Basin e da Dakota do Norte incluíram a heterogeneidade do reservatório,
+ baixa permeabilidade,
+ alta razão água/óleo e segregação e canalização precoce do CO₂ através de fraturas naturais.
 \end_layout
 
 \begin_layout Standard
-Very thick and high permeability can cause gravity segregation of injected CO2.
+Reservatórios muito espessos e de alta permeabilidade podem causar segregação gravitacional do CO₂ injetado.
 \end_layout
 
 \begin_layout Standard
-It is suggested that fields or units in North Dakota region with well spacing greater than 80 acres (323 746 m2) would be less likely CO2 flooding candidates due to sweep efficiency reduction and the increased cost of infill drilling.
+Sugere-se que campos ou unidades na região da Dakota do Norte com espaçamento entre poços superior a 80 acres (323 746 m²) sejam menos indicados para injeção de CO₂,
+ devido à redução na eficiência de varrido e ao aumento do custo de perfuração de poços intermediários.
 \end_layout
 
 \begin_layout Section
