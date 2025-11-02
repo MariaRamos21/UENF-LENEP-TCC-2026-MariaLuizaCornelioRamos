@@ -584,18 +584,11 @@ name "subsec:Pressupostos"
 
 \end_layout
 
-\begin_layout Itemize
-Para o presente estudo vamos trabalhar sobre dados disponíveis de ....
- 
+\begin_layout Standard
+Serão apresentadas as hipóteses do trabalho nesta seção.
 \end_layout
 
 \begin_layout Itemize
-Todas as formulações e dados conseguidos na bibliografia estão corretos ....
- 
-\end_layout
-
-\begin_layout Itemize
-Os dados climáticos utilizados serão fornecidos por medições realizadas na .....
 \begin_inset Note Note
 status open
 
@@ -640,22 +633,33 @@ name "sec:Hipoteses"
 \end_layout
 
 \begin_layout Standard
-Nesta seção apresentaremos as hipóteses do trabalho.
+Os dados selecionados para as simulações serão sintéticos e as propriedades serão escolhidas levando em consideração parâmetros típicos de reservatórios petrolíferos do Pré-sal,
+ como os do campo de Sapinhoá,
+ extraídos de bases de dados públicas e referências da literatura técnica.
+ Admite-se que estes dados estão corretos e reproduzem de maneira adequada o comportamento das rochas e dos fluidos.
+ As curvas de pressão capilar e as propriedades PVT são representativas de um reservatório homogêneo de óleo subsaturado,
+ sendo baseadas em informações de trabalhos anteriores.
+ Assume-se um modelo geológico hipotético,
+ além de condições isotérmicas e comportamento idealizado dos fluidos durante todas as simulações.
 \end_layout
 
 \begin_layout Subsection
 Hipóteses subjacentes
 \end_layout
 
-\begin_layout Standard
-Estabelecer que a margem de erro ao não se considerar ....
- trás um erro global pequeno,
- para justificar a sua inclusão nos estudos.
+\begin_layout Itemize
+Infere-se que simplificações incorporadas no modelo,
+ como o uso de somente três camadas rochosas de permeabilidades distintas e a homogeneidade horizontal,
+ não compromete de maneira significativa o estudo da segregação gravitacional e do mecanismo de varrido.
 \end_layout
 
-\begin_layout Standard
-Os estudos demonstram que a consideração de ...
- são insignificantes.
+\begin_layout Itemize
+O uso do modelo black-oil em alternativa ao composicional permite avaliar de forma estimada as principais tendências do processo de injeção de gás carbônico,
+ estando associada uma margem de erro pequena e aceitável para os objetivos deste trabalho.
+\end_layout
+
+\begin_layout Itemize
+É assumido que não há variação significativa das propriedades dos fluidos e rochas ao longo do tempo de simulação.
 \end_layout
 
 \begin_layout Subsection
@@ -663,35 +667,29 @@ Hipóteses de trabalho - Simplificadoras
 \end_layout
 
 \begin_layout Enumerate
-Exemplos:
+As reações químicas entre o CO₂,
+ a rocha e o óleo são desconsideradas.
 \end_layout
 
 \begin_layout Enumerate
-Desconsideram-se efeitos gravitacionais.
+O sistema é isotérmico,
+ não havendo troca significativa de calor.
 \end_layout
 
 \begin_layout Enumerate
-Não ocorrem reações químicas.
+O modelo geológico é horizontalmente homogêneo e composto por três camadas com permeabilidades distintas ente si.
 \end_layout
 
 \begin_layout Enumerate
-Não ocorre variação dimensional no tamanho dos poros da telha em função da variação da temperatura.
+São desprezados efeitos geomecânicos e deformações da rocha.
 \end_layout
 
 \begin_layout Enumerate
-O coeficiente de condução 
-\begin_inset Formula $k(h)$
-\end_inset
-
- leva em consideração a transferência de calor devido a diferença de temperatura e a transferência de conteúdo de líquido entre os volumes de controle.
+As propriedades PVT variam apenas em função da pressão.
 \end_layout
 
 \begin_layout Enumerate
-Nas medições dos valores de 
-\begin_inset Formula $wl$
-\end_inset
-
-(conteúdo de massa mássico) são desconsideradas quaisquer variações decorrentes de mudanças no formato dos poros.
+Não há influência de aquíferos externos e as fronteiras do modelo são fechadas.
 \end_layout
 
 \begin_layout Section
