@@ -101,6 +101,328 @@
 
 \begin_body
 
+\begin_layout Standard
+\align center
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Capa
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+thispagestyle{empty} 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+SIMULAÇÃO NUMÉRICA DE PROCESSOS DE RECUPERAÇÃO AVANÇADA E ARMAZENAMENTO DE CARBONO EM RESERVATÓRIOS
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+O título deve ser o mais claro possível,
+ não deixando dúvidas sobre o assunto em questão.
+ O uso de vírgula ou dois pontos pode deixar o título com mais impacto.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 5cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MARIA LUIZA CORNELIO RAMOS
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 6cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+UNIVERSIDADE ESTADUAL DO NORTE FLUMINENSE
+\begin_inset Newline newline
+\end_inset
+
+LABORATÓRIO DE ENGENHARIA E EXPLORAÇÃO DE PETRÓLEO
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 7cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MACAÉ - RJ
+\begin_inset Newline newline
+\end_inset
+
+NOVEMBRO - 2025
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\begin_inset Separator latexpar
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Página de Guarda
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+thispagestyle{empty}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\begin_inset Separator latexpar
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Página de rosto
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+thispagestyle{empty} 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+SIMULAÇÃO NUMÉRICA DE PROCESSOS DE RECUPERAÇÃO AVANÇADA E ARMAZENAMENTO DE CARBONO EM RESERVATÓRIOS
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MARIA LUIZA CORNELIO RAMOS
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align right
+\begin_inset Box Frameless
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "50text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+\align block
+Monografia apresentada ao Centro de Ciências e Tecnologia da Universidade Estadual do Norte Fluminense,
+ como parte das exigências para obtenção do título de Engenheiro de Exploração e Produção de Petróleo.
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+manter esta linha apenas nas monografias
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+Orientador:
+ Prof.
+ Carlos Enrique Pico Ortiz,
+ Ph.D.
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MACAÉ - RJ
+\begin_inset Newline newline
+\end_inset
+
+NOVEMBRO - 2025
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
 \begin_layout Chapter
 Metodologia
 \begin_inset Index idx
@@ -143,116 +465,11 @@ thepage}
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Standard
-Apresenta-se neste capítulo a metodologia científica a ser utilizada no desenvolvimento deste trabalho.
- Inclui-se informações sobre a motivação para o tema,
- classificação da pesquisa (área da pesquisa),
- intrumentos utilizados (materiais,
- equipamentos,
- softwares),
- dados/amostras,
- experimentos/ensaios/simulações e formas de análise e interpretação,
- incluindo estudos estatísticos.
+A metodologia científica aplicada no desenvolvimento deste trabalho é apresentada neste capítulo,
+ incluindo informações sobre a motivação do tema,
+ classificação da pesquisa,
+ instrumentos e dados utilizados e as formas de interpretação e análise.
  
-\end_layout
-
-\begin_layout Itemize
-Descreva de forma objetiva a metodologia do trabalho a ser desenvolvido,
- a sequência científica,
- de forma que outros autores possam reproduzir seu trabalho.
- 
-\end_layout
-
-\begin_layout Itemize
-O objetivo deste capítulo é:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Indicar a motivação para o tema;
- a classificação da pesquisa;
- o método utilizado,
- a área e sub-área de concentração.
- 
-\end_layout
-
-\begin_layout Itemize
-Descrever hipóteses,
- pressupostos,
- variáveis.
- 
-\end_layout
-
-\begin_layout Itemize
-Anunciar as ideias mestras adotadas e o plano de trabalho seguido.
- Pode ser em forma de indagação.
- 
-\end_layout
-
-\begin_layout Itemize
-Instrumentos:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Materiais:
- Como foram obtidos/selecionados,
- classificados (ex:
- artigos/livros/manuais).
-\end_layout
-
-\begin_layout Itemize
-Equipamentos:
- Listar equipamentos,
- fabricantes,
- modelos,
- série.
-\end_layout
-
-\begin_layout Itemize
-Softwares:
- Listar softwares utilizados,
- sites,
- versões.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-Dados/Amostras:
- Indicar a origem dos dados/amostras,
- como foram/serão obtidos,
- como serão organizados e usados nos processos,
- como serão analisados.
-\end_layout
-
-\begin_layout Itemize
-Descrever a ordem em que experimentos,
- ensaios e simulações serão realizados.
-\end_layout
-
-\begin_layout Itemize
-Estudos estatísticos,
- testes e validações:
- Indicar como os resultados serão processados e analisados.
- Comparação com a bibliografia.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-Note que todas estas informações esclarecem aos outros e ao próprio autor o caminho a ser seguido.
- Lembrando sempre que num trabalho científico um caminho é uma guia e não um dogma.
- Ao longo do caminho o autor pode identificar problemas e repensar a sequência.
 \end_layout
 
 \begin_layout Section
@@ -278,161 +495,20 @@ name "sec:Motivacao-Para-o-Tema"
 
 \end_layout
 
-\begin_layout Itemize
-Envolvimento anterior do graduando/mestrando/doutorando com o tema:
-\begin_inset Separator latexpar
-\end_inset
-
-
+\begin_layout Standard
+O estímulo para a escolha deste tema veio das disciplinas do ciclo profissionalizante,
+ especialmente Engenharia de Reservatórios I e II,
+ que proporcionaram uma base sólida do comportamento de fluidos em meios porosos e os mecanismos de recuperação de petróleo.
+ Essas matérias despertaram o desejo de aprofundar o estudo na simulação numérica de reservatórios,
+ por permitir a visualização e análise de processos complexos de forma controlada e eficiente.
 \end_layout
 
-\begin_deeper
-\begin_layout Itemize
-Conhecimentos adquiridos nas disciplinas;
- lista das disciplinas feitas.
+\begin_layout Standard
+O crescimento de discussões a respeito da transição energética e da redução das emissões de gases de efeito estufa reforçaram a importância de estudar o método de armazenamento geológico de carbono através da injeção de gás carbônico durante a recuperação avançada de petróleo.
+ Além disso,
+ a experiência adquirida fortalecerá a formação técnica e científica na engenharia de reservatórios ao fornecer aplicação prática dos conhecimentos adquiridos ao longo do curso.
 \end_layout
 
-\begin_layout Itemize
-Trabalhos que já fez e que estão relacionados ao tema.
-\end_layout
-
-\begin_layout Itemize
-A ideia aqui é mostrar que você tem domínio dos conhecimentos necessários ao desenvolvimento do trabalho.
- Muitas vezes o orientador pode achar que você domina algo que na verdade não domina e isto pode gerar confusões e atrasos.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-Fonte de interesse atual pelo tema:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Discussões com o orientador dos processos físicos envolvidos,
- realização de exercícios preliminares sobre o assunto.
-\end_layout
-
-\begin_layout Itemize
-A ideia é identificar se,
- de fato,
- você tem interesse pelo tema.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-Facilidades pessoais do aluno para a abordagem do tema:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Facilidade no estudo dos conceitos matemáticos/físicos/químicos envolvidos no processo.
- 
-\end_layout
-
-\begin_layout Itemize
-Facilidade na aplicação dos processos com a utilização de simulação no computador.
- Prática no uso de programas de computador.
-\end_layout
-
-\begin_layout Itemize
-Facilidade no uso dos equipamentos experimentais.
-\end_layout
-
-\begin_layout Itemize
-A ideia aqui é ter a certeza de que já conhece/domina e tem facilidade com as atividades de rotina.
- Note que se você não domina uma ferramenta matemática,
- um software ou um equipamento,
- isto não o impede de fazer o trabalho,
- basta correr atrás,
- aprender o necessário.
- Mas esta informação é fundamental para definir o cronograma das atividades;
- por exemplo,
- se não souber usar um equipamento de laboratório,
- uma das atividades será ir até um local onde tenha o equipamento e fazer o treinamento necessário.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-Dificuldades atuais do aluno que podem ser minoradas a partir do trabalho:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Dificuldades no trato de língua inglesa;
-\end_layout
-
-\begin_layout Itemize
-Necessidade de ampliar conhecimentos em matemática/física/química...
-\end_layout
-
-\begin_layout Itemize
-Não saber programar;
- 
-\end_layout
-
-\begin_layout Itemize
-Não saber usar corretamente/adequadamente/com eficiência equipamentos experimentais.
-\end_layout
-
-\begin_layout Itemize
-Ampliação do conhecimento de alguns conceitos envolvidos no processo.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-Usos futuros do conhecimento na área em estudo por parte do aluno:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Elaboração de softwares aplicativos considerando os conceitos analisados.
- 
-\end_layout
-
-\begin_layout Itemize
-Como tema base para a realização de mestrado/doutorado.
- 
-\end_layout
-
-\begin_layout Itemize
-Análise de outros materiais/equipamentos/sistemas considerando o mesmo processo metodológico.
-\end_layout
-
-\begin_layout Itemize
-Estudo e aperfeiçoamento das variáveis envolvidas.
- 
-\end_layout
-
-\begin_layout Itemize
-Formulação de processo de cálculo simplificado para a aplicação dos conceitos apresentados.
- Isto ocorre em trabalhos mais tecnológicos,
- em que ocorrem simplificações no problema e adotam-se procedimentos mais práticos.
-\end_layout
-
-\begin_layout Itemize
-A ideia aqui é mostrar,
- de forma clara,
- que aquilo que esta sendo estudado trará benefícios ao aluno que vão além do aprendizado do método científico e do trabalho em sí;
- o que estudou e aprendeu poderá ser usado/aplicado em outras situações.
-\end_layout
-
-\end_deeper
 \begin_layout Section
 Classificação da Pesquisa
 \begin_inset Index idx
@@ -461,10 +537,7 @@ O tipo de pesquisa pode ser classificado levando-se em consideração diversos a
  Para este trabalho,
  a classificação será feita a partir de sua finalidade,
  tipo de modelagem e tipo de análise.
-\end_layout
-
-\begin_layout Standard
-Quanto ao fim,
+ Quanto ao fim,
  sua natureza é do tipo pesquisa aplicada,
  uma vez que seu foco é empregar conceitos e ferramentas de simulação numérica para resolver um problema prático da engenharia de reservatórios,
  envolvendo a avaliação da injeção de CO₂ como método de RAP e armazenamento geológico de carbono.
@@ -477,21 +550,14 @@ O embasamento teórico e metodológico desta engenharia situa-se na área de Eng
  30501024,
  da subárea de Fenômenos de Transporte,
  30501008.
-\end_layout
-
-\begin_layout Standard
-Para a simulação de processos de injeção de gases em reservatórios,
+ Para a simulação de processos de injeção de gases em reservatórios,
  o estudo do escoamento multifásico em meios porosos é de grande relevância,
  combinando a transferência de massa entre as fases,
  com a dinâmica de fluidos e as interações entre rocha e fluido.
  Tais aspectos são descritos por equações típicas dos estudos de Mecânica dos Fluidos e Fenômenos de Transporte,
  como a equação de conservação de massa,
  momento e energia.
- 
-\end_layout
-
-\begin_layout Standard
-Assim,
+ Assim,
  os fundamentos necessários para compreender,
  modelar e simular o comportamento do dióxido de carbono e dos hidrocarbonetos nos processos de injeção e armazenamento em reservatórios petrolíferos são contemplados por estas áreas.
  O presente estudo está subordinado,
@@ -510,10 +576,7 @@ Dentre as disciplinas relacionadas a ele e presentes no curso de Engenharia de E
  como na análise dos efeitos das injeções contínuas e alternadas,
  na eficiência de varrido,
  e entre outros.
-\end_layout
-
-\begin_layout Standard
-Embora as disciplinas de Geologia do Petróleo e Geoquímica sejam relevantes ao tema por conterem a base teórica para o armazenamento geológico de gás carbônico e as interações do gás com os fluidos da formação e com a rocha,
+ Embora as disciplinas de Geologia do Petróleo e Geoquímica sejam relevantes ao tema por conterem a base teórica para o armazenamento geológico de gás carbônico e as interações do gás com os fluidos da formação e com a rocha,
  elas não serão aprofundadas na pesquisa conduzida por não serem o foco principal do estudo e dada à limitação de tempo e escopo do trabalho.
 \end_layout
 
@@ -524,10 +587,7 @@ O estudo conduzido é de caráter numérico-computacional,
  Embora fundamentos teóricos da modelagem físico-matemática sejam utilizados,
  o ponto central do problema científico é o desenvolvimento,
  configuração e análise de modelos numéricos capazes de reproduzir o comportamento de reservatórios de petróleo sob injeção de fluidos.
-\end_layout
-
-\begin_layout Standard
-A investigação proposta adota uma análise analítica e dedutiva.
+ A investigação proposta adota uma análise analítica e dedutiva.
  É analítica na medida em que busca compreender a influência de diferentes parâmetros físicos e métodos envolvidos na operação de injeção no desempenho do reservatório,
  em quesitos da recuperação de óleo concomitante com a retenção de CO₂ na formação.
  É dedutiva pois procura testar conceitos gerais da simulação de reservatórios em cenários específicos na procura do melhor resultado para a RAP e CCUS.
