@@ -1,7 +1,9 @@
-#LyX 2.1 created this file. For more info see http://www.lyx.org/
-\lyxformat 474
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
 \begin_document
 \begin_header
+\save_transient_properties true
+\origin unavailable
 \textclass abnt
 \begin_preamble
 \usepackage {graphicx}
@@ -18,21 +20,25 @@
 \end_preamble
 \options normaltoc, sumarioincompleto
 \use_default_options false
-\maintain_unincluded_children false
+\maintain_unincluded_children no
 \language brazilian
 \language_package default
 \inputencoding iso8859-1
-\fontencoding global
-\font_roman default
-\font_sans default
-\font_typewriter default
-\font_math auto
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
 \font_default_family default
 \use_non_tex_fonts false
 \font_sc false
-\font_osf false
-\font_sf_scale 100
-\font_tt_scale 100
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
 \graphics default
 \default_output_format default
 \output_sync 0
@@ -54,7 +60,7 @@
 \pdf_colorlinks false
 \pdf_backref page
 \pdf_pdfusetitle true
-\papersize a4paper
+\papersize a4
 \use_geometry true
 \use_package amsmath 1
 \use_package amssymb 1
@@ -75,6 +81,9 @@
 \suppress_date false
 \justification true
 \use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
 \index Índice
 \shortcut idx
 \color #008000
@@ -89,15 +98,23 @@
 \tocdepth 1
 \paragraph_separation indent
 \paragraph_indentation default
-\quotes_language english
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
 \papercolumns 1
 \papersides 1
 \paperpagestyle fancy
+\tablestyle default
 \tracking_changes false
 \output_changes false
+\change_bars false
+\postpone_fragile_content false
 \html_math_output 0
 \html_css_as_file 0
 \html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
 \end_header
 
 \begin_body
@@ -122,6 +139,8 @@
 \size huge
 Nomenclatura
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -166,15 +185,19 @@ addcontentsline{toc}{chapter}{Nomenclatura}
 \end_layout
 
 \begin_layout Standard
-A nomenclatura está dividida em: alfabeto latino, alfabeto grego, sub-índices,
- super-índices, símbolos e acrônimos, sendo apresentada em ordem alfabética.
+A nomenclatura está dividida em:
+ alfabeto latino,
+ alfabeto grego,
+ sub-índices,
+ super-índices,
+ símbolos e acrônimos,
+ sendo apresentada em ordem alfabética.
 \begin_inset Note Note
 status open
 
 \begin_layout Plain Layout
 Normalmente é feita no final do trabalho.
- Alterar o texto introdutório para ficar de acordo com a monografia/dissertação/
-tese.
+ Alterar o texto introdutório para ficar de acordo com a monografia/dissertação/tese.
 \end_layout
 
 \end_inset
@@ -188,31 +211,39 @@ Existem duas maneiras de gerar a nomenclatura:
 \end_layout
 
 \begin_layout Plain Layout
-1) - A maneira antiga, em que você copia para este arquivo todos os termos/ítens
- utilizados no seu documento.
- Normalmente esta cópia é feita a medida que o documento é gerado, ou seja,
- logo após inserir uma nova equação/fórmula ou definição, copia para cá
- o termo utilizado, sua descrição e unidades.
- Mas, para gerar a versão final, tem de verificar um a um os termos.
+1) - A maneira antiga,
+ em que você copia para este arquivo todos os termos/ítens utilizados no seu documento.
+ Normalmente esta cópia é feita a medida que o documento é gerado,
+ ou seja,
+ logo após inserir uma nova equação/fórmula ou definição,
+ copia para cá o termo utilizado,
+ sua descrição e unidades.
+ Mas,
+ para gerar a versão final,
+ tem de verificar um a um os termos.
 \end_layout
 
 \begin_layout Plain Layout
-2) - A partir do LyX 2.0 existe a opção de inserir lista de nomenclatura(Inserir-
->ListaIndice->Nomenclatura).
- Neste caso, você precisa indicar, ao longo da monografia/dissertação/tese,
+2) - A partir do \SpecialChar LyX
+ 2.0 existe a opção de inserir lista de nomenclatura(Inserir->ListaIndice->Nomenclatura).
+ Neste caso,
+ você precisa indicar,
+ ao longo da monografia/dissertação/tese,
  o que entra na nomenclatura.
  
 \end_layout
 
 \begin_layout Plain Layout
-O LyX/LaTeX automaticamente monta a nomenclatura para você.
- Se usar esta opção você deve retirar o arquivo nomenclatura do arquivo
- master(pode colocar como comentário), e deve inserir no lugar a "nomenclatura"
- (comando Inserir->ListaIndice->Nomenclatura).
+O \SpecialChar LyX
+/\SpecialChar LaTeX
+ automaticamente monta a nomenclatura para você.
+ Se usar esta opção você deve retirar o arquivo nomenclatura do arquivo master(pode colocar como comentário),
+ e deve inserir no lugar a "nomenclatura" (comando Inserir->ListaIndice->Nomenclatura).
 \end_layout
 
 \begin_layout Plain Layout
-Dica: use a maneira antiga!
+Dica:
+ use a maneira antiga!
 \end_layout
 
 \end_inset
@@ -229,13 +260,11 @@ status open
 \begin_layout Plain Layout
 
 \emph on
-Note que os termos são colocados como equações - digite ctrl+m ou selecione
- o ícone de equações;
+Note que os termos são colocados como equações - digite ctrl+m ou selecione o ícone de equações;
 \end_layout
 
 \begin_layout Plain Layout
-isto garante que a fonte utilizada para definir o termo e a fonte usada
- nas equações seja a mesma.
+isto garante que a fonte utilizada para definir o termo e a fonte usada nas equações seja a mesma.
 \end_layout
 
 \begin_layout Plain Layout
@@ -250,6 +279,8 @@ Se você não colocar dentro de equações ficarão diferentes!
 \begin_layout Section*
 Alfabeto Latino
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -265,7 +296,7 @@ Alfabeto Latino
 \align left
 \begin_inset Tabular
 <lyxtabular version="3" rows="12" columns="2">
-<features rotate="0" tabularvalignment="middle">
+<features tabularvalignment="middle">
 <column alignment="left" valignment="top" width="2cm">
 <column alignment="left" valignment="top" width="14cm">
 <row>
@@ -312,9 +343,6 @@ a unidade é obrigatória!
 \begin_inset Text
 
 \begin_layout Plain Layout
-\begin_inset Formula $B^{r}$
-\end_inset
-
 
 \end_layout
 
@@ -324,91 +352,6 @@ a unidade é obrigatória!
 \begin_inset Text
 
 \begin_layout Plain Layout
-Reflexão do conjunto 
-\emph on
-
-\begin_inset Formula $B$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $C(\mathbf{u})$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Função autocorrelação
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\emph on
-\begin_inset Formula $dl$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Variação elementar do comprimento [
-\begin_inset Formula $m$
-\end_inset
-
-]
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $E_{x}^{i}$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Bola centrada em um ponto 
-\begin_inset Formula $x$
-\end_inset
-
 
 \end_layout
 
@@ -421,11 +364,6 @@ Bola centrada em um ponto
 
 \begin_layout Plain Layout
 
-\emph on
-\begin_inset Formula $f$
-\end_inset
-
-
 \end_layout
 
 \end_inset
@@ -434,7 +372,7 @@ Bola centrada em um ponto
 \begin_inset Text
 
 \begin_layout Plain Layout
-Determinada fase de um escoamento
+
 \end_layout
 
 \end_inset
@@ -446,11 +384,6 @@ Determinada fase de um escoamento
 
 \begin_layout Plain Layout
 
-\emph on
-\begin_inset Formula $F$
-\end_inset
-
-
 \end_layout
 
 \end_inset
@@ -459,11 +392,7 @@ Determinada fase de um escoamento
 \begin_inset Text
 
 \begin_layout Plain Layout
-Força [
-\begin_inset Formula $Kg\times m/s²$
-\end_inset
 
-]
 \end_layout
 
 \end_inset
@@ -475,11 +404,6 @@ Força [
 
 \begin_layout Plain Layout
 
-\emph on
-\begin_inset Formula $g$
-\end_inset
-
-
 \end_layout
 
 \end_inset
@@ -488,11 +412,7 @@ Força [
 \begin_inset Text
 
 \begin_layout Plain Layout
-Aceleração da gravidade [
-\begin_inset Formula $m/s²$
-\end_inset
 
-]
 \end_layout
 
 \end_inset
@@ -504,11 +424,6 @@ Aceleração da gravidade [
 
 \begin_layout Plain Layout
 
-\emph on
-\begin_inset Formula $I$
-\end_inset
-
-
 \end_layout
 
 \end_inset
@@ -517,34 +432,7 @@ Aceleração da gravidade [
 \begin_inset Text
 
 \begin_layout Plain Layout
-Imagem binária
-\end_layout
 
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $k$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Permeabilidade [
-\begin_inset Formula $mD$
-\end_inset
-
-]
 \end_layout
 
 \end_inset
@@ -556,11 +444,6 @@ Permeabilidade [
 
 \begin_layout Plain Layout
 
-\emph on
-\begin_inset Formula $l$
-\end_inset
-
-
 \end_layout
 
 \end_inset
@@ -569,20 +452,7 @@ Permeabilidade [
 \begin_inset Text
 
 \begin_layout Plain Layout
-Comprimento
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\bar no
-\noun off
-\color none
- [
-\begin_inset Formula $m$
-\end_inset
 
-]
 \end_layout
 
 \end_inset
@@ -594,10 +464,25 @@ Comprimento
 
 \begin_layout Plain Layout
 
-\emph on
-\begin_inset Formula $M$
-\end_inset
+\end_layout
 
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
 
 \end_layout
 
@@ -607,7 +492,67 @@ Comprimento
 \begin_inset Text
 
 \begin_layout Plain Layout
-Meio poroso
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
 \end_layout
 
 \end_inset
@@ -623,6 +568,8 @@ Meio poroso
 \begin_layout Section*
 Alfabeto Grego
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -638,7 +585,7 @@ Alfabeto Grego
 \align left
 \begin_inset Tabular
 <lyxtabular version="3" rows="11" columns="2">
-<features rotate="0" tabularvalignment="middle">
+<features tabularvalignment="middle">
 <column alignment="left" valignment="top" width="2cm">
 <column alignment="left" valignment="top" width="14cm">
 <row>
@@ -673,9 +620,6 @@ Compressibilidade [
 \begin_inset Text
 
 \begin_layout Plain Layout
-\begin_inset Formula $\gamma_{a}$
-\end_inset
-
 
 \end_layout
 
@@ -685,20 +629,7 @@ Compressibilidade [
 \begin_inset Text
 
 \begin_layout Plain Layout
-Peso específico da água 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\bar no
-\noun off
-\color none
-[
-\begin_inset Formula $kg/m²\times s²$
-\end_inset
 
-]
 \end_layout
 
 \end_inset
@@ -709,9 +640,6 @@ Peso específico da água
 \begin_inset Text
 
 \begin_layout Plain Layout
-\begin_inset Formula $\varepsilon$
-\end_inset
-
 
 \end_layout
 
@@ -721,11 +649,7 @@ Peso específico da água
 \begin_inset Text
 
 \begin_layout Plain Layout
-Comprimento [
-\begin_inset Formula $m$
-\end_inset
 
-]
 \end_layout
 
 \end_inset
@@ -736,9 +660,6 @@ Comprimento [
 \begin_inset Text
 
 \begin_layout Plain Layout
-\begin_inset Formula $\zeta(\mathbf{u})$
-\end_inset
-
 
 \end_layout
 
@@ -748,30 +669,7 @@ Comprimento [
 \begin_inset Text
 
 \begin_layout Plain Layout
-Função conectividade
-\end_layout
 
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $\theta$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Ângulo
 \end_layout
 
 \end_inset
@@ -782,9 +680,6 @@ Função conectividade
 \begin_inset Text
 
 \begin_layout Plain Layout
-\begin_inset Formula $\tau$
-\end_inset
-
 
 \end_layout
 
@@ -794,11 +689,7 @@ Função conectividade
 \begin_inset Text
 
 \begin_layout Plain Layout
-Tensão cisalhante [
-\begin_inset Formula $N/m²$
-\end_inset
 
-]
 \end_layout
 
 \end_inset
@@ -809,9 +700,6 @@ Tensão cisalhante [
 \begin_inset Text
 
 \begin_layout Plain Layout
-\begin_inset Formula $\mu$
-\end_inset
-
 
 \end_layout
 
@@ -821,11 +709,7 @@ Tensão cisalhante [
 \begin_inset Text
 
 \begin_layout Plain Layout
-Viscosidade [
-\begin_inset Formula $N.s/m^{2}$
-\end_inset
 
-]
 \end_layout
 
 \end_inset
@@ -836,9 +720,6 @@ Viscosidade [
 \begin_inset Text
 
 \begin_layout Plain Layout
-\begin_inset Formula $\nu$
-\end_inset
-
 
 \end_layout
 
@@ -848,11 +729,7 @@ Viscosidade [
 \begin_inset Text
 
 \begin_layout Plain Layout
-Viscosidade cinemática [
-\begin_inset Formula $m^{2}/s$
-\end_inset
 
-]
 \end_layout
 
 \end_inset
@@ -863,9 +740,6 @@ Viscosidade cinemática [
 \begin_inset Text
 
 \begin_layout Plain Layout
-\begin_inset Formula $\rho$
-\end_inset
-
 
 \end_layout
 
@@ -875,11 +749,7 @@ Viscosidade cinemática [
 \begin_inset Text
 
 \begin_layout Plain Layout
-Massa específica [
-\begin_inset Formula $Kg/m³$
-\end_inset
 
-]
 \end_layout
 
 \end_inset
@@ -890,10 +760,6 @@ Massa específica [
 \begin_inset Text
 
 \begin_layout Plain Layout
- 
-\begin_inset Formula $\sigma$
-\end_inset
-
 
 \end_layout
 
@@ -903,11 +769,7 @@ Massa específica [
 \begin_inset Text
 
 \begin_layout Plain Layout
-Tensão interfacial [
-\begin_inset Formula $Kg/m$
-\end_inset
 
-]
 \end_layout
 
 \end_inset
@@ -918,9 +780,6 @@ Tensão interfacial [
 \begin_inset Text
 
 \begin_layout Plain Layout
-\begin_inset Formula $\phi$
-\end_inset
-
 
 \end_layout
 
@@ -930,15 +789,27 @@ Tensão interfacial [
 \begin_inset Text
 
 \begin_layout Plain Layout
-Porosidade [
-\emph on
 
-\begin_inset Formula $m³/m³$
+\end_layout
+
 \end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
 
+\begin_layout Plain Layout
 
-\emph default
-]
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
 \end_layout
 
 \end_inset
@@ -953,6 +824,8 @@ Porosidade [
 
 \begin_layout Section*
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -968,7 +841,7 @@ Sub-índices
 \align left
 \begin_inset Tabular
 <lyxtabular version="3" rows="10" columns="2">
-<features rotate="0" tabularvalignment="middle">
+<features tabularvalignment="middle">
 <column alignment="left" valignment="top" width="2cm">
 <column alignment="left" valignment="top" width="14cm">
 <row>
@@ -1000,8 +873,6 @@ Efetivo
 
 \begin_layout Plain Layout
 
-\emph on
-eq
 \end_layout
 
 \end_inset
@@ -1010,52 +881,7 @@ eq
 \begin_inset Text
 
 \begin_layout Plain Layout
-Equivalente
-\end_layout
 
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\emph on
-i
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Índice
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $nw$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Não molhante
 \end_layout
 
 \end_inset
@@ -1067,8 +893,6 @@ Não molhante
 
 \begin_layout Plain Layout
 
-\emph on
-p
 \end_layout
 
 \end_inset
@@ -1077,30 +901,7 @@ p
 \begin_inset Text
 
 \begin_layout Plain Layout
-Poroso
-\end_layout
 
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $rf$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Relativa a fase f
 \end_layout
 
 \end_inset
@@ -1112,8 +913,6 @@ Relativa a fase f
 
 \begin_layout Plain Layout
 
-\emph on
-S
 \end_layout
 
 \end_inset
@@ -1122,27 +921,7 @@ S
 \begin_inset Text
 
 \begin_layout Plain Layout
-Matriz sólida
-\end_layout
 
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-T
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Total
 \end_layout
 
 \end_inset
@@ -1154,8 +933,6 @@ Total
 
 \begin_layout Plain Layout
 
-\emph on
-x
 \end_layout
 
 \end_inset
@@ -1164,7 +941,7 @@ x
 \begin_inset Text
 
 \begin_layout Plain Layout
-Posição
+
 \end_layout
 
 \end_inset
@@ -1175,9 +952,6 @@ Posição
 \begin_inset Text
 
 \begin_layout Plain Layout
-\begin_inset Formula $w$
-\end_inset
-
 
 \end_layout
 
@@ -1187,7 +961,87 @@ Posição
 \begin_inset Text
 
 \begin_layout Plain Layout
-Molhante
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
 \end_layout
 
 \end_inset
@@ -1203,6 +1057,8 @@ Molhante
 \begin_layout Section*
 Super-índices
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -1218,7 +1074,7 @@ Super-índices
 \align left
 \begin_inset Tabular
 <lyxtabular version="3" rows="4" columns="2">
-<features rotate="0" tabularvalignment="middle">
+<features tabularvalignment="middle">
 <column alignment="left" valignment="top" width="2cm">
 <column alignment="left" valignment="top" width="14cm">
 <row>
@@ -1249,8 +1105,6 @@ Complemento
 
 \begin_layout Plain Layout
 
-\emph on
-i
 \end_layout
 
 \end_inset
@@ -1259,30 +1113,7 @@ i
 \begin_inset Text
 
 \begin_layout Plain Layout
-Índice
-\end_layout
 
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $nw$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Não molhante
 \end_layout
 
 \end_inset
@@ -1294,8 +1125,6 @@ Não molhante
 
 \begin_layout Plain Layout
 
-\emph on
-r
 \end_layout
 
 \end_inset
@@ -1304,7 +1133,27 @@ r
 \begin_inset Text
 
 \begin_layout Plain Layout
-Reflexão
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
 \end_layout
 
 \end_inset
@@ -1320,6 +1169,8 @@ Reflexão
 \begin_layout Section*
 Símbolos
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -1335,7 +1186,7 @@ Símbolos
 \align left
 \begin_inset Tabular
 <lyxtabular version="3" rows="6" columns="2">
-<features rotate="0" tabularvalignment="middle">
+<features tabularvalignment="middle">
 <column alignment="left" valignment="top" width="2cm">
 <column alignment="left" valignment="top" width="14cm">
 <row>
@@ -1366,9 +1217,6 @@ Operador de dilatação
 \begin_inset Text
 
 \begin_layout Plain Layout
-\begin_inset Formula $\ominus$
-\end_inset
-
 
 \end_layout
 
@@ -1378,30 +1226,7 @@ Operador de dilatação
 \begin_inset Text
 
 \begin_layout Plain Layout
-Operador de erosão
-\end_layout
 
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $\circ$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Operador de abertura
 \end_layout
 
 \end_inset
@@ -1412,9 +1237,6 @@ Operador de abertura
 \begin_inset Text
 
 \begin_layout Plain Layout
-\begin_inset Formula $\bullet$
-\end_inset
-
 
 \end_layout
 
@@ -1424,30 +1246,7 @@ Operador de abertura
 \begin_inset Text
 
 \begin_layout Plain Layout
-Operador de fechamento
-\end_layout
 
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $\left\langle \right\rangle $
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Média geométrica
 \end_layout
 
 \end_inset
@@ -1458,9 +1257,6 @@ Média geométrica
 \begin_inset Text
 
 \begin_layout Plain Layout
-\begin_inset Formula $\nabla$
-\end_inset
-
 
 \end_layout
 
@@ -1470,7 +1266,47 @@ Média geométrica
 \begin_inset Text
 
 \begin_layout Plain Layout
-Gradiente
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
 \end_layout
 
 \end_inset
@@ -1486,6 +1322,8 @@ Gradiente
 \begin_layout Section*
 Acrônimos
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -1501,7 +1339,7 @@ Acrônimos
 \align left
 \begin_inset Tabular
 <lyxtabular version="3" rows="8" columns="2">
-<features rotate="0" tabularvalignment="middle">
+<features tabularvalignment="middle">
 <column alignment="left" valignment="top" width="2cm">
 <column alignment="left" valignment="middle" width="14cm">
 <row>
@@ -1509,9 +1347,7 @@ Acrônimos
 \begin_inset Text
 
 \begin_layout Plain Layout
-
-\emph on
-ASCII
+GEE
 \end_layout
 
 \end_inset
@@ -1520,11 +1356,47 @@ ASCII
 \begin_inset Text
 
 \begin_layout Plain Layout
+Gases de Efeito Estufa
+\end_layout
 
-\emph on
-American Standard Code for Information Interchange
-\emph default
- (Código Padrão Americano para o Intercâmbio de Informações)
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+CO₂
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Dióxido de Carbono
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+UNFCCC
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Convenção-Quadro das Nações Unidas sobre Mudança do Clima
 \end_layout
 
 \end_inset
@@ -1536,8 +1408,8 @@ American Standard Code for Information Interchange
 
 \begin_layout Plain Layout
 
-\emph on
-C++
+\shape italic
+IPCC
 \end_layout
 
 \end_inset
@@ -1547,15 +1419,70 @@ C++
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\bar no
-\noun off
-\color none
-Linguagem de programação com recursos para orientação a objetos
+\shape italic
+Intergovernmental Panel on Climate Change
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+CCUS
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Armazenamento de Dióxido de Carbono
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+RAP
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Recuperação Avançada de Petróleo
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+OPM Flow
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\shape italic
+Open Porous Media Flow
 \end_layout
 
 \end_inset
@@ -1567,30 +1494,6 @@ Linguagem de programação com recursos para orientação a objetos
 
 \begin_layout Plain Layout
 
-\emph on
-GCS
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Grafo de Conexão Serial
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\emph on
-GMRES
 \end_layout
 
 \end_inset
@@ -1600,115 +1503,6 @@ GMRES
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\bar no
-\noun off
-\color none
-Solver que utiliza o método do Resíduo Mínimo Generalizado
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\emph on
-IDF
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Imagem de Distância ao Fundo
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\emph on
-lib_ldsc
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Biblioteca computacional para análise de imagens de meios porosos
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\emph on
-LVP
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Laboratório Virtual de Petrofísica (
-\emph on
-Software
-\emph default
-)
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\emph on
-SDK
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\emph on
-Software Development Kit
-\emph default
- (Kit para Desenvolvimento de 
-\emph on
-softwares
-\emph default
-)
 \end_layout
 
 \end_inset

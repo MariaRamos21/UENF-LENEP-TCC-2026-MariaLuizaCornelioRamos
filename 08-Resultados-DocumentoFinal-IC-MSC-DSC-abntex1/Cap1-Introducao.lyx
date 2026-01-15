@@ -167,9 +167,7 @@ pagenumbering{arabic}
 \end_layout
 
 \begin_layout Standard
-Este estudo tem o intuito de utilizar o modelo black oil em simulações numéricas,
- através do software de código aberto OPM Flow,
- para avaliar o desempenho do gás carbônico como agente injetante na recuperação de petróleo e,
+Este estudo tem o intuito de avaliar o desempenho do gás carbônico como agente na recuperação de petróleo e,
  concomitante,
  a eficiência de retenção deste gás em um reservatório petrolífero.
  Com este objetivo,
@@ -210,8 +208,7 @@ O efeito estufa é um fenômeno natural responsável pela manutenção da temper
  A presença de determinados gases na atmosfera,
  chamados de gases de efeito estufa (GEE),
  provoca a reflexão desta radiação em forma de radiação infravermelha de volta à superfície,
- contribuindo para a manutenção da temperatura do planeta.
- 
+ contribuindo para a manutenção da temperatura do planeta 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Houghton_2005"
@@ -219,21 +216,55 @@ literal "false"
 
 \end_inset
 
-
+.
 \end_layout
 
 \begin_layout Standard
 Atividades antropogênicas,
  como a queima de combustíveis fósseis em alta escala e desmatamento,
  são responsáveis pelo crescimento da emissão de GEE,
- tendo como consequência o aumento da temperatura da superfície da Terra como forma de recuperar o balanço de radiação,
+ tendo como consequência o aumento da temperatura da superfície da Terra como forma de recuperar o balanço de radiação
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+\begin_inset Quotes eld
+\end_inset
+
+It is known as the greenhouse effect because the glass in
+\end_layout
+
+\begin_layout Plain Layout
+a greenhouse possesses similar properties to the greenhouse gases in that it absorbs infrared
+\end_layout
+
+\begin_layout Plain Layout
+radiation while being transparent to radiation in the visible part of the spectrum.
+ If the amounts
+\end_layout
+
+\begin_layout Plain Layout
+of greenhouse gases increase due to human activities,
+ the basic RADIATION BALANCE is altered.
+\end_layout
+
+\begin_layout Plain Layout
+The balance can be restored through an increase in the Earth’s surface temperature.
+\begin_inset Quotes erd
+\end_inset
+
+ Este termo foi retirado do artigo.
+\end_layout
+
+\end_inset
+
+,
  efeito chamado de aquecimento global.
  Este efeito traz consigo impactos negativos tanto para os ecossistemas quanto para a comunidade,
  como a elevação substancial do nível do mar,
  ondas de calor mais frequentes,
  aumento na intensidade de diversos eventos climáticos extremos,
- aumento da precipitação e entre outros.
- 
+ aumento da precipitação e entre outros
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Houghton_2005"
@@ -241,7 +272,7 @@ literal "false"
 
 \end_inset
 
-
+.
 \end_layout
 
 \begin_layout Standard
@@ -262,8 +293,7 @@ O aquecimento global vem sendo amplamente debatido nas pautas ambientais devido 
  a busca por soluções para reduzir a pegada de carbono é um desafio global de empresas,
  governos,
  instituições,
- etc.
- 
+ etc
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Bello_2023"
@@ -271,19 +301,39 @@ literal "false"
 
 \end_inset
 
-
+.
 \end_layout
 
 \begin_layout Standard
 Em 2005 entrou em vigor o Protocolo de Kyoto,
- um acordo internacional envolvendo os países signatários da Convenção-Quadro das Nações Unidas sobre Mudança do Clima (UNFCCC) com o objetivo de diminuir as emissões de gases de efeito estufa para limitação da temperatura média global a 1,5°C em relação ao período pré-industrial.
- Conforme relatado no Sexto Relatório de Avaliação do Painel Intergovernamental sobre Mudanças Climáticas (IPCC - Intergovernmental Panel on Climate Change),
+ um acordo internacional envolvendo os países signatários da Convenção-Quadro das Nações Unidas sobre Mudança do Clima (UNFCCC) com o objetivo de diminuir as emissões de gases de efeito estufa para limitação da temperatura
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+\begin_inset Quotes eld
+\end_inset
+
+do aumento???
+\begin_inset Quotes erd
+\end_inset
+
+ não entendi o comentário
+\end_layout
+
+\end_inset
+
+ média global a 1,5°C em relação ao período pré-industrial.
+ Conforme relatado no Sexto Relatório de Avaliação do Painel Intergovernamental sobre Mudanças Climáticas (
+\shape italic
+IPCC - Intergovernmental Panel on Climate Change
+\shape default
+),
  isto é necessário para que os impactos do aquecimento global não se tornem irreversíveis,
  visto que chegaria a 3,2°C sem o fortalecimento de ações climáticas.
  Já em 2015,
  o Acordo de Paris foi adotado durante a Conferência das Partes da ONU (COP21),
- com a adesão dos países da UNFCCC e da União Europeia.
- 
+ com a adesão dos países da UNFCCC e da União Europeia
 \begin_inset CommandInset citation
 LatexCommand cite
 key "IPCC_2023"
@@ -291,7 +341,7 @@ literal "false"
 
 \end_inset
 
-
+.
 \end_layout
 
 \begin_layout Standard
@@ -300,11 +350,15 @@ A maioria dos países ricos e em desenvolvimento sinalizaram interesse em reduzi
  incluindo o uso de biocombustíveis,
  geração de eletricidade por fontes renováveis,
  utilização de hidrogênio como vetor energético,
- adoção de processos industriais que incorporem a Captura e Armazenamento de Dióxido de Carbono (CCUS),
- e entre outros.
+ adoção de processos industriais que incorporem a Captura e Armazenamento de Dióxido de Carbono (CCUS
+\shape italic
+ - Carbon Capture,
+ Utilization and Storage
+\shape default
+),
+ entre outros.
  Reservatórios de petróleo são estruturas adequadas para aplicação desta última estratégia devido à sua alta capacidade de retenção de fluidos,
- além de a injeção de gás carbônico poder ser utilizada como método de recuperação avançada para aumento da eficiência de produção (CO₂-RAP).
- 
+ além de a injeção de gás carbônico poder ser utilizada como método de recuperação avançada de petróleo (RAP) para aumento da eficiência de produção (CO₂-RAP)
 \begin_inset CommandInset citation
 LatexCommand cite
 key "IPCC_2023"
@@ -312,7 +366,7 @@ literal "false"
 
 \end_inset
 
-
+.
 \end_layout
 
 \begin_layout Standard
@@ -325,8 +379,7 @@ A captura compreende à coleta do gás diretamente das fontes,
  fertilizantes e bebidas carbonatadas ou confinamento geológico em formações subterrâneas profundas,
  dentre elas reservatórios de petróleo e gás esgotados ou aquíferos salinos.
  O armazenamento é assegurado por mecanismos de aprisionamento capilar e estrutural,
- dissolução do gás na água e adsorção na superfície das rochas.
- 
+ dissolução do gás na água e adsorção na superfície das rochas
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Cailly_2005"
@@ -334,21 +387,31 @@ literal "false"
 
 \end_inset
 
-
+.
 \end_layout
 
 \begin_layout Standard
-Quando a CCUS é combinada a técnicas de injeção à alta pressão e estratégias adequadas de miscibilidade,
+Quando a CCUS é combinada à RAP e a estratégias adequadas de miscibilidade,
  a quantidade de petróleo extraído aumenta,
- uma vez que o incremento da pressão interna do reservatório e a diminuição da viscosidade do óleo ao se misturar com o dióxido de carbono facilitam o deslocamento do recurso até os poços produtores.
+ uma vez que o incremento da pressão interna do reservatório,
+ a diminuição da viscosidade do óleo ao se misturar com o dióxido de carbono e a redução ou eliminação da tensão interfacial entre o óleo e o fluido deslocante
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Alterações feitas.
+\end_layout
+
+\end_inset
+
+ facilitam o deslocamento do recurso até os poços produtores.
  Devido ao aumento da demanda aliado à baixa produção,
  e dada a alta miscibilidade do CO₂ com o óleo,
  o uso deste gás como agente de injeção da RAP é considerado um método eficaz.
- Foi comprovado um incremento adicional de 4 a 12% do óleo originalmente presente no reservatório em projetos de campo em que a CO₂-RAP foi aplicada,
+ Foi comprovado um incremento adicional de 4 a 12% da recuperação do óleo originalmente presente no reservatório em projetos de campo em que a CO₂-RAP foi aplicada,
  como no oeste do Texas,
  na Bacia do Permiano,
- em que o acréscimo foi acima de 8%.
- 
+ em que o acréscimo foi acima de 8%
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Gozalpour_2005"
@@ -356,7 +419,7 @@ literal "false"
 
 \end_inset
 
-
+.
 \end_layout
 
 \begin_layout Standard
@@ -434,8 +497,7 @@ O estudo de métodos que permitam uma CO₂-RAP segura e rentável pode ser feit
  falhas geológicas ou poços com problemas de completação podem ser avaliados através da simulação,
  antecipando o comportamento do sistema em escalas de tempo de décadas ou centenas de anos.
  Logo,
- o uso da simulação numérica de reservatórios permite otimizar o uso do gás e aumentar a recuperação de óleo.
- 
+ o uso da simulação numérica de reservatórios permite otimizar o uso do gás e aumentar a recuperação de óleo
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Cailly_2005"
@@ -443,24 +505,27 @@ literal "false"
 
 \end_inset
 
-
+.
 \end_layout
 
 \begin_layout Standard
 Existem dois tipos principais de simuladores de reservatórios,
- os composicionais e os nomeados black oil.
+ os composicionais e os nomeados 
+\shape italic
+black oil
+\shape default
+.
  Eles se diferenciam quanto ao nível de detalhamento na descrição termodinâmica do comportamento dos fluidos.
  A modelagem do primeiro tipo é dada por equações de estado,
  requerendo uma descrição detalhada da composição dos fluidos simulados.
  Já o segundo,
- considera os fluidos do reservatório como sendo apenas 3 pseudocomponentes com propriedades determinadas experimentalmente como função,
+ considera os fluidos do reservatório como sendo apenas três pseudocomponentes com propriedades determinadas experimentalmente como função,
  somente,
  da pressão:
  o gás,
  a água e o óleo.
  A ferramenta indicada para a análise de processos de recuperação avançada é a simulação composicional,
- por causa da grande mudança da composição dos fluidos e da dificuldade que existe em prever as propriedades da mistura de CO₂ e óleo através de relações simples.
- 
+ por causa da grande mudança da composição dos fluidos e da dificuldade que existe em prever as propriedades da mistura de CO₂ e óleo através de relações simples
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Aziz_1979"
@@ -468,14 +533,35 @@ literal "false"
 
 \end_inset
 
-
+.
 \end_layout
 
 \begin_layout Standard
 Em contrapartida,
  devido ao nível de detalhamento exigido e ao grande número e complexidade dos cálculos requeridos,
  a simulação composicional se torna inviável para análises em escala de campo,
- além de consumir recursos computacionais mais complexos do que o modelo black oil.
+ além de consumir recursos computacionais mais complexos
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+\begin_inset Quotes eld
+\end_inset
+
+mais complexos
+\begin_inset Quotes erd
+\end_inset
+
+ foi sublinhado mas não entendi o porquê
+\end_layout
+
+\end_inset
+
+ do que o modelo 
+\shape italic
+black oil
+\shape default
+.
  Trabalhos recentes 
 \begin_inset CommandInset citation
 LatexCommand cite
@@ -487,14 +573,22 @@ literal "false"
  mostram que,
  levando em consideração os efeitos da mudança de composição nas propriedades do óleo,
  de forma simplificada,
- os simuladores black-oil podem ser empregados para modelar alguns aspectos da CCUS em reservatórios de petróleo,
+ os simuladores 
+\shape italic
+black-oil
+\shape default
+ podem ser empregados para modelar alguns aspectos da CCUS em reservatórios de petróleo,
  apresentando uma alternativa à simulação composicional.
  Logo,
  essa mesma abordagem será utilizada ao longo deste trabalho a fim de viabilizar o estudo.
 \end_layout
 
 \begin_layout Standard
-O simulador eleito para utilização foi o “Open Porous Media Flow” 
+O simulador eleito para utilização foi o OPM Flow (
+\shape italic
+Open Porous Media Flow
+\shape default
+) 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "OPMFlow2025"
@@ -503,7 +597,11 @@ literal "false"
 \end_inset
 
 ,
- software gratuito e de código aberto que possui todas as funcionalidades de um simulador black oil e que permite essa adaptação necessária para efetividade do projeto.
+ software gratuito e de código aberto que possui todas as funcionalidades de um simulador 
+\shape italic
+black oil
+\shape default
+.
  Ele é uma plataforma de prototipagem e pesquisa de novos métodos computacionais e de novos modelos,
  integrando cenários realistas e relevantes para a indústria.
 \end_layout
@@ -566,7 +664,24 @@ Objetivo geral:
 \begin_deeper
 \begin_layout Itemize
 Utilizar a simulação numérica de reservatórios,
- a partir do modelo black oil,
+ a partir do
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+\begin_inset Quotes eld
+\end_inset
+
+a partir do
+\begin_inset Quotes erd
+\end_inset
+
+ foi sublinhado e não sei o porquê
+\end_layout
+
+\end_inset
+
+ modelo black oil,
  para avaliar o desempenho de diferentes estratégias de injeção de CO₂ na recuperação de óleo e retenção de carbono em reservatórios petrolíferos.
 \end_layout
 
@@ -581,12 +696,12 @@ Objetivos específicos:
 
 \begin_deeper
 \begin_layout Itemize
-Estudo do dióxido de carbono como agente deslocante na recuperação avançada.
+Estudar o dióxido de carbono como agente deslocante na recuperação avançada.
  
 \end_layout
 
 \begin_layout Itemize
-Identificação dos parâmetros com maior influência no processo,
+Identificar os parâmetros com maior influência no processo,
  como a relação de vazões de injeção,
  pressão de injeção,
  tamanho dos bancos de fluidos injetados,
@@ -594,12 +709,12 @@ Identificação dos parâmetros com maior influência no processo,
 \end_layout
 
 \begin_layout Itemize
-Determinação dos critérios para a avaliação do desempenho da RAP e da CCUS,
+Determinar os critérios para a avaliação do desempenho da RAP e da CCUS,
  avaliados separadamente e simultaneamente.
 \end_layout
 
 \begin_layout Itemize
-Análise das simulações quando realizadas com estratégias de injeção diferentes:
+Análisar as simulações quando realizadas com estratégias de injeção diferentes:
  injeção contínua de gás,
  injeção intermitente e injeção alternada de água e gás.
 \end_layout
@@ -609,7 +724,7 @@ Comparar várias condições de operação com um caso base de recuperação sec
 \end_layout
 
 \begin_layout Itemize
-Interpretação da eficiência de recuperação de petróleo e retenção geológica de gás a partir das simulações.
+Interpretar a eficiência de recuperação de petróleo e retenção geológica de gás a partir das simulações.
 \end_layout
 
 \end_deeper

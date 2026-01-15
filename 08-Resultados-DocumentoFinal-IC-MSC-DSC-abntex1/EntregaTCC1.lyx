@@ -1,0 +1,3359 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass abnt
+\begin_preamble
+\usepackage {graphicx}
+\usepackage {longtable}
+\usepackage {indentfirst}
+\renewenvironment{center}{\par\centering}{\par}
+
+% Comentar linhas abaixo se não estiver usando pacote abntex
+% ou se o pacote ainda não foi instalado.
+% neste caso sugere-se usar citações no padrão apalike (lembra o da anbt).
+\usepackage[alf ,abnt-etal-cite=2 , abnt-year-extra-label=yes , abnt-etal-list=0]{abntcite}
+\usepackage {helvet}
+\renewcommand {\familydefault}{\sfdefault}
+\end_preamble
+\options normaltoc, sumarioincompleto
+\use_default_options false
+\maintain_unincluded_children no
+\language brazilian
+\language_package default
+\inputencoding iso8859-1
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 12
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Título da Monografia - Dissertação - Tese"
+\pdf_author "Nome do Autor"
+\pdf_subject "Descrever assunto"
+\pdf_keywords "Copiar do resumo"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered true
+\pdf_bookmarksopen true
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks true
+\pdf_pdfborder true
+\pdf_colorlinks false
+\pdf_backref page
+\pdf_pdfusetitle true
+\papersize a4
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 0
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Índice
+\shortcut idx
+\color #008000
+\end_index
+\paperwidth 210mm
+\paperheight 297mm
+\leftmargin 30mm
+\topmargin 25mm
+\rightmargin 20mm
+\bottommargin 20mm
+\secnumdepth 2
+\tocdepth 1
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle fancy
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\align center
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Capa
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+thispagestyle{empty} 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+SIMULAÇÃO NUMÉRICA DE PROCESSOS DE RECUPERAÇÃO AVANÇADA E ARMAZENAMENTO DE CARBONO EM RESERVATÓRIOS
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+O título deve ser o mais claro possível,
+ não deixando dúvidas sobre o assunto em questão.
+ O uso de vírgula ou dois pontos pode deixar o título com mais impacto.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 5cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MARIA LUIZA CORNELIO RAMOS
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 6cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+UNIVERSIDADE ESTADUAL DO NORTE FLUMINENSE
+\begin_inset Newline newline
+\end_inset
+
+LABORATÓRIO DE ENGENHARIA E EXPLORAÇÃO DE PETRÓLEO
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 7cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MACAÉ - RJ
+\begin_inset Newline newline
+\end_inset
+
+NOVEMBRO - 2025
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\begin_inset Separator latexpar
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Página de Guarda
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+thispagestyle{empty}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\begin_inset Separator latexpar
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Página de rosto
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+thispagestyle{empty} 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+SIMULAÇÃO NUMÉRICA DE PROCESSOS DE RECUPERAÇÃO AVANÇADA E ARMAZENAMENTO DE CARBONO EM RESERVATÓRIOS
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MARIA LUIZA CORNELIO RAMOS
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align right
+\begin_inset Box Frameless
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "50text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+\align block
+Monografia apresentada ao Centro de Ciências e Tecnologia da Universidade Estadual do Norte Fluminense,
+ como parte das exigências para obtenção do título de Engenheiro de Exploração e Produção de Petróleo.
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+manter esta linha apenas nas monografias
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+Orientador:
+ Prof.
+ Carlos Enrique Pico Ortiz,
+ Ph.D.
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MACAÉ - RJ
+\begin_inset Newline newline
+\end_inset
+
+NOVEMBRO - 2025
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Chapter
+Introdução
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Introdução
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "cha:Introdução"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lhead{
+\backslash
+thechapter
+\backslash
+space - Introdução}
+\backslash
+rhead{}
+\backslash
+pagenumbering{arabic}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Este estudo tem o intuito de utilizar o modelo black oil em simulações numéricas,
+ através do software de código aberto OPM Flow,
+ para avaliar o desempenho do gás carbônico como agente injetante na recuperação de petróleo e,
+ concomitante,
+ a eficiência de retenção deste gás em um reservatório petrolífero.
+ Com este objetivo,
+ os parâmetros com maior influência no processo serão identificados,
+ além da determinação dos critérios para a avaliação do desempenho do processo.
+ Assim,
+ o trabalho visa realizar e avaliar simulações numéricas realizadas sob diferentes estratégias de injeção a fim de otimizar a produção e mitigar as mudanças climáticas,
+ ao contribuir para a redução da pegada de carbono na Indústria de Óleo e Gás.
+\end_layout
+
+\begin_layout Section
+Escopo do Problema
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Escopo do Problema
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Escopo-do-Problema"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O efeito estufa é um fenômeno natural responsável pela manutenção da temperatura do planeta,
+ onde parte da radiação solar incidente na superfície terrestre é absorvida,
+ e parte retorna ao espaço.
+ A presença de determinados gases na atmosfera,
+ chamados de gases de efeito estufa (GEE),
+ provoca a reflexão desta radiação em forma de radiação infravermelha de volta à superfície,
+ contribuindo para a manutenção da temperatura do planeta.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Houghton_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Atividades antropogênicas,
+ como a queima de combustíveis fósseis em alta escala e desmatamento,
+ são responsáveis pelo crescimento da emissão de GEE,
+ tendo como consequência o aumento da temperatura da superfície da Terra como forma de recuperar o balanço de radiação,
+ efeito chamado de aquecimento global.
+ Este efeito traz consigo impactos negativos tanto para os ecossistemas quanto para a comunidade,
+ como a elevação substancial do nível do mar,
+ ondas de calor mais frequentes,
+ aumento na intensidade de diversos eventos climáticos extremos,
+ aumento da precipitação e entre outros.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Houghton_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O aquecimento global vem sendo amplamente debatido nas pautas ambientais devido ao seu agravamento causado pelo aumento das emissões dos GEE ao longo dos anos,
+ principalmente do dióxido de carbono (CO₂),
+ representando 79% dos gases causadores do efeito estufa.
+ Desde 1750,
+ observou-se crescimento contínuo,
+ onde a emissão global de CO₂ passou de 6 bilhões de toneladas,
+ em 1950,
+ para mais de 34 bilhões de toneladas por ano,
+ atualmente.
+ Considerando que o gás natural,
+ óleo e carvão são as principais fontes de emissão de gás carbônico,
+ cuja porcentagem de carbono nessas fontes são de 87%,
+ 82–85% e 60–80%,
+ respectivamente,
+ a busca por soluções para reduzir a pegada de carbono é um desafio global de empresas,
+ governos,
+ instituições,
+ etc.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Bello_2023"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Em 2005 entrou em vigor o Protocolo de Kyoto,
+ um acordo internacional envolvendo os países signatários da Convenção-Quadro das Nações Unidas sobre Mudança do Clima (UNFCCC) com o objetivo de diminuir as emissões de gases de efeito estufa para limitação da temperatura média global a 1,5°C em relação ao período pré-industrial.
+ Conforme relatado no Sexto Relatório de Avaliação do Painel Intergovernamental sobre Mudanças Climáticas (IPCC - Intergovernmental Panel on Climate Change),
+ isto é necessário para que os impactos do aquecimento global não se tornem irreversíveis,
+ visto que chegaria a 3,2°C sem o fortalecimento de ações climáticas.
+ Já em 2015,
+ o Acordo de Paris foi adotado durante a Conferência das Partes da ONU (COP21),
+ com a adesão dos países da UNFCCC e da União Europeia.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "IPCC_2023"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A maioria dos países ricos e em desenvolvimento sinalizaram interesse em reduzir as emissões líquidas de CO₂ até 2050,
+ a partir de iniciativas como o reflorestamento e investimentos em tecnologias de baixo carbono,
+ incluindo o uso de biocombustíveis,
+ geração de eletricidade por fontes renováveis,
+ utilização de hidrogênio como vetor energético,
+ adoção de processos industriais que incorporem a Captura e Armazenamento de Dióxido de Carbono (CCUS),
+ e entre outros.
+ Reservatórios de petróleo são estruturas adequadas para aplicação desta última estratégia devido à sua alta capacidade de retenção de fluidos,
+ além de a injeção de gás carbônico poder ser utilizada como método de recuperação avançada para aumento da eficiência de produção (CO₂-RAP).
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "IPCC_2023"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A captura compreende à coleta do gás diretamente das fontes,
+ que podem ser plantas industriais,
+ usinas termelétricas a gás natural ou carvão,
+ ou diretamente de campos petrolíferos com alto teor de CO₂.
+ Após isso ele é comprimido e transportado para utilização em processos industriais,
+ como na produção de materiais químicos,
+ fertilizantes e bebidas carbonatadas ou confinamento geológico em formações subterrâneas profundas,
+ dentre elas reservatórios de petróleo e gás esgotados ou aquíferos salinos.
+ O armazenamento é assegurado por mecanismos de aprisionamento capilar e estrutural,
+ dissolução do gás na água e adsorção na superfície das rochas.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Cailly_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Quando a CCUS é combinada a técnicas de injeção à alta pressão e estratégias adequadas de miscibilidade,
+ a quantidade de petróleo extraído aumenta,
+ uma vez que o incremento da pressão interna do reservatório e a diminuição da viscosidade do óleo ao se misturar com o dióxido de carbono facilitam o deslocamento do recurso até os poços produtores.
+ Devido ao aumento da demanda aliado à baixa produção,
+ e dada a alta miscibilidade do CO₂ com o óleo,
+ o uso deste gás como agente de injeção da RAP é considerado um método eficaz.
+ Foi comprovado um incremento adicional de 4 a 12% do óleo originalmente presente no reservatório em projetos de campo em que a CO₂-RAP foi aplicada,
+ como no oeste do Texas,
+ na Bacia do Permiano,
+ em que o acréscimo foi acima de 8%.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+No Brasil,
+ as bacias de Campos e Santos apresentam um bom potencial para armazenamento geológico de carbono,
+ com histórico comprovado de projetos bem-sucedidos 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Iglesias_2015"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rockett_2013"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Ciotta_2021"
+literal "false"
+
+\end_inset
+
+.
+ Na bacia de Santos,
+ em alguns campos do pré-sal que apresentam produção de gás com alto teor de CO₂,
+ este gás que de outra forma deveria ser comprimido e processado a um alto custo,
+ está sendo injetado no reservatório com a finalidade dupla de servir como agente de recuperação avançada e ser armazenado permanentemente na formação,
+ sendo o maior projeto de recuperação avançada por injeção de dióxido de carbono do mundo 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Petrobras_2025"
+literal "false"
+
+\end_inset
+
+.
+ Já na bacia de Campos,
+ a maioria dos campos são campos maduros ou serão maduros em um futuro próximo 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rockett_2013"
+literal "false"
+
+\end_inset
+
+,
+ o que os torna possíveis candidatos para projetos de CCUS.
+ Em ambos os cenários,
+ é fundamental compreender e quantificar os efeitos da injeção de CO₂ e sua interação com os fluidos e rochas presentes nos reservatórios.
+\end_layout
+
+\begin_layout Standard
+O estudo de métodos que permitam uma CO₂-RAP segura e rentável pode ser feito na escala de campo,
+ na forma de projetos piloto;
+ em laboratório,
+ em modelos a escala representativos do problema em escala real;
+ e,
+ mais frequentemente,
+ por meio da simulação numérica.
+ Através desta última ferramenta teórica,
+ versátil e econômica,
+ consegue-se estudar,
+ por exemplo,
+ as interações entre o gás carbônico injetado e os fluidos presentes na formação geológica,
+ como as alterações das propriedades PVT e a tensão interfacial gerada.
+ Da mesma maneira,
+ os riscos de fuga do gás através de fraturas,
+ falhas geológicas ou poços com problemas de completação podem ser avaliados através da simulação,
+ antecipando o comportamento do sistema em escalas de tempo de décadas ou centenas de anos.
+ Logo,
+ o uso da simulação numérica de reservatórios permite otimizar o uso do gás e aumentar a recuperação de óleo.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Cailly_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Existem dois tipos principais de simuladores de reservatórios,
+ os composicionais e os nomeados black oil.
+ Eles se diferenciam quanto ao nível de detalhamento na descrição termodinâmica do comportamento dos fluidos.
+ A modelagem do primeiro tipo é dada por equações de estado,
+ requerendo uma descrição detalhada da composição dos fluidos simulados.
+ Já o segundo,
+ considera os fluidos do reservatório como sendo apenas 3 pseudocomponentes com propriedades determinadas experimentalmente como função,
+ somente,
+ da pressão:
+ o gás,
+ a água e o óleo.
+ A ferramenta indicada para a análise de processos de recuperação avançada é a simulação composicional,
+ por causa da grande mudança da composição dos fluidos e da dificuldade que existe em prever as propriedades da mistura de CO₂ e óleo através de relações simples.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Aziz_1979"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Em contrapartida,
+ devido ao nível de detalhamento exigido e ao grande número e complexidade dos cálculos requeridos,
+ a simulação composicional se torna inviável para análises em escala de campo,
+ além de consumir recursos computacionais mais complexos do que o modelo black oil.
+ Trabalhos recentes 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Sandve"
+literal "false"
+
+\end_inset
+
+ mostram que,
+ levando em consideração os efeitos da mudança de composição nas propriedades do óleo,
+ de forma simplificada,
+ os simuladores black-oil podem ser empregados para modelar alguns aspectos da CCUS em reservatórios de petróleo,
+ apresentando uma alternativa à simulação composicional.
+ Logo,
+ essa mesma abordagem será utilizada ao longo deste trabalho a fim de viabilizar o estudo.
+\end_layout
+
+\begin_layout Standard
+O simulador eleito para utilização foi o “Open Porous Media Flow” 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "OPMFlow2025"
+literal "false"
+
+\end_inset
+
+,
+ software gratuito e de código aberto que possui todas as funcionalidades de um simulador black oil e que permite essa adaptação necessária para efetividade do projeto.
+ Ele é uma plataforma de prototipagem e pesquisa de novos métodos computacionais e de novos modelos,
+ integrando cenários realistas e relevantes para a indústria.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status open
+
+\begin_layout Itemize
+Citar os 2-3 principais trabalhos relacionados e fazer uma breve crítica aos mesmos.
+ 
+\end_layout
+
+\begin_layout Itemize
+Neste capítulo podem entrar uma e no máximo duas figuras,
+ bem ilustrativas (quase leigas).
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Objetivos
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Objetivos
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Objetivos"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Dentre os objetivos desta monografia,
+ encontram-se:
+\end_layout
+
+\begin_layout Itemize
+Objetivo geral:
+\begin_inset Separator latexpar
+\end_inset
+
+
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Utilizar a simulação numérica de reservatórios,
+ a partir do modelo black oil,
+ para avaliar o desempenho de diferentes estratégias de injeção de CO₂ na recuperação de óleo e retenção de carbono em reservatórios petrolíferos.
+\end_layout
+
+\end_deeper
+\begin_layout Itemize
+Objetivos específicos:
+\begin_inset Separator latexpar
+\end_inset
+
+
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Estudo do dióxido de carbono como agente deslocante na recuperação avançada.
+ 
+\end_layout
+
+\begin_layout Itemize
+Identificação dos parâmetros com maior influência no processo,
+ como a relação de vazões de injeção,
+ pressão de injeção,
+ tamanho dos bancos de fluidos injetados,
+ etc.
+\end_layout
+
+\begin_layout Itemize
+Determinação dos critérios para a avaliação do desempenho da RAP e da CCUS,
+ avaliados separadamente e simultaneamente.
+\end_layout
+
+\begin_layout Itemize
+Análise das simulações quando realizadas com estratégias de injeção diferentes:
+ injeção contínua de gás,
+ injeção intermitente e injeção alternada de água e gás.
+\end_layout
+
+\begin_layout Itemize
+Comparar várias condições de operação com um caso base de recuperação secundária imiscível por injeção de gás.
+\end_layout
+
+\begin_layout Itemize
+Interpretação da eficiência de recuperação de petróleo e retenção geológica de gás a partir das simulações.
+\end_layout
+
+\end_deeper
+\begin_layout Chapter
+Revisão Bibliográfica
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Revisão Bibliográfica
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "cha:Revisão-Bibliográfica"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Modelagem Numérica em Engenharia de Reservatórios
+\end_layout
+
+\begin_layout Standard
+A simulação de reservatórios tem como principal propósito a avaliação da performance de produção de um reservatório a partir da variação de seus parâmetros operacionais.
+ Estes parâmetros são modificados até uma situação de máxima recuperação de petróleo concomitante a um mínimo custo operacional ser encontrada,
+ sendo necessário,
+ para tal,
+ a disposição de dados relevantes da formação e dos fluidos,
+ além de um julgamento eficaz dos resultados utilizando-se da engenharia.
+ Portanto,
+ após a avaliação da influência das condições de produção no comportamento do reservatório ao longo dos anos,
+ haverá predições suficientemente perto da performance original do reservatório.
+ É tarefa do engenheiro monitorar periodicamente os resultados que foram previstos e compará-los com a performance atual,
+ a fim de efetuar ajustes e gerar uma previsão futura cada vez mais próxima da realidade.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "thomas_1982"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Caracterização do Reservatório
+\end_layout
+
+\begin_layout Standard
+Na simulação,
+ o reservatório é representado a partir de um modelo tridimensional (3D) subdividido em volumes de controle a fim de refletir a heterogeneidade da matriz sólida,
+ chamados de volumes elementares representativos (REV).
+ Um REV deve ser pequeno o suficiente para representar bem as propriedades médias da rocha,
+ as propriedades elementares representativas (REP),
+ mas grande o bastante para permitir uma média estatisticamente significativa.
+ A figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:REV_e_REP"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ ilustra as definições de REV e REP,
+ demonstrando que o volume adequado para o elemento deve estar na faixa de 
+\begin_inset Formula $\Delta U_{0}$
+\end_inset
+
+ a 
+\begin_inset Formula $\Delta U_{1}$
+\end_inset
+
+ para que as propriedades elementares estejam estabilizadas.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Islam_2010"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Definição do REV.png
+	lyxscale 50
+	width 100text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Definição de volume elementar representativo (REV) e propriedade elementar representativa (REP).
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:REV_e_REP"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para construção do modelo do reservatório,
+ uma avaliação eficaz da formação deve ser realizada para fornecer os principais parâmetros necessários para a modelagem do escoamento de fluidos na rocha.
+ como a pressão,
+ temperatura,
+ porosidade,
+ permeabilidade,
+ viscosidade e densidade.
+ Ela se dá a partir de dados básicos,
+ como a estrutura geológica,
+ análises de testemunhos,
+ dados sísmicos de amplitude,
+ perfis de poço e quaisquer outros dados que permitam sua correlação com as propriedades dos fluidos e da rocha.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Islam_2010"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Propriedade dos fluidos
+\end_layout
+
+\begin_layout Standard
+Uma acumulação petrolífera é composta por três fluidos principais:
+ água,
+ óleo e gás.
+ Estes últimos são formados por moléculas complexas de hidrogênio (H) e carbono (C),
+ os hidrocarbonetos,
+ que por apresentarem componentes com diferentes pontos de ebulição,
+ são separados em diferentes frações.
+ O estado físico destas moléculas nas condições normais de temperatura e pressão (CNTP) varia a depender do número e arranjo dos átomos de carbono:
+ o estado gasoso é caracterizado por moléculas contendo de um a 4 átomos de carbono (C1-C4),
+ o estado líquido por moléculas de C4-C20,
+ e o sólido,
+ por moléculas contendo mais de 20 átomos de carbono.
+ Misturas na fase líquida,
+ como é o caso do petróleo bruto,
+ podem apresentar,
+ ainda,
+ componentes sólidos ou gasosos em solução,
+ como oxigênio (O),
+ nitrogênio (N) e enxofre (S).
+ Por estas particularidades,
+ as propriedades dos fluidos variam de reservatório para reservatório.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Islam_2010"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O comportamento das fases sob diferentes pressões (P) e temperaturas (T) depende da composição da mistura,
+ sendo representado pelo diagrama de fases,
+ figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:DiagramaDeFases"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ A curva dos pontos de bolha representa a divisão de uma área onde há apenas fase líquida,
+ à esquerda da curva,
+ com uma região contendo as fases líquida e gasosa,
+ onde linhas de qualidade determinam o percentual de líquido na mistura.
+ Já a curva dos pontos de orvalho representa o desaparecimento da última gota de líquido,
+ limitando a existência de apenas fase gasosa à sua direita.
+ Ambas curvas,
+ em conjunto,
+ representam a coexistência de duas fases líquida e gasosa em equilíbrio.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Diagrama de Fases de uma mistura.png
+	lyxscale 50
+	width 100text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Diagrama de Fases de uma mistura de hidrocarbonetos.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DiagramaDeFases"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Propriedades do Petróleo Bruto
+\end_layout
+
+\begin_layout Standard
+As propriedades cruciais para a modelagem matemática de reservatórios serão apresentadas nesta sessão.
+ De acordo com 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Islam_2010"
+literal "false"
+
+\end_inset
+
+,
+ o volume de gás dissolvido,
+ 
+\begin_inset Formula $(V_{g})_{CNTP}$
+\end_inset
+
+,
+ no óleo,
+\begin_inset Formula $(V_{o})_{CNTP}$
+\end_inset
+
+,
+ é dado pela razão de solubilidade,
+ 
+\begin_inset Formula $R_{s}$
+\end_inset
+
+,
+ a qual é dependente da pressão,
+ temperatura e das gravidades específicas do óleo (
+\begin_inset Formula $\gamma_{o},$
+\end_inset
+
+representado pela fórmula 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Rs"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+) e do gás (
+\begin_inset Formula $\gamma_{g}$
+\end_inset
+
+) através da relação 
+\begin_inset Formula $R_{s}=f(P,T,\gamma_{o},\gamma_{g})$
+\end_inset
+
+ e da equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Rs"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\gamma_{o}=\frac{\rho_{o}}{\rho_{w}}\label{eq:mu_o}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+R_{s}=\frac{(V_{g})_{CNTP}}{(V_{o})_{CNTP}}\label{eq:Rs}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A mudança de volume do óleo gerada pela mudança de T e P do óleo ao este ser produzido do reservatório até a superfície é representada pelo fator volume de formação do óleo,
+ onde 
+\begin_inset Formula $B_{o}=f(R_{s},T,\gamma_{o},\gamma_{g})$
+\end_inset
+
+:
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+B_{o}=\frac{(V_{o})_{P,T}}{(V_{o})_{Std.}}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A sensibilidade volumétrica de um óleo,
+ de massa específica 
+\begin_inset Formula $\rho_{o}$
+\end_inset
+
+,
+ à pressão para reservatórios de óleo subsaturado é demonstrado pelo coeficiente de compressibilidade isotérmica do óleo:
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+c_{o}=\frac{1}{\rho_{o}}(\frac{\partial\rho_{o}}{\partial P})_{T}=-\frac{1}{B_{o}}(\frac{\partial B_{o}}{\partial P})_{T}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Esta mesma relação para reservatórios de óleo saturado é dada pela seguinte equação:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+c_{o}=-\frac{1}{B_{o}}(\frac{\partial B_{o}}{\partial P})_{T}+\frac{B_{g}}{B_{o}}\frac{\partial R_{s}}{\partial P}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde 
+\begin_inset Formula $B_{g}$
+\end_inset
+
+ é o fator volume de formação do gás,
+ dado pela equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Bg"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+B_{g}=\frac{(V_{g})_{P,T}}{(V_{g})_{Std.}}\label{eq:Bg}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A massa específica do óleo é representada pela equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:rho_o"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ podendo ser aproximada matematicamente para a equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:rho_o_c"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ ao considerar o óleo como sendo ligeiramente compressível.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\rho_{o}=\rho_{o0}\exp\left[c_{o}(P-P_{0})\right]\label{eq:rho_o}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\rho_{o}=\rho_{o0}\left[1+c_{o}(P-P_{0})\right]\label{eq:rho_o_c}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Propriedades do Gás Natural
+\end_layout
+
+\begin_layout Standard
+Conforme descrito por 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Islam_2010"
+literal "false"
+
+\end_inset
+
+,
+ o peso molecular aparente do gás natural é dado por:
+\begin_inset Formula 
+\begin{equation}
+M_{a}=\sum_{i=1}^{n}y_{i}M_{i}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde 
+\begin_inset Formula $y_{i}$
+\end_inset
+
+ é a fração molar e 
+\begin_inset Formula $M_{i}$
+\end_inset
+
+ é o peso molecular do i-ésimo componente.
+\end_layout
+
+\begin_layout Standard
+A formulação da gravidade específica do gás é:
+\begin_inset Formula 
+\begin{equation}
+\gamma_{g}=\frac{\rho_{g}}{\rho_{ar}},\gamma_{g}=\frac{M_{a}}{28,96}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Já a do fator de compressibilidade:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+z=\frac{V_{atual}}{V_{ideal}},z=f(y_{i},P,T)
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+considerando que 
+\begin_inset Formula $V_{ideal}$
+\end_inset
+
+ é o volume do gás o tratando como ideal.
+\end_layout
+
+\begin_layout Standard
+O coeficiente de compressibilidade isotérmica do gás é dado pelas relações matemáticas abaixo:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+c_{g}=-\frac{1}{\nu}(\frac{\partial v}{\partial P})_{T},c_{g}=\frac{1}{P}-\frac{1}{z}(\frac{\partial z}{\partial P})_{T}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+sendo 
+\begin_inset Formula $\nu$
+\end_inset
+
+ o volume específico do gás.
+\end_layout
+
+\begin_layout Standard
+A equação para o fator volume formação do óleo é:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+B_{g}=\frac{V_{P,T}}{V_{CNTP}}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A variação de volume que o gás sofre ao ser expandido até a superfície é representada pelo fator de expansão,
+ formulado em 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq: Eg"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+E_{g}=\frac{1}{B_{g}}\label{eq: Eg}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Outra propriedade de grande importância neste estudo é a viscosidade do gás,
+ 
+\begin_inset Formula $\mu_{g}=f(y_{i},P,T)$
+\end_inset
+
+,
+ que mede a resistência do gás ao escoamento.
+\end_layout
+
+\begin_layout Subsubsection
+Propriedades da Água
+\end_layout
+
+\begin_layout Standard
+Os parâmetros fundamentais da água para a simulação são o fator volume de formação da água,
+ 
+\begin_inset Formula $B_{w},$
+\end_inset
+
+a razão de solubilidade,
+ 
+\begin_inset Formula $R_{sw},$
+\end_inset
+
+o coeficiente de compressibilidade 
+\begin_inset Formula $C_{w}$
+\end_inset
+
+ e a viscosidade,
+ 
+\begin_inset Formula $\mu_{w}.$
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Islam_2010"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Propriedade das rochas
+\end_layout
+
+\begin_layout Standard
+A porosidade efetiva,
+ equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:porosidade"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ representa a fração de seu volume total que é ocupada por poros interconectados,
+ sendo dependente da pressão do reservatório e da compressibilidade do poro e da rocha.
+ Como a porosidade varia com a localização,
+ os reservatórios de petróleo apresentam,
+ normalmente,
+ uma distribuição de porosidade heterogênea.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Islam_2010"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\phi=\frac{V_{p}}{V_{T}}\label{eq:porosidade}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A fração do espaço poroso preenchida por um fluido 
+\begin_inset Formula $i$
+\end_inset
+
+ é representada pela saturação 
+\begin_inset Formula $S_{i}$
+\end_inset
+
+.
+ Assim,
+ as saturações de óleo,
+ gás e óleo estão formuladas,
+ respectivamente,
+ conforme equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:saturacoes"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ e a relação entre as saturações é dada por 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:soma_saturacoes"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+S_{o}=\frac{V_{o}}{\phi V_{T}},S_{g}=\frac{V_{g}}{\phi V_{T}},S_{o}=\frac{V_{w}}{\phi V_{T}}\label{eq:saturacoes}
+\end{equation}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{equation}
+S_{o}+S_{g}+S_{w}=1\label{eq:soma_saturacoes}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A Lei de Darcy,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:darcy"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ descreve o escoamento do fluido através do meio poroso,
+ onde 
+\begin_inset Formula $q$
+\end_inset
+
+ é a vazão,
+ 
+\begin_inset Formula $k(x)$
+\end_inset
+
+ é o tensor de permeabilidade (representado por 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:tensorperm"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ ),
+ 
+\begin_inset Formula $x=(x,y,z)$
+\end_inset
+
+ e 
+\begin_inset Formula $\Delta\Phi=\nabla(P+\rho gz)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+q=-\frac{k(x)}{\mu}\Delta\Phi\label{eq:darcy}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+k(\mathbf{x})=\begin{bmatrix}k_{xx} & k_{xy} & k_{xz}\\
+k_{yx} & k_{yy} & k_{yz}\\
+k_{zx} & k_{zy} & k_{zz}
+\end{bmatrix}\label{eq:tensorperm}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Quando há mais de um fluido escoando em um meio,
+ a capacidade que a rocha tem de permitir o fluxo de um fluido é dado pela permeabilidade relativa do fluido.
+ As permeabilidades relativas do óleo,
+ gás e água são representadas por:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+k_{ro}=\frac{k_{o}}{k},k_{rg}=\frac{k_{g}}{k},k_{rw}=\frac{k_{w}}{k}
+\end{equation}
+
+\end_inset
+
+A pressão capilar representa a descontinuidade de pressão presente na interface entre dois fluidos miscíveis,
+ formulado conforme abaixo:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+P_{c}=P_{nwp}-P_{wp}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde 
+\begin_inset Formula $P_{nwp}$
+\end_inset
+
+ e 
+\begin_inset Formula $P_{wp}$
+\end_inset
+
+ são as pressões da fase não molhante e molhante,
+ recpectivamente.
+ 
+\end_layout
+
+\begin_layout Section
+Modelo Black-Oil
+\end_layout
+
+\begin_layout Standard
+Um modelo matemático amplamente utilizado na simulação de reservatórios devido à sua simplicidade e alcance suficientemente preciso de resultados para estudos em escala de campo é o modelo Black-Oil.
+ Ele foi criado com o intuito de se viabilizarem as simulações,
+ uma vez que os dados experimentais disponíveis para a simulação são limitados em muitas situações,
+ somado ao fato de que o aumento da quantidade de componentes utilizados na simulação gera um crescimento quase que exponencial da complexidade computacional.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Vardcharragosad_2014"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Neste modelo,
+ os constituintes elementares dos fluidos do reservatório (C₁,
+ C₂,
+ CO₂,
+ etc) não são tratados individualmente.
+ Em contrapartida,
+ são considerados apenas 3 pseudocomponentes nas fases,
+ com propriedades provenientes de correlações empíricas como função,
+ somente,
+ da pressão.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Aziz_1979"
+literal "false"
+
+\end_inset
+
+ À fase aquosa pertence apenas um componente,
+ a água,
+ assim como na fase gasosa,
+ onde há apenas gás.
+ Na fase oleosa podem conter dois componentes:
+ gás dissolvido e óleo.
+ Admitem-se as premissas de que não há transferência entre as fases água e óleo,
+ e água e gás,
+ mas há transferência entre óleo e gás.
+ Apenas o gás se solubiliza na fase oleosa,
+ mas o óleo não se vaporiza na fase gasosa,
+ não havendo,
+ então,
+ gás condensado ou óleo vaporizado no modelo black oil.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "thomas_1982"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Estas premissas conduzem ao seguinte:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+C_{ww}=1;C_{ow}=0;C_{gw}=0;C_{wo}=0;C_{oo}=\frac{m_{o}}{m_{o}+m_{g}};C_{go}=\frac{m_{g}}{m_{o}+m_{g}};C_{wg}=0;C_{og}=0;C_{gg}=1\label{eq:4.41}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+no qual 
+\begin_inset Formula $C_{ij}$
+\end_inset
+
+ representa a fração mássica do componente i presente na fase j,
+ onde os subscritos 
+\begin_inset Formula $w$
+\end_inset
+
+,
+ 
+\begin_inset Formula $o$
+\end_inset
+
+ e 
+\begin_inset Formula $g$
+\end_inset
+
+ estão relacionados à água,
+ óleo e ao gás,
+ respectivamente,
+ e 
+\begin_inset Formula $m_{o}$
+\end_inset
+
+ e 
+\begin_inset Formula $m_{g}$
+\end_inset
+
+ representam as massas do óleo e do gás.
+\end_layout
+
+\begin_layout Standard
+Com base em 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "thomas_1982"
+literal "false"
+
+\end_inset
+
+,
+ considerando que o subscrito 
+\begin_inset Formula $s$
+\end_inset
+
+ se refere às condições de superfície,
+ 
+\begin_inset Formula $R_{s}$
+\end_inset
+
+ é a razão de solubilidade,
+ 
+\begin_inset Formula $B_{o}$
+\end_inset
+
+ 
+\begin_inset Formula $,B_{w}$
+\end_inset
+
+ e 
+\begin_inset Formula $B_{g}$
+\end_inset
+
+ são os fatores volumes de formação,
+ 
+\begin_inset Formula $V_{o}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $V_{w}$
+\end_inset
+
+e 
+\begin_inset Formula $V_{g}$
+\end_inset
+
+ são os volumes,
+ 
+\begin_inset Formula $ρ_{o}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $ρ_{w}$
+\end_inset
+
+e 
+\begin_inset Formula $ρ_{g}$
+\end_inset
+
+são as massas específicas e que 
+\begin_inset Formula $B_{o}=\frac{V_{o}}{V_{os}}=\frac{V_{o}ρ_{os}}{m_{o}}$
+\end_inset
+
+,
+ em que
+\begin_inset Formula $V_{o}=\frac{m_{o}+m_{g}}{\rho_{o}}$
+\end_inset
+
+,
+ então 
+\begin_inset Formula $B_{o}=\frac{(m_{o}+m_{g})\rho_{os}}{m_{o}\rho_{o}}$
+\end_inset
+
+,
+ assim:
+\begin_inset Formula 
+\begin{equation}
+C_{oo}=\frac{\rho_{os}}{\rho_{o}B_{o}}\label{eq:4.42}
+\end{equation}
+
+\end_inset
+
+De mesma maneira,
+ como 
+\begin_inset Formula $R_{s}=\frac{V_{gs}}{V_{os}}=\frac{(m_{g}/\rho_{gs})}{(m_{o}/\rho_{os})}=\frac{m_{g}\rho_{os}}{m_{o}\rho_{gs}}$
+\end_inset
+
+,
+ então 
+\begin_inset Formula $C_{go}=\frac{m_{o}}{m_{o}+m_{g}}\frac{m_{g}}{m_{o}}=\frac{C_{oo}V_{g}ρ_{gs}}{V_{o}ρ_{os}}=\frac{C_{oo}R_{s}\rho_{gs}}{\rho_{os}}$
+\end_inset
+
+.
+ Consequentemente:
+\begin_inset Formula 
+\begin{equation}
+C_{go}=\frac{R_{s}\rho_{gs}}{\rho_{o}B_{o}}\label{eq:4.43}
+\end{equation}
+
+\end_inset
+
+A equação de balanço de massa de um componente químico 
+\begin_inset Formula $i$
+\end_inset
+
+ em um sistema trifásico é representada pela equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:4.38"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ onde 
+\begin_inset Formula $k$
+\end_inset
+
+ é a permeabilidade absoluta do meio poroso,
+ 
+\begin_inset Formula $k_{rj}$
+\end_inset
+
+ é a permeabilidade relativa da fase,
+ 
+\begin_inset Formula $\nabla p_{j}$
+\end_inset
+
+ é o gradiente de pressão,
+ 
+\begin_inset Formula $γ_{j}\nabla d$
+\end_inset
+
+ é o termo gravitacional,
+ 
+\begin_inset Formula $g\text{̃}_{j}$
+\end_inset
+
+ é o termo de geração ou consumo do componente 
+\begin_inset Formula $i$
+\end_inset
+
+ na fase,
+ 
+\begin_inset Formula $\phi$
+\end_inset
+
+ é a porosidade e 
+\begin_inset Formula $S_{j}$
+\end_inset
+
+ é a saturação.
+ 
+\begin_inset Formula 
+\begin{equation}
+\nabla\cdot\left[\sum_{j=1}^{3}C_{ij}\rho_{j}\frac{kk_{rj}}{\mu_{j}}(\nabla p_{j}-γ_{j}\nabla d)\right]\pm\sum_{j=1}^{3}C_{ij}g\text{̃}_{j}=\frac{\partial}{\partial t}\left(\phi\sum_{j=1}^{3}C_{ij}\rho_{j}S_{j}\right)\label{eq:4.38}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Utilizando a equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:4.38"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ os conceitos de que 
+\begin_inset Formula $B_{w}=\frac{\rho_{ws}}{\rho_{w}}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $B_{g}=\frac{\rho_{gs}}{\rho_{g}}$
+\end_inset
+
+ e as equações 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:4.41"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+-
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:4.43"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ chegamos nas equações de conservação de massa para cada fase do modelo black-oil.
+\end_layout
+
+\begin_layout Standard
+Equação da água:
+ 
+\begin_inset Formula 
+\begin{equation}
+\nabla\cdot\left[\frac{[k]k_{rw}}{\mu_{w}B_{w}}(\nabla p_{w}-\gamma_{w}\nabla d)\right]\pm Q_{w}=\phi\frac{\partial}{\partial t}\left(\frac{S_{w}}{B_{w}}\right)\label{eq:4.44}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Equação do óleo:
+ 
+\begin_inset Formula 
+\begin{equation}
+\nabla\cdot\left[\frac{[k]k_{ro}}{\mu_{o}B_{o}}(\nabla p_{o}-\gamma_{o}\nabla d)\right]\pm Q_{o}=\phi\frac{\partial}{\partial t}\left(\frac{S_{o}}{B_{o}}\right)\label{eq:4.45}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Equação do gás:
+ 
+\begin_inset Formula 
+\begin{equation}
+\nabla\cdot\left[\frac{[k]k_{ro}R_{s}}{\mu_{o}B_{o}}(\nabla p_{o}-\gamma_{o}\nabla d)\right]+\nabla\cdot\left[\frac{[k]k_{rg}}{\mu_{g}B_{g}}(\nabla p_{g}-\gamma_{g}\nabla d)\right]\pm(R_{s}Q_{o}+Q_{g})=\phi\frac{\partial}{\partial t}\left(\frac{S_{g}}{B_{g}}+\frac{S_{o}R_{s}}{B_{o}}\right)\label{eq:4.46}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Interações do CO₂ com o Reservatório
+\end_layout
+
+\begin_layout Standard
+Os principais aspectos da modelagem dos processos de utilização e armazenamento de carbono incluem as interações entre o gás carbônico injetado,
+ os fluidos presentes na formação geológica escolhida e os minerais na superfície da matriz rochosa.
+ As interações com os minerais das rochas podem ser a dissolução e a mineralização,
+ enquanto que a interação com os fluidos provoca alterações nas suas propriedades PVT,
+ viscosidade e tensão interfacial.
+ Na recuperação avançada é importante a miscibilidade com os fluidos do reservatório,
+ pois desta resulta a diminuição ou eliminação da tensão interfacial entre a fase deslocante e deslocada e na redução da viscosidade da mistura resultante.
+ Do ponto de vista do armazenamento geológico em reservatórios de petróleo,
+ os principais aspectos a serem considerados são o aprisionamento estrutural e o aprisionamento capilar.
+ Com menor importância,
+ o dióxido de carbono pode ser retido também pela dissolução na água e possivelmente pela adsorção na superfície das rochas.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Green_Willhite_2018"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Capacidade de Armazenamento de CO₂
+\end_layout
+
+\begin_layout Standard
+Em nível global,
+ estima-se que a capacidade estimada de armazenamento de gás carbônico em formações geológicas petrolíferas encontra-se entre 41 e 191 gigatoneladas.
+ Este potencial está diretamente relacionado tanto à fração de gás aprisionada no reservatório após a recuperação avançada quanto à quantidade que ainda pode ser injetada após este processo.
+ A partir das equações 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:massa_co2_1"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:massa_co2_2"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ calcula-se esta massa retida na formação quando o gás injetado atinge o primeiro poço produtor,
+ chamado de breakthrough (
+\begin_inset Formula $BT$
+\end_inset
+
+),
+ e em qualquer estágio em dependência da quantidade de CO₂ já injetado,
+ respectivamente.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+M_{CO_{2}}=\rho_{CO_{2res}}\cdot RFR\cdot OOIP/S_{h}\label{eq:massa_co2_1}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+M_{CO_{2}}=\rho_{CO_{2res}}\cdot\left[RF_{BT}+0.6\cdot\left(RF_{\%VPHC}-RF_{BT}\right)\right]\cdot OOIP/S_{h}\label{eq:massa_co2_2}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Nestas formulações,
+ 
+\begin_inset Formula $\rho_{CO_{2res}}$
+\end_inset
+
+representa a densidade de dióxido de carbono em condições de reservatório,
+ 
+\begin_inset Formula $RF_{BT}$
+\end_inset
+
+ é o fator de recuperação no momento do BT,
+ 
+\begin_inset Formula $RF_{\%HCPV}$
+\end_inset
+
+,
+ este fator no percentual assumido do volume de poros de hidrocarbonetos (VPHC) de CO₂ injetado,
+ 
+\begin_inset Formula $OOIP$
+\end_inset
+
+ é o volume original de óleo na formação e 
+\begin_inset Formula $S_{h}$
+\end_inset
+
+é o fator de encolhimento do óleo,
+ equivalente a 
+\begin_inset Formula $1/Bo$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+ mostrou que a ECL Technology (UK) utilizou métodos volumétricos semelhantes para calcular o dióxido de carbono líquido armazenado no reservatório para diferentes operações de RAP.
+ Para injeção alternada de água e gás (WAG):
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+Net\ CO_{2_{retido}}=WAG_{ROI}\times WAG_{eficiência\ de\ desempenho}\times OOIP\times WAG_{CO_{2}\ fator\ alfa}\times\frac{B_{o}}{B_{g}}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde 
+\begin_inset Formula $WAG_{ROI}$
+\end_inset
+
+ é o fator de recuperação de óleo incremental esperado,
+ 
+\begin_inset Formula $WAG_{eficiência\ de\ desempenho}$
+\end_inset
+
+ é um valor entre 0 e 1 que representa a eficiência de implementação do projeto e 
+\begin_inset Formula $WAG_{CO_{2}\ fator\ alfa}$
+\end_inset
+
+é um fator entre 1 e 2 relacionado à eficiência líquida de utilização do gás quando expressa em volumes do reservatório.
+\end_layout
+
+\begin_layout Standard
+Para injeção gravitacional estável de gás (GSGI):
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+Net\ CO_{2_{retido}}=(GSGI_{fator\ CO_{2}})\times(GSGI_{fator\ de\ desempenho\ CO_{2}})\times OOIP\times0.7\times\frac{B_{o}}{B_{g}}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde 
+\begin_inset Formula $GSGI_{fator\ CO_{2}}$
+\end_inset
+
+ é o fator de recuperação de óleo incremental esperado para operações GSGI e 
+\begin_inset Formula $GSGI_{fator\ de\ desempenho\ CO_{2}}$
+\end_inset
+
+ representa o desempenho de injeção,
+ permitindo ao usuário a redução do volume potencial alvo de gás carbônico injetado,
+ sendo equivalente a 1 no caso de um projeto totalmente implementado.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Triagem de Reservatórios
+\end_layout
+
+\begin_layout Standard
+Para o armazenamento geológico de dióxido de carbono,
+ parâmetros como a segurança de armazenamento de gás e o tipo,
+ profundidade e tamanho do reservatório petrolífero precisam ser avaliados.
+ A escolha e avaliação de reservatórios para um determinado processo é chamada de triagem.
+ Para os processos de CCUS,
+ existe uma faixa de profundidade recomendada para armazenamento,
+ por exemplo,
+ uma vez que esta aplicação em reservatórios rasos pode inviabilizar economicamente o processo por manter o CO₂ em estado gasoso,
+ e em profundidades maiores,
+ os preços da alta compressão necessária seria outro desafio.
+ Diversos autores apresentaram uma série de critérios recomendados para a triagem de reservatórios de petróleo para a aplicação da CCUS com CO₂ miscível,
+ apresentados na tabela a seguir.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{table}[ht]
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+centering
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+caption{Critérios de triagem para aplicação de CO$_2$ miscível sugeridos por vários autores}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+label{tab:criterios_triagem}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+resizebox{
+\backslash
+textwidth}{!}{%
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{tabular}{|l|c|c|c|c|}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{Parâmetro do reservatório} & 
+\backslash
+textbf{Carcoana (1982)} & 
+\backslash
+textbf{Taber 
+\backslash
+& Martin (1983)} & 
+\backslash
+textbf{Klins (1984)} & 
+\backslash
+textbf{Taber 
+\backslash
+textit{et al.} (1997)} 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Profundidade (m) & $<$ 3000 & $>$ 700 & $>$ 914 & i) $>$ 1219;
+ ii) $>$ 1006;
+ iii) $>$ 853;
+ iv) $>$ 762 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Temperatura (°C) & $<$ 90 &  &  &  
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Pressão (MPa) & $>$ 83 &  & $>$ 103 &  
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Permeabilidade (mD) & $>$ 1 &  &  &  
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Densidade do óleo (°API) & $>$ 40 & $>$ 26 & $>$ 30 & i) 22--27.9;
+ ii) 28--31.9;
+ iii) 32--39.9;
+ iv) $>$ 40 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Viscosidade (cP) & $<$ 2 & $<$ 15 & $<$ 12 & $<$ 10 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Fração de óleo remanescente & $>$ 0.30 & $>$ 0.30 & $>$ 0.25 & $>$ 0.20 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{tabular}
+\end_layout
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{table}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Os parâmetros ideais esperados de uma boa formação para esta técnica foram listados na próxima tabela,
+ os quais foram baseados em características intrínsecas do óleo e da rocha.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{table}[h!]
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+centering
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+caption{Parâmetros ideais de reservatório e fatores de ponderação para classificação de reservatórios adequados ao CO$_2$ EOR}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{tabular}{|l|c|c|}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{Parâmetros do reservatório} & 
+\backslash
+textbf{Valores ótimos} & 
+\backslash
+textbf{Peso paramétrico} 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Densidade API ($^
+\backslash
+circ$API) & 37 & 0.24 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Saturação de óleo remanescente & 60
+\backslash
+% & 0.20 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Pressão acima da MMP (MPa) & 1,4 & 0.19 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Temperatura ($^
+\backslash
+circ$C) & 71 & 0.14 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Espessura líquida de óleo (m) & 15 & 0.11 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Permeabilidade (mD) & 300 & 0.07 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Inclinação do reservatório & 20 & 0.03 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+Porosidade & 20
+\backslash
+% & 0.02 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+hline
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{tabular}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{table}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Chapter
+Metodologia
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Metodologia
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "chap:Metodologia"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lhead{
+\backslash
+thechapter-Metodologia} 
+\backslash
+rhead{
+\backslash
+thepage} 
+\end_layout
+
+\end_inset
+
+A metodologia científica aplicada no desenvolvimento deste trabalho é apresentada neste capítulo,
+ incluindo informações sobre a motivação do tema,
+ classificação da pesquisa,
+ instrumentos e dados utilizados e as formas de interpretação e análise.
+ 
+\end_layout
+
+\begin_layout Section
+Motivação Para o Tema
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Motivação Para o Tema
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Motivacao-Para-o-Tema"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O estímulo para a escolha deste tema veio das disciplinas do ciclo profissionalizante,
+ especialmente Engenharia de Reservatórios I e II,
+ que proporcionaram uma base sólida do comportamento de fluidos em meios porosos e os mecanismos de recuperação de petróleo.
+ Essas matérias despertaram o desejo de aprofundar o estudo na simulação numérica de reservatórios,
+ por permitir a visualização e análise de processos complexos de forma controlada e eficiente.
+\end_layout
+
+\begin_layout Standard
+O crescimento de discussões a respeito da transição energética e da redução das emissões de gases de efeito estufa reforçaram a importância de estudar o método de armazenamento geológico de carbono através da injeção de gás carbônico durante a recuperação avançada de petróleo.
+ Além disso,
+ a experiência adquirida fortalecerá a formação técnica e científica na engenharia de reservatórios ao fornecer aplicação prática dos conhecimentos adquiridos ao longo do curso.
+\end_layout
+
+\begin_layout Section
+Classificação da Pesquisa
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Classificação da Pesquisa
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Classificacao-da-Pesquisa"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O tipo de pesquisa pode ser classificado levando-se em consideração diversos aspectos.
+ Para este trabalho,
+ a classificação será feita a partir de sua finalidade,
+ tipo de modelagem e tipo de análise.
+ Quanto ao fim,
+ sua natureza é do tipo pesquisa aplicada,
+ uma vez que seu foco é empregar conceitos e ferramentas de simulação numérica para resolver um problema prático da engenharia de reservatórios,
+ envolvendo a avaliação da injeção de CO₂ como método de RAP e armazenamento geológico de carbono.
+\end_layout
+
+\begin_layout Standard
+O embasamento teórico e metodológico desta engenharia situa-se na área de Engenharia Mecânica,
+ área número 30500001 da tabela de Áreas do Conhecimento do CNPq,
+ mais especificamente na especialidade de Mecânica dos Fluidos,
+ 30501024,
+ da subárea de Fenômenos de Transporte,
+ 30501008.
+ Para a simulação de processos de injeção de gases em reservatórios,
+ o estudo do escoamento multifásico em meios porosos é de grande relevância,
+ combinando a transferência de massa entre as fases,
+ com a dinâmica de fluidos e as interações entre rocha e fluido.
+ Tais aspectos são descritos por equações típicas dos estudos de Mecânica dos Fluidos e Fenômenos de Transporte,
+ como a equação de conservação de massa,
+ momento e energia.
+ Assim,
+ os fundamentos necessários para compreender,
+ modelar e simular o comportamento do dióxido de carbono e dos hidrocarbonetos nos processos de injeção e armazenamento em reservatórios petrolíferos são contemplados por estas áreas.
+ O presente estudo está subordinado,
+ também,
+ às áreas do conhecimento científico da Engenharia de Petróleo e Ciências ambientais,
+ ao considerar sua contribuição na diminuição das emissões de carbono e,
+ consequentemente,
+ na transição energética.
+\end_layout
+
+\begin_layout Standard
+Dentre as disciplinas relacionadas a ele e presentes no curso de Engenharia de Exploração e Produção de Petróleo na UENF,
+ encontram-se Mecânica dos Fluidos,
+ Engenharia de Reservatórios 1 e Engenharia de Reservatórios 2,
+ estabelecendo a base conceitual para a interpretação das simulações,
+ como na análise dos efeitos das injeções contínuas e alternadas,
+ na eficiência de varrido,
+ e entre outros.
+ Embora as disciplinas de Geologia do Petróleo e Geoquímica sejam relevantes ao tema por conterem a base teórica para o armazenamento geológico de gás carbônico e as interações do gás com os fluidos da formação e com a rocha,
+ elas não serão aprofundadas na pesquisa conduzida por não serem o foco principal do estudo e dada à limitação de tempo e escopo do trabalho.
+\end_layout
+
+\begin_layout Standard
+O estudo conduzido é de caráter numérico-computacional,
+ pois se fundamenta no uso de modelos de simulação baseados em equações de balanço de massa e fluxo multifásico em meios porosos,
+ implementados através do simulador “Open Porous Media Flow”.
+ Embora fundamentos teóricos da modelagem físico-matemática sejam utilizados,
+ o ponto central do problema científico é o desenvolvimento,
+ configuração e análise de modelos numéricos capazes de reproduzir o comportamento de reservatórios de petróleo sob injeção de fluidos.
+ A investigação proposta adota uma análise analítica e dedutiva.
+ É analítica na medida em que busca compreender a influência de diferentes parâmetros físicos e métodos envolvidos na operação de injeção no desempenho do reservatório,
+ em quesitos da recuperação de óleo concomitante com a retenção de CO₂ na formação.
+ É dedutiva pois procura testar conceitos gerais da simulação de reservatórios em cenários específicos na procura do melhor resultado para a RAP e CCUS.
+\end_layout
+
+\begin_layout Standard
+Quanto às limitações do trabalho,
+ o estudo será desenvolvido usando um modelo geológico sintético e simplificado do reservatório,
+ ou seja,
+ não representa aplicação em um caso real,
+ mas sim um caso idealizado que permite a avaliação dos efeitos fundamentais dos processos de simulação.
+ Em adição,
+ os efeitos da mudança de composição nas propriedades dos fluidos durante a simulação serão tratados de maneira simplificada através do modelo black oil,
+ devido à complexidade envolvida no uso do modelo composicional e da falta de recursos computacionais mais complexos,
+ sendo eleito,
+ então,
+ um software gratuito e de código aberto que permite a adaptação necessária para efetividade do projeto.
+\end_layout
+
+\begin_layout Section
+Hipóteses
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Hipóteses
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Hipoteses"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Os dados selecionados para as simulações serão sintéticos e as propriedades serão escolhidas levando em consideração parâmetros típicos de reservatórios petrolíferos do Pré-sal,
+ como os do campo de Sapinhoá,
+ extraídos de bases de dados públicas e referências da literatura técnica.
+ Admite-se que estes dados estão corretos e reproduzem de maneira adequada o comportamento das rochas e dos fluidos.
+ As curvas de pressão capilar e as propriedades PVT são representativas de um reservatório homogêneo de óleo subsaturado,
+ sendo baseadas em informações de trabalhos anteriores.
+ Assume-se um modelo geológico hipotético,
+ além de condições isotérmicas e comportamento idealizado dos fluidos durante todas as simulações.
+\end_layout
+
+\begin_layout Subsection
+Hipóteses subjacentes
+\end_layout
+
+\begin_layout Itemize
+Infere-se que simplificações incorporadas no modelo,
+ como o uso de somente três camadas rochosas de permeabilidades distintas e a homogeneidade horizontal,
+ não compromete de maneira significativa o estudo da segregação gravitacional e do mecanismo de varrido.
+\end_layout
+
+\begin_layout Itemize
+O uso do modelo black-oil em alternativa ao composicional permite avaliar de forma estimada as principais tendências do processo de injeção de gás carbônico,
+ estando associada uma margem de erro pequena e aceitável para os objetivos deste trabalho.
+\end_layout
+
+\begin_layout Itemize
+É assumido que não há variação significativa das propriedades dos fluidos e rochas ao longo do tempo de simulação.
+\end_layout
+
+\begin_layout Subsection
+Hipóteses de trabalho - Simplificadoras
+\end_layout
+
+\begin_layout Enumerate
+As reações químicas entre o CO₂,
+ a rocha e o óleo são desconsideradas.
+\end_layout
+
+\begin_layout Enumerate
+O sistema é isotérmico,
+ não havendo troca significativa de calor.
+\end_layout
+
+\begin_layout Enumerate
+O modelo geológico é horizontalmente homogêneo e composto por três camadas com permeabilidades distintas ente si.
+\end_layout
+
+\begin_layout Enumerate
+São desprezados efeitos geomecânicos e deformações da rocha.
+\end_layout
+
+\begin_layout Enumerate
+As propriedades PVT variam apenas em função da pressão.
+\end_layout
+
+\begin_layout Enumerate
+Não há influência de aquíferos externos e as fronteiras do modelo são fechadas.
+\end_layout
+
+\begin_layout Section
+Instrumentos
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Intrumentos"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para este trabalho,
+ o instrumento utilizado será um software de simulação de reservatórios,
+ nomeado de Open Porous Media Flow (OPM Flow).
+ Ele é amplamente usado em pesquisas acadêmicas por ser uma alternativa aos softwares utilizados na indústria para a simulação de reservatórios e não favoráveis dado ao elevado custo de sua licença e complexidade,
+ como o Eclipse,
+ aceitando também entrada de arquivos deste formato.
+ O OPM Flow,
+ em contrapartida,
+ é uma ferramenta gratuita,
+ de código aberto e de fácil entendimento.
+ Para as simulações,
+ foi adquirida a versão mais recente do software,
+ de 2025,
+ através do site oficial da OPM:
+ https://opm-project.org/.
+ Embora se reconheçam limitações em relação à precisão termodinâmica quando comparado a simuladores composicionais comerciais,
+ todas as funcionalidades de um simulador black-oil estão integradas a ele,
+ não comprometendo a efetividade do projeto e viabilizando o estudo.
+ 
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Como um trabalho científico precisa ser repetido e modelos diferentes de equipamentos podem fazer as coisas de forma diferente;
+ é fundamental informar com clareza os dados dos equipamentos utilizados.
+ Viabiliza-se desta forma a repetitibilidade do experimento.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Dados
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Dados/Amostras
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Dados"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Serão utilizados dados sintéticos,
+ desenvolvidos com fundamento em propriedades médias de reservatórios de óleo subsaturado registrados na literatura.
+ Eles serão organizados em tabelas,
+ as quais conterão a porosidade,
+ permeabilidade,
+ pressão inicial,
+ viscosidade dos fluidos e as propriedades PVT.
+ Serão realizados casos suficientes para se analisar a sensibilidade dos parâmetros.
+\end_layout
+
+\begin_layout Section
+Experimentos
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Experimentos
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Experimentos-Ensaios-e-Simulacoes"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O modelo adotado para as simulações no OPM Flow será o de um padrão five-spot,
+ onde há quatro poços produtores nas extremidades e um injetor no centro.
+ Como este padrão é simétrico,
+ consegue-se representar o comportamento global do modelo usando somente uma fração dele:
+ um poço injetor em uma diagonal e um produtor em outra.
+ Três cenários serão avaliados:
+\end_layout
+
+\begin_layout Itemize
+Injeção contínua de água (caso base)
+\end_layout
+
+\begin_layout Itemize
+Injeção contínua de gás carbônico
+\end_layout
+
+\begin_layout Itemize
+Injeção alternada água-gás (WAG)
+\end_layout
+
+\begin_layout Standard
+A análise envolverá a observação dos efeitos de segregação gravitacional,
+ eficiência de varrido e retenção de CO₂ em cada caso,
+ varrido os períodos de injeção para analisar,
+ também,
+ o comportamento do sistema.
+ Para representar a miscibilidade parcial entre o óleo e o dióxido de carbono,
+ serão aplicadas simplificações do modelo de Todd & Longstaff.
+\end_layout
+
+\begin_layout Section
+Estudos Estatísticos
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Estudos Estatísticos
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Estudos-Estatisticos"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Os resultados serão avaliados de forma comparativa entre os diferentes casos simulados.
+ As variações de óleo recuperado do reservatório e CO₂ armazenado serão analisadas,
+ além de curvas de produção acumulada e saturação.
+ Serão feitas,
+ também,
+ comparações gráficas entre os cenários para verificar tendências de melhoria de eficiência.
+ Múltiplas simulações serão executadas a fim de garantir repetibilidade,
+ e o erro numérico será avaliado pelo comportamento de convergência do simulador.
+\end_layout
+
+\begin_layout Standard
+\noindent
+\begin_inset CommandInset bibtex
+LatexCommand bibtex
+btprint "btPrintCited"
+bibfiles "bibliografia"
+options "abntex2-alf"
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document
