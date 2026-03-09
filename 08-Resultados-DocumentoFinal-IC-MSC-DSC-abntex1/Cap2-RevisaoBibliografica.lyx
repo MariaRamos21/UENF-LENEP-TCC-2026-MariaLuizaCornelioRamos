@@ -155,13 +155,33 @@ Recuperação Avançada por Injeção de CO₂ e WAG
 \begin_layout Standard
 Em diversos cenários em que o óleo não consegue fluir naturalmente para os poços produtores ou quando deseja-se incrementar esse fluxo a fim de aumentar a produção,
  torna-se necessária a aplicação de forças externas e substâncias para manipular o fluido remanescente fisicamente e químicamente a fim de induzir seu movimento.
- Em campos petrolíferos convencionais,
- por exemplo,
- o fator de recuperação (FR) médio de um reservatório é de 40%.
- Logo,
- a RAP é aplicada com o intuito de aumentar o FR,
- como em reservatórios de óleo pesado em que fluidos a alta temperatura são injetados para reduzir a viscosidade do óleo e provocar seu escoamento e em campos com alto teor de água produzida,
- com o intuito de aumentar a produção de óleo.
+ Como solução,
+ aplicam-se métodos convencionais de recuperação secundária no reservatório,
+ destacando-se a injeção de água como prática mais utilizada.
+ Sua implementação,
+ consolidada há mais de cem anos,
+ justifica-se principalmente por suas vantagens econômicas de obtenção e injeção,
+ bem como pela comprovada eficiência no deslocamento do óleo no interior do reservatório.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Em campos petrolíferos convencionais,
+ o fator de recuperação (FR) médio de um reservatório é de 40%,
+ conduzindo à adoção de métodos especiais a fim de recuperar o óleo remanescente na formação após a aplicação de técnicas convencionais.
+ Nessa etapa,
+ o reservatório se encontra frequentemente em estágio avançado de recuperação,
+ próximo ao seu limite econômico.
+ Mas a RAP também se torna presente em campos em que o teor de água produzida é alto e em casos em que convencionalmente não se consegue provocar o escoamento dos fluidos,
+ como em reservatórios de óleo pesado.
  
 \begin_inset CommandInset citation
 LatexCommand cite
@@ -179,6 +199,35 @@ literal "false"
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+A análise do comportamento dos fluidos na formação a partir da aplicação dos métodos convencionais,
+ mais especificamente da injeção de água,
+ é fundamental para entender de que maneira os métodos avançados podem ser empregados para elevar o FR.
+\end_layout
+
+\begin_layout Standard
+De acordo com 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+,
+ há uma abordagem simplificada que considera que o reservatório é constituído de apenas uma camada com propriedades médias do reservatório real,
+ e o FR é função da eficiência de varrido horizontal,
+ da eficiência de deslocamento e do fator de contato.
+ Em outra abordagem em que o reservatório é constituído por múltiplas camadas com propriedades distintas,
+ há uma eficiência de varrido diferente relacionada a cada camada.
+\end_layout
+
+\begin_layout Standard
+
+\uuline on
+FALAR DA EFICIÊNCIA DE VARRIDO E TAL
 \end_layout
 
 \begin_layout Standard
@@ -386,7 +435,9 @@ O método de injeção de gás é uma das principais estratégias de RAP utiliza
  53% do óleo produzido através da recuperação avançada vem da utilização desta técnica.
  A injeção por gás imiscível ocorre quando o gás é injetado abaixo da sua pressão crítica,
  elevando a pressão do reservatório e provocando a expansão do óleo.
- Já no método por gás miscível,
+ 
+\uuline on
+Já no método por gás miscível,
  as condições de pressão do gás injetado são altas o suficiente para garantir a miscibilidade com o óleo através de contatos simples ou múltiplos,
  diminuindo de maneira considerável a tensão interfacial na zona miscível e reduzindo,
  então,
@@ -398,7 +449,9 @@ O método de injeção de gás é uma das principais estratégias de RAP utiliza
  Dentre os gases utilizados para a injeção na RAP,
  encontram-se o dióxido de carbono,
  gases de nitrogênio e hidrocarbonetos,
- podendo ser alternados com água através da injeção alternada de água e gás (WAG - Water Alternating Gas).
+ podendo ser alternados com água através da injeção alternada de água e gás
+\uuline default
+ (WAG - Water Alternating Gas).
 \begin_inset CommandInset citation
 LatexCommand cite
 key "ALADASANI_2011"
