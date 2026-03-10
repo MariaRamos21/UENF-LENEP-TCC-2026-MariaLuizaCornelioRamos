@@ -205,10 +205,7 @@ literal "false"
 A análise do comportamento dos fluidos na formação a partir da aplicação dos métodos convencionais,
  mais especificamente da injeção de água,
  é fundamental para entender de que maneira os métodos avançados podem ser empregados para elevar o FR.
-\end_layout
-
-\begin_layout Standard
-De acordo com 
+ De acordo com 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Rosa_1953"
@@ -222,6 +219,250 @@ literal "false"
  da eficiência de deslocamento e do fator de contato.
  Em outra abordagem em que o reservatório é constituído por múltiplas camadas com propriedades distintas,
  há uma eficiência de varrido diferente relacionada a cada camada.
+\end_layout
+
+\begin_layout Standard
+Na figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:FatoresEficiência"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ a injeção de água em uma malha de 5 pontos demonstra que nem toda área da malha é varrida pelo fluido injetado,
+ e essa fração de área que é invadida pela água é chamada de eficiência de varrido horizontal.
+ A razão de mobilidades entre a água injetada e o óleo deslocado é o que determina essa eficiência,
+ e é definida pela equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:RazãoMobilidade"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+M=\frac{\text{Mobilidade do Fluido Injetado}}{\text{\ensuremath{\text{Mobilidade do Fluido Deslocado}}}}=\frac{k_{w}}{\mu_{w}}\frac{\mu_{o}}{k_{o}}\label{eq:RazãoMobilidade}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde 
+\begin_inset Formula $k_{w}$
+\end_inset
+
+e 
+\begin_inset Formula $k_{o}$
+\end_inset
+
+são as permeabilidades relativas da água e do óleo,
+ e 
+\begin_inset Formula $\mu_{w}$
+\end_inset
+
+e 
+\begin_inset Formula $\mu_{o}$
+\end_inset
+
+ são as viscosidades.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/FatoresEficiência.png
+	lyxscale 50
+	width 100text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Fatores de eficiência que determinam a recuperação de óleo no método convencional de injeção de água.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:FatoresEficiência"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Quando a razão de mobilidades é 1,
+ compreende-se que o fluido injetado e o deslocado podem fluir com a mesma facilidade pelos poros da rocha.
+ Já razões altas provocam o movimento do fluido de injeção através do fluido deslocado,
+ deixando áreas da malha sem serem varridas.
+ Valores de 
+\begin_inset Formula $M$
+\end_inset
+
+ menores que 1 são considerados favoráveis,
+ e maiores que 1,
+ desfavoráveis.
+ Assim,
+ para aumentar a eficiência de varrido horizontal durante a injeção por métodos especiais,
+ deve-se reduzir a razão de mobilidades.
+ Como 
+\begin_inset Formula $M$
+\end_inset
+
+ é função das viscosidades da água e do óleo,
+ este objetivo pode ser atingido aumentando a 
+\begin_inset Formula $\mu_{w},$
+\end_inset
+
+através da injeção de polímeros,
+ e/ou diminuindo a 
+\begin_inset Formula $\mu_{o}$
+\end_inset
+
+,
+ por meio de métodos térmicos.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A seção transversal que passa pelos poços injetor e produtor,
+ expressados na figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:FatoresEficiência"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ pelos poços A e B,
+ respectivamente,
+ ilustram a formação varrida pela água e o banco de óleo.
+ Essa ilustração reflete o fator de contato,
+ que é a fração do volume varrido que foi contatada ou atingida pelo fluido de injeção,
+ cuja formulação se dá pela equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:FatorContato"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\text{Fator de contato}=\frac{\text{Volume do reservatório contatado pela água}}{\text{Volume varrido total do reservatório}}\label{eq:FatorContato}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Em reservatórios de areia limpa e homogênea,
+ o fator de contato pode se aproximar a 100%,
+ mas em reservatórios típicos,
+ os valores ficam entre 75% e 90%.
+ Nesses casos,
+ parte do território varrido não é contatado pela água,
+ o que pode ter sido consequência de heterogeneidades do reservatório,
+ como falhas,
+ variações de permeabilidade,
+ barreiras de folhelhos,
+ lentes,
+ etc.
+ Admite-se,
+ na maioria dos casos,
+ que a recuperação especial não é capaz de aumentar o fator de contato na abordagem simplificada do reservatório,
+ mas quando há variação de permeabilidade pela estratificação,
+ reduzir a 
+\begin_inset Formula $M$
+\end_inset
+
+ pode melhorar este fator.
+ Nessa situação,
+ além do fator de contato e da eficiência de varrido horizontal,
+ a eficiência de varrido vertical também é relevante para a análise da eficiência de recuperação do óleo.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -298,7 +539,7 @@ placement document
 alignment document
 wide false
 sideways false
-status collapsed
+status open
 
 \begin_layout Plain Layout
 \align center
