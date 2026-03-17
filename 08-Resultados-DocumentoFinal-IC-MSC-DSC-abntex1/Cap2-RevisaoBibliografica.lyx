@@ -174,6 +174,16 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+
+\color blue
+Falar como que se faz a injecao,
+ escolhemos um padrao de injecao e bababa (1 paragrafo).
+ FALAR AQ DOS PADRÕES DE INJEÇÃO (Rosa,
+ Lake,
+ outros)
+\end_layout
+
+\begin_layout Standard
 Em campos petrolíferos convencionais,
  o fator de recuperação (FR) médio de um reservatório é de 40%,
  conduzindo à adoção de métodos especiais a fim de recuperar o óleo remanescente na formação após a aplicação de técnicas convencionais.
@@ -430,7 +440,16 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-Em reservatórios de areia limpa e homogênea,
+Conforme aponta 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+,
+ em reservatórios de areia limpa e homogênea,
  o fator de contato pode se aproximar a 100%,
  mas em reservatórios típicos,
  os valores ficam entre 75% e 90%.
@@ -454,6 +473,45 @@ Em reservatórios de areia limpa e homogênea,
  Nessa situação,
  além do fator de contato e da eficiência de varrido horizontal,
  a eficiência de varrido vertical também é relevante para a análise da eficiência de recuperação do óleo.
+\end_layout
+
+\begin_layout Standard
+Na figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:FatoresEficiência"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ há também uma representação ampliada de uma amostra do reservatório após a injeção de água,
+ ilustrando que parte do óleo que não foi deslocado pelo fluido injetado foi aprisionado na rocha como óleo residual.
+ O óleo residual é explicado conforme a Figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:ÓleoResidual"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ que mostra como as forças capilares atuam na interface água-óleo durante a injeção.
+ Essas forças,
+ responsáveis por deslocar a água através dos poros da rocha,
+ também aprisionam parte do óleo.
+ No modelo idealizado,
+ a água consegue remover totalmente o óleo de poros menores,
+ mas apenas parcialmente dos maiores,
+ já que o fluxo preferencial ocorre nos canais de menor diâmetro.
+ Esse processo cria situações em que o óleo fica retido entre interfaces,
+ mesmo com a continuidade da injeção.
  
 \begin_inset CommandInset citation
 LatexCommand cite
@@ -466,13 +524,125 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
 
-\uuline on
-FALAR DA EFICIÊNCIA DE VARRIDO E TAL
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/OleoResidual.jpg
+	lyxscale 50
+	width 100text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Modelo esquemático de um poro mostrando o papel das forças capilares no deslocamento do óleo e na retenção do óleo residual.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:ÓleoResidual"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
-De acordo com 
+Após o equilíbrio das forças capilares,
+ o óleo aprisionado permanece nos poros maiores,
+ formando gotas microscópicas que não podem ser desalojadas pelo fluxo de água.
+ Esse fenômeno se repete em toda a rocha-reservatório,
+ resultando em uma saturação residual que corresponde a 15% a 40% do volume de poros preenchidos.
+ Em projetos de injeção de água,
+ esse óleo residual representa de 60% a 90% do óleo remanescente,
+ tornando-se o principal alvo dos métodos especiais de recuperação.
+ A fração da saturação de óleo original que foi deslocada dos poros pela água define a eficiência de deslocamento,
+ expressa por 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:EficienciaDeslocamento"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\text{E_{D}}=\frac{\text{Saturação de óleo no início da injeção}-\text{Saturação de óleo residual}}{\text{\text{Saturação de óleo inicial}}}=\frac{S_{o}-S_{or}}{S_{oi}}\label{eq:EficienciaDeslocamento}
+\end{equation}
+
+\end_inset
+
+Quando,
+ no início da injeção,
+ o reservatório apresenta condição subsaturada,
+ a eficiência é definida pela expressão 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:EficienciaDeslocamento-1"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\text{E_{D}}=\frac{\text{Saturação de óleo inicial}-\text{Saturação de óleo residual}}{\text{\text{Saturação de óleo inicial}}}=\frac{S_{oi}-S_{or}}{S_{oi}}\label{eq:EficienciaDeslocamento-1}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Dessa forma,
+ a análise das eficiências de deslocamento,
+ varrido e do fator de contato conecta-se diretamente às estratégias de RAP,
+ que visam superar as limitações desses mecanismos e ampliar a recuperação de óleo.
+ De acordo com 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "ALADASANI_2011"
@@ -676,23 +846,152 @@ O método de injeção de gás é uma das principais estratégias de RAP utiliza
  53% do óleo produzido através da recuperação avançada vem da utilização desta técnica.
  A injeção por gás imiscível ocorre quando o gás é injetado abaixo da sua pressão crítica,
  elevando a pressão do reservatório e provocando a expansão do óleo.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
  
-\uuline on
+\end_layout
+
+\begin_layout Standard
 Já no método por gás miscível,
- as condições de pressão do gás injetado são altas o suficiente para garantir a miscibilidade com o óleo através de contatos simples ou múltiplos,
- diminuindo de maneira considerável a tensão interfacial na zona miscível e reduzindo,
+ as condições de pressão do gás injetado são altas o suficiente para garantir a miscibilidade com o óleo.
+ O método miscível é geralmente mais eficaz que o imiscível por conta do aumento da eficiência de deslocamento macroscópico causada pela redução da viscosidade ao o gás miscível evaporar do óleo.
+ Miscibilidade é a propriedade que permite que duas ou mais substâncias se combinem completamente,
+ formando uma única fase uniforme,
+ sem a presença de uma interface entre elas.
+ Quando o gás injetado se mistura ao óleo,
+ a ausência dessa interface elimina as forças capilares,
+ possibilitando que o óleo seja deslocado apenas pelas forças viscosas ou dinâmicas.
+ Dessa forma,
+ ocorre uma redução significativa da tensão interfacial na região miscível,
+ o que diminui a quantidade de óleo residual no reservatório.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Esta propriedade está diretamente relacionada à semelhança das características químicas entre os dois fluidos e às condições de pressão e temperatura em que se encontram.
+ Por isso,
+ torna-se indispensável avaliar o comportamento das fases presentes no sistema em análise.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+PPRECISA SER FALADO DO DIAGRAMA TERNÁRIO,
+ mas não dos hidrocarbonetos e sim focar no CO2
+\end_layout
+
+\begin_layout Standard
+
+\color cyan
+Ele é usado para entender:
+ miscibilidade entre CO₂ e óleo,
+ troca de massa entre fases,
+ enriquecimento do gás,
+ vaporização de componentes do óleo.
+\end_layout
+
+\begin_layout Standard
+
+\color cyan
+O diagrama ternário ajuda a identificar:
+\end_layout
+
+\begin_layout Standard
+
+\color cyan
+Miscibilidade por vaporização
+\end_layout
+
+\begin_layout Standard
+
+\color cyan
+CO₂ retira componentes leves do óleo
+\end_layout
+
+\begin_layout Standard
+
+\color cyan
+Miscibilidade por condensação
+\end_layout
+
+\begin_layout Standard
+
+\color cyan
+CO₂ se enriquece até ficar miscível
+\end_layout
+
+\begin_layout Standard
+
+\color cyan
+Miscibilidade múltiplo-contato (MCM)
+\end_layout
+
+\begin_layout Standard
+
+\color cyan
+ MAIS IMPORTANTE
+\end_layout
+
+\begin_layout Standard
+
+\bar under
+\color black
+miscibilidade com o óleo at
+\color inherit
+ravés de contatos simples ou múltiplos,
+ diminuindo de maneira considerável a tensão interfacial na zona miscível.e reduzindo,
  então,
  a saturação de óleo residual.
- Além disso,
- o método miscível é geralmente mais eficaz que o imiscível por conta do aumento da eficiência de deslocamento macroscópico causada pela redução da viscosidade ao o gás miscível evaporar do óleo.
- Nesse método,
- pode ser aplicado tanto o deslocamento vertical quanto o horizontal.
- Dentre os gases utilizados para a injeção na RAP,
+ 
+\bar default
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+Dentre os gases utilizados para a injeção na RAP,
  encontram-se o dióxido de carbono,
  gases de nitrogênio e hidrocarbonetos,
- podendo ser alternados com água através da injeção alternada de água e gás
-\uuline default
- (WAG - Water Alternating Gas).
+ podendo ser alternados com água através da injeção alternada de água e gás (WAG - Water Alternating Gas).
+ Nesse método,
+ pode ser aplicado tanto o deslocamento vertical quanto o horizontal.
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "ALADASANI_2011"
@@ -706,7 +1005,17 @@ literal "false"
 \begin_layout Standard
 Uma vez que a pressão mínima de miscibilidade (MMP - Minimum Miscibility Pressure) do gás carbônico é menor que a dos demais gases,
  muitos projetos estão utilizando a CO₂-RAP por métodos miscíveis.
- Durante a injeção deste gás,
+ 
+\color blue
+FALAR COMO A PRESSÃO MINIMA DE MISCIBILIDADE INFLUENCIA (USGS)
+\color inherit
+ 
+\color cyan
+Escalas de tempo da miscibilidade (srccs),
+ imagem verde com umas curvas tipo subindo e seta pra direita.
+ 
+\color inherit
+Durante a injeção deste gás,
  os mecanismos de recuperação de óleo mais presentes são a redução da tensão interfacial e da viscosidade do óleo,
  inchaço do óleo,
  mudança da molhabilidade e a extração de componentes leves/médios de hidrocarbonetos.
@@ -872,6 +1181,35 @@ name "fig:Processo_CO2-EOR"
 \end_inset
 
 
+\end_layout
+
+\begin_layout Section
+Simulação Solvente Todd & Longstaff
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+O professor disse que temos que achar um argumento que nos permita a utilização desse modelo.
+ Que basicamente é tratar o CO2 como se fosse solvente,
+ porque a temperatura e pressao em que trabalhamos nesses reservatórios normalmente é tal tal tal,
+ então esse método é válido para esses casos.
+ Então por mais que co2 requeira um método composicional,
+ esse método nos permite trabalhar com o modelo blackoil.
+\end_layout
+
+\begin_layout Section
+Armazenamento Geológico de Co₂ em Reservatórios de Petróleo
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Formas de o co2 ficar aprisionado na rocha,
+ mineralizado,
+ dissolvido na água,
+ etc.
+ (srccs)
 \end_layout
 
 \begin_layout Standard
