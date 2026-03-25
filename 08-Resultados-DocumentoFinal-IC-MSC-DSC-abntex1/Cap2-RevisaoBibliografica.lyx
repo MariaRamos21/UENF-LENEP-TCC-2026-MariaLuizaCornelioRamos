@@ -958,7 +958,7 @@ Miscibilidade múltiplo-contato (MCM)
 \begin_layout Standard
 
 \color cyan
- MAIS IMPORTANTE
+MAIS IMPORTANTE
 \end_layout
 
 \begin_layout Standard
@@ -1196,6 +1196,586 @@ O professor disse que temos que achar um argumento que nos permita a utilizaçã
  então esse método é válido para esses casos.
  Então por mais que co2 requeira um método composicional,
  esse método nos permite trabalhar com o modelo blackoil.
+\end_layout
+
+\begin_layout Standard
+
+\color purple
+Esse artigo está usando um valor fixo de fator de mistura W e alterando a viscosidade da brine injetada através da adição de Dextran para avaliar o efeito do mobility ratio no processo de deslocamento miscível.
+ A ideia é que,
+ ao aumentar ou reduzir a viscosidade da fase aquosa com Dextran,
+ é possível simular diferentes condições de estabilidade do front de deslocamento (mobilidade favorável,
+ neutra ou desfavorável).
+ Dessa forma,
+ os autores conseguem investigar como o controle da viscosidade influencia a eficiência da varredura e a ocorrência de instabilidades como o viscous fingering.
+\end_layout
+
+\begin_layout Standard
+
+\color purple
+No caso de processos de WAG (Water-Alternating-Gas),
+ como a água é naturalmente mais viscosa que o CO₂,
+ essa alternância tende a melhorar a estabilidade do deslocamento,
+ equilibrando o mobility ratio e reduzindo a tendência ao fingering
+\end_layout
+
+\begin_layout Standard
+A previsão do desempenho de um reservatório submetido à injeção por métodos miscíveis tem se mostrado um desafio ao longo dos anos.
+ Isso ocorre porque o comportamento da miscibilidade entre fluidos apresenta diferenças significativas quando analisado em escala laboratorial em comparação com a escala real de um reservatório.
+ Tradicionalmente,
+ estudos com modelos físicos eram utilizados para esse propósito,
+ porém tais experimentos apresentam elevada complexidade,
+ especialmente no que se refere ao deslocamento miscível.
+ Além disso,
+ a construção e execução desses modelos demandam tempo e recursos financeiros consideráveis,
+ o que limita sua aplicação prática em estudos de maior abrangência.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Uma das particularidades que pode estar presente processo e que precisa ser adequadamente representada no simulador é a instabilidade da frente de deslocamento durante seu avanço,
+ causada pela acentuada diferença de densidade entre o solvente deslocante e o óleo e da razão de viscosidades desfavorável entre os fluidos.
+ Tal instabilidade pode se manifestar na forma de dedos viscosos (
+\shape italic
+viscous fingering
+\shape default
+) ou de línguas gravitacionais (
+\shape italic
+gravity tonguing
+\shape default
+),
+ evidenciada,
+ por exemplo,
+ na figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:InstabilidadeFrenteAvanco"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ onde a região varrida no momento do breakthrough do solvente em um arranjo de cinco poços é ilustrada.
+ Outra característica importante é a dispersão do solvente no óleo,
+ que suaviza as diferenças efetivas de viscosidade e densidade em relação às propriedades dos componentes puros.
+ Esse mecanismo atenua os impactos da instabilidade da frente de deslocamento,
+ tornando o efeito sobre a recuperação de óleo menos acentuado.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/InstabilidadeFrenteAvanço.jpg
+	lyxscale 50
+	width 100text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Avanço da frente miscível em modelo de Hele-Shaw para padrão cinco poços (M ≈ 15).
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:InstabilidadeFrenteAvanco"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Em simuladores que utilizam o método imiscível,
+ as técnicas padrão de diferenças finitas usadas geram uma dispersão numérica na solução,
+ o que tende a distorcer ou ocultar os efeitos da dispersão física real do solvente no óleo.
+ Por esse motivo,
+ as tentativas de resolver numericamente as equações de transporte que descrevem a dispersão mútua de fluidos miscíveis em meios porosos obtiveram resultados limitados em estudos anteriores.
+ Além disso,
+ representar o avanço da frente de contato entre os fluidos dentro do reservatório exigiria o uso de uma malha numérica extremamente detalhada para que não ocorresse um efeito de mistura entre os blocos da grade.
+ Com esse efeito,
+ as instabilidades de fluxo são suavizadas artificialmente e os resultados numéricos superestimam o desempenho da recuperação de óleo.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+ propuseram,
+ então,
+ a modificação de um simulador trifásico a fim de representar o processo de injeção miscível com maior precisão e menor custo.
+ Com o método desenvolvido consegue-se preservar os aspectos fundamentais do deslocamento miscível através de um modelo empírico.
+\end_layout
+
+\begin_layout Standard
+As formulações matemáticas para o escoamento miscível foram derivadas do modelo imiscível.
+ Inicialmente,
+ foi apresentado no artigo o modelo de dois componentes,
+ no qual óleo e gás são considerados componentes miscíveis da fase não molhante.
+ Nessa abordagem,
+ o gás atua como agente de deslocamento miscível ou solvente,
+ o que elimina a pressão capilar entre ele e o óleo.
+ A permeabilidade relativa de cada componente é determinada pela sua fração volumétrica na fase não molhante,
+ já que a presença de um não impede o movimento do outro,
+ apenas reduz a área disponível para o escoamento.
+ 
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+A representação das possíveis distribuições de fluidos tanto para frente de avanço estável como instável em um bloco de malha arbitrário é demonstrada na figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:2Componentes_MiscibleDisplacement"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ ANALISAR SE PRECISA COLOCAR ISSO E A FIGURA E EXPLICAR OQ CADA COISA SIGNIFICA,
+ ACHO QUE NAO JA QUE VAI SER O MESMO RACIOCINIO PRO DE 3 COMPONENTES.
+\end_layout
+
+\begin_layout Standard
+Esta formulação não contempla regimes intermitentes,
+ como o 
+\shape italic
+slug flow
+\shape default
+,
+ nem a injeção contínua de solvente.
+ 
+\color black
+Como este aspecto constitui o foco das análises da presente dissertação,
+ o modelo de três componentes,
+
+\color inherit
+ que é uma extensão do caso anterior,
+
+\color black
+ será detalhado nesta seção.
+\end_layout
+
+\begin_layout Standard
+Em oposição às limitações comentadas,
+ neste modelo o óleo,
+ o solvente e o gás que impulsiona o deslocamento são considerados componentes miscíveis da fase não molhante,
+ enquanto a água permanece como fase molhante.
+ O solvente apresenta miscibilidade tanto com o óleo quanto com o gás de deslocamento,
+ mas este último não é miscível diretamente com o óleo.
+ Se não há água móvel no sistema,
+ a equação de conservação da água pode ser utilizada para o solvente no simulador trifásico existente,
+ caso contrário,
+ é requerida a adição de uma quarta equação de conservação.
+ Considerando,
+ então,
+ a ausência de água móvel,
+ as velocidades superficiais do óleo,
+ gás deslocante e do solvente são obtidas a partir das equações de conservação e expressas,
+ respectivamente,
+ pelas equações 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Velocidadeo3componentes"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Velocidadeg3componentes"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:VelocidadeS3componentes"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+u_{o}=-\frac{kk_{ro}}{\mu_{o}}\left(\nabla p_{o}-\rho_{o}g\nabla D\right)\label{eq:Velocidadeo3componentes}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+u_{g}=-\frac{kk_{rg}}{\mu_{g}}\left(\nabla p_{g}-\rho_{g}g\nabla D\right)\label{eq:Velocidadeg3componentes}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+u_{s}=-\frac{kk_{rs}}{\mu_{s}}\left(\nabla p_{s}-\rho_{s}g\nabla D\right)\label{eq:VelocidadeS3componentes}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde 
+\begin_inset Formula $k$
+\end_inset
+
+ é a permeabilidade absoluta do meio poroso;
+ 
+\begin_inset Formula $k_{ro}$
+\end_inset
+
+,
+\begin_inset Formula $k_{rg}$
+\end_inset
+
+ e 
+\begin_inset Formula $k_{rs}$
+\end_inset
+
+ são as permeabilidades relativas do óleo,
+ gás e solvente,
+ respectivamente,
+ definidas conforme as Eqs.
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Kro"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Krg"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Krs"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+;
+ 
+\begin_inset Formula $\mu_{o},$
+\end_inset
+
+
+\begin_inset Formula $\mu_{g}$
+\end_inset
+
+ e 
+\begin_inset Formula $\mu_{s}$
+\end_inset
+
+ correspondem às viscosidades do óleo,
+ gás e solvente;
+ 
+\begin_inset Formula $p_{o},$
+\end_inset
+
+
+\begin_inset Formula $p_{g}$
+\end_inset
+
+ e 
+\begin_inset Formula $p_{s}$
+\end_inset
+
+representam as pressões de cada fase;
+ 
+\begin_inset Formula $\rho_{o},$
+\end_inset
+
+
+\begin_inset Formula $\rho_{g}$
+\end_inset
+
+ e 
+\begin_inset Formula $\rho_{s}$
+\end_inset
+
+são as densidades dos respectivos componentes;
+ 
+\begin_inset Formula $g$
+\end_inset
+
+ é a aceleração da gravidade;
+ e 
+\begin_inset Formula $D$
+\end_inset
+
+ corresponde à profundidade,
+ cujo gradiente está associado ao termo gravitacional.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+k_{ro}=\frac{S_{o}}{S_{n}}\,k_{rn}\label{eq:Kro}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+k_{rg}=\frac{S_{g}}{S_{n}}\,k_{rn}\label{eq:Krg}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+k_{rs}=\frac{S_{s}}{S_{n}}\,k_{rn}\label{eq:Krs}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde 
+\begin_inset Formula $S_{n}=S_{o}+S_{g}+S_{s}$
+\end_inset
+
+ é a saturação da fase não molhante;
+ 
+\begin_inset Formula $S_{o}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $S_{g}$
+\end_inset
+
+ e 
+\begin_inset Formula $S_{s}$
+\end_inset
+
+ correspondem às saturações de óleo,
+ gás e solvente,
+ respectivamente;
+ e 
+\begin_inset Formula $k_{rn}$
+\end_inset
+
+é a permeabilidade relativa da fase não molhante,
+ assumida como uma função conhecida e unívoca da saturação de água.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/2Componentes_MiscibleDisplacement.jpg
+	lyxscale 50
+	width 100text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:2Componentes_MiscibleDisplacement"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/3Componentes_MiscibleDisplacement..jpg
+	lyxscale 50
+	width 100text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Representação esquemática de um deslocamento miscível de três componentes em um bloco de malha arbitrário.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:3Componentes_MiscibleDisplacement"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color red
+Dessa forma,
+ o solvente atua como intermediário,
+ permitindo a interação entre óleo e gás
+\end_layout
+
+\begin_layout Standard
+
+\color red
+permite a representação independente de óleo,
+ gás e água como fases distintas,
+ cada qual com pressões capilares próprias e permeabilidades relativas específicas.
+\end_layout
+
+\begin_layout Standard
+
+\color red
+Como este aspecto constitui o foco da presente dissertação,
+ o modelo será detalhado nesta seção.
 \end_layout
 
 \begin_layout Section
