@@ -906,7 +906,10 @@ literal "false"
 
 \color blue
 PPRECISA SER FALADO DO DIAGRAMA TERNÁRIO,
- mas não dos hidrocarbonetos e sim focar no CO2
+ mas não dos hidrocarbonetos e sim focar no CO2 - Chapter 3 enhaced oil recovery using Co2 Diagrama ternario,
+ oq acontece cm os bancos,
+ com as coisas,
+ ramin mohg...
 \end_layout
 
 \begin_layout Standard
@@ -1188,6 +1191,12 @@ Simulação Solvente Todd & Longstaff
 \end_layout
 
 \begin_layout Standard
+black oil:
+ da p colocar do proprio manual do opm o resumo do modelo blackoil,
+ falar no sentido da simulacao.
+\end_layout
+
+\begin_layout Standard
 
 \color blue
 O professor disse que temos que achar um argumento que nos permita a utilização desse modelo.
@@ -1362,30 +1371,7 @@ As formulações matemáticas para o escoamento miscível foram derivadas do mod
  A permeabilidade relativa de cada componente é determinada pela sua fração volumétrica na fase não molhante,
  já que a presença de um não impede o movimento do outro,
  apenas reduz a área disponível para o escoamento.
- 
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-A representação das possíveis distribuições de fluidos tanto para frente de avanço estável como instável em um bloco de malha arbitrário é demonstrada na figura 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "fig:2Componentes_MiscibleDisplacement"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-.
- ANALISAR SE PRECISA COLOCAR ISSO E A FIGURA E EXPLICAR OQ CADA COISA SIGNIFICA,
- ACHO QUE NAO JA QUE VAI SER O MESMO RACIOCINIO PRO DE 3 COMPONENTES.
-\end_layout
-
-\begin_layout Standard
-Esta formulação não contempla regimes intermitentes,
+ Esta formulação não contempla regimes intermitentes,
  como o 
 \shape italic
 slug flow
@@ -1419,7 +1405,7 @@ Em oposição às limitações comentadas,
  então,
  a ausência de água móvel,
  as velocidades superficiais do óleo,
- gás deslocante e do solvente são obtidas a partir das equações de conservação e expressas,
+ gás deslocante e do solvente no modelo miscível são obtidas a partir das equações de conservação e expressas,
  respectivamente,
  pelas equações 
 \begin_inset CommandInset ref
@@ -1661,53 +1647,59 @@ onde
 \begin_inset Formula $k_{rn}$
 \end_inset
 
-é a permeabilidade relativa da fase não molhante,
- assumida como uma função conhecida e unívoca da saturação de água.
+é a permeabilidade relativa da fase não molhante durante a imbibição,
+ dada por
+\begin_inset Formula $k_{rn}=k_{rn}(S_{w})$
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Standard
-\begin_inset Float figure
-placement document
-alignment document
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\align center
-\begin_inset Graphics
-	filename Figuras/2Componentes_MiscibleDisplacement.jpg
-	lyxscale 50
-	width 100text%
+O deslocamento do óleo,
+ gás e solvente durante o escoamento conforme o avanço da frente de deslocamento,
+ sob as condições previamente descritas,
+ é representado na Figur
+\color black
+a 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:3Componentes_MiscibleDisplacement"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
 .
- 
-\begin_inset CommandInset label
-LatexCommand label
-name "fig:2Componentes_MiscibleDisplacement"
+ As regiões onde o solvente e o óleo,
+ e o solvente e o gás foram misturados por dispersão foram simbolizados por cores claras.
+ Quando a taxa de dispersão entre os componentes é tão baixa que o tamanho da zona de mistura se torna pequeno em relação ao bloco da malha,
+ considera-se que essa zona é irrelevante e,
+ portanto,
+ as propriedades efetivas dos fluidos correspondem às de seus componentes puros.
+ Quando a taxa de dispersão é alta,
+ por outro lado,
+ assume-se que os componentes estão totalmente misturados e os parâmetros do bloco são calculados por regras de mistura,
+ onde a propriedade do solvente é igual a do fluido de mistura.
+ As propriedades efetivas reais dos fluidos,
+ então,
+ correspondem às de uma mistura parcial,
+ situando-se em um ponto intermediário entre os limites de mistura.
 
+\color inherit
+ Um modelo empírico foi proposto para representar este fenômeno descrito,
+ por K.
+ S.
+ Lee and E.
+ L.
+ Claridge da Shell DevelopmentCo.,
+ introduzindo um parâmetro de mistura nomeado 
+\begin_inset Formula $\omega$
 \end_inset
 
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
+.
 \end_layout
 
 \begin_layout Standard
@@ -1756,26 +1748,182 @@ name "fig:3Componentes_MiscibleDisplacement"
 \end_layout
 
 \begin_layout Standard
+Aplicando este modelo,
+ pressupõe-se que a densidade e a viscosidade do óleo e do gás são alterados apenas pela presença do solvente,
+ enquanto as propriedades do solvente são influenciadas tanto pelo óleo quanto pelo gás,
+ em função das zonas de dispersão.
+ Consequentemente,
+ as equações para as viscosidades do óleo,
+ gás e solvente são descritas por 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Mi_ro"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
 
-\color red
-Dessa forma,
- o solvente atua como intermediário,
- permitindo a interação entre óleo e gás
+\end_inset
+
+,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Mi_rg"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Mi_rs"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\mu_{oe}=\mu_{o}^{\,1-\omega}\,\mu_{mos}^{\quad\omega}\label{eq:Mi_ro}
+\end{equation}
 
-\color red
-permite a representação independente de óleo,
- gás e água como fases distintas,
- cada qual com pressões capilares próprias e permeabilidades relativas específicas.
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\mu_{ge}=\mu_{g}^{\,1-\omega}\,\mu_{msg}^{\quad\omega}\label{eq:Mi_rs}
+\end{equation}
 
-\color red
-Como este aspecto constitui o foco da presente dissertação,
- o modelo será detalhado nesta seção.
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\mu_{se}=\mu_{s}^{\,1-\omega}\,\mu_{m}^{\quad\omega}\label{eq:Mi_rg}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde,
+ com 
+\begin_inset Formula $S_{os}\equiv S_{o}+S_{s}$
+\end_inset
+
+ e 
+\begin_inset Formula $S_{sg}\equiv S_{s}+S_{g}$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\mu_{mos}=\frac{\mu_{o}\mu_{s}}{\left(\frac{S_{o}}{S_{os}}\mu_{s}^{1/4}+\frac{S_{s}}{S_{os}}\mu_{o}^{1/4}\right)^{4}}\label{eq:Mi_mos}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\mu_{msg}=\frac{\mu_{s}\mu_{g}}{\left(\frac{S_{s}}{S_{sg}}\mu_{g}^{1/4}+\frac{S_{g}}{S_{sg}}\mu_{s}^{1/4}\right)^{4}}\label{eq:Mi_msg}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\mu_{m}=\frac{\mu_{o}\mu_{s}\mu_{g}}{\left(\frac{S_{o}}{S_{n}}\mu_{s}^{1/4}\mu_{g}^{1/4}+\frac{S_{s}}{S_{n}}\mu_{o}^{1/4}\mu_{g}^{1/4}+\frac{S_{g}}{S_{n}}\mu_{o}^{1/4}\mu_{s}^{1/4}\right)^{4}}\label{eq:Mi_m}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Mi_m"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ representa a aplicação da regra de mistura de fluidez em potência 1/4 para três componentes miscíveis.
+ De forma análoga ao procedimento descrito ao longo do artigo,
+ as densidades efetivas dos três componentes miscíveis podem ser determinadas.
+ Enquanto o sistema permanece miscível a pressão capilar 
+\begin_inset Formula $P_{ego}$
+\end_inset
+
+ é nula e o modelo miscível pode ser utilizado para representar o deslocamento.
+ Porém,
+ quando as zonas de dispersão formadas pelas interações óleo\SpecialChar nobreakdash
+solvente e solvente\SpecialChar nobreakdash
+gás passam a se sobrepor,
+ ocorre a perda de miscibilidade,
+ ilustrada na figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:3Componentes_MiscibleDisplacement"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ e o modelo miscível deixa de ser aplicado.
+ Essa condição ocorre quando a saturação local de solvente cai abaixo de um valor crítico,
+ não sendo suficiente para sustentar as zonas de dispersão.
+ Esse limite varia no espaço e no tempo em função do crescimento dessas zonas,
+ que por serem geralmente pequenas em relação ao tamanho do bloco de malha,
+ adota\SpecialChar nobreakdash
+se,
+ para fins de simulação,
+ um valor baixo aproximado,
+ como 
+\begin_inset Formula $S_{s}/S_{n}=0,01$
+\end_inset
+
+.
+ Nesse caso,
+ o óleo e o gás passam a ser tratados como fases imiscíveis,
+ o solvente remanescente é considerado imóvel e as propriedades são obtidas diretamente das tabelas de dados de entrada de forma convencional.
 \end_layout
 
 \begin_layout Section
@@ -1790,6 +1938,24 @@ Formas de o co2 ficar aprisionado na rocha,
  dissolvido na água,
  etc.
  (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+o vermelho carbon dioxide tem parte teorica importante sobre (cap5) underground storage,diz como se armazena o co2 geologicamente
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+o do carbon sequestration and optimization trata tanto do eor quanto sequestro (prof marcou no arquivo essas coisas)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+nao da pra estudar o efeito da dissolucao do co2 na agua pq n vamos considerar agua na fase nao molhante
 \end_layout
 
 \begin_layout Standard
