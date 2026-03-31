@@ -906,10 +906,12 @@ literal "false"
 
 \color blue
 PPRECISA SER FALADO DO DIAGRAMA TERNÁRIO,
- mas não dos hidrocarbonetos e sim focar no CO2 - Chapter 3 enhaced oil recovery using Co2 Diagrama ternario,
+ mas não dos hidrocarbonetos e sim focar no CO2 - Chapter 3 enhaced oil recovery using Co2 (Kamali and Cinar (2014),Co-optimizing enhanced oil recovery and CO2 storage by simultaneous water and CO2 injection.pdf) Diagrama ternario,
  oq acontece cm os bancos,
  com as coisas,
  ramin mohg...
+ fif 12,
+ 13 e 14 e Enhanced Oil Recovery Using CO2
 \end_layout
 
 \begin_layout Standard
@@ -962,6 +964,12 @@ Miscibilidade múltiplo-contato (MCM)
 
 \color cyan
 MAIS IMPORTANTE
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+MPM USGS
 \end_layout
 
 \begin_layout Standard
@@ -1933,7 +1941,7 @@ Armazenamento Geológico de Co₂ em Reservatórios de Petróleo
 \begin_layout Standard
 
 \color blue
-Formas de o co2 ficar aprisionado na rocha,
+- Formas de o co2 ficar aprisionado na rocha,
  mineralizado,
  dissolvido na água,
  etc.
@@ -1943,19 +1951,26 @@ Formas de o co2 ficar aprisionado na rocha,
 \begin_layout Standard
 
 \color blue
-o vermelho carbon dioxide tem parte teorica importante sobre (cap5) underground storage,diz como se armazena o co2 geologicamente
+-O vermelho carbon dioxide (srccs) tem parte teorica importante sobre (cap5) underground storage,diz como se armazena o co2 geologicamente
 \end_layout
 
 \begin_layout Standard
 
 \color blue
-o do carbon sequestration and optimization trata tanto do eor quanto sequestro (prof marcou no arquivo essas coisas)
+-Nao da pra estudar o efeito da dissolucao do co2 na agua pq n vamos considerar agua na fase nao molhante
 \end_layout
 
 \begin_layout Standard
 
 \color blue
-nao da pra estudar o efeito da dissolucao do co2 na agua pq n vamos considerar agua na fase nao molhante
+-Dai et al - An Integrated Framework for Optimizing CO2 Sequestration and Enhanced Oil Recovery trata tanto do eor quanto sequestro (prof marcou no arquivo essas coisas)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-Jenssen et al (2005),
+ Increasing CO2 storage in oil recovery
 \end_layout
 
 \begin_layout Standard

@@ -1,7 +1,9 @@
-#LyX 2.1 created this file. For more info see http://www.lyx.org/
-\lyxformat 474
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
 \begin_document
 \begin_header
+\save_transient_properties true
+\origin unavailable
 \textclass abnt
 \begin_preamble
 \usepackage {graphicx}
@@ -12,21 +14,25 @@
 \end_preamble
 \use_default_options false
 \master Monografia-Dissertacao-Tese-master.lyx
-\maintain_unincluded_children false
+\maintain_unincluded_children no
 \language brazilian
 \language_package default
 \inputencoding iso8859-1
-\fontencoding global
-\font_roman default
-\font_sans default
-\font_typewriter default
-\font_math auto
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
 \font_default_family default
 \use_non_tex_fonts false
 \font_sc false
-\font_osf false
-\font_sf_scale 100
-\font_tt_scale 100
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
 \graphics default
 \default_output_format default
 \output_sync 0
@@ -36,7 +42,7 @@
 \paperfontsize 12
 \spacing onehalf
 \use_hyperref false
-\papersize a4paper
+\papersize a4
 \use_geometry true
 \use_package amsmath 1
 \use_package amssymb 1
@@ -57,6 +63,9 @@
 \suppress_date false
 \justification true
 \use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
 \index Índice
 \shortcut idx
 \color #008000
@@ -71,15 +80,23 @@
 \tocdepth 2
 \paragraph_separation indent
 \paragraph_indentation default
-\quotes_language english
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
 \papercolumns 1
 \papersides 1
 \paperpagestyle fancy
+\tablestyle default
 \tracking_changes false
 \output_changes false
+\change_bars false
+\postpone_fragile_content false
 \html_math_output 0
 \html_css_as_file 0
 \html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
 \end_header
 
 \begin_body
@@ -87,6 +104,8 @@
 \begin_layout Chapter
 Metodologia
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -128,90 +147,260 @@ thepage}
 \end_layout
 
 \begin_layout Standard
-Apresenta-se neste capítulo a metodologia científica a ser utilizada no
- desenvolvimento deste trabalho.
- Inclui-se informações sobre a motivação para o tema, classificação da pesquisa
- (área da pesquisa), intrumentos utilizados (materiais, equipamentos, softwares)
-, dados/amostras, experimentos/ensaios/simulações e formas de análise e
- interpretação, incluindo estudos estatísticos.
+EM AZUL OQ EU QUERO USAR
+\end_layout
+
+\begin_layout Standard
+EM ROSA O QUE EU POSSO USAR
+\end_layout
+
+\begin_layout Standard
+EM VERMELHO O QUE VEIO NO MODELO DE TCC.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-The hypothetical reservoirs analyzed here were constructed to incorate rock and fluid properties representative of many pre-salt oil reservoirs (porque foi explicado na introdução que os reservatorios do pre-sal têm alto indice de co2).
+ (spe 6117)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-It was assumed in this study that the reservoir was maintained above the miscibility pressure of the reservoir crude oil and CO.
+ óleo subsaturado.
+ (spe 6117)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-Several papers in the literature describe past work with CO₂ injection as a tertiary displacement process.
+ FALAR UM A UM OQ CADA PAPER FEZ.
+ 1- SPE-6117-PA presented experimentalstudies of the miscible CO2 process.
+ (spe 6117)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-A four-component,
+ miscible,
+ black oil model,
+ mixing-parameter reservoir simulator was used to investigate the factors that govern COi tertiary oil recovery for both EOR and CO2 storage.
+ Neste trabalho,
+ utilizou-se um simulador de reservatório do tipo black oil convencional,
+ reformulado para um modelo miscível de quatro componentes com parâmetros de mistura,
+ similar to the one described by Todd and Longstaff.
+ Essa reformulação permitiu representar de forma adequadatanto eor quando co2 storage.
+ (spe 6117) 
+\end_layout
+
+\begin_layout Standard
+
+\color magenta
+- In our version,
+ the fith component is miscible with the gas under all conditions and miscible with the oil if certain miscibility criteria are satisfied (TEM QUE VER ISSO AQ,
+ MAS PRECISO ESTUDAR AQUILO DE PRESSAO MINIMA DE MISCIBILIDADE PRA VER SE TEM ISSO NO NOSSO CASO).
+ (spe 6117)
+\end_layout
+
+\begin_layout Standard
+
+\color magenta
+- The ranges of rock and fluid properties to which the results of this study apply include porosities from 15to 25 percent,
+ pemeabilities from 30 to 500 md,
+\end_layout
+
+\begin_layout Standard
+
+\color magenta
+formation thicknesses from 15 to 40 ft.
+ well spacings of....
+ (CASO EU VEJA QUE MEU MODELO SÓ SE APLICA A CERTOS CASOS,
+ SE AO EU GERAR OS RESULTADOS AOCNTECER ALGUMA DIVERGENCIA,
+ ETC) (spe 6117)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+A 
+\color red
+25x 1x 5
+\color blue
+ cross-section grid was used in the simulator to make the quarter-of-a-five-spot calculations.
+
+\color magenta
+ Appendix B describes the runs that were carried out to
+\end_layout
+
+\begin_layout Standard
+
+\color magenta
+check the sensitivity of these calculations to grid size and grid configuration.
+ From this sensitivity work,
+ we concluded that a 25X 1X 5 grid gave an adequate number of cells and ran within an acceptable amount of computer time.
+ In the 25x 1x 5 grid,
+ variable AYwidths (see Fig.I) were included so that the proper widths to correspond to the quafler-of-a-five-spot no-flow boundaries were approximated.
+ The inclusion of the variable AYshould not be construed as an attempt to include arealsweepout effects.
+ The two main reasons for including variable AY are that (1) variable AYmeans that the velocity of the fluids will varybetween the injector and the producer—
+ a real effect that leads to a better approximation of the timing of oil recovery and carbon aioxide production,
+ and (2) variable AYallows for a variable area through whichgravity segregation of different-chsity fluids may occur.
+
+\color blue
+ (spe 6117) 
+\end_layout
+
+\begin_layout Standard
+PAREI EM Description of Watered-Out Reservoirs SPE 6117
+\end_layout
+
+\begin_layout Standard
+
+\color red
+Apresenta-se neste capítulo a metodologia científica a ser utilizada no desenvolvimento deste trabalho.
+ Inclui-se informações sobre a motivação para o tema,
+ classificação da pesquisa (área da pesquisa),
+ intrumentos utilizados (materiais,
+ equipamentos,
+ softwares),
+ dados/amostras,
+ experimentos/ensaios/simulações e formas de análise e interpretação,
+ incluindo estudos estatísticos.
  
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Descreva de forma objetiva a metodologia do trabalho a ser desenvolvido,
- a sequência científica, de forma que outros autores possam reproduzir seu
- trabalho.
+ a sequência científica,
+ de forma que outros autores possam reproduzir seu trabalho.
  
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 O objetivo deste capítulo é:
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Indicar a motivação para o tema; a classificação da pesquisa; o método utilizado
-, a área e sub-área de concentração.
+
+\color red
+Indicar a motivação para o tema;
+ a classificação da pesquisa;
+ o método utilizado,
+ a área e sub-área de concentração.
  
 \end_layout
 
 \begin_layout Itemize
-Descrever hipóteses, pressupostos, variáveis.
+
+\color red
+Descrever hipóteses,
+ pressupostos,
+ variáveis.
  
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Anunciar as ideias mestras adotadas e o plano de trabalho seguido.
  Pode ser em forma de indagação.
  
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Instrumentos:
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Materiais: Como foram obtidos/selecionados, classificados (ex: artigos/livros/ma
-nuais).
+
+\color red
+Materiais:
+ Como foram obtidos/selecionados,
+ classificados (ex:
+ artigos/livros/manuais).
 \end_layout
 
 \begin_layout Itemize
-Equipamentos: Listar equipamentos, fabricantes, modelos, série.
+
+\color red
+Equipamentos:
+ Listar equipamentos,
+ fabricantes,
+ modelos,
+ série.
 \end_layout
 
 \begin_layout Itemize
-Softwares: Listar softwares utilizados, sites, versões.
+
+\color red
+Softwares:
+ Listar softwares utilizados,
+ sites,
+ versões.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-Dados/Amostras: Indicar a origem dos dados/amostras, como foram/serão obtidos,
- como serão organizados e usados nos processos, como serão analisados.
+
+\color red
+Dados/Amostras:
+ Indicar a origem dos dados/amostras,
+ como foram/serão obtidos,
+ como serão organizados e usados nos processos,
+ como serão analisados.
 \end_layout
 
 \begin_layout Itemize
-Descrever a ordem em que experimentos, ensaios e simulações serão realizados.
+
+\color red
+Descrever a ordem em que experimentos,
+ ensaios e simulações serão realizados.
 \end_layout
 
 \begin_layout Itemize
-Estudos estatísticos, testes e validações: Indicar como os resultados serão
- processados e analisados.
+
+\color red
+Estudos estatísticos,
+ testes e validações:
+ Indicar como os resultados serão processados e analisados.
  Comparação com a bibliografia.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-Note que todas estas informações esclarecem aos outros e ao próprio autor
- o caminho a ser seguido.
- Lembrando sempre que num trabalho científico um caminho é uma guia e não
- um dogma.
+
+\color red
+Note que todas estas informações esclarecem aos outros e ao próprio autor o caminho a ser seguido.
+ Lembrando sempre que num trabalho científico um caminho é uma guia e não um dogma.
  Ao longo do caminho o autor pode identificar problemas e repensar a sequência.
 \end_layout
 
 \begin_layout Section
+
+\color red
 Motivação Para o Tema
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -231,145 +420,217 @@ name "sec:Motivacao-Para-o-Tema"
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Envolvimento anterior do graduando/mestrando/doutorando com o tema:
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Conhecimentos adquiridos nas disciplinas; lista das disciplinas feitas.
+
+\color red
+Conhecimentos adquiridos nas disciplinas;
+ lista das disciplinas feitas.
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Trabalhos que já fez e que estão relacionados ao tema.
 \end_layout
 
 \begin_layout Itemize
-A ideia aqui é mostrar que você tem domínio dos conhecimentos necessários
- ao desenvolvimento do trabalho.
- Muitas vezes o orientador pode achar que você domina algo que na verdade
- não domina e isto pode gerar confusões e atrasos.
+
+\color red
+A ideia aqui é mostrar que você tem domínio dos conhecimentos necessários ao desenvolvimento do trabalho.
+ Muitas vezes o orientador pode achar que você domina algo que na verdade não domina e isto pode gerar confusões e atrasos.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
+
+\color red
 Fonte de interesse atual pelo tema:
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Discussões com o orientador dos processos físicos envolvidos, realização
- de exercícios preliminares sobre o assunto.
+
+\color red
+Discussões com o orientador dos processos físicos envolvidos,
+ realização de exercícios preliminares sobre o assunto.
 \end_layout
 
 \begin_layout Itemize
-A ideia é identificar se, de fato, você tem interesse pelo tema.
+
+\color red
+A ideia é identificar se,
+ de fato,
+ você tem interesse pelo tema.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
+
+\color red
 Facilidades pessoais do aluno para a abordagem do tema:
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Facilidade no estudo dos conceitos matemáticos/físicos/químicos envolvidos
- no processo.
+
+\color red
+Facilidade no estudo dos conceitos matemáticos/físicos/químicos envolvidos no processo.
  
 \end_layout
 
 \begin_layout Itemize
-Facilidade na aplicação dos processos com a utilização de simulação no computado
-r.
+
+\color red
+Facilidade na aplicação dos processos com a utilização de simulação no computador.
  Prática no uso de programas de computador.
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Facilidade no uso dos equipamentos experimentais.
 \end_layout
 
 \begin_layout Itemize
-A ideia aqui é ter a certeza de que já conhece/domina e tem facilidade com
- as atividades de rotina.
- Note que se você não domina uma ferramenta matemática, um software ou um
- equipamento, isto não o impede de fazer o trabalho, basta correr atrás,
+
+\color red
+A ideia aqui é ter a certeza de que já conhece/domina e tem facilidade com as atividades de rotina.
+ Note que se você não domina uma ferramenta matemática,
+ um software ou um equipamento,
+ isto não o impede de fazer o trabalho,
+ basta correr atrás,
  aprender o necessário.
  Mas esta informação é fundamental para definir o cronograma das atividades;
- por exemplo, se não souber usar um equipamento de laboratório, uma das
- atividades será ir até um local onde tenha o equipamento e fazer o treinamento
- necessário.
+ por exemplo,
+ se não souber usar um equipamento de laboratório,
+ uma das atividades será ir até um local onde tenha o equipamento e fazer o treinamento necessário.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
+
+\color red
 Dificuldades atuais do aluno que podem ser minoradas a partir do trabalho:
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
+
+\color red
 Dificuldades no trato de língua inglesa;
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Necessidade de ampliar conhecimentos em matemática/física/química...
 \end_layout
 
 \begin_layout Itemize
-Não saber programar; 
+
+\color red
+Não saber programar;
+ 
 \end_layout
 
 \begin_layout Itemize
-Não saber usar corretamente/adequadamente/com eficiência equipamentos experiment
-ais.
+
+\color red
+Não saber usar corretamente/adequadamente/com eficiência equipamentos experimentais.
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Ampliação do conhecimento de alguns conceitos envolvidos no processo.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
+
+\color red
 Usos futuros do conhecimento na área em estudo por parte do aluno:
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
+
+\color red
 Elaboração de softwares aplicativos considerando os conceitos analisados.
  
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Como tema base para a realização de mestrado/doutorado.
  
 \end_layout
 
 \begin_layout Itemize
-Análise de outros materiais/equipamentos/sistemas considerando o mesmo processo
- metodológico.
+
+\color red
+Análise de outros materiais/equipamentos/sistemas considerando o mesmo processo metodológico.
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Estudo e aperfeiçoamento das variáveis envolvidas.
  
 \end_layout
 
 \begin_layout Itemize
-Formulação de processo de cálculo simplificado para a aplicação dos conceitos
- apresentados.
- Isto ocorre em trabalhos mais tecnológicos, em que ocorrem simplificações
- no problema e adotam-se procedimentos mais práticos.
+
+\color red
+Formulação de processo de cálculo simplificado para a aplicação dos conceitos apresentados.
+ Isto ocorre em trabalhos mais tecnológicos,
+ em que ocorrem simplificações no problema e adotam-se procedimentos mais práticos.
 \end_layout
 
 \begin_layout Itemize
-A ideia aqui é mostrar, de forma clara, que aquilo que esta sendo estudado
- trará benefícios ao aluno que vão além do aprendizado do método científico
- e do trabalho em sí; o que estudou e aprendeu poderá ser usado/aplicado
- em outras situações.
+
+\color red
+A ideia aqui é mostrar,
+ de forma clara,
+ que aquilo que esta sendo estudado trará benefícios ao aluno que vão além do aprendizado do método científico e do trabalho em sí;
+ o que estudou e aprendeu poderá ser usado/aplicado em outras situações.
 \end_layout
 
 \end_deeper
 \begin_layout Section
+
+\color red
 Classificação da Pesquisa
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -389,82 +650,144 @@ name "sec:Classificacao-da-Pesquisa"
 \end_layout
 
 \begin_layout Standard
-Podemos classificar o tipo de pesquisa sob diferentes aspectos, a seguir,
- fazemos a classificação deste trabalho quanto ao fim, quando ao tipo de
- modelagem e quanto ao tipo de análise.
+
+\color red
+Podemos classificar o tipo de pesquisa sob diferentes aspectos,
+ a seguir,
+ fazemos a classificação deste trabalho quanto ao fim,
+ quando ao tipo de modelagem e quanto ao tipo de análise.
 \end_layout
 
 \begin_layout Subsection
-Quanto ao fim, área, sub-área, tema específico e disciplinas relacionadas
+
+\color red
+Quanto ao fim,
+ área,
+ sub-área,
+ tema específico e disciplinas relacionadas
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Quanto ao fim:
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
+
+\color red
 Pura
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Aplicada
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
+
+\color red
 Área e sub-área de estudo:
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-indique a área e sub-área da pesquisa, tome como base a definição das áreas
- de pesquisa do CNPq.
+
+\color red
+indique a área e sub-área da pesquisa,
+ tome como base a definição das áreas de pesquisa do CNPq.
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Dica: entre no seu curriculun lattes e cadastre seu trabalho, lá terá de
- informar vários itens.
+
+\color red
+Dica:
+ entre no seu curriculun lattes e cadastre seu trabalho,
+ lá terá de informar vários itens.
 \end_layout
 
 \end_deeper
 \end_deeper
 \begin_layout Itemize
+
+\color red
 Subordinação do tema a áreas do conhecimento científico:
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
+
+\color red
 indique as áreas do conhecimento científico as quais o trabalho esta relacionado.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
+
+\color red
 Disciplinas relacionadas:
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-indique disciplinas relacionadas, note que é diferente das disciplinas feitas;
+
+\color red
+indique disciplinas relacionadas,
+ note que é diferente das disciplinas feitas;
  liste apenas as que serão efetivamente utilizadas no seu trabalho.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
+
+\color red
 Áreas não incluidas:
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-indique áreas correlacionadas mas que no seu caso não serão consideradas/utiliza
-das por algum motivo, como falta de tempo.
+
+\color red
+indique áreas correlacionadas mas que no seu caso não serão consideradas/utilizadas por algum motivo,
+ como falta de tempo.
 \end_layout
 
 \end_deeper
 \begin_layout Subsection
+
+\color red
 Quanto ao tipo de modelagem
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -476,7 +799,7 @@ Tipo de modelagem
 
 \begin_inset CommandInset label
 LatexCommand label
-name "sub:Quanto-ao-tipo-de-modelagem"
+name "subsec:Quanto-ao-tipo-de-modelagem"
 
 \end_inset
 
@@ -484,68 +807,89 @@ name "sub:Quanto-ao-tipo-de-modelagem"
 \end_layout
 
 \begin_layout Standard
+
+\color red
 O presente trabalho é de caráter ...
 \end_layout
 
 \begin_layout Subsubsection
+
+\color red
 Modelagem Teórica
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 ...
- teórico pois envolve o estudo de modelos físicos e matemáticos, e o desenvolvim
-ento de equações diferenciais que dão resposta ao problema proposto.
+ teórico pois envolve o estudo de modelos físicos e matemáticos,
+ e o desenvolvimento de equações diferenciais que dão resposta ao problema proposto.
 \end_layout
 
 \begin_layout Itemize
-Embora possam ser utilizados modelos experimentais e mesmo numérico-computaciona
-is, a essência do problema científico é tratada através do modelo físico-matemát
-ico.
+
+\color red
+Embora possam ser utilizados modelos experimentais e mesmo numérico-computacionais,
+ a essência do problema científico é tratada através do modelo físico-matemático.
 \end_layout
 
 \begin_layout Subsubsection
+
+\color red
 Modelagem Numérico-Computacional
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 ...
- numérico-computacional pois envolve o estudo de modelos numérico-computacionais
-, e o desenvolvimento de algoritmos e programas que dão resposta ao problema
- proposto.
+ numérico-computacional pois envolve o estudo de modelos numérico-computacionais,
+ e o desenvolvimento de algoritmos e programas que dão resposta ao problema proposto.
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Embora possam ser utilizados modelos experimentais e mesmo físico-matemático,
- a essência do problema científico é tratada através do modelo numérico-computac
-ional.
+ a essência do problema científico é tratada através do modelo numérico-computacional.
 \end_layout
 
 \begin_layout Subsubsection
+
+\color red
 Modelagem Experimental
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 ....
- experimental, pois envolve a montagem e/ou utilização de aparelhos experimentai
-s, incluindo sua concepção e instalação física.
+ experimental,
+ pois envolve a montagem e/ou utilização de aparelhos experimentais,
+ incluindo sua concepção e instalação física.
  
 \end_layout
 
 \begin_layout Itemize
-Embora possam ser utilizados modelos numérico-computacionais e mesmo físico-mate
-mático, a essência do problema científico é tratada através do modelo experiment
-al.
+
+\color red
+Embora possam ser utilizados modelos numérico-computacionais e mesmo físico-matemático,
+ a essência do problema científico é tratada através do modelo experimental.
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Note que um trabalho pode ser misto.
 \end_layout
 
 \begin_layout Subsection
+
+\color red
 Quanto ao tipo de análise
 \begin_inset CommandInset label
 LatexCommand label
-name "sub:Quanto-ao-tipo-de-analise"
+name "subsec:Quanto-ao-tipo-de-analise"
 
 \end_inset
 
@@ -553,12 +897,15 @@ name "sub:Quanto-ao-tipo-de-analise"
 \end_layout
 
 \begin_layout Standard
+
+\color red
 Quanto ao tipo de análise podemos classificar a pesquisa em ....
 \begin_inset Note Note
 status open
 
 \begin_layout Plain Layout
-indutiva, dedutiva ou analítica.
+indutiva,
+ dedutiva ou analítica.
 \end_layout
 
 \end_inset
@@ -567,11 +914,14 @@ indutiva, dedutiva ou analítica.
 \end_layout
 
 \begin_layout Subsubsection
+
+\color red
 Indutiva
 \begin_inset CommandInset nomenclature
 LatexCommand nomenclature
 symbol "Indução"
 description "Indução"
+literal "true"
 
 \end_inset
 
@@ -579,26 +929,33 @@ description "Indução"
 \end_layout
 
 \begin_layout Itemize
-A análise indutiva parte do conhecimento de alguns casos e depois generaliza
- para o todo.
+
+\color red
+A análise indutiva parte do conhecimento de alguns casos e depois generaliza para o todo.
  Parte de algumas amostras e conclui para toda a população.
 \end_layout
 
 \begin_layout Itemize
-Os resultados devem ser analisados estatisticamente e comparados com modelos
- numéricos e modelos conceituais (físico-matemáticos).
+
+\color red
+Os resultados devem ser analisados estatisticamente e comparados com modelos numéricos e modelos conceituais (físico-matemáticos).
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Note que requer uma análise estatística detalhada.
 \end_layout
 
 \begin_layout Subsubsection
+
+\color red
 Dedutiva
 \begin_inset CommandInset nomenclature
 LatexCommand nomenclature
 symbol "Dedução"
 description "Dedução"
+literal "true"
 
 \end_inset
 
@@ -606,17 +963,21 @@ description "Dedução"
 \end_layout
 
 \begin_layout Itemize
-A análise dedutiva parte de conhecimentos gerais e procura particularizar
- algo.
+
+\color red
+A análise dedutiva parte de conhecimentos gerais e procura particularizar algo.
  Parte da população para uma amostra.
 \end_layout
 
 \begin_layout Subsubsection
+
+\color red
 Analítica - analise e síntese
 \begin_inset CommandInset nomenclature
 LatexCommand nomenclature
 symbol "Análise e síntese"
 description "Análise e síntese"
+literal "true"
 
 \end_inset
 
@@ -624,19 +985,24 @@ description "Análise e síntese"
 \end_layout
 
 \begin_layout Itemize
-Analisar um fenômeno consiste em partilhar o mesmo de forma a através do
- estudo das partes chegar as conclusões para o todo.
+
+\color red
+Analisar um fenômeno consiste em partilhar o mesmo de forma a através do estudo das partes chegar as conclusões para o todo.
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Sintetizar é reagrupar os grupos de dados analisados em separado.
 \end_layout
 
 \begin_layout Subsection
+
+\color red
 Limitações do trabalho
 \begin_inset CommandInset label
 LatexCommand label
-name "sub:Limitacao-do-trabalho"
+name "subsec:Limitacao-do-trabalho"
 
 \end_inset
 
@@ -644,12 +1010,18 @@ name "sub:Limitacao-do-trabalho"
 \end_layout
 
 \begin_layout Standard
+
+\color red
 Apresenta-se nesta seção as limitações deste trabalho.
 \end_layout
 
 \begin_layout Subsubsection
+
+\color red
 Limitações
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -658,17 +1030,21 @@ Limitações
 
 \end_inset
 
- espaciais: 
+ espaciais:
+ 
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Todo o trabalho será desenvolvido no LENEP/CCT/UENF.
  
 \end_layout
 
 \begin_layout Itemize
-Os dados adotados e usados nos desenvolvimentos terão como região especifica
- .....
+
+\color red
+Os dados adotados e usados nos desenvolvimentos terão como região especifica .....
 \begin_inset Note Note
 status open
 
@@ -682,18 +1058,22 @@ deve-se aqui delimitar claramente o trabalho nos seus aspectos espaciais.
 \end_layout
 
 \begin_layout Subsubsection
+
+\color red
 Limitações temporais
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Os dados coletados cobrem o período de ...
  até ...
 \begin_inset Note Note
 status open
 
 \begin_layout Plain Layout
-deve-se aqui delimitar temporalmente o período de coleta dos dados; também
- considerar prazos para processamentos e análises
+deve-se aqui delimitar temporalmente o período de coleta dos dados;
+ também considerar prazos para processamentos e análises
 \end_layout
 
 \end_inset
@@ -702,19 +1082,23 @@ deve-se aqui delimitar temporalmente o período de coleta dos dados; também
 \end_layout
 
 \begin_layout Subsubsection
+
+\color red
 Limitações quanto ao setor da indústria
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 O presente trabalho estabelece um estudo ligado a ...
  e a setores ....
 \begin_inset Note Note
 status open
 
 \begin_layout Plain Layout
-indicar quais partes da indústria de petróleo estão relacionadas direta
- e indiretamente ao seu trabalho; note que o CNPq/Lattes tem um cadastro
- dos setores; definimos isso quando cadastramos um novo trabalho no lattes.
+indicar quais partes da indústria de petróleo estão relacionadas direta e indiretamente ao seu trabalho;
+ note que o CNPq/Lattes tem um cadastro dos setores;
+ definimos isso quando cadastramos um novo trabalho no lattes.
 \end_layout
 
 \end_inset
@@ -723,14 +1107,20 @@ indicar quais partes da indústria de petróleo estão relacionadas direta
 \end_layout
 
 \begin_layout Subsubsection
+
+\color red
 Limitações quanto a fase do empreendimento atingida
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Exemplo:
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Neste trabalho não se pretende chegar as formulações exatas do problema.
  Será analizado um único lote de dados.
  
@@ -739,17 +1129,17 @@ status open
 
 \begin_layout Plain Layout
 geralmente nosso trabalho esta inserido numa subárea de pesquisa mais ampla,
- e numa linha de pesquisa mais ampla; você deve deliminar claramente qual
- a fase atingida pelo seu trabalho, como o mesmo se insere na linha/sub-área
- de pesquisa.
+ e numa linha de pesquisa mais ampla;
+ você deve deliminar claramente qual a fase atingida pelo seu trabalho,
+ como o mesmo se insere na linha/sub-área de pesquisa.
  Deixar claro o que não vai ser feito por você!
 \end_layout
 
 \begin_layout Plain Layout
-Se a linha de pesquisa esta com vários orientados, pode-se falar do trabalho
- do grupo e deixar claro qual sua parte.
- Jamais misture tudo, colocando coisas dos outros como tendo sido feitas
- por você.
+Se a linha de pesquisa esta com vários orientados,
+ pode-se falar do trabalho do grupo e deixar claro qual sua parte.
+ Jamais misture tudo,
+ colocando coisas dos outros como tendo sido feitas por você.
 \end_layout
 
 \end_inset
@@ -758,29 +1148,31 @@ Se a linha de pesquisa esta com vários orientados, pode-se falar do trabalho
 \end_layout
 
 \begin_layout Subsubsection
+
+\color red
 Limitações quanto aos componentes atingidos
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 \begin_inset Note Note
 status open
 
 \begin_layout Plain Layout
-Muitas vezes os objetivos gerais e o contexto do trabalho dão uma falsa
- ideia de que irão resolver várias coisas, quando na realidade pretendemos
- resolver apenas alguns de seus aspectos.
+Muitas vezes os objetivos gerais e o contexto do trabalho dão uma falsa ideia de que irão resolver várias coisas,
+ quando na realidade pretendemos resolver apenas alguns de seus aspectos.
  
 \end_layout
 
 \begin_layout Plain Layout
-Se seu trabalho envolver vários aspectos de um problema, ou usar dados de
- vários equipamentos/sistemas, indicar quais dados serão efetivamente/realmente
- alvo do seu trabalho.
+Se seu trabalho envolver vários aspectos de um problema,
+ ou usar dados de vários equipamentos/sistemas,
+ indicar quais dados serão efetivamente/realmente alvo do seu trabalho.
 \end_layout
 
 \begin_layout Plain Layout
-Que partes dos equipamentos/sistemas serão realmente analisadas e consideradas
- no trabalho.
+Que partes dos equipamentos/sistemas serão realmente analisadas e consideradas no trabalho.
 \end_layout
 
 \begin_layout Plain Layout
@@ -793,10 +1185,12 @@ Novamente é importante deixar claro o que você fez e o que o grupo fez.
 \end_layout
 
 \begin_layout Subsection
+
+\color red
 Pressupostos
 \begin_inset CommandInset label
 LatexCommand label
-name "sub:Pressupostos"
+name "subsec:Pressupostos"
 
 \end_inset
 
@@ -804,31 +1198,36 @@ name "sub:Pressupostos"
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Para o presente estudo vamos trabalhar sobre dados disponíveis de ....
  
 \end_layout
 
 \begin_layout Itemize
-Todas as formulações e dados conseguidos na bibliografia estão corretos
- ....
+
+\color red
+Todas as formulações e dados conseguidos na bibliografia estão corretos ....
  
 \end_layout
 
 \begin_layout Itemize
-Os dados climáticos utilizados serão fornecidos por medições realizadas
- na .....
+
+\color red
+Os dados climáticos utilizados serão fornecidos por medições realizadas na .....
 \begin_inset Note Note
 status open
 
 \begin_layout Plain Layout
-Se você vai usar dados de terceiros, deve assumir como hipótese que os mesmos
- estão corretos! a não ser no caso em que queira provar que os mesmos estão
- errados/equivocados.
+Se você vai usar dados de terceiros,
+ deve assumir como hipótese que os mesmos estão corretos!
+ a não ser no caso em que queira provar que os mesmos estão errados/equivocados.
 \end_layout
 
 \begin_layout Plain Layout
-Também deve considerar que os dados são suficientes para embasar suas conclusões
-, caso negativo, deve deixar clara a necessidade de análises adicionais.
+Também deve considerar que os dados são suficientes para embasar suas conclusões,
+ caso negativo,
+ deve deixar clara a necessidade de análises adicionais.
 \end_layout
 
 \end_inset
@@ -837,8 +1236,12 @@ Também deve considerar que os dados são suficientes para embasar suas conclus�
 \end_layout
 
 \begin_layout Section
+
+\color red
 Hipóteses
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -858,63 +1261,85 @@ name "sec:Hipoteses"
 \end_layout
 
 \begin_layout Standard
+
+\color red
 Nesta seção apresentaremos as hipóteses do trabalho.
 \end_layout
 
 \begin_layout Subsection
+
+\color red
 Hipóteses subjacentes
 \end_layout
 
 \begin_layout Standard
+
+\color red
 Estabelecer que a margem de erro ao não se considerar ....
- trás um erro global pequeno, para justificar a sua inclusão nos estudos.
+ trás um erro global pequeno,
+ para justificar a sua inclusão nos estudos.
 \end_layout
 
 \begin_layout Standard
+
+\color red
 Os estudos demonstram que a consideração de ...
  são insignificantes.
 \end_layout
 
 \begin_layout Subsection
+
+\color red
 Hipóteses de trabalho - Simplificadoras
 \end_layout
 
 \begin_layout Enumerate
+
+\color red
 Exemplos:
 \end_layout
 
 \begin_layout Enumerate
+
+\color red
 Desconsideram-se efeitos gravitacionais.
 \end_layout
 
 \begin_layout Enumerate
+
+\color red
 Não ocorrem reações químicas.
 \end_layout
 
 \begin_layout Enumerate
-Não ocorre variação dimensional no tamanho dos poros da telha em função
- da variação da temperatura.
+
+\color red
+Não ocorre variação dimensional no tamanho dos poros da telha em função da variação da temperatura.
 \end_layout
 
 \begin_layout Enumerate
+
+\color red
 O coeficiente de condução 
 \begin_inset Formula $k(h)$
 \end_inset
 
- leva em consideração a transferência de calor devido a diferença de temperatura
- e a transferência de conteúdo de líquido entre os volumes de controle.
+ leva em consideração a transferência de calor devido a diferença de temperatura e a transferência de conteúdo de líquido entre os volumes de controle.
 \end_layout
 
 \begin_layout Enumerate
+
+\color red
 Nas medições dos valores de 
 \begin_inset Formula $wl$
 \end_inset
 
-(conteúdo de massa mássico) são desconsideradas quaisquer variações decorrentes
- de mudanças no formato dos poros.
+(conteúdo de massa mássico) são desconsideradas quaisquer variações decorrentes de mudanças no formato dos poros.
 \end_layout
 
 \begin_layout Section
+
+\color red
 Intrumentos
 \begin_inset CommandInset label
 LatexCommand label
@@ -926,12 +1351,19 @@ name "sec:Intrumentos"
 \end_layout
 
 \begin_layout Standard
-Apresenta-se nesta seção os materiais, equipamentos e sotfwares utilizados.
+
+\color red
+Apresenta-se nesta seção os materiais,
+ equipamentos e sotfwares utilizados.
 \end_layout
 
 \begin_layout Subsection
+
+\color red
 Materiais
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -943,7 +1375,7 @@ Materiais
 
 \begin_inset CommandInset label
 LatexCommand label
-name "sub:Materiais"
+name "subsec:Materiais"
 
 \end_inset
 
@@ -951,28 +1383,36 @@ name "sub:Materiais"
 \end_layout
 
 \begin_layout Itemize
-Materiais utilizados nos experimentos (ex: reagentes).
- Como foram obtidos/selecionados, classificados.
+
+\color red
+Materiais utilizados nos experimentos (ex:
+ reagentes).
+ Como foram obtidos/selecionados,
+ classificados.
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Exemplo:
 \end_layout
 
 \begin_layout Itemize
-Fiz ensaios de adsorção e dessorção no mestrado os mesmos usavam sais com
- pureza PA.
- Foi colocada tabela com as características dos sais usados, isto viabiliza
- reprodução dos experimentos.
+
+\color red
+Fiz ensaios de adsorção e dessorção no mestrado os mesmos usavam sais com pureza PA.
+ Foi colocada tabela com as características dos sais usados,
+ isto viabiliza reprodução dos experimentos.
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 \begin_inset Note Note
 status open
 
 \begin_layout Plain Layout
-sempre prever que o ensaio pode dar errado e que vai precisar de mais reagente...ou
- outro material utilizado
+sempre prever que o ensaio pode dar errado e que vai precisar de mais reagente...ou outro material utilizado
 \end_layout
 
 \end_inset
@@ -981,8 +1421,12 @@ sempre prever que o ensaio pode dar errado e que vai precisar de mais reagente..
 \end_layout
 
 \begin_layout Subsection
+
+\color red
 Equipamentos
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -994,7 +1438,7 @@ Equipamentos
 
 \begin_inset CommandInset label
 LatexCommand label
-name "sub:Equipamentos"
+name "subsec:Equipamentos"
 
 \end_inset
 
@@ -1002,22 +1446,27 @@ name "sub:Equipamentos"
 \end_layout
 
 \begin_layout Itemize
-Listar equipamentos, fabricantes, modelos, série.
- Isto é importante pois versões mais novas tem funcionalidades e as vezes
- precisões diferentes.
- Em alguns casos a forma como a medida é realizada sofreu alterações, o
- que significa que os resultados obtidos podem ser um pouco diferentes.
+
+\color red
+Listar equipamentos,
+ fabricantes,
+ modelos,
+ série.
+ Isto é importante pois versões mais novas tem funcionalidades e as vezes precisões diferentes.
+ Em alguns casos a forma como a medida é realizada sofreu alterações,
+ o que significa que os resultados obtidos podem ser um pouco diferentes.
  Isto deve ser comentado.
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 \begin_inset Note Note
 status open
 
 \begin_layout Plain Layout
-Como um trabalho científico precisa ser repetido e modelos diferentes de
- equipamentos podem fazer as coisas de forma diferente; é fundamental informar
- com clareza os dados dos equipamentos utilizados.
+Como um trabalho científico precisa ser repetido e modelos diferentes de equipamentos podem fazer as coisas de forma diferente;
+ é fundamental informar com clareza os dados dos equipamentos utilizados.
  Viabiliza-se desta forma a repetitibilidade do experimento.
 \end_layout
 
@@ -1027,8 +1476,12 @@ Como um trabalho científico precisa ser repetido e modelos diferentes de
 \end_layout
 
 \begin_layout Subsection
+
+\color red
 Softwares
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -1040,7 +1493,7 @@ Softwares
 
 \begin_inset CommandInset label
 LatexCommand label
-name "sub:Softwares"
+name "subsec:Softwares"
 
 \end_inset
 
@@ -1048,28 +1501,39 @@ name "sub:Softwares"
 \end_layout
 
 \begin_layout Itemize
-Listar softwares utilizados, sites, versões.
+
+\color red
+Listar softwares utilizados,
+ sites,
+ versões.
  
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Isto também é importante pois softwares tem bugs, tem diferenças entre versões
- diferentes.
- A forma de uso pode sofrer modificações; o formato dos arquivos de entrada/saíd
-a podem sofrer modificações.
+
+\color red
+Isto também é importante pois softwares tem bugs,
+ tem diferenças entre versões diferentes.
+ A forma de uso pode sofrer modificações;
+ o formato dos arquivos de entrada/saída podem sofrer modificações.
  Um arquivo antigo pode não mais funcionar.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
+
+\color red
 \begin_inset Note Note
 status open
 
 \begin_layout Plain Layout
-Como um trabalho científico precisa ser repetido e diferentes softwares
- podem fazer as coisas de forma diferente; é fundamental informar com clareza
- os dados dos softwares utilizados (incluindo versão).
+Como um trabalho científico precisa ser repetido e diferentes softwares podem fazer as coisas de forma diferente;
+ é fundamental informar com clareza os dados dos softwares utilizados (incluindo versão).
  Viabiliza-se desta forma a repetitibilidade das simulações.
 \end_layout
 
@@ -1079,8 +1543,12 @@ Como um trabalho científico precisa ser repetido e diferentes softwares
 \end_layout
 
 \begin_layout Section
+
+\color red
 Dados/Amostras
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -1100,50 +1568,69 @@ name "sec:Dados"
 \end_layout
 
 \begin_layout Itemize
-Faça cálculos para definir a quantidade mínima necessária de amostras, primeiro
- considerando o caso ideal, em que tudo da certo.
- A seguir considere a ocorrência de amostras danificadas e a necessidade
- de repetir alguns ensaios.
+
+\color red
+Faça cálculos para definir a quantidade mínima necessária de amostras,
+ primeiro considerando o caso ideal,
+ em que tudo da certo.
+ A seguir considere a ocorrência de amostras danificadas e a necessidade de repetir alguns ensaios.
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Indicar a origem dos dados/amostras (local/período/contatos fornecedor).
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Como foram/serão obtidos.
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Como serão organizados e classificados.
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Como serão analisados e usados nos processos.
 \end_layout
 
 \begin_layout Itemize
-Deve-se estar atento para a questão da repetitibilidade, tanto por outros
- autores como por você mesmo - no caso de algumas amostras serem danificadas
- ou insuficientes.
+
+\color red
+Deve-se estar atento para a questão da repetitibilidade,
+ tanto por outros autores como por você mesmo - no caso de algumas amostras serem danificadas ou insuficientes.
 \end_layout
 
 \begin_layout Itemize
-Se tiver algumas amostras disponíveis, faça estudos pilotos com o objetivo
- de testar os equipamentos, procedimentos e metodologia adotada.
+
+\color red
+Se tiver algumas amostras disponíveis,
+ faça estudos pilotos com o objetivo de testar os equipamentos,
+ procedimentos e metodologia adotada.
  Mas tome o cuidado para não transformar o piloto em resultado final.
  
 \end_layout
 
 \begin_layout Itemize
-Note que quando for submeter o resultado do seu trabalho a uma revista é
- possível que algum revisor peça novos experimentos.
+
+\color red
+Note que quando for submeter o resultado do seu trabalho a uma revista é possível que algum revisor peça novos experimentos.
  Considere isso!
 \end_layout
 
 \begin_layout Section
+
+\color red
 Experimentos
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -1163,12 +1650,18 @@ name "sec:Experimentos-Ensaios-e-Simulacoes"
 \end_layout
 
 \begin_layout Standard
+
+\color red
 Nesta seção .
 \end_layout
 
 \begin_layout Subsection
+
+\color red
 Ensaios
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -1180,7 +1673,7 @@ Ensaios
  laboratoriais
 \begin_inset CommandInset label
 LatexCommand label
-name "sub:Ensaios-laboratoriais"
+name "subsec:Ensaios-laboratoriais"
 
 \end_inset
 
@@ -1188,53 +1681,81 @@ name "sub:Ensaios-laboratoriais"
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Sobre inovação em ensaios laboratoriais
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-O leiaute do experimento pode ser inovador, ou pode repetir outros trabalhos
- (para testes e validações, variações e comparações).
+
+\color red
+O leiaute do experimento pode ser inovador,
+ ou pode repetir outros trabalhos (para testes e validações,
+ variações e comparações).
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 A inovação pode estar no 
 \emph on
 design
 \emph default
- do experimento, seja no redesenho do experimento todo, seja no desenvolvimento
- ou uso de novos elementos no equipamento (como o desenvolvimento e substituição
- de peças).
+ do experimento,
+ seja no redesenho do experimento todo,
+ seja no desenvolvimento ou uso de novos elementos no equipamento (como o desenvolvimento e substituição de peças).
  
 \end_layout
 
 \begin_layout Itemize
-A inovação também pode estar na formulação de novas amostras, no caso de
- amostras compostas, como exemplo novas composições de fluidos de perfuração.
+
+\color red
+A inovação também pode estar na formulação de novas amostras,
+ no caso de amostras compostas,
+ como exemplo novas composições de fluidos de perfuração.
  
 \end_layout
 
 \begin_layout Itemize
-Note que se você esta usando equipamentos de mercado, comuns nos laboratórios
- de engenharia, não existe nenhuma inovação.
+
+\color red
+Note que se você esta usando equipamentos de mercado,
+ comuns nos laboratórios de engenharia,
+ não existe nenhuma inovação.
 \end_layout
 
 \begin_layout Itemize
-A coleta de uma amostra diferente, numa região diferente, também não se
- caracteriza como algo inovador.
+
+\color red
+A coleta de uma amostra diferente,
+ numa região diferente,
+ também não se caracteriza como algo inovador.
  
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
+
+\color red
 Uma exceção seria desenvolver uma nova metodologia de coleta das amostras,
- por exemplo, quando se pretende reduzir algum tipo de contaminação das
- amostras.
+ por exemplo,
+ quando se pretende reduzir algum tipo de contaminação das amostras.
 \end_layout
 
 \end_deeper
 \end_deeper
 \begin_layout Itemize
+
+\color red
 Listar ensaios a serem realizados.
  Caso necessário indicar ordem.
 \begin_inset Note Note
@@ -1250,65 +1771,100 @@ Na maioria dos casos a ordem é fundamental!
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Definir os procedimentos experimentais (principalmente as inovações).
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-É fundamental a criação de um roteiro (sequência) para a realização dos
- experimentos, de forma a diminuir os riscos de erros.
+
+\color red
+É fundamental a criação de um roteiro (sequência) para a realização dos experimentos,
+ de forma a diminuir os riscos de erros.
  
 \end_layout
 
 \begin_layout Itemize
-Verifique se os ensaios a serem realizados tem alguma norma, nacional -
- ABNT, ou internacional - ISO.
+
+\color red
+Verifique se os ensaios a serem realizados tem alguma norma,
+ nacional - ABNT,
+ ou internacional - ISO.
  Caso tenha siga rigorosamente os procedimentos definidos na norma.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
+
+\color red
 Deve-se tomar todos os cuidados possíveis na sua instalação dos equipamentos,
  siga as recomendações dos fabricantes.
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Informar a necessidade de pré-ensaios e calibração dos equipamentos.
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
+
+\color red
 Sempre calibre os equipamentos antes de uma bateria de ensaios.
  Ensaios sem calibração não tem valor.
- Ou seja, calibre antes e não depois de identificar/constatar problemas!
+ Ou seja,
+ calibre antes e não depois de identificar/constatar problemas!
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-Informar como os resultados dos ensaios serão classificados, analisados
- e validados.
+
+\color red
+Informar como os resultados dos ensaios serão classificados,
+ analisados e validados.
  Tome como referência outros trabalhos científicos da área.
- O normal é gerar as tabelas e gráficos usando o mesmo formato dos outros
- autores.
+ O normal é gerar as tabelas e gráficos usando o mesmo formato dos outros autores.
  
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Fazer um gráfico ou tabela mais colorido ou com formatação diferente não
- ajuda em nada, na verdade só dificulta a comparação de resultados!
+
+\color red
+Fazer um gráfico ou tabela mais colorido ou com formatação diferente não ajuda em nada,
+ na verdade só dificulta a comparação de resultados!
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-Deve-se estar preparado para erros nas experiências, o que leva a necessidade
- de conseguir/comprar uma quantidade extra de insumos e amostras, para sua
- repetição.
+
+\color red
+Deve-se estar preparado para erros nas experiências,
+ o que leva a necessidade de conseguir/comprar uma quantidade extra de insumos e amostras,
+ para sua repetição.
 \end_layout
 
 \begin_layout Subsection
+
+\color red
 Simulações
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -1320,7 +1876,7 @@ Simulações
  computacionais
 \begin_inset CommandInset label
 LatexCommand label
-name "sub:Simulações-computacionais"
+name "subsec:Simulações-computacionais"
 
 \end_inset
 
@@ -1328,95 +1884,157 @@ name "sub:Simulações-computacionais"
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Sobre inovação em modelagem numérica-computacional
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Note que se você esta usando softwares de mercado, comuns nos laboratórios
- de engenharia, não existe nenhuma inovação.
+
+\color red
+Note que se você esta usando softwares de mercado,
+ comuns nos laboratórios de engenharia,
+ não existe nenhuma inovação.
  Não existe inovação apenas na mudança dos parâmetros de uma simulação.
- A inovação seria desenvolver novos modelos físico-matemáticos, sua discretizaçã
-o, implementação, testes e documentação.
- A inovação seria usar modelos de discretização diferentes, com novos layouts.
+ A inovação seria desenvolver novos modelos físico-matemáticos,
+ sua discretização,
+ implementação,
+ testes e documentação.
+ A inovação seria usar modelos de discretização diferentes,
+ com novos layouts.
  A inovação seria a implementação usando recursos computacionais inovadores,
- algoritmos que visem otimizar memória e/ou tempo de processamento, como
- exemplo uso de modernas técnicas de processamento paralelo e concorrente.
+ algoritmos que visem otimizar memória e/ou tempo de processamento,
+ como exemplo uso de modernas técnicas de processamento paralelo e concorrente.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
+
+\color red
 Sobre validação na modelagem numérica-computacional
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-a validação dos modelos passa por diversas etapas, incluindo:
+
+\color red
+a validação dos modelos passa por diversas etapas,
+ incluindo:
 \end_layout
 
 \begin_layout Itemize
-a validação do modelo físico, 
-\end_layout
 
-\begin_layout Itemize
-a validação das equações, isto é, as equações correspondem ao modelo físico.
+\color red
+a validação do modelo físico,
  
 \end_layout
 
 \begin_layout Itemize
-a validação das discretizações realizadas, elas estão corretas? 
+
+\color red
+a validação das equações,
+ isto é,
+ as equações correspondem ao modelo físico.
+ 
 \end_layout
 
 \begin_layout Itemize
+
+\color red
+a validação das discretizações realizadas,
+ elas estão corretas?
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\color red
 o modelo numérico adotado é adequado para este tipo de problema?
 \end_layout
 
 \begin_layout Itemize
-a implementação computacional (programa) esta correta? 
+
+\color red
+a implementação computacional (programa) esta correta?
+ 
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-foram eliminados os bugs? 
+
+\color red
+foram eliminados os bugs?
+ 
 \end_layout
 
 \begin_layout Itemize
-existem testes para casos simples? 
+
+\color red
+existem testes para casos simples?
+ 
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 os dados de entrada foram verificados?
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 foram adicionadas saídas parciais para chegar problemas de convergência,
  instabilidades numéricas?
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 .
 \end_layout
 
 \end_deeper
 \end_deeper
 \begin_layout Itemize
-Inclua em apêndice informações de como o software pode ser acessado, baixado,
+
+\color red
+Inclua em apêndice informações de como o software pode ser acessado,
+ baixado,
  compilado e instalado.
- Se for um software de sua autoria, fruto do trabalho, coloque em DVD anexado
- as cópias do trabalho enviado para banca (e final).
+ Se for um software de sua autoria,
+ fruto do trabalho,
+ coloque em DVD anexado as cópias do trabalho enviado para banca (e final).
 \end_layout
 
 \begin_layout Itemize
-Informar como a instalação do software será testada (testes básicos para
- verificar se foi corretamente instalado e se funciona para casos mais simples).
+
+\color red
+Informar como a instalação do software será testada (testes básicos para verificar se foi corretamente instalado e se funciona para casos mais simples).
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Informar como serão feitas análises de sensibilidade.
  O objetivo é definir a variação dos dados de entrada e o número de simulações.
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Listar previamente as simulações que serão realizadas e seus objetivos.
 \begin_inset Note Note
 status open
@@ -1431,34 +2049,46 @@ a ideia é evitar que o aluno saia fazendo centenas de simulações inúteis!
 \end_layout
 
 \begin_layout Itemize
+
+\color red
 Informar formato dos resultados.
- Pode-se adicionar no apêndice que fala da instalação do software, exemplos
- de arquivos de entrada e saída.
+ Pode-se adicionar no apêndice que fala da instalação do software,
+ exemplos de arquivos de entrada e saída.
 \end_layout
 
 \begin_layout Itemize
-Informar como os resultados das simulações serão classificados, analisados
- e validados.
+
+\color red
+Informar como os resultados das simulações serão classificados,
+ analisados e validados.
 \end_layout
 
 \begin_layout Itemize
-Note que estes passos devem seguir exemplos de outros autores, por exemplo,
- o formato de entrada/saída dos resultados deve ser, na medida do possível,
+
+\color red
+Note que estes passos devem seguir exemplos de outros autores,
+ por exemplo,
+ o formato de entrada/saída dos resultados deve ser,
+ na medida do possível,
  compatível com outros softwares.
 \end_layout
 
 \begin_layout Itemize
-Se você usou um software comercial inacessível para os membros da banca
- ou terceiros - possíveis leitores do seu trabalho, isto complica muito
- a questão da possibilidade da banca verificar seu trabalho e a possibilidade
- de outros autores no futuro darem continuidade ao trabalho.
- De fato, muitas revistas não aceitam artigos que façam referência a softwares
- comerciais.
+
+\color red
+Se você usou um software comercial inacessível para os membros da banca ou terceiros - possíveis leitores do seu trabalho,
+ isto complica muito a questão da possibilidade da banca verificar seu trabalho e a possibilidade de outros autores no futuro darem continuidade ao trabalho.
+ De fato,
+ muitas revistas não aceitam artigos que façam referência a softwares comerciais.
 \end_layout
 
 \begin_layout Section
+
+\color red
 Estudos Estatísticos
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -1478,27 +2108,36 @@ name "sec:Estudos-Estatisticos"
 \end_layout
 
 \begin_layout Itemize
-Testes e validações: Indicar como os resultados serão processados e analisados.
+
+\color red
+Testes e validações:
+ Indicar como os resultados serão processados e analisados.
 \end_layout
 
 \begin_layout Itemize
-Indicar quais métodos e estudos estatísticos serão realizados sobre os dados
- levantados.
- Isto é, tipo de análise estatística.
- Exemplo, média e desvio padrão; testes de hipóteses;...; análise de variância;...
+
+\color red
+Indicar quais métodos e estudos estatísticos serão realizados sobre os dados levantados.
+ Isto é,
+ tipo de análise estatística.
+ Exemplo,
+ média e desvio padrão;
+ testes de hipóteses;...;
+ análise de variância;...
 \end_layout
 
 \begin_layout Itemize
-Indicar critérios para verificação dos erros envolvidos (limites dos erros)
- e a necessidade ou não de novos ensaios/simulações, novos levantamentos
- de dados....
+
+\color red
+Indicar critérios para verificação dos erros envolvidos (limites dos erros) e a necessidade ou não de novos ensaios/simulações,
+ novos levantamentos de dados....
 \end_layout
 
 \begin_layout Itemize
-A questão da repetitividade do experimento e de um número mínimo de execuções
- é fundamental num trabalho para que o mesmo possa ser considerado sério.
- Note que nos casos em que temos poucos resultados não poderemos fazer generaliz
-ações por causa da falta de dados.
+
+\color red
+A questão da repetitividade do experimento e de um número mínimo de execuções é fundamental num trabalho para que o mesmo possa ser considerado sério.
+ Note que nos casos em que temos poucos resultados não poderemos fazer generalizações por causa da falta de dados.
  .
 \end_layout
 
