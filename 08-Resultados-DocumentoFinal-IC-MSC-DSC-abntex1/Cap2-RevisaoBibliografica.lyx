@@ -184,7 +184,34 @@ Falar como que se faz a injecao,
 \end_layout
 
 \begin_layout Standard
-Em campos petrolíferos convencionais,
+
+\series bold
+\color blue
+Falar sobre o que é o fator de recuperação
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+O fator total de recuperação de petróleo do reservatório é calculado pela fórmula 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:FatorRecuperacao"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ 
+\color green
+(Agarwal et al 2017)
+\color inherit
+ Em campos petrolíferos convencionais,
  o fator de recuperação (FR) médio de um reservatório é de 40%,
  conduzindo à adoção de métodos especiais a fim de recuperar o óleo remanescente na formação após a aplicação de técnicas convencionais.
  Nessa etapa,
@@ -205,6 +232,17 @@ literal "false"
 LatexCommand cite
 key "ALADASANI_2011"
 literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+FR=\frac{\text{Volume de petróleo recuperado}}{\text{\ensuremath{\text{Volume original de petróleo no reservatório}}}}\label{eq:FatorRecuperacao}
+\end{equation}
 
 \end_inset
 
@@ -905,7 +943,7 @@ literal "false"
 \begin_layout Standard
 
 \color blue
-PPRECISA SER FALADO DO DIAGRAMA TERNÁRIO,
+PRECISA SER FALADO DO DIAGRAMA TERNÁRIO,
  mas não dos hidrocarbonetos e sim focar no CO2 - Chapter 3 enhaced oil recovery using Co2 (Kamali and Cinar (2014),Co-optimizing enhanced oil recovery and CO2 storage by simultaneous water and CO2 injection.pdf) Diagrama ternario,
  oq acontece cm os bancos,
  com as coisas,
@@ -996,6 +1034,15 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+
+\color blue
+Os mecanismos que controlam a recuperação terciária de óleo com CO₂.
+ A segregação gravitacional do CO₂ e da água é uma característica dominante desses processos.
+ A recuperação de óleo é controlada pela segregação gravitacional,
+ particularmente pelo ponto em que os fluidos deixam de fluir juntos.
+\end_layout
+
+\begin_layout Standard
 Dentre os gases utilizados para a injeção na RAP,
  encontram-se o dióxido de carbono,
  gases de nitrogênio e hidrocarbonetos,
@@ -1018,7 +1065,9 @@ Uma vez que a pressão mínima de miscibilidade (MMP - Minimum Miscibility Press
  muitos projetos estão utilizando a CO₂-RAP por métodos miscíveis.
  
 \color blue
-FALAR COMO A PRESSÃO MINIMA DE MISCIBILIDADE INFLUENCIA (USGS)
+FALAR COMO A PRESSÃO MINIMA DE MISCIBILIDADE INFLUENCIA (USGS,
+ rosa,
+ lake)
 \color inherit
  
 \color cyan
@@ -1128,6 +1177,21 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+
+\color blue
+A recuperação avançada de petróleo com CO₂ (CO₂-EOR) utiliza ciclos de injeção alternada de água e gás,
+ chamados WAG (Water-Alternating-with-Gas),
+ para controlar a mobilidade do CO₂ (ou seja,
+ evitar que ele se espalhe rápido demais ou de forma desordenada dentro do reservatório) e melhorar a conformidade da inundação de CO₂ (inundação significa o processo de injetar CO₂ em grande quantidade dentro do reservatório para empurrar o óleo que ainda está preso nos poros da rocha,
+ como se fosse um “empurrão em massa”).
+ Esse método também ajuda a enfrentar problemas de obstrução (clogging,
+ quando os poros da rocha ficam bloqueados) e incrustação (scale,
+ depósitos minerais que atrapalham o fluxo) no reservatório já depletado (ou seja,
+ que já teve grande parte do óleo produzido).
+ (DAI EI AL)
+\end_layout
+
+\begin_layout Standard
 O método apresenta vantagens econômicas ao reduzir a quantidade de gás necessária no processo,
  mas os altos custos de completação,
  os problemas de segregação gravitacional e as condições operacionais desafiadoras aumentam sua complexidade.
@@ -1195,10 +1259,138 @@ name "fig:Processo_CO2-EOR"
 \end_layout
 
 \begin_layout Section
-Simulação Solvente Todd & Longstaff
+Armazenamento Geológico de CO₂ em Reservatórios de Petróleo
 \end_layout
 
 \begin_layout Standard
+COLOCAR AS EQUAÇÕES DE TRANSFERENCIA E ACUMULO DE MASSA DO MODELO BLACK OIL.
+ EM (Agarwal et al 2017) ELES COLOCARAM EQUAÇÕES MAIS COMPLEXAS,
+ O PROFESSOR DISSE QUE PODE SER AS SIMPLIFICADAS DO BLACK OIL.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-Principais mecanismos de armazenamento e escalas temporais,
+ etc.
+ Determinação da eficiência do armazenamento.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\color blue
+- Formas de o co2 ficar aprisionado na rocha,
+ mineralizado,
+ dissolvido na água,
+ etc.
+ (srccs):
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-O vermelho carbon dioxide (srccs) tem parte teorica importante sobre (cap5) underground storage,diz como se armazena o co2 geologicamente
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-Nao da pra estudar o efeito da dissolucao do co2 na agua pq n vamos considerar agua na fase nao molhante
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-Dai et al - An Integrated Framework for Optimizing CO2 Sequestration and Enhanced Oil Recovery trata tanto do eor quanto sequestro (prof marcou no arquivo essas coisas)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-Jenssen et al (2005),
+ Increasing CO2 storage in oil recovery
+\end_layout
+
+\begin_layout Standard
+ESCRITA AQUI ABAIXO
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- O dióxido de carbono (CO₂) tem sido armazenado em reservatórios de petróleo por meio de tecnologias de recuperação avançada (EOR) há mais de 40 anos.
+ Há um interesse renovado em armazenar CO₂ em locais de EOR porque o programa de Captura e Armazenamento de Carbono (CCS) do Departamento de Energia dos EUA foi modificado para incluir um componente de utilização (CCUS,
+ Captura,
+ Utilização e Armazenamento de Carbono).
+ Atualmente,
+ o CO₂-EOR responde por cerca de 5% da produção total de petróleo bruto dos Estados Unidos.(dai et al)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-Usar CO₂ no processo de recuperação de petróleo pode ajudar a manter a pressão nos poros do reservatório e reduzir o risco de sismicidade induzida,
+ que normalmente é uma preocupação em projetos de armazenamento geológico em larga escala de CO₂ em formações salinas.(Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\color blue
+- Formas de o co2 ficar aprisionado na rocha,
+ mineralizado,
+ dissolvido na água,
+ etc.
+ (srccs):
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Uma vez que o CO₂ é injetado na formação geológica,
+ ele passa por quatro mecanismos distintos de aprisionamento para assegurar o armazenamento permanente dentro do reservatório.
+ Esses mecanismos são categorizados como aprisionamento estrutural,
+ aprisionamento residual,
+ aprisionamento por solubilidade e aprisionamento mineral.
+ (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Section
+Simulação de Reservatórios e Solvente Todd & Longstaff
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Devido às grandes dimensões físicas dos reservatórios e aos longos períodos de tempo envolvidos nos projetos de CCUS em escala industrial,
+ não é viável analisá-los empiricamente para cada campo de petróleo de interesse.
+ Para estudar os efeitos da injeção de CO₂ em um grande reservatório ao longo de um longo período,
+ as simulações numéricas oferecem a única alternativa viável.
+ (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Os processos pertinentes a serem considerados para simular com precisão EOR incluem a migração do CO₂ através do reservatório e a consequente migração de petróleo,
+ gás e/ou água para fora do reservatório,
+ dependendo da 
+\color black
+taxa e da pressão de injeção de CO₂
+\color blue
+,
+ bem como da 
+\color magenta
+pressão de fratura da formação
+\color blue
+.
+ (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
 black oil:
  da p colocar do proprio manual do opm o resumo do modelo blackoil,
  falar no sentido da simulacao.
@@ -1206,7 +1398,7 @@ black oil:
 
 \begin_layout Standard
 
-\color blue
+\color red
 O professor disse que temos que achar um argumento que nos permita a utilização desse modelo.
  Que basicamente é tratar o CO2 como se fosse solvente,
  porque a temperatura e pressao em que trabalhamos nesses reservatórios normalmente é tal tal tal,
@@ -1233,7 +1425,17 @@ Esse artigo está usando um valor fixo de fator de mistura W e alterando a visco
 No caso de processos de WAG (Water-Alternating-Gas),
  como a água é naturalmente mais viscosa que o CO₂,
  essa alternância tende a melhorar a estabilidade do deslocamento,
- equilibrando o mobility ratio e reduzindo a tendência ao fingering
+ equilibrando o mobility ratio e reduzindo a tendência ao fingering 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -1934,43 +2136,270 @@ se,
  o solvente remanescente é considerado imóvel e as propriedades são obtidas diretamente das tabelas de dados de entrada de forma convencional.
 \end_layout
 
-\begin_layout Section
-Armazenamento Geológico de Co₂ em Reservatórios de Petróleo
+\begin_layout Standard
+
+\color blue
+- O problema fundamental na simulação de um sistema de EOR é determinar a quantidade total de petróleo líquido que pode ser recuperada de um reservatório por meio da injeção de CO₂ e a quantidade correspondente de CO₂ que pode ser injetada e armazenada no reservatório.
+ (Agarwal et al 2017)
 \end_layout
 
 \begin_layout Standard
 
+\series bold
 \color blue
-- Formas de o co2 ficar aprisionado na rocha,
- mineralizado,
- dissolvido na água,
+Diversos estudos foram feitos por simulação pra estudar o CO2 EOR e CCUS,
+ como tal que estudou isso,
+ tal que estudou aquilo,
  etc.
- (srccs)
 \end_layout
 
 \begin_layout Standard
 
 \color blue
--O vermelho carbon dioxide (srccs) tem parte teorica importante sobre (cap5) underground storage,diz como se armazena o co2 geologicamente
+- 
+\series bold
+\color black
+Dai et al
+\series default
+\color blue
+,
+ para avaliar quantitativamente os principais parâmetros operacionais e técnicos neste campo,
+ definiu um conjunto de funções objetivo para pós-processar os resultados da simulação de Monte Carlo e derivar superfícies de resposta.
+ Esses objetivos buscam maximizar (1) a quantidade líquida de CO₂ injetado (isto é,
+ a diferença entre o CO₂ bruto injetado e o CO₂ produzido,
+ que é diretamente equivalente ao CO₂ armazenado) e (2) a produção acumulada de óleo após cinco anos,
+ ou seja:
 \end_layout
 
 \begin_layout Standard
 
 \color blue
--Nao da pra estudar o efeito da dissolucao do co2 na agua pq n vamos considerar agua na fase nao molhante
+\begin_inset Formula 
+\begin{equation}
+\text{Objetivo 1}=\max_{p\in R}\sum_{i=1}^{N_{t}}\{C_{i}^{\text{inj}}(p)-C_{i}^{\text{prd}}(p)\}\Delta t_{i}\label{eq:Obj1}
+\end{equation}
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
 
 \color blue
--Dai et al - An Integrated Framework for Optimizing CO2 Sequestration and Enhanced Oil Recovery trata tanto do eor quanto sequestro (prof marcou no arquivo essas coisas)
+\begin_inset Formula 
+\begin{equation}
+\text{Objetivo 2}=\max_{p\in R}\sum_{i=1}^{N_{t}}q_{i}(p)\Delta t_{i}\label{eq:Obj1-2}
+\end{equation}
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
 
 \color blue
--Jenssen et al (2005),
- Increasing CO2 storage in oil recovery
+onde
+\color inherit
+ 
+\begin_inset Formula $p$
+\end_inset
+
+
+\color blue
+ representa o parâmetro operacional,
+
+\color inherit
+ 
+\begin_inset Formula $R$
+\end_inset
+
+
+\color blue
+ é o espaço de parâmetros,
+
+\color inherit
+ 
+\begin_inset Formula $N_{t}$
+\end_inset
+
+
+\color blue
+ é o número de períodos de tempo,
+
+\color inherit
+ 
+\begin_inset Formula $C_{i}^{inj}$
+\end_inset
+
+
+\color blue
+ e
+\color inherit
+ 
+\begin_inset Formula $C_{i}^{prd}$
+\end_inset
+
+
+\color blue
+ são as taxas de injeção e produção de CO₂,
+ respectivamente,
+ no período
+\color inherit
+ 
+\begin_inset Formula $i$
+\end_inset
+
+
+\color blue
+,
+
+\color inherit
+ 
+\begin_inset Formula $\Delta t_{i}$
+\end_inset
+
+
+\color blue
+ é a duração (em dias) do período
+\color inherit
+ 
+\begin_inset Formula $i$
+\end_inset
+
+
+\color blue
+,
+ e
+\color inherit
+ 
+\begin_inset Formula $q_{i}$
+\end_inset
+
+
+\color blue
+ é a taxa de produção de óleo no período
+\color inherit
+ 
+\begin_inset Formula $i$
+\end_inset
+
+
+\color blue
+.
+ Ao desenvolver superfícies de resposta para os objetivos escolhidos,
+ conduzimos uma análise estatística para estimar a distância ótima de injeção de CO₂ e a razão de tempo para a injeção alternada de água e CO₂ no campo de Farnsworth.
+
+\color magenta
+ In reservoir simulations the WAG injection scheme is designed to identify the best time ratio 
+\begin_inset Formula $R_{WAG}$
+\end_inset
+
+ for alternatively injecting CO2 gas and water within each time period or cycle (such as 10 or 30 days).
+ This injection ratio is calculated as
+\color inherit
+ 
+\begin_inset Formula $R_{WAG}=\frac{\text{CO}_{2}\text{ injection time (days)}}{\text{water injection time (days)}}$
+\end_inset
+
+
+\color magenta
+.
+ When the sampled ratio changes,
+ the WAG scheme is changed correspondingly.
+ The numerical model sizes and grid numbers are varied with the sampled injection distances and reservoir thicknesses.
+ VAMOS USAR SE FORMOS VARIAR ESSAS PROPRIEDADES PRA VER A MELHOR MANEIRA.
+ For each realization,
+ postprocessing is conducted to compute the two objective functions or output variables:
+ net CO2 injection amount and cumulative oil production over the years.
+ (dai et al)
+\color blue
+ Os resultados encontrados por dai et al foram que a injeção líquida de CO₂ é mais sensível à permeabilidade do reservatório,
+ à razão de tempo do ciclo WAG (injeção alternada de água e gás) e à distância entre os poços de injeção e produção.
+ A porosidade e a profundidade do reservatório também têm impacto substancial sobre a injeção líquida de CO₂.
+ A produção acumulada de óleo no ano final é controlada principalmente pela permeabilidade do reservatório e pela distância de injeção,
+ além da profundidade,
+ da espessura e da razão de tempo do ciclo WAG.
+ A permeabilidade,
+ a porosidade,
+ a profundidade e a espessura são parâmetros intrínsecos do reservatório,
+ enquanto a 
+\color black
+distância de injeção e a razão WAG
+\color blue
+ são parâmetros operacionais.
+ Esses parâmetros operacionais 
+\color black
+devem ser otimizados de forma diferente
+\color blue
+ do que ocorre em sistemas tradicionais de recuperação avançada (EOR),
+ para 
+\color black
+melhorar a eficiência dos sistemas de CO₂-EOR
+\color blue
+.A distância de injeção e a razão WAG foram analisadas separadamente.
+ 
+\color magenta
+Note que,
+ quando as superfícies de resposta desenvolvidas foram usadas para plotar as duas funções objetivo em função dos parâmetros operacionais,
+ foram atribuídos valores médios para os parâmetros intrínsecos do reservatório (listados na Tabela 1).
+ Para maximizar tanto a produção de óleo quanto a injeção de CO₂,
+ os poços injetores devem ser localizados a aproximadamente 295 m do poço produtor (Figura 3a).
+ Se a distância de injeção for menor que isso,
+ mais CO₂ injetado seria produzido pelo poço produtor,
+ a produção acumulada de óleo seria reduzida e a quantidade líquida de armazenamento de CO₂ diminuiria.
+ Por outro lado,
+ se a distância for maior que 295 m,
+ a taxa de recuperação avançada de óleo diminuiria.
+ Os valores ótimos da razão WAG são diferentes para as duas funções objetivo:
+ 3,5 e 6,5,
+ respectivamente (Figura 3b).
+ Quando a razão WAG é maior que 3,5,
+ a taxa de produção acumulada de óleo começa a diminuir levemente,
+ enquanto a taxa de injeção líquida de CO₂ continua aumentando até atingir 6,5.
+ Um valor ideal da razão WAG deve estar entre 5 e 6,5 para equilibrar ambas as funções objetivo.
+ Os resultados bidimensionais mostrados nos painéis c e d da Figura 3 confirmam a distância ótima de injeção (295 m) obtida a partir da abordagem unidimensional e refinam a faixa da razão temporal do WAG.
+ Os resultados indicam que uma razão de tempo entre 5 e 6 será razoável,
+ o que representa um tempo de injeção de CO₂ de aproximadamente 83–85% durante um ciclo completo de WAG.(dai et al)
+\end_layout
+
+\begin_layout Standard
+- (
+\series bold
+\color black
+Agarwal et al 2017
+\series default
+\color inherit
+) 
+\color blue
+fez isso isso e isso
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+De acordo com Agarwal et al 2017 em um domínio computacional dividido em três camadas,
+ a injeção de CO₂ no reservatório ocorrendo na camada mais baixa e a produção de petróleo acontecendo nos cantos externos em todas as três camadas,
+ é gerada uma configuração que reduz a produção de CO₂ ao mesmo tempo em que alcança a máxima produção de petróleo através de todas as camadas.
+ (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Agarwal et al.
+ (2017) dizem que a simulação deve ser interrompida quando o gas to oil ratio (GOR) —
+ que é a razão entre o volume de gás que sai dos poços produtores e o volume de óleo recuperado —
+ ultrapassa o valor de 5.000.
+ Isso ocorre porque,
+ nesse ponto,
+ há uma contaminação significativa na corrente de produção devido ao escoamento de CO₂ pelo poço,
+ o que compromete a eficiência da recuperação de óleo.
+\end_layout
+
+\begin_layout Standard
+TNAVIGATOR
 \end_layout
 
 \begin_layout Standard

@@ -159,6 +159,33 @@ EM VERMELHO O QUE VEIO NO MODELO DE TCC.
 \end_layout
 
 \begin_layout Standard
+Metodologia:
+ Modelos base 2D e 3D,
+ formados por um quadrante de um arranjo de 5 poços,
+ com uma camada e com três camadas,
+ respectivamente.
+ No modelo 3D,
+ as porosidades e permeabilidades decrescem com a profundidade.
+ Nos dois modelos estudar o efeito da dissolução do CO₂ na água.
+ Modelos com propriedades petrofísicas e PVT similares aos campos brasileiros.
+ Hipóteses e simplificações.
+\end_layout
+
+\begin_layout Standard
+- No modelo 2D,
+ estudar a influência da estratégia de injeção:
+ Injeção contínua,
+ Injeção alternada com água (WAG) e injeção simultânea.
+\end_layout
+
+\begin_layout Standard
+- No modelo 3D,
+ estudar os efeitos da gravidade,
+ efeitos da injeção de CO₂ e de água nas camadas de fundo e nas camadas rasas (variações),
+ injeção ao longo de toda a completação (CAPICO PASSOU)
+\end_layout
+
+\begin_layout Standard
 
 \color blue
 -The hypothetical reservoirs analyzed here were constructed to incorate rock and fluid properties representative of many pre-salt oil reservoirs (porque foi explicado na introdução que os reservatorios do pre-sal têm alto indice de co2).
@@ -221,6 +248,16 @@ formation thicknesses from 15 to 40 ft.
  (CASO EU VEJA QUE MEU MODELO SÓ SE APLICA A CERTOS CASOS,
  SE AO EU GERAR OS RESULTADOS AOCNTECER ALGUMA DIVERGENCIA,
  ETC) (spe 6117)
+\color inherit
+ Para estimar as porosidades usadas,
+ podemos fazer que nem foi feito em DAI ET AL em que foi escolhido o valor no meio desses ranges,
+ e nesse trabalho foi dada uma tabela com os ranges e valores escolhidos.
+ (DAI ET AL)
+\end_layout
+
+\begin_layout Standard
+- w (Todd and Longstaff:
+ suggested that w= 0.67 for laboratory experiments and w= 0.33 for field studies.) Capico disse que é dificil prevermos isso então vamos usar um padrão.
 \end_layout
 
 \begin_layout Standard
@@ -233,13 +270,7 @@ A
  cross-section grid was used in the simulator to make the quarter-of-a-five-spot calculations.
 
 \color magenta
- Appendix B describes the runs that were carried out to
-\end_layout
-
-\begin_layout Standard
-
-\color magenta
-check the sensitivity of these calculations to grid size and grid configuration.
+ Appendix B describes the runs that were carried out to check the sensitivity of these calculations to grid size and grid configuration.
  From this sensitivity work,
  we concluded that a 25X 1X 5 grid gave an adequate number of cells and ran within an acceptable amount of computer time.
  In the 25x 1x 5 grid,
@@ -250,11 +281,124 @@ check the sensitivity of these calculations to grid size and grid configuration.
  and (2) variable AYallows for a variable area through whichgravity segregation of different-chsity fluids may occur.
 
 \color blue
- (spe 6117) 
+ (spe 6117)
 \end_layout
 
 \begin_layout Standard
-PAREI EM Description of Watered-Out Reservoirs SPE 6117
+
+\color blue
+- Em um padrão convencional de cinco pontos (Figura 1 - figura mostrando o five spot e a separação em 4 quadrantes ja q usaremos so um),
+ o poço de produção está localizado no centro,
+ cercado por quatro poços de injeção posicionados nos cantos do arranjo.
+ A heterogeneidade na área do modelo é assumida como simétrica em todos os quatro quadrantes do padrão de recuperação avançada (EOR).
+ Dessa forma,
+ apenas um quarto do padrão de cinco pontos é necessário no modelo,
+ contendo um poço de injeção e um quarto do poço de produção.
+ (dai et al)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Table 1 Physical properties and modeling parameters used in the reservoir simulator.
+ Modelo na (Agarwal et al 2017).
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Como forma de reduzir a produção de CO₂ e ao mesmo tempo alcançar a máxima produção de petróleo através de todas as camadas,
+ (Agarwal et al 2017) diz que a injeção de CO₂ no reservatório deve ocorrer na camada mais baixa e a produção de petróleo acontecendo nos cantos externos em todas as três camadas.
+ Isso será provado ao longo das simulações.
+ Primeiramente,
+ a injeção de CO₂ no reservatório ocorreu na camada mais baixa a uma taxa de 
+\color red
+5.000 MSCF/dia
+\color blue
+,
+ e a produção de petróleo acontece nos cantos externos em todas as três camadas...
+ (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- O simulador de reservatórios Tnavigator foi utilizado para simular a injeção de CO₂ e a produção de óleo e gás no campo ao longo de 
+\color red
+5
+\color blue
+ anos,
+ considerando 
+\color red
+2000
+\color blue
+ realizações.(dai et al)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Conforme estipulado por Agarwal et al.
+ s(2017),
+ para que não haja contaminação significativa na corrente de produção devido ao escoamento de CO₂ pelos poços,
+ a simulação é finalizada quando o gas to oil ratio (GOR) —
+ razão entre o volume de gás produzido e o volume de óleo recuperado —
+ ultrapassa o valor de 5.000 (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Como o CO₂ torna-se supercrítico em temperaturas acima de 31 °C e pressões de aproximadamente 72,8 atm,
+ nas condições estabelecidas do reservatório ...
+ o CO2 está em seu estado supercrítico.
+\end_layout
+
+\begin_layout Standard
+
+\color magenta
+- Oil recovery figures are shown inTable 3.
+ All thenumbers are expressed in terms of original oil in place.
+ This table shows that the total recovery from the setwosteps is not significantly affected by the variation in parametersgiven here (caso o oleo recuperado seja muito similar em todos os casos).
+ (spe 6117)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-Os aspectos usados para comparar os processos terciários de recuperação de óleo com CO₂ foram:
+ 
+\color magenta
+(1) qual dos quatro processos produziu mais óleo;
+ (2) qual processo produziu o óleo no menor tempo;
+ e (3) qual processo fez o uso mais eficiente do CO₂ injetado
+\color blue
+ 
+\color magenta
+(Quantos milhares de pés cúbicos de CO₂ devem ser injetados para cada barril de óleo que é recuperado?
+ Quantos milhares de pés cúbicos de CO₂ são produzidos para cada mil pés cúbicos de CO₂ injetados?
+ Finalmente,
+ para cada barril de CO₂ que permanece no reservatório ao final do processo,
+ qual porcentagem desse barril foi destinada a substituir o óleo terciário produzido do reservatório e qual porcentagem foi destinada a substituir a água que foi produzida durante o processo terciário.)
+\color blue
+.
+\color magenta
+(spe 6117)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Alternar 
+\color black
+distância de injeção e a razão WAG
+\color blue
+ para 
+\color black
+melhorar a eficiência dos sistemas de CO₂-EOR
+\color blue
+ - one-dimensional approach results in relation to the injection distance and the WAG ratio separately,
+ fig 3 mostrado a injeção de co2 e a com oil production plotada em razão da distancia e dps em razao do Rwag..(dai et al)
 \end_layout
 
 \begin_layout Standard
