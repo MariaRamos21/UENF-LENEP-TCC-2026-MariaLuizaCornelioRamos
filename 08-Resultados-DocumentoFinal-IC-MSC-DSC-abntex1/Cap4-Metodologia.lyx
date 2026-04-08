@@ -389,6 +389,74 @@ A
 \begin_layout Standard
 
 \color blue
+- Caso simples.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Vamos usar o que foi feito nesse artigo (secao 3),
+ para 
+\series bold
+\color black
+Analisar a injecao continua
+\series default
+\color blue
+ de diversas formas.
+ 
+\color black
+Mudar as camadas de injeção e completações
+\color blue
+ (
+\series bold
+usar o mesmo modelo base e ir alterando o injection rate e ir calculando o FR em cada caso
+\series default
+ - conclusão que queremos chegar:
+ De acordo com Agarwal et al 2017 em um domínio computacional dividido em três camadas,
+ a injeção de CO₂ no reservatório ocorrendo na camada mais baixa e a produção de petróleo acontecendo nos cantos externos em todas as três camadas,
+ é gerada uma configuração que reduz a produção de CO₂ ao mesmo tempo em que alcança a máxima produção de petróleo através de todas as camadas.
+ 
+\bar under
+É importante,
+ já que mostra que não basta aumentar a vazao de CO2 que a recuperação aumenta.
+ Mostra que pode existir uma vazão otima
+\bar default
+.
+ A otimização não é nosso foco,
+ mas este é um resultado bem interessante para comentar);
+ 
+\color black
+Em parelelo com a medida da eficiencia de recuperação,
+ mediriamos a retenção de CO2.
+
+\color blue
+ Muito provavelmente os maximos das curvas não vão coincidir
+\color black
+;
+ analisar os injections rates adequados de co2
+\color blue
+ (taxa de injecao de co2) a fim de ver os melhores resultados para o fator de recuperacao e eficiencia de producao de oleo (quanto de oleo conseguiu ser gerado com o co2 injetado).
+ 
+\color black
+Plotar tambem a eficiencia de oleo pelo tempo para 3 tipos de injections rates
+\color blue
+ para demonstrar que o 
+\bar under
+nível mais eficiente de injeção em termos de produção de petróleo por unidade de CO₂ injetado não é necessariamente aquele que resulta na maior quantidade de óleo recuperado ao longo de todo o ciclo de vida do reservatório
+\bar default
+,
+ e justificar para o limite de GOR igual a 5.000:
+ 
+\bar under
+a partir desse valor,
+ a quantidade de óleo produzida deixa de ser suficiente para justificar a continuidade da injeção de CO₂ 
+\bar default
+(Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
 - Alternar 
 \color black
 distância de injeção e a razão WAG

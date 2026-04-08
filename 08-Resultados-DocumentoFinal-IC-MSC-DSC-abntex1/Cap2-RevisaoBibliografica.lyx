@@ -2389,13 +2389,52 @@ De acordo com Agarwal et al 2017 em um domínio computacional dividido em três 
 
 \color blue
 Agarwal et al.
- (2017) dizem que a simulação deve ser interrompida quando o gas to oil ratio (GOR) —
+ (2017) fez simulações variando o injection rate,
+ e chegou à conclusão de que não é só injetar mais gás que será produzido mais óleo.
+ A simulação deve ser interrompida quando o gas to oil ratio (GOR) —
  que é a razão entre o volume de gás que sai dos poços produtores e o volume de óleo recuperado —
- ultrapassa o valor de 5.000.
+ ultrapassa um valor especifico,
+ que para o caso analisado pelo autor,
+ o valor foi de 5.000.
  Isso ocorre porque,
  nesse ponto,
  há uma contaminação significativa na corrente de produção devido ao escoamento de CO₂ pelo poço,
- o que compromete a eficiência da recuperação de óleo.
+ o que compromete a eficiência da recuperação de óleo,
+ onde a eficiência da produção de petróleo é dada por 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:EficienciaDeProducao"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\text{Eficiência da produção de óleo}=\frac{\text{Volume total de petróleo recuperado}}{\text{\ensuremath{\text{Volume total de CO₂ injetado}}}}\label{eq:EficienciaDeProducao}
+\end{equation}
+
+\end_inset
+
+
+\color blue
+Também foi mostrado pelo autor que o nível mais eficiente de injeção em termos de produção de petróleo por unidade de CO₂ injetado não é necessariamente aquele que resulta na maior quantidade de óleo recuperado ao longo de todo o ciclo de vida do reservatório.
+ Essa constatação foi obtida por meio da análise comparativa de diferentes taxas de injeção e da evolução da eficiência de produção ao longo do tempo.
+ Além disso,
+ os autores destacam a justificativa para o limite de GOR igual a 5.000:
+ a partir desse valor,
+ a quantidade de óleo produzida deixa de ser suficiente para justificar a continuidade da injeção de CO₂.
+ Por fim,
+ também é ressaltada a importância da pressão de fratura do reservatório como parâmetro crítico para avaliar a viabilidade da operação.
+ (Agarwal et al 2017)
 \end_layout
 
 \begin_layout Standard
