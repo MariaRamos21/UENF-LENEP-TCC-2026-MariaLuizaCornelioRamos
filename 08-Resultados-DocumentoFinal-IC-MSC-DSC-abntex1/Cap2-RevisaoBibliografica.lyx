@@ -154,6 +154,15 @@ Recuperação Avançada por Injeção de CO₂ e WAG
 
 \begin_layout Standard
 Em diversos cenários em que o óleo não consegue fluir naturalmente para os poços produtores ou quando deseja-se incrementar esse fluxo a fim de aumentar a produção,
+ uma vez que a recuperação primária de óleo varia entre 5 a 20% do volume de óleo originalmente presente no reservatório (
+\shape italic
+OOIP – original oil-in-place
+\shape default
+) 
+\color blue
+(USGS 2015)
+\color inherit
+,
  torna-se necessária a aplicação de forças externas e substâncias para manipular o fluido remanescente fisicamente e químicamente a fim de induzir seu movimento.
  Como solução,
  aplicam-se métodos convencionais de recuperação secundária no reservatório,
@@ -942,76 +951,6 @@ literal "false"
 
 \begin_layout Standard
 
-\color blue
-PRECISA SER FALADO DO DIAGRAMA TERNÁRIO,
- mas não dos hidrocarbonetos e sim focar no CO2 - Chapter 3 enhaced oil recovery using Co2 (Kamali and Cinar (2014),Co-optimizing enhanced oil recovery and CO2 storage by simultaneous water and CO2 injection.pdf) Diagrama ternario,
- oq acontece cm os bancos,
- com as coisas,
- ramin mohg...
- fif 12,
- 13 e 14 e Enhanced Oil Recovery Using CO2
-\end_layout
-
-\begin_layout Standard
-
-\color cyan
-Ele é usado para entender:
- miscibilidade entre CO₂ e óleo,
- troca de massa entre fases,
- enriquecimento do gás,
- vaporização de componentes do óleo.
-\end_layout
-
-\begin_layout Standard
-
-\color cyan
-O diagrama ternário ajuda a identificar:
-\end_layout
-
-\begin_layout Standard
-
-\color cyan
-Miscibilidade por vaporização
-\end_layout
-
-\begin_layout Standard
-
-\color cyan
-CO₂ retira componentes leves do óleo
-\end_layout
-
-\begin_layout Standard
-
-\color cyan
-Miscibilidade por condensação
-\end_layout
-
-\begin_layout Standard
-
-\color cyan
-CO₂ se enriquece até ficar miscível
-\end_layout
-
-\begin_layout Standard
-
-\color cyan
-Miscibilidade múltiplo-contato (MCM)
-\end_layout
-
-\begin_layout Standard
-
-\color cyan
-MAIS IMPORTANTE
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-MPM USGS
-\end_layout
-
-\begin_layout Standard
-
 \bar under
 \color black
 miscibilidade com o óleo at
@@ -1061,20 +1000,206 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-Uma vez que a pressão mínima de miscibilidade (MMP - Minimum Miscibility Pressure) do gás carbônico é menor que a dos demais gases,
+
+\color blue
+The pressure at which miscibility occurs is defined as the minimum miscibility pressure (MMP).
+ (USGS 2015)
+\color inherit
+ Uma vez que a pressão mínima de miscibilidade (MMP - Minimum Miscibility Pressure) do gás carbônico é menor que a dos demais gases,
  muitos projetos estão utilizando a CO₂-RAP por métodos miscíveis.
  
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+
 \color blue
+ De acordo com (USGS 2015),
+ a MMP também e definida como a pressão na qual mais de 80% do óleo originalmente presente no reservatório (OIP) é recuperado no momento do breakthrough do CO₂.
+ conforme mostrado na Figura 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:MMPxR_HCPV"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color blue
+,
+ a recuperação de petróleo aumenta rapidamente com o incremento da pressão e se estabiliza quando a MMP é atingida.
+ (USGS 2015)
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/MMPxR_HCPV.jpg
+	lyxscale 50
+	scale 80
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Recuperações de petróleo em função do aumento da pressão,
+ para composição e temperaturas fixas do óleo.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:MMPxR_HCPV"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color orange
 FALAR COMO A PRESSÃO MINIMA DE MISCIBILIDADE INFLUENCIA (USGS,
  rosa,
- lake)
-\color inherit
- 
-\color cyan
-Escalas de tempo da miscibilidade (srccs),
+ lake) Escalas de tempo da miscibilidade (srccs),
  imagem verde com umas curvas tipo subindo e seta pra direita.
  
-\color inherit
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+In order to fully understand CO2-EOR,
+ it is important to look at the properties of CO₂.
+ A pressão e a temperatura críticas do CO₂ são 72,8 atm e 31,1 °C,
+ respectivamente,
+ e nesse ponto o gás e o líquido coexistem.
+ Em pressões e temperaturas superiores às críticas,
+ o CO₂ encontra-se em estado supercrítico,
+ formando uma fase cuja densidade é próxima à de um líquido,
+ embora sua viscosidade permaneça bastante baixa (0,05–0,08 cP).
+ Nesse estado supercrítico,
+ o CO₂ denso consegue extrair componentes de hidrocarbonetos do petróleo com maior facilidade do que o CO₂ gasoso.
+ Apesar da baixa viscosidade do CO₂ ser desfavorável à varredura do óleo,
+ sua dissolução no petróleo reduz também a viscosidade do óleo,
+ o que contribui para melhorar a recuperação.
+ O CO₂ líquido existe entre sua temperatura e pressão críticas e o ponto triplo,
+ que corresponde a –56,6 °C e 5,1 atm,
+ sendo normalmente transportado na forma líquida por razões econômicas e operacionais.
+ (USGS 2015)
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+PRECISA SER FALADO DO DIAGRAMA TERNÁRIO,
+ mas não dos hidrocarbonetos e sim focar no CO2 - Chapter 3 enhaced oil recovery using Co2 (Kamali and Cinar (2014),Co-optimizing enhanced oil recovery and CO2 storage by simultaneous water and CO2 injection.pdf) Diagrama ternario,
+ oq acontece cm os bancos,
+ com as coisas,
+ ramin mohg...
+ fif 12,
+ 13 e 14 e Enhanced Oil Recovery Using CO2
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+Ele é usado para entender:
+ miscibilidade entre CO₂ e óleo,
+ troca de massa entre fases,
+ enriquecimento do gás,
+ vaporização de componentes do óleo.
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+O diagrama ternário ajuda a identificar:
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+Miscibilidade por vaporização
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+CO₂ retira componentes leves do óleo
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+Miscibilidade por condensação
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+CO₂ se enriquece até ficar miscível
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+Miscibilidade múltiplo-contato (MCM)
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+MAIS IMPORTANTE
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+MPM USGS
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+A aplicação do CO₂-RAP em reservatórios de gás é economicamente pouco atrativa devido à alta recuperação primária de cerca de 70% em reservatórios de gás e ao custo das instalações adicionais necessárias para a injeção de CO₂.
+ Por conta disso,
+ não há relatos de tentativas de aplicação de recuperação terciária em reservatórios de gás.
+ Portanto,
+ reservatórios de gás não serão discutidos aqui.
+ (USGS 2015)
+\end_layout
+
+\begin_layout Standard
 Durante a injeção deste gás,
  os mecanismos de recuperação de óleo mais presentes são a redução da tensão interfacial e da viscosidade do óleo,
  inchaço do óleo,
@@ -1177,43 +1302,6 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-
-\color blue
-A recuperação avançada de petróleo com CO₂ (CO₂-EOR) utiliza ciclos de injeção alternada de água e gás,
- chamados WAG (Water-Alternating-with-Gas),
- para controlar a mobilidade do CO₂ (ou seja,
- evitar que ele se espalhe rápido demais ou de forma desordenada dentro do reservatório) e melhorar a conformidade da inundação de CO₂ (inundação significa o processo de injetar CO₂ em grande quantidade dentro do reservatório para empurrar o óleo que ainda está preso nos poros da rocha,
- como se fosse um “empurrão em massa”).
- Esse método também ajuda a enfrentar problemas de obstrução (clogging,
- quando os poros da rocha ficam bloqueados) e incrustação (scale,
- depósitos minerais que atrapalham o fluxo) no reservatório já depletado (ou seja,
- que já teve grande parte do óleo produzido).
- (DAI EI AL)
-\end_layout
-
-\begin_layout Standard
-O método apresenta vantagens econômicas ao reduzir a quantidade de gás necessária no processo,
- mas os altos custos de completação,
- os problemas de segregação gravitacional e as condições operacionais desafiadoras aumentam sua complexidade.
- De acordo com AFZALI,
- 80% dos projetos WAG realizados nos Estados Unidos são bem-sucedidos e têm sido aplicados com sucesso em campos do Mar do Norte,
- como South Brae,
- Gullfaks,
- Statfjord,
- etc,
- principalmente por injeção dip-down.
- Um estudo feito em 59 campos com aplicação da injeção alternada revelou um aumento de até 10% de óleo original in situ (OOIP - Original Oil In Place).
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Afzali_2018"
-literal "false"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
 \begin_inset Float figure
 placement document
 alignment document
@@ -1256,6 +1344,50 @@ name "fig:Processo_CO2-EOR"
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+A recuperação avançada de petróleo com CO₂ (CO₂-EOR) utiliza ciclos de injeção alternada de água e gás,
+ chamados WAG (Water-Alternating-with-Gas),
+ para controlar a mobilidade do CO₂ (ou seja,
+ evitar que ele se espalhe rápido demais ou de forma desordenada dentro do reservatório) e melhorar a conformidade da inundação de CO₂ (inundação significa o processo de injetar CO₂ em grande quantidade dentro do reservatório para empurrar o óleo que ainda está preso nos poros da rocha,
+ como se fosse um “empurrão em massa”).
+ Esse método também ajuda a enfrentar problemas de obstrução (clogging,
+ quando os poros da rocha ficam bloqueados) e incrustação (scale,
+ depósitos minerais que atrapalham o fluxo) no reservatório já depletado (ou seja,
+ que já teve grande parte do óleo produzido).
+ (DAI EI AL)
+\end_layout
+
+\begin_layout Standard
+O método apresenta vantagens econômicas ao reduzir a quantidade de gás necessária no processo,
+ mas os altos custos de completação,
+ os problemas de segregação gravitacional e as condições operacionais desafiadoras aumentam sua complexidade.
+ De acordo com AFZALI,
+ 80% dos projetos WAG realizados nos Estados Unidos são bem-sucedidos e têm sido aplicados com sucesso em campos do Mar do Norte,
+ como South Brae,
+ Gullfaks,
+ Statfjord,
+ etc,
+ principalmente por injeção dip-down.
+ Um estudo feito em 59 campos com aplicação da injeção alternada revelou um aumento de até 10% de óleo original in situ (OOIP - Original Oil In Place).
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Afzali_2018"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Gas recycling serves to reduce the large difference between the total volumes of CO2 injected and sequestered allowing for a more effective CCUS system.
+ The effect of recycling the CO2 gas that is recovered along with the oil at the production well was also investigated in (Agarwal et al 2017)
 \end_layout
 
 \begin_layout Section
@@ -1314,6 +1446,41 @@ COLOCAR AS EQUAÇÕES DE TRANSFERENCIA E ACUMULO DE MASSA DO MODELO BLACK OIL.
 
 \begin_layout Standard
 ESCRITA AQUI ABAIXO
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Todas as litologias de reservatórios,
+ incluindo siliciclásticas,
+ carbonáticas e outras,
+ são adequadas para aplicação de CO₂-EOR,
+ desde que possuam espaço poroso interconectado para acumulação e fluxo de fluidos,
+ além de um selo adequado para aprisionar os hidrocarbonetos.
+ A geologia é um elemento crítico no desenvolvimento e na explotação de reservatórios,
+ particularmente quando se considera o CO₂-EOR.
+ A recuperação de petróleo é influenciada por características geológicas como propriedades da rocha e dos fluidos,
+ porosidade,
+ permeabilidade e aspectos estruturais ou estratigráficos,
+ como falhas e outras barreiras ao movimento de óleo ou gás.
+ Uma boa caracterização do reservatório leva a estimativas mais precisas dos valores de OOIP,
+ bem como a uma melhor compreensão do comportamento do reservatório.
+ Nem todos os reservatórios são adequados para CO₂-EOR e,
+ por isso,
+ são submetidos a uma triagem baseada em fatores como geologia do reservatório,
+ pressão mínima de miscibilidade (MMP),
+ gravidade e viscosidade do óleo,
+ a fim de identificar os candidatos mais prováveis para miscibilidade com CO₂.
+ (USGS 2015)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Reservatórios com profundidade média mínima de 3.000 pés ou mais favorecem a miscibilidade do CO₂ com o óleo do reservatório e também permitem acomodar a injeção de CO₂ em alta pressão,
+ pois a temperatura e a pressão nessa profundidade permitem isso.
+ Qualquer desvio desses critérios dependerá do tamanho do reservatório e do potencial de recuperação de hidrocarbonetos.
+ (USGS 2015)
 \end_layout
 
 \begin_layout Standard
@@ -2432,9 +2599,27 @@ Também foi mostrado pelo autor que o nível mais eficiente de injeção em term
  os autores destacam a justificativa para o limite de GOR igual a 5.000:
  a partir desse valor,
  a quantidade de óleo produzida deixa de ser suficiente para justificar a continuidade da injeção de CO₂.
- Por fim,
- também é ressaltada a importância da pressão de fratura do reservatório como parâmetro crítico para avaliar a viabilidade da operação.
  (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Também é ressaltada a importância da pressão de fratura do reservatório como parâmetro crítico para avaliar a viabilidade da operação.
+ Agarwal et al.
+ (2017) desenvolveram uma otimização considerando sistemas de injeção limitados por pressão,
+ nos quais a taxa de injeção de CO₂ varia ao longo do tempo em função da pressão de fundo do poço (BHP).
+ Para isso,
+ os autores estabeleceram um limite máximo de pressão de 2.500 psia,
+ mantiveram as demais características do reservatório constantes e aplicaram simulações até que o GOR atingisse 5.000 ou o tempo de 15 anos fosse alcançado.
+ Através dessa abordagem,
+ verificaram que o sistema limitado por pressão consegue reduzir o GOR,
+ prolongar o ciclo de vida da operação,
+ aumentar o volume total de CO₂ armazenado e elevar o fator de recuperação em comparação ao sistema de injeção constante.
+ Conclui-se,
+ portanto,
+ que a otimização baseada em restrições de pressão é mais eficiente e sustentável,
+ pois evita o risco de fraturas na formação e garante maior aproveitamento do reservatório - eficiência na recuperação de óleo + eficiência no armazenamento de CO₂.(Agarwal et al 2017)
 \end_layout
 
 \begin_layout Standard

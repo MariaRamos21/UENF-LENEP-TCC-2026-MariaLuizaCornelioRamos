@@ -188,7 +188,7 @@ Metodologia:
 \begin_layout Standard
 
 \color blue
--The hypothetical reservoirs analyzed here were constructed to incorate rock and fluid properties representative of many pre-salt oil reservoirs (porque foi explicado na introdução que os reservatorios do pre-sal têm alto indice de co2).
+-The hypothetical reservoirs analyzed here were constructed to incorporate rock and fluid properties representative of many pre-salt oil reservoirs (porque foi explicado na introdução que os reservatorios do pre-sal têm alto indice de co2).
  (spe 6117)
 \end_layout
 
@@ -220,8 +220,16 @@ Metodologia:
  utilizou-se um simulador de reservatório do tipo black oil convencional,
  reformulado para um modelo miscível de quatro componentes com parâmetros de mistura,
  similar to the one described by Todd and Longstaff.
- Essa reformulação permitiu representar de forma adequadatanto eor quando co2 storage.
+ Essa reformulação permitiu representar de forma adequada tanto eor quanto co2 storage.
  (spe 6117) 
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Como reservatórios de gás são pouco atrativos economicamente,
+ apenas reservatórios de petróleo serão incluídos na avaliação.
+ (USGS 2015)
 \end_layout
 
 \begin_layout Standard
@@ -349,7 +357,7 @@ A
 \begin_layout Standard
 
 \color blue
-- Como o CO₂ torna-se supercrítico em temperaturas acima de 31 °C e pressões de aproximadamente 72,8 atm,
+- Como o CO₂ torna-se supercrítico em temperaturas acima de 31,1 °C e pressões de aproximadamente 72,8 atm,
  nas condições estabelecidas do reservatório ...
  o CO2 está em seu estado supercrítico.
 \end_layout
@@ -449,9 +457,14 @@ nível mais eficiente de injeção em termos de produção de petróleo por unid
  
 \bar under
 a partir desse valor,
- a quantidade de óleo produzida deixa de ser suficiente para justificar a continuidade da injeção de CO₂ 
+ a quantidade de óleo produzida deixa de ser suficiente para justificar a continuidade da injeção de CO₂
 \bar default
-(Agarwal et al 2017)
+.
+ 
+\color black
+Manter depois a pressão de fundo de poço (BHP) como o limite para não ultrapassar a pressão de fratura da formação e analisar os dados da tabela 4 para ver se chegamos à conclusao de um injection rate que melhore tanto a eficiência na recuperação de óleo quanto a eficiência no armazenamento de CO₂
+\color blue
+ (Agarwal et al 2017)
 \end_layout
 
 \begin_layout Standard
