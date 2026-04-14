@@ -184,7 +184,7 @@ literal "false"
 
 \begin_layout Standard
 
-\color blue
+\color orange
 Falar como que se faz a injecao,
  escolhemos um padrao de injecao e bababa (1 paragrafo).
  FALAR AQ DOS PADRÕES DE INJEÇÃO (Rosa,
@@ -195,7 +195,7 @@ Falar como que se faz a injecao,
 \begin_layout Standard
 
 \series bold
-\color blue
+\color orange
 Falar sobre o que é o fator de recuperação
 \end_layout
 
@@ -432,7 +432,22 @@ literal "false"
 
 \end_inset
 
+ Do mesmo modo,
+ a eficiência de varredura pode ser incrementada através da escolha do padrão de injeção,
+ que se baseia na resposta à injeção e nas propriedades dos fluidos e do sistema geológico.
+ Os padrões de injeção mais utilizados são o 
+\shape italic
+five-spot
+\shape default
+,
 
+\shape italic
+ five-spot invertido
+\shape default
+ e padrões de sete ou nove pontos.
+ 
+\color blue
+(USGS 2015)
 \end_layout
 
 \begin_layout Standard
@@ -500,6 +515,17 @@ literal "false"
  o fator de contato pode se aproximar a 100%,
  mas em reservatórios típicos,
  os valores ficam entre 75% e 90%.
+ 
+\color blue
+Recoveries in most fields are generally lower because of reservoir complexity in terms of lithology,
+ structure,
+ fractures,
+ capillary pressure,
+ rock wettability,
+ oil viscosity and gravity,
+ and permeability contrast between various zones in the reservoir (USGS 2015)
+\color inherit
+.
  Nesses casos,
  parte do território varrido não é contatado pela água,
  o que pode ter sido consequência de heterogeneidades do reservatório,
@@ -906,16 +932,16 @@ literal "false"
 \begin_layout Standard
 Já no método por gás miscível,
  as condições de pressão do gás injetado são altas o suficiente para garantir a miscibilidade com o óleo.
- O método miscível é geralmente mais eficaz que o imiscível por conta do aumento da eficiência de deslocamento macroscópico causada pela redução da viscosidade ao o gás miscível evaporar do óleo.
  Miscibilidade é a propriedade que permite que duas ou mais substâncias se combinem completamente,
  formando uma única fase uniforme,
  sem a presença de uma interface entre elas.
  Quando o gás injetado se mistura ao óleo,
- a ausência dessa interface elimina as forças capilares,
+ a ausência de interface entre eles elimina as forças capilares,
  possibilitando que o óleo seja deslocado apenas pelas forças viscosas ou dinâmicas.
  Dessa forma,
  ocorre uma redução significativa da tensão interfacial na região miscível,
  o que diminui a quantidade de óleo residual no reservatório.
+ O método miscível é geralmente mais eficaz que o imiscível por conta do aumento da eficiência de deslocamento macroscópico causada pela redução da viscosidade ao o gás miscível evaporar do óleo.
  
 \begin_inset CommandInset citation
 LatexCommand cite
@@ -936,6 +962,8 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+
+\color red
 Esta propriedade está diretamente relacionada à semelhança das características químicas entre os dois fluidos e às condições de pressão e temperatura em que se encontram.
  Por isso,
  torna-se indispensável avaliar o comportamento das fases presentes no sistema em análise.
@@ -951,60 +979,165 @@ literal "false"
 
 \begin_layout Standard
 
-\bar under
-\color black
-miscibilidade com o óleo at
-\color inherit
-ravés de contatos simples ou múltiplos,
- diminuindo de maneira considerável a tensão interfacial na zona miscível.e reduzindo,
- então,
- a saturação de óleo residual.
- 
-\bar default
-
-\begin_inset CommandInset citation
-LatexCommand cite
-key "ALADASANI_2011"
-literal "false"
-
-\end_inset
-
- 
+\color blue
+The pressure at which miscibility occurs is defined as the minimum miscibility pressure (MMP).
+ There are three types of hydrocarbon miscible mechanisms:
+ first contact (miscible solvents mix with reservoir oil in all proportions,
+ and the mixture remains in one phase.);
+ vaporizing gas drive,
+ also known as high-pressure gas drive (The vaporizing gas-drive process achieves dynamic miscibility by in situ vaporization of the intermediate-molecular-weight hydrocarbons from the reservoir oil into the injected gas);
+ and the condensing gas drive,
+ sometimes called enriched gas drive (The condensing gas-drive process achieves dynamic miscibility by in situ transfer of intermediate-molecular-weight hydrocarbons into the reservoir oil.
+ ).
+ A MMP pode ser determinada através de Slim-tube tests,
+ mathematical models or correlations.
+ Slim-tube tests are conducted in a laboratory and are considered more reliable than the other methods,
+ but it is more expensive.
+ Mathematical models provide better results and use equilibrium data and an equation-of-state (EOS) and have a more rigorous procedure for calculating MMP than do correlations.
+ Correlations are easy to use,
+ although they have limitations and are only recommended to use in the absence of slim-tube test or mathematical models.
+ (USGS 2015)
 \end_layout
 
 \begin_layout Standard
 
 \color blue
-Os mecanismos que controlam a recuperação terciária de óleo com CO₂.
- A segregação gravitacional do CO₂ e da água é uma característica dominante desses processos.
- A recuperação de óleo é controlada pela segregação gravitacional,
- particularmente pelo ponto em que os fluidos deixam de fluir juntos.
+De acordo com (USGS 2015),
+ a correlação de Holm e Josendal (1974),
+ em combinação com as extensões de Mungan (1981),
+ leva em consideração o peso molecular dos componentes C₅+ do óleo do reservatório e a temperatura do reservatório 
+\color black
+(
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Mungan"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+)
+\color blue
+ e,
+ para uma correlação,
+ fornece boas estimativas da MMP.
+ A correlação de Lasater (1958) não estima a MMP,
+ mas é usada para estimar o peso molecular dos componentes C₅+ do óleo do reservatório em função da gravidade do óleo em graus API (
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:LasaterCorrelation"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color blue
+),
+ podendo ser utilizada em conjunto com a correlação de Holm e Josendal (1974) para MMP.
+ (USGS 2015)
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Mungan.jpg
+	lyxscale 50
+	scale 80
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Correlação da pressão mínima de miscibilidade (MMP) com a temperatura do reservatório e com o peso molecular (MW) dos componentes C₅+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Mungan"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/LasaterCorrelation.jpg
+	lyxscale 50
+	scale 80
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Correlação de Lasater (1958) relacionando a gravidade do óleo com o peso molecular dos componentes C₅+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:LasaterCorrelation"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
 Dentre os gases utilizados para a injeção na RAP,
  encontram-se o dióxido de carbono,
- gases de nitrogênio e hidrocarbonetos,
- podendo ser alternados com água através da injeção alternada de água e gás (WAG - Water Alternating Gas).
- Nesse método,
- pode ser aplicado tanto o deslocamento vertical quanto o horizontal.
- 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "ALADASANI_2011"
-literal "false"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-The pressure at which miscibility occurs is defined as the minimum miscibility pressure (MMP).
- (USGS 2015)
-\color inherit
+ gases de nitrogênio e hidrocarbonetos.
  Uma vez que a pressão mínima de miscibilidade (MMP - Minimum Miscibility Pressure) do gás carbônico é menor que a dos demais gases,
  muitos projetos estão utilizando a CO₂-RAP por métodos miscíveis.
  
@@ -1017,11 +1150,20 @@ literal "false"
 
 
 \color blue
- De acordo com (USGS 2015),
- a MMP também e definida como a pressão na qual mais de 80% do óleo originalmente presente no reservatório (OIP) é recuperado no momento do breakthrough do CO₂.
- conforme mostrado na Figura 
-\color inherit
-
+ 
+\color black
+De acordo com
+\color blue
+ (USGS 2015)
+\color black
+,
+ uma definição para a MMP baseada neste processo é apresentada como
+\color blue
+ 
+\color black
+a pressão na qual ocorre a recuperação de mais de 80% do óleo originalmente presente no reservatório (OIP) no momento do breakthrough do CO₂.
+ A recuperação aumenta rapidamente com o incremento da pressão,
+ conforme ilustrado na figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:MMPxR_HCPV"
@@ -1032,10 +1174,10 @@ nolink "false"
 
 \end_inset
 
+,
+ e se estabiliza quando a MMP é atingida.
 
 \color blue
-,
- a recuperação de petróleo aumenta rapidamente com o incremento da pressão e se estabiliza quando a MMP é atingida.
  (USGS 2015)
 \end_layout
 
@@ -1063,7 +1205,7 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Recuperações de petróleo em função do aumento da pressão,
+Recuperações de petróleo em função do aumento da pressão de injeção,
  para composição e temperaturas fixas do óleo.
  
 \begin_inset CommandInset label
@@ -1083,10 +1225,6 @@ name "fig:MMPxR_HCPV"
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
-
 \color orange
 FALAR COMO A PRESSÃO MINIMA DE MISCIBILIDADE INFLUENCIA (USGS,
  rosa,
@@ -1098,8 +1236,15 @@ FALAR COMO A PRESSÃO MINIMA DE MISCIBILIDADE INFLUENCIA (USGS,
 \begin_layout Standard
 
 \color blue
-In order to fully understand CO2-EOR,
+In order to fully understand 
+\color inherit
+CO₂-RAP
+\color blue
+,
  it is important to look at the properties of CO₂.
+ O CO₂ líquido existe entre sua temperatura e pressão críticas e o ponto triplo,
+ que corresponde a –56,6 °C e 5,1 atm,
+ sendo normalmente transportado na forma líquida por razões econômicas e operacionais.
  A pressão e a temperatura críticas do CO₂ são 72,8 atm e 31,1 °C,
  respectivamente,
  e nesse ponto o gás e o líquido coexistem.
@@ -1112,10 +1257,130 @@ In order to fully understand CO2-EOR,
  Apesar da baixa viscosidade do CO₂ ser desfavorável à varredura do óleo,
  sua dissolução no petróleo reduz também a viscosidade do óleo,
  o que contribui para melhorar a recuperação.
- O CO₂ líquido existe entre sua temperatura e pressão críticas e o ponto triplo,
- que corresponde a –56,6 °C e 5,1 atm,
- sendo normalmente transportado na forma líquida por razões econômicas e operacionais.
+ (USGS 2015) 
+\color inherit
+Outros mecanismos de recuperação de óleo bastante presentes durante a injeção deste gás são a redução da tensão interfacial,
+ inchaço do óleo e mudança da molhabilidade.
+ A eficiência deste método está diretamente relacionada à capacidade de alteração das propriedades do óleo pelo CO₂ em um determinado período,
+ onde esta velocidade de mudança é controlada pela taxa de transferência de massa de dióxido de carbono para um determinado óleo.
+ Quanto mais altas as pressões do reservatório,
+ mais baixas as temperaturas e mais leves os óleos,
+ maior é a transferência de massa.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Moskal_2019"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+CO2 is not miscible on the first contact,
+ but it develops miscibility on multiple contacts,
+ known as dynamic miscibility,
+ resulting in much improved oil recovery.
+ It occurs when occurs when the reservoir pressure is above the MMP,
+ and miscibility between CO₂ and reservoir oil develops over time as displacement takes place.
+ The intermediate and higher molecular weight hydrocarbons from the reservoir oil vaporize into the CO2 (vaporization gas-drive process) and part of the injected CO2 dissolves into the oil (condensation gas-drive process).
+ This mass transfer between the oil and CO2 allows the two phases to become completely miscible without any interface and helps to develop a transition zone that is miscible with oil in the front and with CO2 in the back,
+ as picture 
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:ZonaTransmissaoCO2"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color blue
+.
  (USGS 2015)
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+DEFINIR TRANSFERÊNCIA DE MASSA (ou colocar isso na sessão de armazenamento geológico?)
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+Os mecanismos que controlam a recuperação terciária de óleo com CO₂.
+ A segregação gravitacional do CO₂ e da água é uma característica dominante desses processos.
+ A recuperação de óleo é controlada pela segregação gravitacional,
+ particularmente pelo ponto em que os fluidos deixam de fluir juntos.
+ (CHAT)
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/ZonaTransmissaoCO2.jpg
+	lyxscale 50
+	scale 80
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Mecanismos do deslocamento miscível de CO₂.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:ZonaTransmissaoCO2"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -1189,63 +1454,10 @@ MPM USGS
 \end_layout
 
 \begin_layout Standard
-
-\color blue
-A aplicação do CO₂-RAP em reservatórios de gás é economicamente pouco atrativa devido à alta recuperação primária de cerca de 70% em reservatórios de gás e ao custo das instalações adicionais necessárias para a injeção de CO₂.
- Por conta disso,
- não há relatos de tentativas de aplicação de recuperação terciária em reservatórios de gás.
- Portanto,
- reservatórios de gás não serão discutidos aqui.
- (USGS 2015)
-\end_layout
-
-\begin_layout Standard
-Durante a injeção deste gás,
- os mecanismos de recuperação de óleo mais presentes são a redução da tensão interfacial e da viscosidade do óleo,
- inchaço do óleo,
- mudança da molhabilidade e a extração de componentes leves/médios de hidrocarbonetos.
- A eficiência deste método está diretamente relacionada à capacidade de alteração das propriedades do óleo pelo CO₂ em um determinado período,
- onde esta velocidade de mudança é controlada pela taxa de transferência de massa de dióxido de carbono para um determinado óleo.
- Quanto mais altas as pressões do reservatório,
- mais baixas as temperaturas e mais leves os óleos,
- maior é a transferência de massa.
-\begin_inset CommandInset citation
-LatexCommand cite
-key "ALADASANI_2011"
-literal "false"
-
-\end_inset
-
-
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Moskal_2019"
-literal "false"
-
-\end_inset
-
-
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Gozalpour_2005"
-literal "false"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Mais de 90% da aplicação da recuperação avançada por CO₂ no mundo opera através da injeção alternada de água e gás.
- Isso se dá devido a fenômenos desfavoráveis presentes durante o processo de injeção de gás em razão da diferença considerável entre a densidade do óleo e do gás e à baixa viscosidade do gás,
- como a instabilidade da frente de fluidos (viscous fingering,
- por exemplo),
- avanço precoce do gás (early breakthrough) na área varrida de um reservatório e o desvio de uma porção do óleo por conta da baixa eficiência de varrido microscópico.
- Ilustrando os mecanismos que intensificam a recuperação de petróleo e os ciclos alternados de água e CO₂,
- a figura 
+A Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
-reference "fig:Processo_CO2-EOR"
+reference "fig:MetodosInjGas"
 plural "false"
 caps "false"
 noprefix "false"
@@ -1253,27 +1465,33 @@ nolink "false"
 
 \end_inset
 
- apresenta uma seção transversal do processo de deslocamento em CO₂\SpecialChar nobreakdash
-EOR.
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Moskal_2019"
-literal "false"
-
-\end_inset
-
-
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Afzali_2018"
-literal "false"
-
-\end_inset
-
-A WAG teve sua primeira implementação em um reservatório arenítico em 1957 pela Mobil,
+ apresenta os diferentes métodos de recuperação existentes por injeção de gás.
+ A injeção contínua de gás carbônico consiste na injeção de maneira contínua de um volume de CO₂ predeterminado.
+ Como forma de maximizar a segregação gravitacional,
+ pode-se injetar um gás mais leve após o dióxido de carbono,
+ como o nitrogênio.
+ O processo apresenta bom desempenho em reservatórios de óleo médio a leve para drenagem gravitacional,
+ além de formações sensíveis à inundação com água ou fortemente molháveis por água.
+ Em reservatórios moderadamente homogêneos ou de baixa permeabilidade,
+ escolhe-se injetar água após o volume total de CO₂ injetado para uma melhor eficiência de varrido,
+ processo chamado de injeção contínua de CO₂ seguida de água.
+ Ao injetar o gás em ciclos alternados com volumes iguais de água,
+ o método é nomeado de injeção alternada de água e gás (
+\shape italic
+\color black
+WAG - Water-Alternating-with-Gas
+\shape default
+)
+\color inherit
+.
+ A WAG teve sua primeira implementação em um reservatório arenítico em 1957 pela Mobil,
  no Canadá,
  com o intuito de melhorar a eficiência de varrido em processos de injeção de gás.
- Esta técnica vem da combinação do método convencional de injeção de água (WF - Water Flooding),
+ Esta técnica vem da combinação do método convencional de injeção de água (
+\shape italic
+WF - Water Flooding
+\shape default
+),
  que tem como vantagem o aumento de eficiência de varrido macroscópico,
  com a injeção de gás,
  que traz alta eficiência de deslocamento.
@@ -1298,7 +1516,136 @@ literal "false"
 
 \end_inset
 
+ 
+\color blue
+(USGS 2015)
+\end_layout
 
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/MetodosInjGas.jpg
+	lyxscale 50
+	height 10cm
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Métodos de Recuperação Avançada de Petróleo por injeção de CO₂.
+ Cont.
+ = contínuo;
+ Cont./Água = CO₂ contínuo seguido de água;
+ WAG/Água = injeção alternada de CO₂ e água (WAG) seguida de água;
+ TWAG/Água = inundação de CO₂ com água alternada afunilada (tapered WAG) seguida de água;
+ WAG/Gás = WAG convencional seguido de gás 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:MetodosInjGas"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Mais de 90% da aplicação da recuperação avançada por CO₂ no mundo opera através da WAG.
+ Isso se dá devido a fenômenos desfavoráveis presentes durante o processo de injeção de gás contínuo em razão da diferença considerável entre a densidade do óleo e do gás e à baixa viscosidade do gás,
+ como a instabilidade da frente de fluidos (viscous fingering,
+ por exemplo),
+ avanço precoce do gás (early breakthrough) na área varrida de um reservatório e o desvio de uma porção do óleo por conta da baixa eficiência de varrido microscópico.
+
+\color blue
+ Esse método também ajuda a enfrentar problemas de obstrução (clogging,
+ quando os poros da rocha ficam bloqueados) e incrustação (scale,
+ depósitos minerais que atrapalham o fluxo) no reservatório já depletado (ou seja,
+ que já teve grande parte do óleo produzido).
+ (DAI EI AL) 
+\color inherit
+Outra vantagem vem da parte econômica do projeto,
+ por o uso da água reduzir a quantidade de gás necessária no processo,
+ por mais que a completação traga altos custos e as condições operacionais desafiadoras aumentem sua complexidade.
+ De acordo com 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Afzali_2018"
+literal "false"
+
+\end_inset
+
+,
+ 80% dos projetos WAG realizados nos Estados Unidos são bem-sucedidos e têm sido aplicados com sucesso em campos do Mar do Norte,
+ como South Brae,
+ Gullfaks,
+ Statfjord,
+ etc,
+ principalmente por injeção dip-down.
+ Um estudo feito em 59 campos com aplicação da injeção alternada revelou um aumento de até 10% de óleo original in situ (OOIP - Original Oil In Place).
+ Ilustrando os mecanismos que intensificam a recuperação de petróleo e os ciclos alternados de água e CO₂,
+ a figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Processo_CO2-EOR"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ apresenta uma seção transversal do processo de deslocamento em CO₂-RAP.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Moskal_2019"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Afzali_2018"
+literal "false"
+
+\end_inset
+
+ Esse método é adequado para a maioria dos reservatórios com contrastes de permeabilidade entre diferentes camadas (
+\color blue
+USGS 2015
+\color inherit
+),
+ e sua aplicação pode ser feita tanto por deslocamento vertical quanto horizontal (
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+).
 \end_layout
 
 \begin_layout Standard
@@ -1344,43 +1691,30 @@ name "fig:Processo_CO2-EOR"
 \end_inset
 
 
+\color black
+No método WAG afunilado,
+ há redução gradual do volume de CO₂ injetado em relação ao volume de água.
+ O volume de gás é o utilizado para produzir um barril de óleo,
+ podendo ser descrito tanto como volume bruto (incluindo o reciclado) quanto como volume líquido.
+ Esse projeto contribui para maior eficiência da inundação e para o atraso do breakthrough do dióxido de carbono,
+ diminuindo o volume reciclado e favorecendo a recuperação de óleo.
+ Por último,
+ o WAG seguido de gás trata-se da injeção de um gás mais econômico (ex:
+ nitrogênio) após a injeção completa do CO₂.
+
+\color blue
+ (USGS 2015)
 \end_layout
 
 \begin_layout Standard
 
 \color blue
-A recuperação avançada de petróleo com CO₂ (CO₂-EOR) utiliza ciclos de injeção alternada de água e gás,
- chamados WAG (Water-Alternating-with-Gas),
- para controlar a mobilidade do CO₂ (ou seja,
- evitar que ele se espalhe rápido demais ou de forma desordenada dentro do reservatório) e melhorar a conformidade da inundação de CO₂ (inundação significa o processo de injetar CO₂ em grande quantidade dentro do reservatório para empurrar o óleo que ainda está preso nos poros da rocha,
- como se fosse um “empurrão em massa”).
- Esse método também ajuda a enfrentar problemas de obstrução (clogging,
- quando os poros da rocha ficam bloqueados) e incrustação (scale,
- depósitos minerais que atrapalham o fluxo) no reservatório já depletado (ou seja,
- que já teve grande parte do óleo produzido).
- (DAI EI AL)
-\end_layout
-
-\begin_layout Standard
-O método apresenta vantagens econômicas ao reduzir a quantidade de gás necessária no processo,
- mas os altos custos de completação,
- os problemas de segregação gravitacional e as condições operacionais desafiadoras aumentam sua complexidade.
- De acordo com AFZALI,
- 80% dos projetos WAG realizados nos Estados Unidos são bem-sucedidos e têm sido aplicados com sucesso em campos do Mar do Norte,
- como South Brae,
- Gullfaks,
- Statfjord,
- etc,
- principalmente por injeção dip-down.
- Um estudo feito em 59 campos com aplicação da injeção alternada revelou um aumento de até 10% de óleo original in situ (OOIP - Original Oil In Place).
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Afzali_2018"
-literal "false"
-
-\end_inset
-
-
+A aplicação do CO₂-RAP em reservatórios de gás é economicamente pouco atrativa devido à alta recuperação primária de cerca de 70% em reservatórios de gás e ao custo das instalações adicionais necessárias para a injeção de CO₂.
+ Por conta disso,
+ não há relatos de tentativas de aplicação de recuperação terciária em reservatórios de gás.
+ Portanto,
+ reservatórios de gás não serão discutidos aqui.
+ (USGS 2015)
 \end_layout
 
 \begin_layout Standard
@@ -1454,11 +1788,19 @@ ESCRITA AQUI ABAIXO
 - Todas as litologias de reservatórios,
  incluindo siliciclásticas,
  carbonáticas e outras,
- são adequadas para aplicação de CO₂-EOR,
+ são adequadas para aplicação de 
+\color inherit
+CO₂-RAP
+\color blue
+,
  desde que possuam espaço poroso interconectado para acumulação e fluxo de fluidos,
  além de um selo adequado para aprisionar os hidrocarbonetos.
  A geologia é um elemento crítico no desenvolvimento e na explotação de reservatórios,
- particularmente quando se considera o CO₂-EOR.
+ particularmente quando se considera o 
+\color inherit
+CO₂-RAP
+\color blue
+.
  A recuperação de petróleo é influenciada por características geológicas como propriedades da rocha e dos fluidos,
  porosidade,
  permeabilidade e aspectos estruturais ou estratigráficos,
