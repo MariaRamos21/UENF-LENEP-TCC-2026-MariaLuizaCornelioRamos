@@ -163,7 +163,7 @@ OOIP – original oil-in-place
 (USGS 2015)
 \color inherit
 ,
- torna-se necessária a aplicação de forças externas e substâncias para manipular o fluido remanescente fisicamente e químicamente a fim de induzir seu movimento.
+ torna-se necessária a aplicação de forças externas e substâncias para manipular o fluido remanescente fisicamente e quimicamente a fim de induzir seu movimento.
  Como solução,
  aplicam-se métodos convencionais de recuperação secundária no reservatório,
  destacando-se a injeção de água como prática mais utilizada.
@@ -292,7 +292,35 @@ nolink "false"
 
 ,
  a injeção de água em uma malha de 5 pontos demonstra que nem toda área da malha é varrida pelo fluido injetado,
- e essa fração de área que é invadida pela água é chamada de eficiência de varrido horizontal.
+ e essa fração de área que é invadida pela água no momento do 
+\shape italic
+breakthrough
+\shape default
+ é chamada de eficiência de varrido horizontal ou areal (
+\begin_inset Formula $E_{A}$
+\end_inset
+
+).
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+ A presença de fraturas,
+ a razão de mobilidade,
+ a permeabilidade direcional,
+ o ângulo e azimute de mergulho da formação e o padrão de injeção afetam a 
+\begin_inset Formula $E_{A}$
+\end_inset
+
+.
+ 
+\color blue
+(USGS 2015)
+\color inherit
  A razão de mobilidades entre a água injetada e o óleo deslocado é o que determina essa eficiência,
  e é definida pela equação 
 \begin_inset CommandInset ref
@@ -515,17 +543,6 @@ literal "false"
  o fator de contato pode se aproximar a 100%,
  mas em reservatórios típicos,
  os valores ficam entre 75% e 90%.
- 
-\color blue
-Recoveries in most fields are generally lower because of reservoir complexity in terms of lithology,
- structure,
- fractures,
- capillary pressure,
- rock wettability,
- oil viscosity and gravity,
- and permeability contrast between various zones in the reservoir (USGS 2015)
-\color inherit
-.
  Nesses casos,
  parte do território varrido não é contatado pela água,
  o que pode ter sido consequência de heterogeneidades do reservatório,
@@ -545,7 +562,63 @@ Recoveries in most fields are generally lower because of reservoir complexity in
  pode melhorar este fator.
  Nessa situação,
  além do fator de contato e da eficiência de varrido horizontal,
- a eficiência de varrido vertical também é relevante para a análise da eficiência de recuperação do óleo.
+ a eficiência de varrido vertical (
+\begin_inset Formula $E_{v}$
+\end_inset
+
+) também é relevante para a análise da eficiência de recuperação do óleo.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\color blue
+ A eficiência de deslocamento vertical (EI) é definida como a razão entre a altura cumulativa das seções verticais da zona produtiva que são contatadas pelo fluido de injeção e a altura total da zona produtiva,
+ dependendo de parâmetros como razão de mobilidade,
+ volume total de fluido injetado e contraste de permeabilidade entre diferentes zonas produtivas (USGS 2015)
+\color inherit
+ A multiplicação da 
+\begin_inset Formula $E_{A}$
+\end_inset
+
+ com a 
+\begin_inset Formula $E_{v}$
+\end_inset
+
+representa a eficiência de varrido volumétrica (
+\begin_inset Formula $E_{V}$
+\end_inset
+
+).
+ Essa eficiência
+\color blue
+ 
+\color black
+corresponde à fração do reservatório efetivamente contatada pelo fluido injetado e está diretamente relacionada ao padrão de injeção adotado,
+ posição dos contatos óleo-água e gás-óleo,
+ fraturas na formação,
+ permeabilidade e heterogeneidade vertical e areal,
+ espessura do reservatório,
+ diferença de densidade entre o fluido injetado e o deslocado,
+ taxa de fluxo e à 
+\color inherit
+
+\begin_inset Formula $M$
+\end_inset
+
+
+\color black
+.
+\color blue
+(USGS 2015)
+\color inherit
+ 
+\color orange
+ESCREVENDO AQUI
 \end_layout
 
 \begin_layout Standard
@@ -703,6 +776,46 @@ nolink "false"
 \begin_inset Formula 
 \begin{equation}
 \text{E_{D}}=\frac{\text{Saturação de óleo inicial}-\text{Saturação de óleo residual}}{\text{\text{Saturação de óleo inicial}}}=\frac{S_{oi}-S_{or}}{S_{oi}}\label{eq:EficienciaDeslocamento-1}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color black
+O produto da eficiência de varrido volumétrica pela eficiência de deslocamento,
+ equação 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:EficienciadeRecuperacao"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ mede a eficácia do processo de recuperação avançada de petróleo,
+ parâmetro nomeado de eficiência de recuperação de óleo.
+
+\color black
+ 
+\color blue
+(USGS 2015)
+\end_layout
+
+\begin_layout Standard
+
+\color black
+\begin_inset Formula 
+\begin{equation}
+\text{E_{R}}=\text{E_{v}}E_{D}\label{eq:EficienciadeRecuperacao}
 \end{equation}
 
 \end_inset
@@ -1251,10 +1364,95 @@ CO₂-RAP
  Em pressões e temperaturas superiores às críticas,
  o CO₂ encontra-se em estado supercrítico,
  formando uma fase cuja densidade é próxima à de um líquido,
- embora sua viscosidade permaneça bastante baixa (0,05–0,08 cP).
- Nesse estado supercrítico,
+ embora sua viscosidade permaneça bastante baixa (0,05–0,08 cP).(USGS 2015)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- A densidade do CO₂ aumenta com a profundidade a depender do gradiente geotérmico.
+ A figura 
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:DensidadeCO2xProfundidade"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ demonstra essa
+\color blue
+ a variação da densidade do CO₂ com a profundidade,
+ assumindo pressão hidrostática e um gradiente geotérmico de 25 °C/km a partir de 15 °C na superfície.
+ A densidade do dióxido de carbono aumenta rapidamente a aproximadamente 800 m de profundidade,
+ quando o CO₂ atinge o estado supercrítico.
+ Os cubos representam o volume relativo ocupado pelo CO₂ e,
+ até cerca de 800 m,
+ esse volume diminui drasticamente com o aumento da profundidade.
+ Em profundidades inferiores a 1,5 km,
+ a densidade e o volume específico tornam-se praticamente constantes.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/DensidadeCO2xProfundidade.jpg
+	lyxscale 50
+	scale 80
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Recuperações de petróleo em função do aumento da pressão de injeção,
+ para composição e temperaturas fixas do óleo.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DensidadeCO2xProfundidade"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Nesse estado supercrítico,
  o CO₂ denso consegue extrair componentes de hidrocarbonetos do petróleo com maior facilidade do que o CO₂ gasoso.
- Apesar da baixa viscosidade do CO₂ ser desfavorável à varredura do óleo,
+ (USGS 2015) O CO₂ supercrítico é muito menos viscoso que água e óleo,
+ o que aumenta sua mobilidade.
+ Isso leva a saturações médias de CO₂ entre 30–60%.
+ (srccs) Apesar da baixa viscosidade do CO₂ ser desfavorável à varredura do óleo,
  sua dissolução no petróleo reduz também a viscosidade do óleo,
  o que contribui para melhorar a recuperação.
  (USGS 2015) 
@@ -1707,6 +1905,16 @@ No método WAG afunilado,
 \end_layout
 
 \begin_layout Standard
+Com o intuito de se aumentar a eficácia de um sistema CCUS,
+ a reciclagem de gás auxilia a reduzir a diferença entre a quantidade total de 
+\color black
+CO₂ injetado e sequestrado.
+ 
+\color blue
+(Agarwal et al 2017) 
+\end_layout
+
+\begin_layout Standard
 
 \color blue
 A aplicação do CO₂-RAP em reservatórios de gás é economicamente pouco atrativa devido à alta recuperação primária de cerca de 70% em reservatórios de gás e ao custo das instalações adicionais necessárias para a injeção de CO₂.
@@ -1715,13 +1923,6 @@ A aplicação do CO₂-RAP em reservatórios de gás é economicamente pouco atr
  Portanto,
  reservatórios de gás não serão discutidos aqui.
  (USGS 2015)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-Gas recycling serves to reduce the large difference between the total volumes of CO2 injected and sequestered allowing for a more effective CCUS system.
- The effect of recycling the CO2 gas that is recovered along with the oil at the production well was also investigated in (Agarwal et al 2017)
 \end_layout
 
 \begin_layout Section
@@ -1768,18 +1969,178 @@ COLOCAR AS EQUAÇÕES DE TRANSFERENCIA E ACUMULO DE MASSA DO MODELO BLACK OIL.
 \begin_layout Standard
 
 \color blue
--Dai et al - An Integrated Framework for Optimizing CO2 Sequestration and Enhanced Oil Recovery trata tanto do eor quanto sequestro (prof marcou no arquivo essas coisas)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
 -Jenssen et al (2005),
  Increasing CO2 storage in oil recovery
 \end_layout
 
 \begin_layout Standard
 ESCRITA AQUI ABAIXO
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- A acumulação subterrânea de dióxido de carbono (CO₂) é um fenômeno geológico amplamente difundido,
+ com aprisionamento natural de CO₂ em reservatórios subterrâneos.
+ O subsolo é o maior reservatório de carbono da Terra,
+ onde a vasta maioria do carbono mundial está contida em carvões,
+ petróleo,
+ gás,
+ folhelhos ricos em matéria orgânica e rochas carbonáticas.
+ O armazenamento geológico de CO₂ tem sido um processo natural na crosta superior da Terra por centenas de milhões de anos.
+ O dióxido de carbono derivado de atividade biológica,
+ atividade ígnea e reações químicas entre rochas e fluidos acumula-se no ambiente subterrâneo natural como minerais carbonáticos,
+ em solução ou em forma gasosa ou supercrítica,
+ seja como mistura gasosa ou como CO₂ puro.(srccs)
+\end_layout
+
+\begin_layout Standard
+-
+\color blue
+ A injeção planejada de CO₂ em formações geológicas subterrâneas foi realizada pela primeira vez no Texas,
+ EUA,
+ no início da década de 1970,
+ como parte de projetos de recuperação avançada de petróleo (EOR),
+ e continua desde então em diversos locais.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Quando o potencial de recuperação é atingido,
+ a injeção de CO₂ pode continuar como um projeto de armazenamento puro,
+ reduzindo ainda mais a pegada total de CO₂ da produção de petróleo.
+ (ssrn)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- O armazenamento geológico de CO₂ antropogênico como opção de mitigação de gases de efeito estufa foi proposto pela primeira vez na década de 1970,
+ mas pouca pesquisa foi feita até o início da década de 1990,
+ quando a ideia ganhou credibilidade através do trabalho de indivíduos e grupos de pesquisa.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Em 1996,
+ o primeiro projeto de armazenamento em larga escala foi iniciado pela Statoil e seus parceiros no campo de gás Sleipner,
+ no Mar do Norte.
+ No final da década de 1990,
+ vários programas de pesquisa públicos e privados estavam em andamento nos Estados Unidos,
+ Canadá,
+ Japão,
+ Europa e Austrália.
+ Durante esse período,
+ embora menos publicamente,
+ várias empresas de petróleo tornaram-se cada vez mais interessadas no armazenamento geológico como opção de mitigação,
+ particularmente em campos de gás com alto teor natural de CO₂,
+ como Natuna na Indonésia,
+ In Salah na Argélia e Gorgon na Austrália.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Informações e experiências obtidas a partir da injeção e/ou armazenamento de CO₂ em diversos projetos existentes de recuperação avançada de petróleo (EOR) e de gás ácido,
+ bem como nos projetos Sleipner,
+ Weyburn e In Salah,
+ indicam que é viável armazenar CO₂ em formações geológicas como uma opção de mitigação.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color black
+- No quesito da recuperação,
+ usar CO₂ no processo
+\color blue
+ pode ajudar a manter a pressão nos poros do reservatório e reduzir o risco de sismicidade induzida,
+ que normalmente é uma preocupação em projetos de armazenamento geológico em larga escala de CO₂ em formações salinas.
+ (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Embora existam diferenças entre acumulações naturais e armazenamento projetado,
+ a injeção de CO₂ em formações geológicas profundas,
+ em locais cuidadosamente selecionados,
+ pode mantê-lo subterrâneo por longos períodos,
+ principalmente evitando poços deteriorados,
+ fraturas abertas ou falhas,
+ o CO₂ injetado pode ser retido por longos períodos.
+ Considera-se provável que 99% ou mais do CO₂ injetado seja retido por 1000 anos.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Apesar das incertezas,
+ a capacidade global de armazenamento subterrâneo de CO₂ é grande.
+ Reservatórios de petróleo e gás exauridos têm capacidade estimada de 675–900 GtCO₂.
+ 
+\color magenta
+Formações salinas profundas provavelmente possuem capacidade de pelo menos 1000 GtCO₂,
+ e alguns estudos sugerem que pode ser uma ordem de magnitude maior,
+ embora a quantificação do limite superior seja difícil sem estudos adicionais.
+ A capacidade de formações de carvão não mineráveis é incerta,
+ com estimativas variando de apenas 3 GtCO₂ até 200 GtCO₂.
+
+\color blue
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- O armazenamento geológico de CO₂ já é praticado hoje sob o Mar do Norte,
+ onde quase 1 MtCO₂ tem sido injetado anualmente em Sleipner desde 1996,
+ e na Argélia,
+ no campo de gás In Salah.
+ O CO₂ também é injetado para recuperação de petróleo:
+ cerca de 30 Mt de CO₂ não antropogênico são injetados anualmente,
+ principalmente no oeste do Texas,
+ em mais de 50 projetos individuais,
+ alguns iniciados na década de 1970.
+ O Projeto Weyburn,
+ no Canadá,
+ injeta atualmente 1–2 MtCO₂ por ano,
+ combinando EOR com um programa abrangente de monitoramento e modelagem para avaliar o armazenamento de CO₂.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Há um interesse renovado em armazenar CO₂ em locais de EOR porque o programa de Captura e Armazenamento de Carbono (CCS) do Departamento de Energia dos EUA foi modificado para incluir um componente de utilização (CCUS,
+ Captura,
+ Utilização e Armazenamento de Carbono).
+ Atualmente,
+ o CO₂-EOR responde por cerca de 5% da produção total de petróleo bruto dos Estados Unidos.(dai et al)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- O armazenamento geológico de CO₂ pode ser realizado em diversos ambientes geológicos em bacias sedimentares.
+ Dentro dessas bacias,
+ campos de petróleo,
+ reservatórios de gás exauridos,
+ camadas profundas de carvão e formações salinas são todas formações possíveis de armazenamento.
+ O armazenamento subterrâneo pode ser feito tanto em terra quanto no mar,
+ com locais offshore acessados por gasodutos a partir da costa ou de plataformas marítimas.
+ A plataforma continental e algumas bacias sedimentares marinhas profundas adjacentes são potenciais locais de armazenamento offshore,
+ mas a maioria dos sedimentos do fundo oceânico abissal é muito fina e impermeável para ser adequada.
+ Além das formações sedimentares,
+ também se considera o armazenamento em cavernas,
+ basaltos e folhelhos ricos em matéria orgânica.
+ (srccs)
 \end_layout
 
 \begin_layout Standard
@@ -1819,6 +2180,79 @@ CO₂-RAP
 \begin_layout Standard
 
 \color blue
+- A injeção de CO₂ em campos maduros reduz o risco de vazamento,
+ já que os reservatórios fornecem armadilhas naturais para fluidos ou gases mais leves que a água.
+ (ssrn)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-
+\color orange
+ COLOCAR ESSA PARTE AQUI PARA ARGUMENTARMOS O USO DE DADOS DE SAPINHOÁ NA CONSTRUÇÃO DO MODELO DE RESERVATÓRIO.
+\end_layout
+
+\begin_layout Standard
+O elevado potencial para aplicação do processo nas Bacias de Campos e Santos,
+ no Brasil,
+ com histórico comprovado de projetos bem-sucedidos,
+ vem fundamentalmente da produção de gás com alto teor de CO₂.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Iglesias_2015"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rockett_2013"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Ciotta_2021"
+literal "false"
+
+\end_inset
+
+
+\color blue
+ 
+\color black
+Por exemplo,
+ as frações molares aproximadas de CO₂ são 17,5% (gás associado) no campo de Sapinhoá,
+ 44% (gás associado) no campo de Libra e 55% (óleo) e 79% (capa de gás) no campo de Júpiter.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+(Fossen et al.,
+ 2020 - Fossen,
+ M.,
+ Pasqualette,
+ M.
+ A.,
+ and Carneiro,
+ J.
+ N.
+ (2020).
+ Phase Transitions and Separation Time Scales of CO2Crude Oil Fluid Systems:
+ Wheel Flow Loop Experiments and Modeling.
+ Energy & Fuels ,
+ 34(6):73407352).
+\end_layout
+
+\begin_layout Standard
+
+\color blue
 - Reservatórios com profundidade média mínima de 3.000 pés ou mais favorecem a miscibilidade do CO₂ com o óleo do reservatório e também permitem acomodar a injeção de CO₂ em alta pressão,
  pois a temperatura e a pressão nessa profundidade permitem isso.
  Qualquer desvio desses critérios dependerá do tamanho do reservatório e do potencial de recuperação de hidrocarbonetos.
@@ -1828,41 +2262,307 @@ CO₂-RAP
 \begin_layout Standard
 
 \color blue
-- O dióxido de carbono (CO₂) tem sido armazenado em reservatórios de petróleo por meio de tecnologias de recuperação avançada (EOR) há mais de 40 anos.
- Há um interesse renovado em armazenar CO₂ em locais de EOR porque o programa de Captura e Armazenamento de Carbono (CCS) do Departamento de Energia dos EUA foi modificado para incluir um componente de utilização (CCUS,
- Captura,
- Utilização e Armazenamento de Carbono).
- Atualmente,
- o CO₂-EOR responde por cerca de 5% da produção total de petróleo bruto dos Estados Unidos.(dai et al)
+- Para armazenar CO₂ geologicamente,
+ ele deve primeiro ser comprimido,
+ geralmente até seu estado supercrítico,
+
+\color black
+ que acontece a cerca de 800 m ou mais e,
+ então,
+ injetado.
+
+\color blue
+ (srccs)
 \end_layout
 
 \begin_layout Standard
 
 \color blue
--Usar CO₂ no processo de recuperação de petróleo pode ajudar a manter a pressão nos poros do reservatório e reduzir o risco de sismicidade induzida,
- que normalmente é uma preocupação em projetos de armazenamento geológico em larga escala de CO₂ em formações salinas.(Agarwal et al 2017)
+- A injeção aumenta a pressão próxima ao poço,
+ permitindo que o CO₂ ocupe os espaços porosos inicialmente preenchidos pelos fluidos da formação.
+ A quantidade e a distribuição espacial do aumento de pressão dependem da taxa de injeção,
+ da permeabilidade e espessura da formação,
+ da presença ou ausência de barreiras de permeabilidade e da geometria do sistema hidrogeológico regional.
+ Na figura 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:SimulacaoInjecaoCO2"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color blue
+ mostra-se a distribuição simulada de CO₂ injetado em uma formação heterogênea com camadas de baixa permeabilidade que bloqueiam a migração ascendente do CO₂.
+ Após dois anos de injeção.
+ Note que a distribuição simulada de CO₂ é fortemente influenciada pelas camadas de baixa permeabilidade que bloqueiam e atrasam o movimento ascendente do CO₂ (srccs)
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SimulacaoInjecaoCO2.jpg
+	lyxscale 50
+	width 100text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color blue
+Distribuição simulada de CO₂ injetado em uma formação heterogênea com camadas de baixa permeabilidade que bloqueiam a migração ascendente do CO₂.(a) Ilustração de um modelo de grade de fácies de formação heterogênea.
+ A localização do poço de injeção é indicada pela linha vertical na parte inferior da grade.(b) Distribuição de CO₂ após dois anos de injeção.
+ Note que a distribuição simulada de CO₂ é fortemente influenciada pelas camadas de baixa permeabilidade que bloqueiam e atrasam o movimento ascendente do CO₂.
+
+\color inherit
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:SimulacaoInjecaoCO2"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
 
+\color blue
+- Uma vez injetado,
+ os principais mecanismos de fluxo e transporte que controlam a dispersão do CO₂ incluem:
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Fluxo em resposta a gradientes de pressão criados pela injeção;
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Fluxo em resposta a gradientes hidráulicos naturais;
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Flutuabilidade causada pela diferença de densidade entre CO₂ e fluidos da formação;
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Difusão;
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Dispersão e fingering devido a heterogeneidades da formação e contraste de mobilidade;
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Dissolução no fluido da formação;
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Mineralização;
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Aprisionamento por permeabilidade relativa (pore trapping);
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Adsorção de CO₂ em material orgânico.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+- COLOCAR AQ AS EQS DE TRANSFERENCIA DE MASSA?
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Uma vez que o CO₂ é injetado na formação geológica,
+ ele passa por 
 \series bold
+\color black
+quatro mecanismos distintos de aprisionamento
+\series default
 \color blue
-- Formas de o co2 ficar aprisionado na rocha,
- mineralizado,
- dissolvido na água,
- etc.
- (srccs):
+ para assegurar o armazenamento permanente dentro do reservatório.
+ Esses mecanismos são categorizados como 
+\color black
+aprisionamento estrutural
+\color blue
+ (sob uma camada impermeável de confinamento (caprock)),
+ 
+\color black
+aprisionamento residual
+\color blue
+ (retido como fase imóvel nos poros da formação - Além disso,
+ forças capilares podem aprisionar CO₂ nos poros,
+ em um mecanismo chamado trapping residual,
+ que pode imobilizar até 15–25% do CO₂ em formações típicas.
+ Com o tempo,
+ parte desse CO₂ aprisionado também se dissolve na água da formação.
+ (srcccs)),
+ 
+\color black
+aprisionamento por solubilidade
+\color blue
+ (dissolvido nos fluidos da formação - Com o tempo,
+ parte do CO₂ se dissolve na água da formação.
+ Simulações em escala de reservatório indicam que até 30% do CO₂ pode se dissolver em décadas,
+ e em escala de bacia,
+ toda a pluma pode se dissolver em séculos.
+ A dissolução é mais lenta em estruturas fechadas sem fluxo de água.
+ A água saturada com CO₂ torna-se ligeiramente mais densa,
+ o que pode gerar convecção e acelerar a dissolução.
+ Dependendo da salinidade e profundidade,
+ entre 20–60 kg de CO₂ podem se dissolver em cada m³ de fluido da formação.
+ (srccs)) e 
+\color black
+aprisionamento mineral
+\color blue
+ (reagindo com minerais da formação e da rocha de cobertura para formar carbonatos.).
+ (Agarwal et al 2017 e srccs)
+\end_layout
+
+\begin_layout Standard
+A figura demonstra 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:CO2dissolvido"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color blue
+ simulações radiais de injeção de CO₂ em uma formação homogênea de 100 m de espessura,
+ a uma profundidade de 1 km,
+ onde a pressão é de 10 MPa e a temperatura é de 40°C.
+ A taxa de injeção é de 1 MtCO₂ por ano durante 20 anos,
+ a permeabilidade horizontal é de 10⁻¹³ m² (aproximadamente 100 mD) e a permeabilidade vertical é um décimo disso.
+ A saturação residual de CO₂ é de 20%.
+ As três primeiras partes da figura (2,
+ 20 e 200 anos) mostram a saturação de gás no meio poroso.
+ As três partes seguintes (200,
+ 2000 e 4000 anos) mostram a fração mássica de CO₂ dissolvido na fase aquosa (adaptado de Ennis-King e Paterson,
+ 2003).
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/CO2dissolvido.jpg
+	lyxscale 50
+	width 100text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color blue
+Simulações radiais de injeção de CO₂ em uma formação homogênea de 100 m de espessura,
+ a uma profundidade de 1 km,
+ onde a pressão é de 10 MPa e a temperatura é de 40°C.
+ A taxa de injeção é de 1 MtCO₂ por ano durante 20 anos,
+ a permeabilidade horizontal é de 10⁻¹³ m² (aproximadamente 100 mD) e a permeabilidade vertical é um décimo disso.
+ A saturação residual de CO₂ é de 20%.As três primeiras partes da figura (2,
+ 20 e 200 anos) mostram a saturação de gás no meio poroso.As três partes seguintes (200,
+ 2000 e 4000 anos) mostram a fração mássica de CO₂ dissolvido na fase aquosa (adaptado de Ennis-King e Paterson,
+ 2003)..
+
+\color inherit
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:CO2dissolvido"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
 
 \color blue
-Uma vez que o CO₂ é injetado na formação geológica,
- ele passa por quatro mecanismos distintos de aprisionamento para assegurar o armazenamento permanente dentro do reservatório.
- Esses mecanismos são categorizados como aprisionamento estrutural,
- aprisionamento residual,
- aprisionamento por solubilidade e aprisionamento mineral.
- (Agarwal et al 2017)
+- Com o tempo,
+ o CO₂ torna-se menos móvel devido à ação combinada de múltiplos mecanismos de aprisionamento,
+ reduzindo ainda mais o risco de vazamento.
+ (srccs)
 \end_layout
 
 \begin_layout Section
@@ -1872,11 +2572,56 @@ Simulação de Reservatórios e Solvente Todd & Longstaff
 \begin_layout Standard
 
 \color blue
-- Devido às grandes dimensões físicas dos reservatórios e aos longos períodos de tempo envolvidos nos projetos de CCUS em escala industrial,
+- As simulações de reservatório fornecem características importantes,
+ como potenciais de armazenamento,
+ aumentos de pressão e caminhos de migração do CO₂,
+ sendo portanto uma ferramenta essencial para avaliar,
+ desenvolver,
+ otimizar e monitorar operações de armazenamento e CO₂-EOR.
+ (ssrn)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Tamb[em,
+ devido às grandes dimensões físicas dos reservatórios e aos longos períodos de tempo envolvidos nos projetos de CCUS em escala industrial,
  não é viável analisá-los empiricamente para cada campo de petróleo de interesse.
  Para estudar os efeitos da injeção de CO₂ em um grande reservatório ao longo de um longo período,
  as simulações numéricas oferecem a única alternativa viável.
  (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- As simulações orientam o posicionamento dos poços e fornecem estratégias otimizadas de injeção e/ou produção,
+ tanto em termos econômicos quanto na redução de riscos ambientais,
+ como evitar potenciais caminhos de vazamento.
+ 
+\color magenta
+Na nossa visão,
+ existem três pré-requisitos fundamentais para que um simulador seja útil:
+ primeiro,
+ seus resultados devem ser confiáveis,
+ 
+\series bold
+capturando com precisão os mecanismos físicos essenciais do problema.
+ Isso impõe fortes restrições tanto à descrição do modelo quanto à representação da incerteza dos parâmetros.
+ 
+\series default
+\color black
+(para explicarmos porque vamos modificar o modelo black oil com o todd e longstaff)
+\color magenta
+ Segundo,
+ deve fornecer resultados em tempo razoável —
+ um simulador que leva anos para concluir não é útil.
+ Terceiro,
+ deve se adequar aos fluxos de trabalho padrão de pré e pós-processamento existentes na indústria.
+ Todos esses pontos devem ser avaliados ao considerar a usabilidade de um simulador.
+
+\color blue
+ (ssrn)
 \end_layout
 
 \begin_layout Standard
@@ -1945,6 +2690,35 @@ literal "false"
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+-
+\color blue
+ 
+\color magenta
+Na nossa visão,
+ existem três pré-requisitos fundamentais para que um simulador seja útil:
+ primeiro,
+ seus resultados devem ser confiáveis,
+ 
+\series bold
+capturando com precisão os mecanismos físicos essenciais do problema.
+ Isso impõe fortes restrições tanto à descrição do modelo quanto à representação da incerteza dos parâmetros.
+ 
+\series default
+\color black
+(para explicarmos porque vamos modificar o modelo black oil com o todd e longstaff)
+\color magenta
+ Segundo,
+ deve fornecer resultados em tempo razoável —
+ um simulador que leva anos para concluir não é útil.
+ Terceiro,
+ deve se adequar aos fluxos de trabalho padrão de pré e pós-processamento existentes na indústria.
+ Todos esses pontos devem ser avaliados ao considerar a usabilidade de um simulador.
+
+\color blue
+ (ssrn)
 \end_layout
 
 \begin_layout Standard
@@ -2065,7 +2839,21 @@ Em simuladores que utilizam o método imiscível,
  representar o avanço da frente de contato entre os fluidos dentro do reservatório exigiria o uso de uma malha numérica extremamente detalhada para que não ocorresse um efeito de mistura entre os blocos da grade.
  Com esse efeito,
  as instabilidades de fluxo são suavizadas artificialmente e os resultados numéricos superestimam o desempenho da recuperação de óleo.
- 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+A simulação do deslocamento miscível através de simuladores composicionais tradicionais também não garante precisão nos resultados,
+ pois esses modelos não conseguem representar os efeitos dos dedos viscosos,
+ justamente onde ocorre a mistura entre o gás injetado e o óleo.
+
+\color blue
+ (ssrn)
+\color inherit
+
 \begin_inset CommandInset citation
 LatexCommand cite
 key "ToddLongstaff1971"
@@ -2107,6 +2895,17 @@ Como este aspecto constitui o foco das análises da presente dissertação,
 
 \color black
  será detalhado nesta seção.
+ 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -2161,6 +2960,15 @@ nolink "false"
 \end_inset
 
 .
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -2305,6 +3113,14 @@ são as densidades dos respectivos componentes;
  corresponde à profundidade,
  cujo gradiente está associado ao termo gravitacional.
  
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -2419,6 +3235,15 @@ nolink "false"
 \end_inset
 
 .
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -2467,6 +3292,17 @@ name "fig:3Componentes_MiscibleDisplacement"
 \end_layout
 
 \begin_layout Standard
+O fator de mistura depende apenas da pressão do reservatório e da fração de CO₂,
+ reduzindo a complexidade da modelagem da troca de componentes entre fases em comparação com um modelo composicional completo.
+ Este parâmetro passa a ser a principal variável que controla as propriedades do sistema,
+ como a densidade dos hidrocarbonetos,
+ a permeabilidade relativa,
+ viscosidade,
+ saturações residuais e a pressão capilar.
+ 
+\color blue
+(ssrn) 
+\color inherit
 Aplicando este modelo,
  pressupõe-se que a densidade e a viscosidade do óleo e do gás são alterados apenas pela presença do solvente,
  enquanto as propriedades do solvente são influenciadas tanto pelo óleo quanto pelo gás,
@@ -2508,6 +3344,15 @@ nolink "false"
 \end_inset
 
 .
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -2643,6 +3488,27 @@ se,
  Nesse caso,
  o óleo e o gás passam a ser tratados como fases imiscíveis,
  o solvente remanescente é considerado imóvel e as propriedades são obtidas diretamente das tabelas de dados de entrada de forma convencional.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Existem dois principais benefícios na abordagem escolhida de estender um modelo de óleo negro em vez de usar uma formulação totalmente composicional.
+ O primeiro é o tempo computacional reduzido que pode ser obtido a partir da física mais simples.
+ No entanto,
+ o segundo foi a principal motivação:
+ a simplicidade envolvida em incluir a injeção de CO₂ como um cenário em um modelo de simulação de reservatório existente.
+ A ideia é reduzir drasticamente a barreira para estudos e implementação de CO₂-EOR em campos de petróleo já existentes.
+ (ssrn)
 \end_layout
 
 \begin_layout Standard
@@ -2962,6 +3828,35 @@ Também é ressaltada a importância da pressão de fratura do reservatório com
  portanto,
  que a otimização baseada em restrições de pressão é mais eficiente e sustentável,
  pois evita o risco de fraturas na formação e garante maior aproveitamento do reservatório - eficiência na recuperação de óleo + eficiência no armazenamento de CO₂.(Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+opm
+\end_layout
+
+\begin_layout Standard
+
+\color magenta
+- O simulador é implementado como parte da iniciativa Open Porous Media (OPM).
+ O objetivo da OPM é fornecer uma plataforma comum para o desenvolvimento de ferramentas de simulação de código aberto aplicadas a meios porosos.
+ Um modelo de desenvolvimento aberto melhora a colaboração,
+ permite a adaptação específica de modelos para diferentes aplicações e o uso de softwares existentes para adaptação eficiente ao hardware moderno,
+ apoiando assim o objetivo geral de um simulador preciso,
+ eficiente e utilizável.
+ Como o código é aberto para que qualquer pessoa teste em seus próprios problemas,
+ erros na implementação são mais facilmente identificados e corrigidos.
+ Além disso,
+ novos modelos mais precisos desenvolvidos por pesquisadores podem ser testados e implementados sem depender de fornecedores comerciais,
+ o que facilita a implementação mais rápida de novas tecnologias.
+ O desempenho do simulador se beneficia do desenvolvimento aberto na medida em que novos métodos e adaptações ao hardware moderno podem ser incorporados a partir de outros projetos abertos sem a necessidade de reimplementação completa.
+ O resultado é um simulador eficiente que utiliza arquiteturas modernas de hardware,
+ como múltiplos núcleos e vetorização.
+ O simulador em si é projetado como um substituto direto para simuladores comerciais,
+ permitindo estudos de CO₂-EOR em fluxos de trabalho já existentes das empresas de petróleo,
+ usando ferramentas comerciais padrão tanto para pré- quanto para pós-processamento.
+ Um trabalho significativo foi realizado para suportar funcionalidades utilizadas em modelagem de reservatórios.
+ Uma visão completa dos recursos suportados está disponível em nosso manual,
+ acessível através da página web [ (ssrn)
 \end_layout
 
 \begin_layout Standard

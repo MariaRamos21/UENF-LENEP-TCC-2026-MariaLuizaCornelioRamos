@@ -166,7 +166,6 @@ Metodologia:
  respectivamente.
  No modelo 3D,
  as porosidades e permeabilidades decrescem com a profundidade.
- Nos dois modelos estudar o efeito da dissolução do CO₂ na água.
  Modelos com propriedades petrofísicas e PVT similares aos campos brasileiros.
  Hipóteses e simplificações.
 \end_layout
@@ -175,7 +174,7 @@ Metodologia:
 - No modelo 2D,
  estudar a influência da estratégia de injeção:
  Injeção contínua,
- Injeção alternada com água (WAG) e injeção simultânea.
+ Injeção alternada com água (WAG) e injeção simultânea (dois poços injetores no mesmo lugar).
 \end_layout
 
 \begin_layout Standard
@@ -189,7 +188,269 @@ Metodologia:
 
 \color blue
 -The hypothetical reservoirs analyzed here were constructed to incorporate rock and fluid properties representative of many pre-salt oil reservoirs (porque foi explicado na introdução que os reservatorios do pre-sal têm alto indice de co2).
- (spe 6117)
+ (spe 6117) 
+\color orange
+FALAR ABAIXO QUE O MODELO FOI CONSTRÍDO A PARTIR DE DADOS DE SAPINHOÁ
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+JUSTIFICATIVA:
+
+\series default
+ 
+\color blue
+Grandes quantidades de CO₂ estão associadas à produção de alguns reservatórios do pré-sal.
+ Por exemplo,
+ as frações molares aproximadas de CO₂ são 17,5% (gás associado) no campo de Sapinhoá,
+ 44% (gás associado) no campo de Libra e 55% (óleo) e 79% (capa de gás) no campo de Júpiter (Fossen et al.,
+ 2020 - Fossen,
+ M.,
+ Pasqualette,
+ M.
+ A.,
+ and Carneiro,
+ J.
+ N.
+ (2020).
+ Phase Transitions and Separation Time Scales of CO2Crude Oil Fluid Systems:
+ Wheel Flow Loop Experiments and Modeling.
+ Energy & Fuels ,
+ 34(6):73407352).
+\end_layout
+
+\begin_layout Standard
+
+\color magenta
+- The ranges of rock and fluid properties to which the results of this study apply include porosities from 15to 25 percent,
+ pemeabilities from 30 to 500 md,
+\end_layout
+
+\begin_layout Standard
+
+\color magenta
+formation thicknesses from 15 to 40 ft.
+ well spacings of....
+ (CASO EU VEJA QUE MEU MODELO SÓ SE APLICA A CERTOS CASOS,
+ SE AO EU GERAR OS RESULTADOS AOCNTECER ALGUMA DIVERGENCIA,
+ ETC) (spe 6117)
+\color orange
+ Para estimar as porosidades usadas,
+ podemos fazer que nem foi feito em DAI ET AL em que foi escolhido o valor no meio desses ranges,
+ e nesse trabalho foi dada uma tabela com os ranges e valores escolhidos.
+ (DAI ET AL) -
+\color black
+ fazer a tabela para 3 camadas,
+ com os valores de phi,
+ kx,
+ kz,
+ espessura,
+ profundidade,
+ etc
+\end_layout
+
+\begin_layout Standard
+COLOCAR AQ OS DADOS DE SAPINHOÁ:
+\end_layout
+
+\begin_layout Itemize
+Poço Petrobras 9SPS 0077A SP;
+ Poço ANP 9-BRSA-928-SPS.
+ Amostras do tipo Plug.
+\end_layout
+
+\begin_layout Standard
+
+\bar under
+ANTES:
+\end_layout
+
+\begin_layout Standard
+DZ
+\end_layout
+
+\begin_layout Standard
+49*
+\color red
+20
+\color inherit
+ 49*
+\color red
+30
+\color inherit
+ 49*
+\color red
+50
+\end_layout
+
+\begin_layout Standard
+/
+\end_layout
+
+\begin_layout Standard
+PORO
+\end_layout
+
+\begin_layout Standard
+147*0.3
+\end_layout
+
+\begin_layout Standard
+/
+\end_layout
+
+\begin_layout Standard
+-- coloque as camadas em ordem decrescente de permeabilidade primeiro
+\end_layout
+
+\begin_layout Standard
+PERMX
+\end_layout
+
+\begin_layout Standard
+49*500 49*50 49*200
+\end_layout
+
+\begin_layout Standard
+/
+\end_layout
+
+\begin_layout Standard
+PERMY
+\end_layout
+
+\begin_layout Standard
+49*500 49*50 49*200
+\end_layout
+
+\begin_layout Standard
+/
+\end_layout
+
+\begin_layout Standard
+PERMZ
+\end_layout
+
+\begin_layout Standard
+49*50 49*50 49*25
+\end_layout
+
+\begin_layout Standard
+/
+\end_layout
+
+\begin_layout Standard
+TOPS
+\end_layout
+
+\begin_layout Standard
+49*
+\color red
+8325
+\end_layout
+
+\begin_layout Standard
+/
+\end_layout
+
+\begin_layout Standard
+
+\bar under
+APÓS ANÁLISES DOS DADOS DE SAPINHOÁ:
+\end_layout
+
+\begin_layout Standard
+DZ
+\end_layout
+
+\begin_layout Standard
+49*
+\series bold
+30
+\series default
+ 49*
+\series bold
+60
+\series default
+ 49*
+\series bold
+100
+\end_layout
+
+\begin_layout Standard
+/
+\end_layout
+
+\begin_layout Standard
+PORO
+\end_layout
+
+\begin_layout Standard
+147*0.3
+\end_layout
+
+\begin_layout Standard
+/
+\end_layout
+
+\begin_layout Standard
+PERMX
+\end_layout
+
+\begin_layout Standard
+49*500 49*50 49*200
+\end_layout
+
+\begin_layout Standard
+/
+\end_layout
+
+\begin_layout Standard
+PERMY
+\end_layout
+
+\begin_layout Standard
+49*500 49*50 49*200
+\end_layout
+
+\begin_layout Standard
+/
+\end_layout
+
+\begin_layout Standard
+PERMZ
+\end_layout
+
+\begin_layout Standard
+49*50 49*50 49*25
+\end_layout
+
+\begin_layout Standard
+/
+\end_layout
+
+\begin_layout Standard
+TOPS
+\end_layout
+
+\begin_layout Standard
+49*
+\series bold
+5000
+\end_layout
+
+\begin_layout Standard
+/
+\end_layout
+
+\begin_layout Standard
+- O melhor seria que voce já tivesse tambem umas curvas de permeabilidade relativa e pressão capilar 
+\end_layout
+
+\begin_layout Standard
+- Precisa de uma curva de pressão capilar de drenagem primaria e das curvas de permeabilidade relativa,
+ de preferencia de imbebição.
 \end_layout
 
 \begin_layout Standard
@@ -242,28 +503,6 @@ Como reservatórios de gás são pouco atrativos economicamente,
 \end_layout
 
 \begin_layout Standard
-
-\color magenta
-- The ranges of rock and fluid properties to which the results of this study apply include porosities from 15to 25 percent,
- pemeabilities from 30 to 500 md,
-\end_layout
-
-\begin_layout Standard
-
-\color magenta
-formation thicknesses from 15 to 40 ft.
- well spacings of....
- (CASO EU VEJA QUE MEU MODELO SÓ SE APLICA A CERTOS CASOS,
- SE AO EU GERAR OS RESULTADOS AOCNTECER ALGUMA DIVERGENCIA,
- ETC) (spe 6117)
-\color inherit
- Para estimar as porosidades usadas,
- podemos fazer que nem foi feito em DAI ET AL em que foi escolhido o valor no meio desses ranges,
- e nesse trabalho foi dada uma tabela com os ranges e valores escolhidos.
- (DAI ET AL)
-\end_layout
-
-\begin_layout Standard
 - w (Todd and Longstaff:
  suggested that w= 0.67 for laboratory experiments and w= 0.33 for field studies.) Capico disse que é dificil prevermos isso então vamos usar um padrão.
 \end_layout
@@ -303,6 +542,22 @@ A
  apenas um quarto do padrão de cinco pontos é necessário no modelo,
  contendo um poço de injeção e um quarto do poço de produção.
  (dai et al)
+\end_layout
+
+\begin_layout Standard
+A grade computacional,
+ incluindo o posicionamento dos poços,
+ é mostrada na Figura ...
+ PRINT DO POÇOS NO MODELO
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Além das propriedades PVT padrão do CO₂ puro,
+ como densidade e viscosidade,
+ precisamos fornecer ao simulador dados sobre a miscibilidade do CO₂ na fase óleo em função da pressão e da fração de CO₂.
+ (ssrn)
 \end_layout
 
 \begin_layout Standard
@@ -401,6 +656,11 @@ A
 \end_layout
 
 \begin_layout Standard
+- Todos os membros do conjunto usam a mesma grade,
+ mas TAL TAL TAL PARÂMETROS são variados para representar ...
+\end_layout
+
+\begin_layout Standard
 
 \color blue
 - Vamos usar o que foi feito nesse artigo (secao 3),
@@ -478,8 +738,31 @@ distância de injeção e a razão WAG
 \color black
 melhorar a eficiência dos sistemas de CO₂-EOR
 \color blue
- - one-dimensional approach results in relation to the injection distance and the WAG ratio separately,
- fig 3 mostrado a injeção de co2 e a com oil production plotada em razão da distancia e dps em razao do Rwag..(dai et al)
+ - one
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-dimensional approach results in relation to the injection distance and the WAG ratio separately,
+ fig 3 mostrado a injeção de co2 e a com oil production plotada em razão da distancia e dps em razao do Rwag..(dai et al) 
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Comparar as estrategias desse artigo,
+ como acontece cm o co2 puro,
+ a curva de pressao de miscibilidade (a partir de uma pressao é totalmente miscivel) comparar as estratageias da fig 7 (fig 
+\color inherit
+Métodos de Recuperação Avançada de Petróleo por injeção de CO₂.
+
+\color blue
+ desse artigo),
+ escolher 3 dessa figura mas tem q conter continua simulaneo (dois pocos no mesmo lugar e injetando coisas diferentes) e WAG (fazer 3 difeentes p ver oq ta acontecendo,
+ bancos iguais,
+ bancos diferentes,
+ etc) (USGS) 
 \end_layout
 
 \begin_layout Standard

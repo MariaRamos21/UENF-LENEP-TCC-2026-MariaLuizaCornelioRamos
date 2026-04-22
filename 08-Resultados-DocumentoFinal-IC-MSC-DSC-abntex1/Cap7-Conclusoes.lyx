@@ -198,6 +198,38 @@ benchmark
 \end_layout
 
 \begin_layout Standard
+-CONCLUIR ISSO AQ,
+ SE FOR USADO,
+ FALANDO QUE O USO DO MODELO FOI BEM SUCEDIDO.
+
+\color blue
+ 
+\color magenta
+Na nossa visão,
+ existem três pré-requisitos fundamentais para que um simulador seja útil:
+ primeiro,
+ seus resultados devem ser confiáveis,
+ 
+\series bold
+capturando com precisão os mecanismos físicos essenciais do problema.
+ Isso impõe fortes restrições tanto à descrição do modelo quanto à representação da incerteza dos parâmetros.
+ 
+\series default
+\color black
+(para explicarmos porque vamos modificar o modelo black oil com o todd e longstaff)
+\color magenta
+ Segundo,
+ deve fornecer resultados em tempo razoável —
+ um simulador que leva anos para concluir não é útil.
+ Terceiro,
+ deve se adequar aos fluxos de trabalho padrão de pré e pós-processamento existentes na indústria.
+ Todos esses pontos devem ser avaliados ao considerar a usabilidade de um simulador.
+
+\color blue
+ (ssrn)
+\end_layout
+
+\begin_layout Standard
 
 \color red
 [Repita aqui o primeiro parágrafo da introdução,
