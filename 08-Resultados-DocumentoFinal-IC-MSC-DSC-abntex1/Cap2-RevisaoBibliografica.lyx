@@ -159,9 +159,13 @@ Em diversos cenários em que o óleo não consegue fluir naturalmente para os po
 OOIP – original oil-in-place
 \shape default
 ) 
-\color blue
-(USGS 2015)
-\color inherit
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
 ,
  torna-se necessária a aplicação de forças externas e substâncias para manipular o fluido remanescente fisicamente e quimicamente a fim de induzir seu movimento.
  Como solução,
@@ -201,10 +205,10 @@ Falar sobre o que é o fator de recuperação
 
 \begin_layout Standard
 
-\color blue
-O fator total de recuperação de petróleo do reservatório é calculado pela fórmula 
+\color black
+O fator de recuperação total de petróleo do reservatório é calculado através da equa
 \color inherit
-
+ção 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "eq:FatorRecuperacao"
@@ -217,9 +221,13 @@ nolink "false"
 
 .
  
-\color green
-(Agarwal et al 2017)
-\color inherit
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Agarwal_et_al_2017"
+literal "false"
+
+\end_inset
+
  Em campos petrolíferos convencionais,
  o fator de recuperação (FR) médio de um reservatório é de 40%,
  conduzindo à adoção de métodos especiais a fim de recuperar o óleo remanescente na formação após a aplicação de técnicas convencionais.
@@ -248,6 +256,8 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+
+\color black
 \begin_inset Formula 
 \begin{equation}
 FR=\frac{\text{Volume de petróleo recuperado}}{\text{\ensuremath{\text{Volume original de petróleo no reservatório}}}}\label{eq:FatorRecuperacao}
@@ -291,7 +301,9 @@ nolink "false"
 \end_inset
 
 ,
- a injeção de água em uma malha de 5 pontos demonstra que nem toda área da malha é varrida pelo fluido injetado,
+ a injeção de água em uma malh
+\color black
+a de 5 pontos demonstra que nem toda área da malha é varrida pelo fluido injetado,
  e essa fração de área que é invadida pela água no momento do 
 \shape italic
 breakthrough
@@ -318,10 +330,16 @@ literal "false"
 
 .
  
-\color blue
-(USGS 2015)
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+ A razão de mobilidades entre a água injetada e o óleo deslocado é o que d
 \color inherit
- A razão de mobilidades entre a água injetada e o óleo deslocado é o que determina essa eficiência,
+etermina essa eficiência,
  e é definida pela equação 
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -347,7 +365,7 @@ literal "false"
 \begin_layout Standard
 \begin_inset Formula 
 \begin{equation}
-M=\frac{\text{Mobilidade do Fluido Injetado}}{\text{\ensuremath{\text{Mobilidade do Fluido Deslocado}}}}=\frac{k_{w}}{\mu_{w}}\frac{\mu_{o}}{k_{o}}\label{eq:RazãoMobilidade}
+{\color{black}M=\frac{\text{Mobilidade do Fluido Injetado}}{\text{\ensuremath{\text{Mobilidade do Fluido Deslocado}}}}=\frac{k_{w}}{\mu_{w}}\frac{\mu_{o}}{k_{o}}}\label{eq:RazãoMobilidade}
 \end{equation}
 
 \end_inset
@@ -356,7 +374,9 @@ M=\frac{\text{Mobilidade do Fluido Injetado}}{\text{\ensuremath{\text{Mobilidade
 \end_layout
 
 \begin_layout Standard
-onde 
+onde
+\color black
+ 
 \begin_inset Formula $k_{w}$
 \end_inset
 
@@ -373,7 +393,9 @@ e
 \begin_inset Formula $\mu_{o}$
 \end_inset
 
- são as viscosidades.
+ são
+\color inherit
+ as viscosidades.
 \end_layout
 
 \begin_layout Standard
@@ -424,7 +446,9 @@ name "fig:FatoresEficiência"
 \begin_layout Standard
 Quando a razão de mobilidades é 1,
  compreende-se que o fluido injetado e o deslocado podem fluir com a mesma facilidade pelos poros da rocha.
- Já razões altas provocam o movimento do fluido de injeção através do fluido deslocado,
+ Já razões altas provocam o moviment
+\color black
+o do fluido de injeção através do fluido deslocado,
  deixando áreas da malha sem serem varridas.
  Valores de 
 \begin_inset Formula $M$
@@ -451,7 +475,9 @@ através da injeção de polímeros,
 \end_inset
 
 ,
- por meio de métodos térmicos.
+ por 
+\color inherit
+meio de métodos térmicos.
  
 \begin_inset CommandInset citation
 LatexCommand cite
@@ -474,8 +500,14 @@ five-spot
 \shape default
  e padrões de sete ou nove pontos.
  
-\color blue
-(USGS 2015)
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -555,32 +587,49 @@ literal "false"
  na maioria dos casos,
  que a recuperação especial não é capaz de aumentar o fator de contato na abordagem simplificada do reservatório,
  mas quando há variação de permeabilidade pela estratificação,
- reduzir a 
+ reduzir a
+\color black
+ 
 \begin_inset Formula $M$
 \end_inset
 
- pode melhorar este fator.
+ 
+\color inherit
+pode melhorar este fator.
  Nessa situação,
  além do fator de contato e da eficiência de varrido horizontal,
  a eficiência de varrido vertical (
+\color black
+
 \begin_inset Formula $E_{v}$
 \end_inset
 
-) também é relevante para a análise da eficiência de recuperação do óleo.
- 
+) 
+\color inherit
+também é relevante para a análise da eficiência de recuperação do óleo,
+ definida por 
 \begin_inset CommandInset citation
 LatexCommand cite
-key "Rosa_1953"
+key "USGS_2015"
 literal "false"
 
 \end_inset
 
+ como 
+\color black
 
-\color blue
- A eficiência de deslocamento vertical (EI) é definida como a razão entre a altura cumulativa das seções verticais da zona produtiva que são contatadas pelo fluido de injeção e a altura total da zona produtiva,
- dependendo de parâmetros como razão de mobilidade,
- volume total de fluido injetado e contraste de permeabilidade entre diferentes zonas produtivas (USGS 2015)
+\begin_inset Quotes eld
+\end_inset
+
+a razão entre a altura cumulativa das seções verticais da zona produtiva que são contatadas pelo fluido de injeção e a altura total da zona produtiva
+\begin_inset Quotes erd
+\end_inset
+
+.
+ Ela depende de parâmetros como razão de mobilidade,
+ contraste de permeabilidade entre diferentes zonas produtivas e volume total de fluido injetado
 \color inherit
+.
  A multiplicação da 
 \begin_inset Formula $E_{A}$
 \end_inset
@@ -589,36 +638,35 @@ literal "false"
 \begin_inset Formula $E_{v}$
 \end_inset
 
-representa a eficiência de varrido volumétrica (
+representa a eficiência de varrido volumétr
+\color black
+ica (
 \begin_inset Formula $E_{V}$
 \end_inset
 
 ).
- Essa eficiência
-\color blue
- 
-\color black
-corresponde à fração do reservatório efetivamente contatada pelo fluido injetado e está diretamente relacionada ao padrão de injeção adotado,
+ Essa eficiência corresponde à fração do reservatório efetivamente contatada pelo fluido injetado e está diretamente relacionada ao padrão de injeção adotado,
  posição dos contatos óleo-água e gás-óleo,
  fraturas na formação,
  permeabilidade e heterogeneidade vertical e areal,
  espessura do reservatório,
  diferença de densidade entre o fluido injetado e o deslocado,
  taxa de fluxo e à 
-\color inherit
-
 \begin_inset Formula $M$
 \end_inset
 
-
-\color black
 .
-\color blue
-(USGS 2015)
-\color inherit
  
-\color orange
-ESCREVENDO AQUI
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -1091,25 +1139,69 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+Quando a mistura entre os hidrocarbonetos do reservatório e os solventes miscíveis se dá em todas as proporções,
+ mantendo a mistura como uma única fase,
+ o mecanismo de miscibilidade é chamado de primeiro contato.
+ Já nos casos onde a miscibilidade dinâmica é alcançada pela vaporização 
+\shape italic
+in situ
+\shape default
+ dos componentes intermediários do óleo para o gás injetado,
+ o deslocamento miscível é conhecido como deslocamento por gás de alta pressão ou deslocamento por vaporização de gás.
+ Por último,
+ no deslocamento por gás enriquecido ou deslocamento por condensação de gás,
+ a transferência das frações intermediárias de hidrocarbonetos para o óleo da formação é o fator que promove a miscibilidade.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
 
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A miscibilidade ocorre ao uma determinada pressão ser atingida,
+ nomeada de pressão mínima de miscibilidade (
+\shape italic
+MMP
+\shape default
+ - 
+\shape italic
+\color black
+minimum miscibility pressure
+\shape default
+\color inherit
+).
+ 
 \color blue
-The pressure at which miscibility occurs is defined as the minimum miscibility pressure (MMP).
- There are three types of hydrocarbon miscible mechanisms:
- first contact (miscible solvents mix with reservoir oil in all proportions,
- and the mixture remains in one phase.);
- vaporizing gas drive,
- also known as high-pressure gas drive (The vaporizing gas-drive process achieves dynamic miscibility by in situ vaporization of the intermediate-molecular-weight hydrocarbons from the reservoir oil into the injected gas);
- and the condensing gas drive,
- sometimes called enriched gas drive (The condensing gas-drive process achieves dynamic miscibility by in situ transfer of intermediate-molecular-weight hydrocarbons into the reservoir oil.
- ).
- A MMP pode ser determinada através de Slim-tube tests,
- mathematical models or correlations.
- Slim-tube tests are conducted in a laboratory and are considered more reliable than the other methods,
- but it is more expensive.
- Mathematical models provide better results and use equilibrium data and an equation-of-state (EOS) and have a more rigorous procedure for calculating MMP than do correlations.
- Correlations are easy to use,
- although they have limitations and are only recommended to use in the absence of slim-tube test or mathematical models.
- (USGS 2015)
+A MMP pode ser determinada por meio de Slim-tube tests,
+ modelos matemáticos ou correlações:
+ Slim-tube tests:
+ realizados em laboratório,
+ são considerados mais confiáveis que os outros métodos,
+ mas são mais caros.
+ Modelos matemáticos:
+ fornecem melhores resultados,
+ utilizando dados de equilíbrio e uma equação de estado (EOS),
+ com procedimento mais rigoroso para calcular a MMP do que as correlações.
+ Correlações:
+ fáceis de usar,
+ embora tenham limitações,
+ sendo recomendadas apenas na ausência de Slim-tube tests ou modelos matemáticos.
+ 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -1251,7 +1343,7 @@ name "fig:LasaterCorrelation"
 Dentre os gases utilizados para a injeção na RAP,
  encontram-se o dióxido de carbono,
  gases de nitrogênio e hidrocarbonetos.
- Uma vez que a pressão mínima de miscibilidade (MMP - Minimum Miscibility Pressure) do gás carbônico é menor que a dos demais gases,
+ Uma vez que a pressão mínima de miscibilidade do gás carbônico é menor que a dos demais gases,
  muitos projetos estão utilizando a CO₂-RAP por métodos miscíveis.
  
 \begin_inset CommandInset citation
@@ -1267,7 +1359,17 @@ literal "false"
 \color black
 De acordo com
 \color blue
- (USGS 2015)
+ 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
 \color black
 ,
  uma definição para a MMP baseada neste processo é apresentada como
@@ -1289,9 +1391,17 @@ nolink "false"
 
 ,
  e se estabiliza quando a MMP é atingida.
+ 
+\color inherit
 
-\color blue
- (USGS 2015)
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -1364,7 +1474,17 @@ CO₂-RAP
  Em pressões e temperaturas superiores às críticas,
  o CO₂ encontra-se em estado supercrítico,
  formando uma fase cuja densidade é próxima à de um líquido,
- embora sua viscosidade permaneça bastante baixa (0,05–0,08 cP).(USGS 2015)
+ embora sua viscosidade permaneça bastante baixa (0,05–0,08 cP).
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -2432,43 +2552,182 @@ Adsorção de CO₂ em material orgânico.
 quatro mecanismos distintos de aprisionamento
 \series default
 \color blue
- para assegurar o armazenamento permanente dentro do reservatório.
- Esses mecanismos são categorizados como 
-\color black
-aprisionamento estrutural
+ para assegurar o armazenamento permanente dentro do reservatório,
+ sendo uma combinação de mecanismos físicos e geoquímicos.
+\end_layout
+
+\begin_layout Standard
+
 \color blue
- (sob uma camada impermeável de confinamento (caprock)),
- 
+- 
 \color black
-aprisionamento residual
+aprisionamento estrutural ou estratigráfico
 \color blue
- (retido como fase imóvel nos poros da formação - Além disso,
- forças capilares podem aprisionar CO₂ nos poros,
- em um mecanismo chamado trapping residual,
- que pode imobilizar até 15–25% do CO₂ em formações típicas.
- Com o tempo,
- parte desse CO₂ aprisionado também se dissolve na água da formação.
- (srcccs)),
- 
+ - é um Aprisionamento físico (sob uma camada impermeável de confinamento (caprock)).
+ Inicialmente,
+ o aprisionamento físico de CO₂ sob selos de baixa permeabilidade (caprocks),
+ como folhelhos de permeabilidade muito baixa ou camadas de sal,
+ é o principal meio de armazenar CO₂ em formações geológicas.
+ Em algumas áreas de alta latitude,
+ hidratos de gás rasos podem atuar como selos.
+ Bacias sedimentares possuem armadilhas fechadas,
+ fisicamente delimitadas,
+ ocupadas principalmente por água salina,
+ petróleo e gás.
+ Armadilhas estruturais incluem aquelas formadas por rochas dobradas ou fraturadas.
+ As falhas podem atuar como barreiras de permeabilidade em certas circunstâncias ou como caminhos preferenciais para o fluxo de fluidos em outras.
+ Armadilhas estratigráficas são formadas por mudanças no tipo de rocha causadas por variações no ambiente de deposição.
+ Ambos os tipos são adequados para armazenamento de CO₂,
+ embora seja necessário cuidado para não exceder a sobrepressão permitida,
+ evitando fraturar o caprock ou reativar falhas.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- 
+\color black
+Quando o CO₂ é injetado em formações salinas
+\color blue
+ que não possuem armadilhas fechadas,
+ mas onde os fluidos migram muito lentamente por longas distâncias,
+ ele desloca a água salina da formação e migra para cima por flutuabilidade,
+ já que é menos denso que a água.
+ Ao atingir o topo da formação,
+ continua migrando como fase separada até ser aprisionado em armadilhas locais estruturais ou estratigráficas 
+\color black
+ou como saturação residual de CO₂,
+ mecanismo chamado de aprisionamento residual
+\color blue
+ (retido como fase imóvel nos poros da formação - pode imobilizar até 15–25% do CO₂ em formações típicas).
+ A longo prazo,
+ quantidades significativas de CO₂ se dissolvem na água da formação e migram com o fluxo subterrâneo,
+ o nomeado de 
 \color black
 aprisionamento por solubilidade
 \color blue
- (dissolvido nos fluidos da formação - Com o tempo,
- parte do CO₂ se dissolve na água da formação.
- Simulações em escala de reservatório indicam que até 30% do CO₂ pode se dissolver em décadas,
+ .
+ (dissolvido nos fluidos da formação - Simulações em escala de reservatório indicam que até 30% do CO₂ pode se dissolver em décadas,
  e em escala de bacia,
  toda a pluma pode se dissolver em séculos.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+A dissolução do CO₂ na água da formação pode ser representada pela reação química
+\color inherit
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:DissolucaoCO2naAgua"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+CO_{2}(g)+H_{2}O\leftrightarrow H_{2}CO_{3}\leftrightarrow HCO_{3}^{-}+H^{+}\leftrightarrow CO_{3}^{2-}+2H^{+}\label{eq:DissolucaoCO2naAgua}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+A solubilidade do CO₂ na água da formação diminui com o aumento da temperatura e da salinidade.
+ A dissolução é rápida quando água e CO₂ compartilham o mesmo espaço poroso,
+ mas,
+ uma vez saturada,
+ a taxa passa a ser controlada por difusão e convecção.
  A dissolução é mais lenta em estruturas fechadas sem fluxo de água.
  A água saturada com CO₂ torna-se ligeiramente mais densa,
  o que pode gerar convecção e acelerar a dissolução.
  Dependendo da salinidade e profundidade,
  entre 20–60 kg de CO₂ podem se dissolver em cada m³ de fluido da formação.
- (srccs)) e 
+ O benefício principal é que,
+ uma vez dissolvido,
+ o CO₂ deixa de existir como fase separada,
+ eliminando as forças de flutuabilidade que o impulsionam para cima.
+ Em seguida,
+ formam-se espécies iônicas à medida que a rocha se dissolve,
+ acompanhadas por aumento do pH.
+ O CO₂ dissolvido produz um ácido fraco,
+ que reage com minerais silicatados básicos de sódio e potássio ou com minerais carbonáticos e silicatados de cálcio,
+ magnésio e ferro,
+ formando íons bicarbonato.
+ Exemplo de reação
+\color inherit
+ em 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:DissolucaoCO2nosMinerais"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+3K\text{-feldspato}+2H_{2}O+2CO_{2}\leftrightarrow\text{Muscovita}+6\text{Quartzo}+2K^{+}+2HCO_{3}^{-}\label{eq:DissolucaoCO2nosMinerais}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Finalmente,
+ uma fração pode ser convertida em minerais carbonáticos estáveis (
 \color black
 aprisionamento mineral
 \color blue
- (reagindo com minerais da formação e da rocha de cobertura para formar carbonatos.).
- (Agarwal et al 2017 e srccs)
+ (reagindo com minerais da formação e da rocha de cobertura para formar carbonatos.)),
+ a forma mais permanente de armazenamento geológico.
+ A reação do CO₂ dissolvido com minerais pode ser rápida (dias) no caso de alguns carbonatos,
+ mas lenta (centenas a milhares de anos) no caso de silicatos.
+ A formação de minerais carbonáticos ocorre pela reação contínua dos íons bicarbonato com cálcio,
+ magnésio e ferro de minerais como argilas,
+ micas,
+ cloritas e feldspatos presentes na matriz rochosa.
+ Estima-se que,
+ em 5000 anos,
+ todo o CO₂ injetado no campo de petróleo Weyburn se dissolverá ou será convertido em minerais carbonáticos (Perkins et al.,
+ 2005).
+ Além disso,
+ o caprock e as formações sobrejacentes possuem ainda maior capacidade de mineralização,
+ o que é significativo para avaliação de risco de vazamento.
+ Modelagens sugerem que mais de 60% do CO₂ pode ser aprisionado como saturação residual ao final da fase de injeção,
+ tornando-o efetivamente imóvel.
+ Outro tipo de fixação ocorre quando o CO₂ é preferencialmente adsorvido em carvão ou folhelhos ricos em matéria orgânica.
+ Isso já foi observado em experimentos laboratoriais e em campo (Fenn Big Valley,
+ Canadá;
+ Bacia San Juan,
+ EUA).
+ Uma forma distinta de fixação pode ocorrer quando se formam hidratos de CO₂ no fundo oceânico profundo ou em regiões de permafrost.) (srccs)
 \end_layout
 
 \begin_layout Standard
