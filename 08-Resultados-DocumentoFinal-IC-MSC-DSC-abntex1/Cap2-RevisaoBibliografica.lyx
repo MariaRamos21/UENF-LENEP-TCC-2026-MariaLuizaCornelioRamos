@@ -187,28 +187,63 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+Buscam-se configurações dos poços produtores e injetores que maximizem a eficiência do deslocamento,
+ de modo que o fluido injetado permaneça no reservatório e resulte na produção do maior volume adicional de óleo.
+ Nesse contexto,
+ o esquema de injeção exerce influência decisiva sobre o aumento do fator de recuperação.
+ Em estruturas com geometria bem definida,
+ como anticlinais,
+ a injeção periférica é a mais adequada pois o fluido é injetado no topo ou na base a fim de aproveitar a diferença de densidade entre os fluidos e favorecer o deslocamento.
+ Já em grandes áreas de reservatórios com pequena inclinação e espessura,
+ esquemas de injeção de malhas são mais utilizados,
+ onde a distribuição dos poços se dá de maneira uniforme.
+ Exemplos incluem o 
+\shape italic
+four-spot
+\shape default
+,
+ em que quatro poços são dispostos em linhas diretas alternadas de injeção e produção;
+ o 
+\shape italic
+five-spot
+\shape default
+,
+ cuja malha básica é um quadrado com quatro poços nos vértices e um no centro;
+ e os padrões
+\shape italic
+ seven-spot
+\shape default
+ e 
+\shape italic
+nine-spot
+\shape default
+,
+ que ampliam a geometria para aumentar a área de varredura e a eficiência do deslocamento.
+ Dentro desse grupo,
+ destaca-se o padrão 
+\shape italic
+fiver-spot
+\shape default
+,
+ amplamente difundido em operações de recuperação secundária pela eficiência e simplicidade de aplicação.
+ A escolha do esquema depende das características estruturais e petrofísicas do reservatório,
+ buscando sempre maximizar a varredura do fluido deslocante e,
+ consequentemente,
+ o fator de recuperação.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
 
-\color orange
-Falar como que se faz a injecao,
- escolhemos um padrao de injecao e bababa (1 paragrafo).
- FALAR AQ DOS PADRÕES DE INJEÇÃO (Rosa,
- Lake,
- outros)
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
-
-\series bold
-\color orange
-Falar sobre o que é o fator de recuperação
-\end_layout
-
-\begin_layout Standard
-
-\color black
-O fator de recuperação total de petróleo do reservatório é calculado através da equa
-\color inherit
-ção 
+A eficiência da recuperação de petróleo por meio dos processos de produção e/ou injeção é expressa pelo fator de recuperação (FR).
+ Esse fator representa a fração do volume de petróleo originalmente contido no reservatório que foi efetivamente produzido,
+ sendo calculado pela equação 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "eq:FatorRecuperacao"
@@ -229,7 +264,7 @@ literal "false"
 \end_inset
 
  Em campos petrolíferos convencionais,
- o fator de recuperação (FR) médio de um reservatório é de 40%,
+ o FR médio de um reservatório é de 40%,
  conduzindo à adoção de métodos especiais a fim de recuperar o óleo remanescente na formação após a aplicação de técnicas convencionais.
  Nessa etapa,
  o reservatório se encontra frequentemente em estágio avançado de recuperação,
@@ -423,6 +458,13 @@ status open
 
 \begin_layout Plain Layout
 Fatores de eficiência que determinam a recuperação de óleo no método convencional de injeção de água.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -553,7 +595,7 @@ literal "false"
 \begin_layout Standard
 \begin_inset Formula 
 \begin{equation}
-\text{Fator de contato}=\frac{\text{Volume do reservatório contatado pela água}}{\text{Volume varrido total do reservatório}}\label{eq:FatorContato}
+{\color{black}\text{Fator de contato}=\frac{\text{Volume do reservatório contatado pela água}}{\text{Volume varrido total do reservatório}}}\label{eq:FatorContato}
 \end{equation}
 
 \end_inset
@@ -630,7 +672,9 @@ a razão entre a altura cumulativa das seções verticais da zona produtiva que 
  contraste de permeabilidade entre diferentes zonas produtivas e volume total de fluido injetado
 \color inherit
 .
- A multiplicação da 
+ A multiplicaçã
+\color black
+o da 
 \begin_inset Formula $E_{A}$
 \end_inset
 
@@ -638,9 +682,7 @@ a razão entre a altura cumulativa das seções verticais da zona produtiva que 
 \begin_inset Formula $E_{v}$
 \end_inset
 
-representa a eficiência de varrido volumétr
-\color black
-ica (
+representa a eficiência de varrido volumétrica (
 \begin_inset Formula $E_{V}$
 \end_inset
 
@@ -730,7 +772,7 @@ status open
 \begin_inset Graphics
 	filename Figuras/OleoResidual.jpg
 	lyxscale 50
-	width 100text%
+	width 70text%
 
 \end_inset
 
@@ -742,6 +784,13 @@ status open
 
 \begin_layout Plain Layout
 Modelo esquemático de um poro mostrando o papel das forças capilares no deslocamento do óleo e na retenção do óleo residual.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -796,6 +845,8 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+
+\color black
 \begin_inset Formula 
 \begin{equation}
 \text{E_{D}}=\frac{\text{Saturação de óleo no início da injeção}-\text{Saturação de óleo residual}}{\text{\text{Saturação de óleo inicial}}}=\frac{S_{o}-S_{or}}{S_{oi}}\label{eq:EficienciaDeslocamento}
@@ -803,6 +854,8 @@ literal "false"
 
 \end_inset
 
+
+\color inherit
 Quando,
  no início da injeção,
  o reservatório apresenta condição subsaturada,
@@ -823,7 +876,7 @@ nolink "false"
 \begin_layout Standard
 \begin_inset Formula 
 \begin{equation}
-\text{E_{D}}=\frac{\text{Saturação de óleo inicial}-\text{Saturação de óleo residual}}{\text{\text{Saturação de óleo inicial}}}=\frac{S_{oi}-S_{or}}{S_{oi}}\label{eq:EficienciaDeslocamento-1}
+{\color{black}\text{E_{D}}=\frac{\text{Saturação de óleo inicial}-\text{Saturação de óleo residual}}{\text{\text{Saturação de óleo inicial}}}=\frac{S_{oi}-S_{or}}{S_{oi}}}\label{eq:EficienciaDeslocamento-1}
 \end{equation}
 
 \end_inset
@@ -851,11 +904,15 @@ nolink "false"
 ,
  mede a eficácia do processo de recuperação avançada de petróleo,
  parâmetro nomeado de eficiência de recuperação de óleo.
-
-\color black
  
-\color blue
-(USGS 2015)
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -962,6 +1019,13 @@ status open
 
 \begin_layout Plain Layout
 Categorias de projetos de Recuperação Avançada de Petróleo (EOR) no mundo (1959–2010).
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -1008,6 +1072,14 @@ status open
 \begin_layout Plain Layout
 Subcategorias de projetos de Recuperação Avançada de Petróleo (EOR) no mundo (1959–2010).
  
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+ 
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:Subcategorias_RAP"
@@ -1053,6 +1125,13 @@ status open
 \begin_layout Plain Layout
 Produção incremental de petróleo vs.
  métodos de EOR e distribuição por país.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -1087,11 +1166,7 @@ literal "false"
 
 \end_inset
 
- 
-\end_layout
-
-\begin_layout Standard
-Já no método por gás miscível,
+ Já no método por gás miscível,
  as condições de pressão do gás injetado são altas o suficiente para garantir a miscibilidade com o óleo.
  Miscibilidade é a propriedade que permite que duas ou mais substâncias se combinem completamente,
  formando uma única fase uniforme,
@@ -1112,22 +1187,6 @@ literal "false"
 \end_inset
 
  
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Rosa_1953"
-literal "false"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color red
-Esta propriedade está diretamente relacionada à semelhança das características químicas entre os dois fluidos e às condições de pressão e temperatura em que se encontram.
- Por isso,
- torna-se indispensável avaliar o comportamento das fases presentes no sistema em análise.
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Rosa_1953"
@@ -1175,44 +1234,23 @@ minimum miscibility pressure
 \shape default
 \color inherit
 ).
- 
-\color blue
-A MMP pode ser determinada por meio de Slim-tube tests,
- modelos matemáticos ou correlações:
- Slim-tube tests:
- realizados em laboratório,
- são considerados mais confiáveis que os outros métodos,
- mas são mais caros.
- Modelos matemáticos:
- fornecem melhores resultados,
- utilizando dados de equilíbrio e uma equação de estado (EOS),
- com procedimento mais rigoroso para calcular a MMP do que as correlações.
- Correlações:
- fáceis de usar,
- embora tenham limitações,
- sendo recomendadas apenas na ausência de Slim-tube tests ou modelos matemáticos.
- 
-\color inherit
-
-\begin_inset CommandInset citation
-LatexCommand cite
-key "USGS_2015"
-literal "false"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-De acordo com (USGS 2015),
- a correlação de Holm e Josendal (1974),
- em combinação com as extensões de Mungan (1981),
- leva em consideração o peso molecular dos componentes C₅+ do óleo do reservatório e a temperatura do reservatório 
+ A determinação da 
+\shape italic
+MMP 
+\shape default
+através de testes realizados em laboratório,
+ os Slim-tube tests,
+ são os mais confiáveis mas os mais custosos.
+ Em contrapartida,
+ modelos matemáticos utilizam uma equação de estado e dados de equilíbrio para determinar esta pressão,
+ fornecendo melhores resultados mas aplicando um procedimento mais rigoroso.
+ Na ausência de ambos procedimentos,
+ as correlações são recomendadas.
+ Embora tenham limitações,
+ apresentam facilidade em seu u
 \color black
-(
+so.
+ A figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:Mungan"
@@ -1223,15 +1261,22 @@ nolink "false"
 
 \end_inset
 
-)
-\color blue
- e,
- para uma correlação,
- fornece boas estimativas da MMP.
- A correlação de Lasater (1958) não estima a MMP,
- mas é usada para estimar o peso molecular dos componentes C₅+ do óleo do reservatório em função da gravidade do óleo em graus API (
+ apresenta previsões consistentes da
+\color inherit
+ pressão mínima de miscibilidade oferecidas pela 
 \color black
+combinação da correlação de Holm e Josendal,
+ de 1974,
+ com as extensões de Mungan,
+ 1981.
 
+\color inherit
+ Para a correlação,
+ 
+\color black
+leva-se em consideração a temperatura do formação e o peso molecular dos componentes C₅+ do óleo do reservatório,
+ este último estimado a partir da correlação de Lasater (1958),
+ figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:LasaterCorrelation"
@@ -1242,11 +1287,16 @@ nolink "false"
 
 \end_inset
 
+.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
 
-\color blue
-),
- podendo ser utilizada em conjunto com a correlação de Holm e Josendal (1974) para MMP.
- (USGS 2015)
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -1273,7 +1323,15 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Correlação da pressão mínima de miscibilidade (MMP) com a temperatura do reservatório e com o peso molecular (MW) dos componentes C₅+.
+Correlação da pressão mínima de miscibilidade (
+\shape italic
+MMP
+\shape default
+) com a temperatura do reservatório e com o peso molecular (
+\shape italic
+M
+\shape default
+W) dos componentes C₅+.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -1447,36 +1505,17 @@ name "fig:MMPxR_HCPV"
 
 \end_inset
 
-
-\color orange
-FALAR COMO A PRESSÃO MINIMA DE MISCIBILIDADE INFLUENCIA (USGS,
- rosa,
- lake) Escalas de tempo da miscibilidade (srccs),
- imagem verde com umas curvas tipo subindo e seta pra direita.
+As propriedades físico-químicas do CO₂ são determinantes para o seu comportamento no reservatório.
+ Por isso,
+ compreender essas características é essencial para avaliar de forma completa os mecanismos envolvidos na recuperação avançada de petróleo por meio da injeção de CO₂.
+ A fase líquida do dióxido de carbono ocorre entre o ponto triplo e suas condições críticas de pressão e temperatura,
+ 5,1 atm e –56,6 °C,
+ respectivamente.
+ Por razões operacionais e econômicas,
+ o CO₂ é normalmente transportado em sua forma líquida,
+ o que facilita o manuseio,
+ armazenamento e injeção nos processos de recuperação avançada de petróleo.
  
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-In order to fully understand 
-\color inherit
-CO₂-RAP
-\color blue
-,
- it is important to look at the properties of CO₂.
- O CO₂ líquido existe entre sua temperatura e pressão críticas e o ponto triplo,
- que corresponde a –56,6 °C e 5,1 atm,
- sendo normalmente transportado na forma líquida por razões econômicas e operacionais.
- A pressão e a temperatura críticas do CO₂ são 72,8 atm e 31,1 °C,
- respectivamente,
- e nesse ponto o gás e o líquido coexistem.
- Em pressões e temperaturas superiores às críticas,
- o CO₂ encontra-se em estado supercrítico,
- formando uma fase cuja densidade é próxima à de um líquido,
- embora sua viscosidade permaneça bastante baixa (0,05–0,08 cP).
-\color inherit
-
 \begin_inset CommandInset citation
 LatexCommand cite
 key "USGS_2015"
@@ -1488,10 +1527,23 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+À pressão de 72,8 atm e temperatura de 31,1 °C,
+ as fases líquida e gasosa do dióxido de carbono coexistem,
+ caracterizando o ponto crítico da substância,
+ correspondente à sua pressão e temperatura críticas.
+ Acima desses valores,
+ esse gás encontra-se em estado supercrítico,
+ no qual sua viscosidade permanece muito baixa (entre 0,05 e 0,08 cP),
+ enquanto sua densidade se aproxima da de um líquido.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
 
-\color blue
-- A densidade do CO₂ aumenta com a profundidade a depender do gradiente geotérmico.
- A figura 
+\end_inset
+
+ A densidade do dióxido de carbono varia com a profundidade em função do gradiente geotérmico,
+ comportamento que pode ser observado na figura 
 \color black
 
 \begin_inset CommandInset ref
@@ -1504,18 +1556,32 @@ nolink "false"
 
 \end_inset
 
- demonstra essa
-\color blue
- a variação da densidade do CO₂ com a profundidade,
- assumindo pressão hidrostática e um gradiente geotérmico de 25 °C/km a partir de 15 °C na superfície.
- A densidade do dióxido de carbono aumenta rapidamente a aproximadamente 800 m de profundidade,
- quando o CO₂ atinge o estado supercrítico.
- Os cubos representam o volume relativo ocupado pelo CO₂ e,
- até cerca de 800 m,
- esse volume diminui drasticamente com o aumento da profundidade.
- Em profundidades inferiores a 1,5 km,
- a densidade e o volume específico tornam-se praticamente constantes.
- (srccs)
+
+\color inherit
+.
+\end_layout
+
+\begin_layout Standard
+Nela,
+ o volume relativo ocupado pelo gás é representado por cubos de diferentes tamanhos,
+ diminuindo de forma drástica à medida que a profundidade aumenta.
+ Sob as condições consideradas,
+ pressão hidrostática e gradiente geotérmico de 25 °C/km a partir de 15 °C na superfície,
+ verifica-se que,
+ por volta de 800 m de profundidade a densidade do CO₂ aumenta de forma acentuada,
+ indicando a transição para o seu estado supercrítico.
+ Até cerca de 1,5 km de profundidade,
+ a densidade e o volume específico do CO₂ apresentam variações significativas;
+ abaixo desse limite,
+ ambos se mantêm praticamente constantes.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -1542,8 +1608,16 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Recuperações de petróleo em função do aumento da pressão de injeção,
- para composição e temperaturas fixas do óleo.
+Recuperação de petróleo em função do aumento da pressão de injeção,
+ considerando composição e temperatura fixas do óleo,
+ sob pressão hidrostática e gradiente geotérmico de 25 °C/km a partir de 15 °C na superfície.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -1561,25 +1635,35 @@ name "fig:DensidadeCO2xProfundidade"
 
 \end_inset
 
+Constituintes do petróleo são extraídos mais facilmente pelo dióxido de carbono denso do que pelo gasoso 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
 
-\end_layout
+\end_inset
 
-\begin_layout Standard
+.
+ Além disso,
+ a viscosidade que ele adquire em seu estado supercrítico,
+ menor do que a do o petróleo e a da água,
+ aumenta sua mobilidade,
+ levando a saturações médias entre 30 e 60% de CO₂.
+ Contribuições na recuperação também vêm da redução da viscosidade do óleo provocada pela sua dissolução no CO₂.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
 
 \color blue
-Nesse estado supercrítico,
- o CO₂ denso consegue extrair componentes de hidrocarbonetos do petróleo com maior facilidade do que o CO₂ gasoso.
- (USGS 2015) O CO₂ supercrítico é muito menos viscoso que água e óleo,
- o que aumenta sua mobilidade.
- Isso leva a saturações médias de CO₂ entre 30–60%.
- (srccs) Apesar da baixa viscosidade do CO₂ ser desfavorável à varredura do óleo,
- sua dissolução no petróleo reduz também a viscosidade do óleo,
- o que contribui para melhorar a recuperação.
- (USGS 2015) 
+ 
 \color inherit
 Outros mecanismos de recuperação de óleo bastante presentes durante a injeção deste gás são a redução da tensão interfacial,
  inchaço do óleo e mudança da molhabilidade.
- A eficiência deste método está diretamente relacionada à capacidade de alteração das propriedades do óleo pelo CO₂ em um determinado período,
+ A eficiência do método está diretamente relacionada à capacidade de alteração das propriedades do óleo pelo CO₂ em um determinado período,
  onde esta velocidade de mudança é controlada pela taxa de transferência de massa de dióxido de carbono para um determinado óleo.
  Quanto mais altas as pressões do reservatório,
  mais baixas as temperaturas e mais leves os óleos,
@@ -1611,17 +1695,28 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-
-\color blue
-CO2 is not miscible on the first contact,
- but it develops miscibility on multiple contacts,
- known as dynamic miscibility,
- resulting in much improved oil recovery.
- It occurs when occurs when the reservoir pressure is above the MMP,
- and miscibility between CO₂ and reservoir oil develops over time as displacement takes place.
- The intermediate and higher molecular weight hydrocarbons from the reservoir oil vaporize into the CO2 (vaporization gas-drive process) and part of the injected CO2 dissolves into the oil (condensation gas-drive process).
- This mass transfer between the oil and CO2 allows the two phases to become completely miscible without any interface and helps to develop a transition zone that is miscible with oil in the front and with CO2 in the back,
- as picture 
+Em reservatórios com pressão acima da MMP,
+ a miscibilidade entre o CO₂ e o fluido do reservatório não ocorre no primeiro contato,
+ mas se desenvolve por múltiplos contatos progressivamente ao longo do processo de deslocamento à medida que o tempo avança,
+ chamada de miscibilidade dinâmica ou múltipla 
+\color black
+(
+\shape italic
+MCM
+\shape default
+ -
+\shape italic
+ Multiple Contact Miscibility
+\shape default
+)
+\color inherit
+.
+ O que permite esse processo é a transferência de massa entre as duas fases,
+ que ocorre durante o processo de deslocamento por vaporização,
+ onde os componentes de peso intermediário e elevado do óleo se vaporizam para o CO₂,
+ e no deslocamento por condensação,
+ onde parte do gás injetado se dissolve no óleo do reservatório durante o deslocamento.
+ A figura 
 \color black
 
 \begin_inset CommandInset ref
@@ -1635,25 +1730,24 @@ nolink "false"
 \end_inset
 
 
-\color blue
-.
- (USGS 2015)
+\color inherit
+ ilustra uma zona de transição desenvolvida pela miscibilidade completa das duas fases.
+ Esta zona é miscível com o gás injetado na parte posterior e com o óleo na frente.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
 
 \color orange
 DEFINIR TRANSFERÊNCIA DE MASSA (ou colocar isso na sessão de armazenamento geológico?)
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-Os mecanismos que controlam a recuperação terciária de óleo com CO₂.
- A segregação gravitacional do CO₂ e da água é uma característica dominante desses processos.
- A recuperação de óleo é controlada pela segregação gravitacional,
- particularmente pelo ponto em que os fluidos deixam de fluir juntos.
- (CHAT)
 \end_layout
 
 \begin_layout Standard
@@ -1705,70 +1799,317 @@ name "fig:ZonaTransmissaoCO2"
 
 \color orange
 PRECISA SER FALADO DO DIAGRAMA TERNÁRIO,
- mas não dos hidrocarbonetos e sim focar no CO2 - Chapter 3 enhaced oil recovery using Co2 (Kamali and Cinar (2014),Co-optimizing enhanced oil recovery and CO2 storage by simultaneous water and CO2 injection.pdf) Diagrama ternario,
- oq acontece cm os bancos,
- com as coisas,
- ramin mohg...
- fif 12,
- 13 e 14 e Enhanced Oil Recovery Using CO2
+ mas não dos hidrocarbonetos e sim focar no CO2 - Chapter 3 enhaced oil recovery using Co2 (Kamali and Cinar (2014),Co-optimizing enhanced oil recovery and CO2 storage by simultaneous water and CO2 injection.pdf) 
 \end_layout
 
 \begin_layout Standard
 
-\color orange
-Ele é usado para entender:
- miscibilidade entre CO₂ e óleo,
- troca de massa entre fases,
- enriquecimento do gás,
- vaporização de componentes do óleo.
+\color blue
+*Para avaliar o efeito da pressão e do desenvolvimento da miscibilidade na transferência de massa entre as fases,
+ a variação das composições de óleo e gás em uma malha ao redor de um poço de injeção é monitorada.
+ As Figuras 
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Phase_envelope_Immiscible"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color inherit
+,
+
+\color blue
+ 
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Phase_envelope_NearMiscible"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color inherit
+ 
+\color blue
+e 
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Phase_envelope_miscible"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color inherit
+ 
+\color blue
+mostram como as composições de óleo e gás se alteram em deslocamentos de injeção simultânea de água e gás (SWAG) imiscíveis,
+ próximos da miscibilidade e miscíveis sob condição de fração ótima de gás (OGF - ponto em que a proporção de gás maximiza tanto a recuperação de petróleo quanto a eficiência do armazenamento de CO₂.),
+ na presença de água móvel.
+ Todos os diagramas ternários desses deslocamentos SWAG por vaporização apresentam mudanças composicionais semelhantes às que ocorrem em um deslocamento por injeção de gás,
+ esclarecendo que a presença de água não afeta o comportamento composicional das fases de óleo e gás,
+ desde que seja utilizada uma fração adequada de gás na fase de injeção.
+ (Kamali and Clinar,
+ 2014)*
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Phase_envelope_Immiscible.jpg
+	lyxscale 50
+	scale 80
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color blue
+Envelope de fases e mudança composicional durante o deslocamento imiscível.
+
+\color inherit
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Phase_envelope_Immiscible"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Phase_envelope_NearMiscible.jpg
+	lyxscale 50
+	scale 80
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color blue
+Envelope de fases e mudança composicional durante o deslocamento próximo da miscibilidade
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Phase_envelope_NearMiscible"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Phase_envelope_miscible.jpg
+	lyxscale 50
+	scale 80
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color blue
+Envelope de fases e mudança composicional durante o deslocamento miscível.
+
+\color inherit
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Phase_envelope_miscible"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
 
-\color orange
-O diagrama ternário ajuda a identificar:
+\color blue
+*Em todos os cenários de injeção,
+ observa-se que a OGF é função da pressão do reservatório,
+ já que o comportamento de fases é fortemente influenciado pela pressão.
+ A OGF aumenta conforme a pressão do sistema se eleva,
+ o que pode resultar do maior volume de CO₂ que se particiona na fase oleica em alta pressão.
+ Além disso,
+ com o aumento da pressão do sistema,
+ o mecanismo de miscibilidade por múltiplos contatos MCM pode se desenvolver em menor tempo,
+ alterando a viscosidade do gás devido à vaporização.
+ Isso aumenta a fração de CO₂ que pode ser injetada simultaneamente com água,
+ mantendo ainda uma frente estável,
+ como se observa em sistemas com pressão superior à pressão mínima de miscibilidade.
+ A OGF é muito maior do que em sistemas com pressão inferior ou próxima ao MMP.
+ LaForce e Orr (2009),
+ utilizando um modelo analítico,
+ concluíram que,
+ em pressões próximas ou acima do MMP,
+ o fator de gás miscível (MGF Miscible Gas Fraction – medida da fração de gás miscível presente no sistema) aumenta com o incremento da pressão do sistema em modelos de fluxo por condensação ou vaporização.
+ (Kamali and Clinar,
+ 2014)*
 \end_layout
 
 \begin_layout Standard
 
-\color orange
-Miscibilidade por vaporização
+\color blue
+*Impacto da miscibilidade na recuperação de petróleo e no armazenamento de CO₂:
+ A fração de CO₂ armazenado diminui consideravelmente em função da miscibilidade,
+ devido à transferência de massa e à solubilidade do CO₂ na fase oleica,
+ resultando na produção de grandes quantidades de CO₂ junto com o óleo.
+ No caso imiscível,
+ a eficiência de armazenamento de CO₂ diminui com o aumento da razão gás-água (GWR – Gas Water Ratio – proporção entre gás e água no fluido de injeção).
+ Na condição próxima da miscibilidade,
+ o perfil de armazenamento segue a mesma tendência,
+ mas com valores menores.
+ Já no caso miscível,
+ inicialmente o coeficiente de armazenamento diminui com o aumento da GWR devido à alta mobilidade do gás e à dissolução do CO₂ no óleo produzido.
+ Essa tendência continua até que a fração de gás na fase injetada seja suficiente para desenvolver um deslocamento miscível estável.
+ O maior fator de gás ótimo (OGF – Optimum Gas Fraction – ponto em que a proporção de gás maximiza tanto a recuperação de petróleo quanto a eficiência do armazenamento de CO₂) no deslocamento miscível,
+ comparado ao próximo da miscibilidade,
+ aumenta a probabilidade de o CO₂ ocupar o espaço poroso após a depleção.
+ Como resultado,
+ a eficiência de armazenamento torna-se maior do que na condição próxima da miscibilidade.
+ Entretanto,
+ a produção de CO₂ como componente miscível na fase oleica mantém o fator de armazenamento inferior ao do deslocamento imiscível.
+ (Kamali and Clinar,
+ 2014)*
 \end_layout
 
 \begin_layout Standard
 
-\color orange
-CO₂ retira componentes leves do óleo
+\color blue
+*A eficiência de armazenamento varia de forma distinta sob GWR = 50%.
+ Em todos os casos de injeção,
+ considerar uma GWR diferente da ótima implica em frente instável e menor eficiência de armazenamento de CO₂.
+ Nos cenários de injeção simultânea de água e gás (SWAG – Simultaneous Water And Gas injection – técnica de recuperação avançada que combina injeção de água e gás para aumentar a eficiência de varrido) imiscível e próximo da miscibilidade com GWR de 50% —
+ superior ao OGF —
+ não há volume suficiente de água para manter o CO₂ nos poros,
+ além de ocorrer o breakthrough precoce do CO₂.
+ Como resultado,
+ a eficiência de armazenamento cai significativamente.
+ Na condição miscível,
+ o OGF é superior a 50% e o coeficiente de armazenamento diminui porque o espaço poroso é ocupado por água em vez de CO₂.
+ De modo geral,
+ a tendência da eficiência de armazenamento de CO₂ não pode ser generalizada,
+ devido aos diferentes níveis de estabilidade,
+ características do óleo e intensidade da transferência de massa e solubilidade do CO₂ no óleo.
+ (Kamali and Clinar,
+ 2014)*
 \end_layout
 
 \begin_layout Standard
 
-\color orange
-Miscibilidade por condensação
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-CO₂ se enriquece até ficar miscível
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-Miscibilidade múltiplo-contato (MCM)
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-MAIS IMPORTANTE
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-MPM USGS
+\color blue
+*A massa total de CO₂ armazenada no reservatório aumenta com o desenvolvimento da miscibilidade,
+ já que o OGF cresce significativamente.
+ Além disso,
+ com taxa de injeção de gás constante,
+ a massa injetada de CO₂ aumenta em pressões mais altas devido à maior densidade do CO₂.
+ Portanto,
+ a massa armazenada de CO₂ cresce com o desenvolvimento da miscibilidade,
+ apesar da menor eficiência de armazenamento.
+ Esse resultado é válido tanto para cenários de OGF quanto para GWR constante.
+ A eficiência de armazenamento de CO₂ na injeção contínua de gás (CGI – Continuous Gas Injection – processo em que apenas gás é injetado no reservatório) difere da SWAG,
+ pois aumenta com o desenvolvimento da miscibilidade no reservatório.
+ Isso pode ser explicado pela existência de apenas um fluido de injeção substituindo o espaço poroso em função da produção de óleo.
+ Assim,
+ a produção de óleo e,
+ consequentemente,
+ a eficiência de armazenamento de CO₂ aumentam com a miscibilidade.
+ (Kamali and Clinar,
+ 2014)*
 \end_layout
 
 \begin_layout Standard
@@ -1834,9 +2175,15 @@ literal "false"
 
 \end_inset
 
- 
-\color blue
-(USGS 2015)
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -1951,9 +2298,13 @@ literal "false"
 \end_inset
 
  Esse método é adequado para a maioria dos reservatórios com contrastes de permeabilidade entre diferentes camadas (
-\color blue
-USGS 2015
-\color inherit
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
 ),
  e sua aplicação pode ser feita tanto por deslocamento vertical quanto horizontal (
 \begin_inset CommandInset citation
@@ -2019,9 +2370,41 @@ No método WAG afunilado,
  Por último,
  o WAG seguido de gás trata-se da injeção de um gás mais econômico (ex:
  nitrogênio) após a injeção completa do CO₂.
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
 
 \color blue
- (USGS 2015)
+Quando o CO₂ é injetado,
+ ele forma uma bolha ao redor do poço de injeção,
+ deslocando a água móvel e o óleo tanto lateralmente quanto verticalmente dentro do horizonte de injeção.
+ A diferença (srccs) The expected EOR potential from a vertical miscible flooding (gravity stabilised gas injection-GSGI) is in the range of 15-40% OOIP compared to upward water flood.
+ In horizontal miscible flooding process,
+ where normally water alternative gas (WAG) injection is applied,
+ the expected EOR factor is 5-15%,
+ affected by gravity override,
+ viscous fingering and inability to control injection profiles.
+ 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -2050,9 +2433,9 @@ Armazenamento Geológico de CO₂ em Reservatórios de Petróleo
 \end_layout
 
 \begin_layout Standard
-COLOCAR AS EQUAÇÕES DE TRANSFERENCIA E ACUMULO DE MASSA DO MODELO BLACK OIL.
+COLOCAR AS EQUAÇÕES DE TRANSFERENCIA E ACUMULO DE MASSA (equação de balanço de massa) DO MODELO BLACK OIL.
  EM (Agarwal et al 2017) ELES COLOCARAM EQUAÇÕES MAIS COMPLEXAS,
- O PROFESSOR DISSE QUE PODE SER AS SIMPLIFICADAS DO BLACK OIL.
+ O PROFESSOR DISSE QUE as do modelo black oil são mais especificas e melhor detalhadas do que essas.
 \end_layout
 
 \begin_layout Standard
@@ -2061,29 +2444,6 @@ COLOCAR AS EQUAÇÕES DE TRANSFERENCIA E ACUMULO DE MASSA DO MODELO BLACK OIL.
 -Principais mecanismos de armazenamento e escalas temporais,
  etc.
  Determinação da eficiência do armazenamento.
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-\color blue
-- Formas de o co2 ficar aprisionado na rocha,
- mineralizado,
- dissolvido na água,
- etc.
- (srccs):
-\end_layout
-
-\begin_layout Standard
-
-\color blue
--O vermelho carbon dioxide (srccs) tem parte teorica importante sobre (cap5) underground storage,diz como se armazena o co2 geologicamente
-\end_layout
-
-\begin_layout Standard
-
-\color blue
--Nao da pra estudar o efeito da dissolucao do co2 na agua pq n vamos considerar agua na fase nao molhante
 \end_layout
 
 \begin_layout Standard
@@ -2390,20 +2750,143 @@ Por exemplo,
  que acontece a cerca de 800 m ou mais e,
  então,
  injetado.
-
+ 
 \color blue
+A injeção aumenta a pressão próxima ao poço,
+ permitindo que o CO₂ ocupe os espaços porosos inicialmente preenchidos pelos fluidos da formação.
+ A quantidade e a distribuição espacial do aumento de pressão dependem da taxa de injeção,
+ da permeabilidade e espessura da formação,
+ da presença ou ausência de barreiras de permeabilidade e da geometria do sistema hidrogeológico regional.
  (srccs)
 \end_layout
 
 \begin_layout Standard
 
 \color blue
-- A injeção aumenta a pressão próxima ao poço,
- permitindo que o CO₂ ocupe os espaços porosos inicialmente preenchidos pelos fluidos da formação.
- A quantidade e a distribuição espacial do aumento de pressão dependem da taxa de injeção,
- da permeabilidade e espessura da formação,
- da presença ou ausência de barreiras de permeabilidade e da geometria do sistema hidrogeológico regional.
- Na figura 
+- Uma vez injetado,
+ os principais mecanismos de fluxo e transporte que controlam a dispersão do CO₂ incluem:
+ Fluxo em resposta a gradientes de pressão criados pela injeção;
+ Fluxo em resposta a gradientes hidráulicos naturais;
+ Flutuabilidade causada pela diferença de densidade entre CO₂ e fluidos da formação;
+ Difusão;
+ Dispersão e fingering devido a heterogeneidades da formação e contraste de mobilidade;
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- 
+\color black
+Em relação aos mecanismos de aprisionamento,
+ ele passa por 
+\series bold
+quatro
+\series default
+ como forma de
+\color blue
+ assegurar o armazenamento permanente dentro do reservatório,
+ sendo uma combinação de mecanismos físicos e geoquímicos,
+ representados na figura 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:TrappingMecanism."
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color blue
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/TrappingMecanism.jpg
+	lyxscale 50
+	width 100text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color blue
+A segurança do armazenamento depende de uma combinação de aprisionamento físico e geoquímico.
+ Com o tempo,
+ os processos físicos de aprisionamento residual de CO₂ e os processos geoquímicos de aprisionamento por solubilidade e por mineralização tornam-se mais relevantes.
+
+\color inherit
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:TrappingMecanism."
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- 
+\color black
+aprisionamento estrutural ou estratigráfico
+\color blue
+ - é um Aprisionamento físico (sob uma camada impermeável de confinamento (caprock)).
+ Inicialmente,
+ o aprisionamento físico de CO₂ sob selos de baixa permeabilidade (caprocks),
+ como folhelhos de permeabilidade muito baixa ou camadas de sal,
+ é o principal meio de armazenar CO₂ em formações geológicas.
+ Em algumas áreas de alta latitude,
+ hidratos de gás rasos podem atuar como selos.
+ Bacias sedimentares possuem armadilhas fechadas,
+ fisicamente delimitadas,
+ ocupadas principalmente por água salina,
+ petróleo e gás.
+ Armadilhas estruturais incluem aquelas formadas por rochas dobradas ou fraturadas.
+ As falhas podem atuar como barreiras de permeabilidade em certas circunstâncias ou como caminhos preferenciais para o fluxo de fluidos em outras.
+ Armadilhas estratigráficas são formadas por mudanças no tipo de rocha causadas por variações no ambiente de deposição.
+ Ambos os tipos são adequados para armazenamento de CO₂,
+ embora seja necessário cuidado para não exceder a sobrepressão permitida,
+ evitando fraturar o caprock ou reativar falhas.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-Na figura 
 \color inherit
 
 \begin_inset CommandInset ref
@@ -2477,115 +2960,6 @@ name "fig:SimulacaoInjecaoCO2"
 \begin_layout Standard
 
 \color blue
-- Uma vez injetado,
- os principais mecanismos de fluxo e transporte que controlam a dispersão do CO₂ incluem:
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-Fluxo em resposta a gradientes de pressão criados pela injeção;
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-Fluxo em resposta a gradientes hidráulicos naturais;
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-Flutuabilidade causada pela diferença de densidade entre CO₂ e fluidos da formação;
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-Difusão;
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-Dispersão e fingering devido a heterogeneidades da formação e contraste de mobilidade;
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-Dissolução no fluido da formação;
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-Mineralização;
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-Aprisionamento por permeabilidade relativa (pore trapping);
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-Adsorção de CO₂ em material orgânico.
- (srccs)
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-- COLOCAR AQ AS EQS DE TRANSFERENCIA DE MASSA?
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Uma vez que o CO₂ é injetado na formação geológica,
- ele passa por 
-\series bold
-\color black
-quatro mecanismos distintos de aprisionamento
-\series default
-\color blue
- para assegurar o armazenamento permanente dentro do reservatório,
- sendo uma combinação de mecanismos físicos e geoquímicos.
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- 
-\color black
-aprisionamento estrutural ou estratigráfico
-\color blue
- - é um Aprisionamento físico (sob uma camada impermeável de confinamento (caprock)).
- Inicialmente,
- o aprisionamento físico de CO₂ sob selos de baixa permeabilidade (caprocks),
- como folhelhos de permeabilidade muito baixa ou camadas de sal,
- é o principal meio de armazenar CO₂ em formações geológicas.
- Em algumas áreas de alta latitude,
- hidratos de gás rasos podem atuar como selos.
- Bacias sedimentares possuem armadilhas fechadas,
- fisicamente delimitadas,
- ocupadas principalmente por água salina,
- petróleo e gás.
- Armadilhas estruturais incluem aquelas formadas por rochas dobradas ou fraturadas.
- As falhas podem atuar como barreiras de permeabilidade em certas circunstâncias ou como caminhos preferenciais para o fluxo de fluidos em outras.
- Armadilhas estratigráficas são formadas por mudanças no tipo de rocha causadas por variações no ambiente de deposição.
- Ambos os tipos são adequados para armazenamento de CO₂,
- embora seja necessário cuidado para não exceder a sobrepressão permitida,
- evitando fraturar o caprock ou reativar falhas.
- (srccs)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
 - 
 \color black
 Quando o CO₂ é injetado em formações salinas
@@ -2600,17 +2974,33 @@ Quando o CO₂ é injetado em formações salinas
 ou como saturação residual de CO₂,
  mecanismo chamado de aprisionamento residual
 \color blue
- (retido como fase imóvel nos poros da formação - pode imobilizar até 15–25% do CO₂ em formações típicas).
- A longo prazo,
- quantidades significativas de CO₂ se dissolvem na água da formação e migram com o fluxo subterrâneo,
- o nomeado de 
+,
+ onde ele é retido como fase imóvel nos poros da formação,
+ podendo ser imobilizados até 15–25% do CO₂ em formações típicas.
+ Ao final da fase de injeção,
+ modelagens sugerem que mais de 60% do CO₂ pode ser aprisionado como saturação residual,
+ tornando-o efetivamente imóvel.
+ Antes que isso aconteça,
+ com o tempo,
+ o CO₂ que não é imobilizado pelo aprisionamento residual pode reagir com o fluido in situ para formar ácido carbônico (H₂CO₃ – chamado de 
 \color black
 aprisionamento por solubilidade
 \color blue
- .
- (dissolvido nos fluidos da formação - Simulações em escala de reservatório indicam que até 30% do CO₂ pode se dissolver em décadas,
+,
+ que predomina de dezenas a centenas de anos).
+ O CO₂ dissolvido pode eventualmente reagir com minerais do reservatório,
+ se uma mineralogia apropriada for encontrada,
+ formando espécies iônicas contendo carbono,
+ HCO₃⁻ e CO₃²⁻,
+ aprisionamento chamado de
+\color black
+ iônico
+\color blue
+.
+ Simulações em escala de reservatório indicam que até 30% do CO₂ pode se dissolver em décadas,
  e em escala de bacia,
- toda a pluma pode se dissolver em séculos.
+ toda a pluma pode se dissolver em séculos.).
+ A posterior decomposição desses minerais pode precipitar novos minerais carbonáticos que fixariam o CO₂ injetado em seu estado mais seguro (aprisionamento mineral – predominante ao longo de milhares a milhões de anos).
  (srccs)
 \end_layout
 
@@ -2720,8 +3110,6 @@ aprisionamento mineral
  Além disso,
  o caprock e as formações sobrejacentes possuem ainda maior capacidade de mineralização,
  o que é significativo para avaliação de risco de vazamento.
- Modelagens sugerem que mais de 60% do CO₂ pode ser aprisionado como saturação residual ao final da fase de injeção,
- tornando-o efetivamente imóvel.
  Outro tipo de fixação ocorre quando o CO₂ é preferencialmente adsorvido em carvão ou folhelhos ricos em matéria orgânica.
  Isso já foi observado em experimentos laboratoriais e em campo (Fenn Big Valley,
  Canadá;
@@ -2731,10 +3119,17 @@ aprisionamento mineral
 \end_layout
 
 \begin_layout Standard
-A figura demonstra 
+
+\color blue
+- Com o tempo,
+ o CO₂ torna-se menos móvel devido à ação combinada de múltiplos mecanismos de aprisionamento,
+ reduzindo ainda mais o risco de vazamento.
+
+\color inherit
+ A figura expressa 
 \begin_inset CommandInset ref
 LatexCommand ref
-reference "fig:CO2dissolvido"
+reference "fig:CO2Trapping"
 plural "false"
 caps "false"
 noprefix "false"
@@ -2744,17 +3139,39 @@ nolink "false"
 
 
 \color blue
- simulações radiais de injeção de CO₂ em uma formação homogênea de 100 m de espessura,
- a uma profundidade de 1 km,
- onde a pressão é de 10 MPa e a temperatura é de 40°C.
- A taxa de injeção é de 1 MtCO₂ por ano durante 20 anos,
- a permeabilidade horizontal é de 10⁻¹³ m² (aproximadamente 100 mD) e a permeabilidade vertical é um décimo disso.
- A saturação residual de CO₂ é de 20%.
- As três primeiras partes da figura (2,
- 20 e 200 anos) mostram a saturação de gás no meio poroso.
- As três partes seguintes (200,
- 2000 e 4000 anos) mostram a fração mássica de CO₂ dissolvido na fase aquosa (adaptado de Ennis-King e Paterson,
- 2003).
+ o armazenamento as a combination of physical and geochemical trapping.
+ The level of security is proportional to distance from the origin.
+ Dashed lines are examples of million-year pathways.
+ Na figura,
+ os cenários A,
+ B e C mostram a injeção em armadilhas hidrodinâmicas,
+ essencialmente sistemas abertos ao fluxo lateral de fluidos e gás dentro do horizonte de injeção.
+ O cenário D representa a injeção em um regime de fluxo fisicamente restrito,
+ semelhante ao de muitos reservatórios de petróleo e gás em produção ou já esgotados.
+ No Cenário A,
+ o CO₂ injetado nunca é fisicamente contido lateralmente.
+ A pluma de CO₂ migra dentro do horizonte de injeção e é consumida por todos os tipos de mecanismos de aprisionamento geoquímico,
+ incluindo a mineralização carbonática.
+ O aprisionamento mineral e iônico predominam.
+ As proporções de CO₂ armazenadas em cada tipo de aprisionamento dependerão fortemente da mineralogia in situ,
+ da estrutura do espaço poroso e da composição da água.
+ No Cenário B,
+ a migração da pluma de CO₂ é semelhante à do Cenário A,
+ mas a mineralogia e a química da água são tais que a reação do CO₂ com os minerais é mínima,
+ predominando o aprisionamento por solubilidade e o aprisionamento hidrodinâmico.
+ No Cenário C,
+ o CO₂ é injetado em uma zona inicialmente semelhante à do Cenário B.
+ No entanto,
+ durante a migração lateral,
+ a pluma de CO₂ entra em uma zona de heterogeneidade física no horizonte de injeção.
+ Essa zona pode ser caracterizada por porosidade e permeabilidade variáveis causadas por uma mudança de fácies.
+ A mudança de fácies é acompanhada por uma mineralogia mais reativa que provoca uma alteração abrupta no caminho.
+ No estado final,
+ o aprisionamento iônico e mineral predominam.
+ O Cenário D ilustra a injeção de CO₂ em uma zona de fluxo bem restrita mas,
+ semelhante ao Cenário B,
+ não possui química de fluidos in situ nem mineralogia adequada para o aprisionamento iônico ou mineral.
+ A maior parte do CO₂ injetado é aprisionada geoquimicamente via solubilidade e fisicamente via aprisionamento estratigráfico ou estrutural.
  (srccs)
 \end_layout
 
@@ -2769,7 +3186,7 @@ status open
 \begin_layout Plain Layout
 \align center
 \begin_inset Graphics
-	filename Figuras/CO2dissolvido.jpg
+	filename Figuras/CO2Trapping.jpg
 	lyxscale 50
 	width 100text%
 
@@ -2782,23 +3199,10 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-
-\color blue
-Simulações radiais de injeção de CO₂ em uma formação homogênea de 100 m de espessura,
- a uma profundidade de 1 km,
- onde a pressão é de 10 MPa e a temperatura é de 40°C.
- A taxa de injeção é de 1 MtCO₂ por ano durante 20 anos,
- a permeabilidade horizontal é de 10⁻¹³ m² (aproximadamente 100 mD) e a permeabilidade vertical é um décimo disso.
- A saturação residual de CO₂ é de 20%.As três primeiras partes da figura (2,
- 20 e 200 anos) mostram a saturação de gás no meio poroso.As três partes seguintes (200,
- 2000 e 4000 anos) mostram a fração mássica de CO₂ dissolvido na fase aquosa (adaptado de Ennis-King e Paterson,
- 2003)..
-
-\color inherit
- 
+Armazenamento expresso como uma combinação de aprisionamento físico e geoquímicos.
 \begin_inset CommandInset label
 LatexCommand label
-name "fig:CO2dissolvido"
+name "fig:CO2Trapping"
 
 \end_inset
 
@@ -2816,12 +3220,7 @@ name "fig:CO2dissolvido"
 \end_layout
 
 \begin_layout Standard
-
-\color blue
-- Com o tempo,
- o CO₂ torna-se menos móvel devido à ação combinada de múltiplos mecanismos de aprisionamento,
- reduzindo ainda mais o risco de vazamento.
- (srccs)
+FALTOU A DETERMINAÇÃO DA EFICIÊNCIA DO ARMAZENAMENTO.
 \end_layout
 
 \begin_layout Section
@@ -2843,7 +3242,7 @@ Simulação de Reservatórios e Solvente Todd & Longstaff
 \begin_layout Standard
 
 \color blue
-- Tamb[em,
+- Também,
  devido às grandes dimensões físicas dos reservatórios e aos longos períodos de tempo envolvidos nos projetos de CCUS em escala industrial,
  não é viável analisá-los empiricamente para cada campo de petróleo de interesse.
  Para estudar os efeitos da injeção de CO₂ em um grande reservatório ao longo de um longo período,
