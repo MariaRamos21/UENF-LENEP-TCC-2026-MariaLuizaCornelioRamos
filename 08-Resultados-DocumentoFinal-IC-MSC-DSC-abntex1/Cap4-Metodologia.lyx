@@ -454,6 +454,12 @@ TOPS
 \end_layout
 
 \begin_layout Standard
+- Talvez consideremos o caso base com injeçao de água,
+ pois hoje não se produz um reservatório apenas por mecanismos primarios.
+ Se começa a injetar agua desde os primeiros poços
+\end_layout
+
+\begin_layout Standard
 
 \color blue
 -It was assumed in this study that the reservoir was maintained above the miscibility pressure of the reservoir crude oil and CO.
@@ -505,6 +511,18 @@ Como reservatórios de gás são pouco atrativos economicamente,
 \begin_layout Standard
 - w (Todd and Longstaff:
  suggested that w= 0.67 for laboratory experiments and w= 0.33 for field studies.) Capico disse que é dificil prevermos isso então vamos usar um padrão.
+\end_layout
+
+\begin_layout Standard
+PRINT DAS TABELAS DE PERMEABILIDADE RELATIVA E PRESSAO CAPILAR.
+ FALAR QUE NÓS CONSTRUÍMOS O MODELO.
+ se o encontro das curvas está antes dos 50%,
+ o óleo é o molhante.
+ Curva da pressao capilar tamos usando dados da drenagem,
+ q é qnd o oleo desloca o gas .
+ vms usar a funcao interp do matlab para interpolar os valores.
+ Propriedades do gas vamos ter que gerar com o modelo de stone II .
+ Permeabilidade trifasica (PROF VAI FZR).
 \end_layout
 
 \begin_layout Standard

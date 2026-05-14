@@ -1,0 +1,5056 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass abnt
+\begin_preamble
+\usepackage {graphicx}
+\usepackage {longtable}
+\usepackage {indentfirst}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\renewenvironment{center}{\par\centering}{\par}
+\end_preamble
+\use_default_options false
+\master ../../../../../../Dropbox/05-Gestao/Modelos/1-ModelosDiretorios/ModeloDiretorio-Aluno-Bolsista-TCC-IC-MSC-DSC-Projeto-GIT/08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/Monografia-Dissertacao-Tese-master.lyx
+\maintain_unincluded_children no
+\language brazilian
+\language_package default
+\inputencoding iso8859-1
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement ph
+\float_alignment class
+\paperfontsize 12
+\spacing onehalf
+\use_hyperref false
+\papersize a4
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 0
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Índice
+\shortcut idx
+\color #008000
+\end_index
+\paperwidth 210mm
+\paperheight 297mm
+\leftmargin 30mm
+\topmargin 25mm
+\rightmargin 20mm
+\bottommargin 20mm
+\secnumdepth 2
+\tocdepth 2
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle fancy
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lhead{
+\backslash
+thechapter
+\backslash
+space - Revisão Bibliográfica} 
+\backslash
+rhead{} 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Chapter
+Revisão Bibliográfica
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Revisão Bibliográfica
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "cha:Revisão-Bibliográfica"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Recuperação Avançada por Injeção de CO₂ e WAG
+\end_layout
+
+\begin_layout Standard
+Em diversos cenários em que o óleo não consegue fluir naturalmente para os poços produtores ou quando deseja-se incrementar esse fluxo a fim de aumentar a produção,
+ uma vez que a recuperação primária de óleo varia entre 5 a 20% do volume de óleo originalmente presente no reservatório (
+\shape italic
+OOIP – original oil-in-place
+\shape default
+) 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+,
+ torna-se necessária a aplicação de forças externas e substâncias para manipular o fluido remanescente fisicamente e quimicamente a fim de induzir seu movimento.
+ Como solução,
+ aplicam-se métodos convencionais de recuperação secundária no reservatório,
+ destacando-se a injeção de água como prática mais utilizada.
+ Sua implementação,
+ consolidada há mais de cem anos,
+ justifica-se principalmente por suas vantagens econômicas de obtenção e injeção,
+ bem como pela comprovada eficiência no deslocamento do óleo no interior do reservatório.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Buscam-se configurações dos poços produtores e injetores que maximizem a eficiência do deslocamento,
+ de modo que o fluido injetado permaneça no reservatório e resulte na produção do maior volume adicional de óleo.
+ Nesse contexto,
+ o esquema de injeção exerce influência decisiva sobre o aumento do fator de recuperação.
+ Em estruturas com geometria bem definida,
+ como anticlinais,
+ a injeção periférica é a mais adequada pois o fluido é injetado no topo ou na base a fim de aproveitar a diferença de densidade entre os fluidos e favorecer o deslocamento.
+ Já em grandes áreas de reservatórios com pequena inclinação e espessura,
+ esquemas de injeção de malhas são mais utilizados,
+ onde a distribuição dos poços se dá de maneira uniforme.
+ Exemplos incluem o 
+\shape italic
+four-spot
+\shape default
+,
+ em que quatro poços são dispostos em linhas diretas alternadas de injeção e produção;
+ o 
+\shape italic
+five-spot
+\shape default
+,
+ cuja malha básica é um quadrado com quatro poços nos vértices e um no centro;
+ e os padrões
+\shape italic
+ seven-spot
+\shape default
+ e 
+\shape italic
+nine-spot
+\shape default
+,
+ que ampliam a geometria para aumentar a área de varredura e a eficiência do deslocamento.
+ Dentro desse grupo,
+ destaca-se o padrão 
+\shape italic
+fiver-spot
+\shape default
+,
+ amplamente difundido em operações de recuperação secundária pela eficiência e simplicidade de aplicação.
+ A escolha do esquema depende das características estruturais e petrofísicas do reservatório,
+ buscando sempre maximizar a varredura do fluido deslocante e,
+ consequentemente,
+ o fator de recuperação.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A eficiência da recuperação de petróleo por meio dos processos de produção e/ou injeção é expressa pelo fator de recuperação (FR).
+ Esse fator representa a fração do volume de petróleo originalmente contido no reservatório que foi efetivamente produzido,
+ sendo calculado pela equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:FatorRecuperacao"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Agarwal_et_al_2017"
+literal "false"
+
+\end_inset
+
+ Em campos petrolíferos convencionais,
+ o FR médio de um reservatório é de 40%,
+ conduzindo à adoção de métodos especiais a fim de recuperar o óleo remanescente na formação após a aplicação de técnicas convencionais.
+ Nessa etapa,
+ o reservatório se encontra frequentemente em estágio avançado de recuperação,
+ próximo ao seu limite econômico.
+ Mas a RAP também se torna presente em campos em que o teor de água produzida é alto e em casos em que convencionalmente não se consegue provocar o escoamento dos fluidos,
+ como em reservatórios de óleo pesado.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Afzali_2018"
+literal "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color black
+\begin_inset Formula 
+\begin{equation}
+FR=\frac{\text{Volume de petróleo recuperado}}{\text{\ensuremath{\text{Volume original de petróleo no reservatório}}}}\label{eq:FatorRecuperacao}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A análise do comportamento dos fluidos na formação a partir da aplicação dos métodos convencionais,
+ mais especificamente da injeção de água,
+ é fundamental para entender de que maneira os métodos avançados podem ser empregados para elevar o FR.
+ De acordo com 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+,
+ há uma abordagem simplificada que considera que o reservatório é constituído de apenas uma camada com propriedades médias do reservatório real,
+ e o FR é função da eficiência de varrido horizontal,
+ da eficiência de deslocamento e do fator de contato.
+ Em outra abordagem em que o reservatório é constituído por múltiplas camadas com propriedades distintas,
+ há uma eficiência de varrido diferente relacionada a cada camada.
+\end_layout
+
+\begin_layout Standard
+Na figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:FatoresEficiência"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ a injeção de água em uma malh
+\color black
+a de 5 pontos demonstra que nem toda área da malha é varrida pelo fluido injetado,
+ e essa fração de área que é invadida pela água no momento do 
+\shape italic
+breakthrough
+\shape default
+ é chamada de eficiência de varrido horizontal ou areal (
+\begin_inset Formula $E_{A}$
+\end_inset
+
+).
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+ A presença de fraturas,
+ a razão de mobilidade,
+ a permeabilidade direcional,
+ o ângulo e azimute de mergulho da formação e o padrão de injeção afetam a 
+\begin_inset Formula $E_{A}$
+\end_inset
+
+.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+ A razão de mobilidades entre a água injetada e o óleo deslocado é o que d
+\color inherit
+etermina essa eficiência,
+ e é definida pela equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:RazãoMobilidade"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+{\color{black}M=\frac{\text{Mobilidade do Fluido Injetado}}{\text{\ensuremath{\text{Mobilidade do Fluido Deslocado}}}}=\frac{k_{w}}{\mu_{w}}\frac{\mu_{o}}{k_{o}}}\label{eq:RazãoMobilidade}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde
+\color black
+ 
+\begin_inset Formula $k_{w}$
+\end_inset
+
+e 
+\begin_inset Formula $k_{o}$
+\end_inset
+
+são as permeabilidades relativas da água e do óleo,
+ e 
+\begin_inset Formula $\mu_{w}$
+\end_inset
+
+e 
+\begin_inset Formula $\mu_{o}$
+\end_inset
+
+ são
+\color inherit
+ as viscosidades.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/FatoresEficiência.png
+	lyxscale 50
+	scale 55
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Fatores de eficiência que determinam a recuperação de óleo no método convencional de injeção de água.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:FatoresEficiência"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Quando a razão de mobilidades é 1,
+ compreende-se que o fluido injetado e o deslocado podem fluir com a mesma facilidade pelos poros da rocha.
+ Já razões altas provocam o moviment
+\color black
+o do fluido de injeção através do fluido deslocado,
+ deixando áreas da malha sem serem varridas.
+ Valores de 
+\begin_inset Formula $M$
+\end_inset
+
+ menores que 1 são considerados favoráveis,
+ e maiores que 1,
+ desfavoráveis.
+ Assim,
+ para aumentar a eficiência de varrido horizontal durante a injeção por métodos especiais,
+ deve-se reduzir a razão de mobilidades.
+ Como 
+\begin_inset Formula $M$
+\end_inset
+
+ é função das viscosidades da água e do óleo,
+ este objetivo pode ser atingido aumentando a 
+\begin_inset Formula $\mu_{w},$
+\end_inset
+
+através da injeção de polímeros,
+ e/ou diminuindo a 
+\begin_inset Formula $\mu_{o}$
+\end_inset
+
+,
+ por 
+\color inherit
+meio de métodos térmicos.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+ Do mesmo modo,
+ a eficiência de varredura pode ser incrementada através da escolha do padrão de injeção,
+ que se baseia na resposta à injeção e nas propriedades dos fluidos e do sistema geológico.
+ Os padrões de injeção mais utilizados são o 
+\shape italic
+five-spot
+\shape default
+,
+
+\shape italic
+ five-spot invertido
+\shape default
+ e padrões de sete ou nove pontos.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A seção transversal que passa pelos poços injetor e produtor,
+ expressados na figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:FatoresEficiência"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ pelos poços A e B,
+ respectivamente,
+ ilustram a formação varrida pela água e o banco de óleo.
+ Essa ilustração reflete o fator de contato,
+ que é a fração do volume varrido que foi contatada ou atingida pelo fluido de injeção,
+ cuja formulação se dá pela equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:FatorContato"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+{\color{black}\text{Fator de contato}=\frac{\text{Volume do reservatório contatado pela água}}{\text{Volume varrido total do reservatório}}}\label{eq:FatorContato}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Conforme aponta 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+,
+ em reservatórios de areia limpa e homogênea,
+ o fator de contato pode se aproximar a 100%,
+ mas em reservatórios típicos,
+ os valores ficam entre 75% e 90%.
+ Nesses casos,
+ parte do território varrido não é contatado pela água,
+ o que pode ter sido consequência de heterogeneidades do reservatório,
+ como falhas,
+ variações de permeabilidade,
+ barreiras de folhelhos,
+ lentes,
+ etc.
+ Admite-se,
+ na maioria dos casos,
+ que a recuperação especial não é capaz de aumentar o fator de contato na abordagem simplificada do reservatório,
+ mas quando há variação de permeabilidade pela estratificação,
+ reduzir a
+\color black
+ 
+\begin_inset Formula $M$
+\end_inset
+
+ 
+\color inherit
+pode melhorar este fator.
+ Nessa situação,
+ além do fator de contato e da eficiência de varrido horizontal,
+ a eficiência de varrido vertical (
+\color black
+
+\begin_inset Formula $E_{v}$
+\end_inset
+
+) 
+\color inherit
+também é relevante para a análise da eficiência de recuperação do óleo,
+ definida por 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+ como 
+\color black
+
+\begin_inset Quotes eld
+\end_inset
+
+a razão entre a altura cumulativa das seções verticais da zona produtiva que são contatadas pelo fluido de injeção e a altura total da zona produtiva
+\begin_inset Quotes erd
+\end_inset
+
+.
+ Ela depende de parâmetros como razão de mobilidade,
+ contraste de permeabilidade entre diferentes zonas produtivas e volume total de fluido injetado
+\color inherit
+.
+ A multiplicaçã
+\color black
+o da 
+\begin_inset Formula $E_{A}$
+\end_inset
+
+ com a 
+\begin_inset Formula $E_{v}$
+\end_inset
+
+representa a eficiência de varrido volumétrica (
+\begin_inset Formula $E_{V}$
+\end_inset
+
+).
+ Essa eficiência corresponde à fração do reservatório efetivamente contatada pelo fluido injetado e está diretamente relacionada ao padrão de injeção adotado,
+ posição dos contatos óleo-água e gás-óleo,
+ fraturas na formação,
+ permeabilidade e heterogeneidade vertical e areal,
+ espessura do reservatório,
+ diferença de densidade entre o fluido injetado e o deslocado,
+ taxa de fluxo e à 
+\begin_inset Formula $M$
+\end_inset
+
+.
+ 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Na figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:FatoresEficiência"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ há também uma representação ampliada de uma amostra do reservatório após a injeção de água,
+ ilustrando que parte do óleo que não foi deslocado pelo fluido injetado foi aprisionado na rocha como óleo residual.
+ O óleo residual é explicado conforme a Figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:ÓleoResidual"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ que mostra como as forças capilares atuam na interface água-óleo durante a injeção.
+ Essas forças,
+ responsáveis por deslocar a água através dos poros da rocha,
+ também aprisionam parte do óleo.
+ No modelo idealizado,
+ a água consegue remover totalmente o óleo de poros menores,
+ mas apenas parcialmente dos maiores,
+ já que o fluxo preferencial ocorre nos canais de menor diâmetro.
+ Esse processo cria situações em que o óleo fica retido entre interfaces,
+ mesmo com a continuidade da injeção.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/OleoResidual.jpg
+	lyxscale 50
+	scale 80
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Modelo esquemático de um poro mostrando o papel das forças capilares no deslocamento do óleo e na retenção do óleo residual.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:ÓleoResidual"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Após o equilíbrio das forças capilares,
+ o óleo aprisionado permanece nos poros maiores,
+ formando gotas microscópicas que não podem ser desalojadas pelo fluxo de água.
+ Esse fenômeno se repete em toda a rocha-reservatório,
+ resultando em uma saturação residual que corresponde a 15% a 40% do volume de poros preenchidos.
+ Em projetos de injeção de água,
+ esse óleo residual representa de 60% a 90% do óleo remanescente,
+ tornando-se o principal alvo dos métodos especiais de recuperação.
+ A fração da saturação de óleo original que foi deslocada dos poros pela água define a eficiência de deslocamento,
+ expressa por 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:EficienciaDeslocamento"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color black
+\begin_inset Formula 
+\begin{equation}
+\text{E_{D}}=\frac{\text{Saturação de óleo no início da injeção}-\text{Saturação de óleo residual}}{\text{\text{Saturação de óleo inicial}}}=\frac{S_{o}-S_{or}}{S_{oi}}\label{eq:EficienciaDeslocamento}
+\end{equation}
+
+\end_inset
+
+
+\color inherit
+Quando,
+ no início da injeção,
+ o reservatório apresenta condição subsaturada,
+ a eficiência é definida pela expressão 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:EficienciaDeslocamento-1"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+{\color{black}\text{E_{D}}=\frac{\text{Saturação de óleo inicial}-\text{Saturação de óleo residual}}{\text{\text{Saturação de óleo inicial}}}=\frac{S_{oi}-S_{or}}{S_{oi}}}\label{eq:EficienciaDeslocamento-1}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color black
+O produto da eficiência de varrido volumétrica pela eficiência de deslocamento,
+ equação 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:EficienciadeRecuperacao"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ mede a eficácia do processo de recuperação avançada de petróleo,
+ parâmetro nomeado de eficiência de recuperação de óleo.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color black
+\begin_inset Formula 
+\begin{equation}
+\text{E_{R}}=\text{E_{v}}E_{D}\label{eq:EficienciadeRecuperacao}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Dessa forma,
+ a análise das eficiências de deslocamento,
+ varrido e do fator de contato conecta-se diretamente às estratégias de RAP,
+ que visam superar as limitações desses mecanismos e ampliar a recuperação de óleo.
+ De acordo com 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+ há quatro tipos de métodos de RAP,
+ o térmico,
+ o de injeção de gás,
+ o químico e o microbiano,
+ subclassificados em injeção de vapor,
+ de gás miscível,
+ de polímeros,
+ de gás imiscível e combustão in situ.
+ A escolha do método está diretamente relacionada à consequência da interação do reservatório com o fluido injetado e do objetivo esperado.
+ Como exemplo,
+ no método químico,
+ os produtos químicos injetados interagem com o fluido do reservatório reduzindo a tensão interfacial entre óleo e água,
+ alterando a molhabilidade da rocha e aumentando a viscosidade da água deslocante,
+ melhorando a eficiência de varredura.
+ Já no método microbiano,
+ técnicas microbianas podem ser empregadas para gerar biossurfactantes e alterar a molhabilidade da rocha.
+ A participação mundial de projetos em cada uma das principais categorias estão apresentadas nas figuras 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Categorias_RAP"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Subcategorias_RAP"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ e na 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Distribuição_EORporpais"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ a distribuição destas categorias entre os países é evidenciada.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Categorias_RAP.png
+	lyxscale 50
+	scale 55
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Categorias de projetos de Recuperação Avançada de Petróleo (EOR) no mundo (1959–2010).
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Categorias_RAP"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Subcategorias_RAP.png
+	lyxscale 50
+	scale 55
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Subcategorias de projetos de Recuperação Avançada de Petróleo (EOR) no mundo (1959–2010).
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Subcategorias_RAP"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Distribuição_EORporpais.png
+	lyxscale 50
+	scale 70
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Produção incremental de petróleo vs.
+ métodos de EOR e distribuição por país.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Distribuição_EORporpais"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O método de injeção de gás é uma das principais estratégias de RAP utilizadas no mundo,
+ representando 40,8% entre as categorias e 41% entre as subcategorias.
+ Nos Estados Unidos,
+ 53% do óleo produzido através da recuperação avançada vem da utilização desta técnica.
+ A injeção por gás imiscível ocorre quando o gás é injetado abaixo da sua pressão crítica,
+ elevando a pressão do reservatório e provocando a expansão do óleo.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+ Já no método por gás miscível,
+ as condições de pressão do gás injetado são altas o suficiente para garantir a miscibilidade com o óleo.
+ Miscibilidade é a propriedade que permite que duas ou mais substâncias se combinem completamente,
+ formando uma única fase uniforme,
+ sem a presença de uma interface entre elas.
+ Quando o gás injetado se mistura ao óleo,
+ a ausência de interface entre eles elimina as forças capilares,
+ possibilitando que o óleo seja deslocado apenas pelas forças viscosas ou dinâmicas.
+ Dessa forma,
+ ocorre uma redução significativa da tensão interfacial na região miscível,
+ o que diminui a quantidade de óleo residual no reservatório.
+ O método miscível é geralmente mais eficaz que o imiscível por conta do aumento da eficiência de deslocamento macroscópico causada pela redução da viscosidade ao o gás miscível evaporar do óleo.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Quando a mistura entre os hidrocarbonetos do reservatório e os solventes miscíveis se dá em todas as proporções,
+ mantendo a mistura como uma única fase,
+ o mecanismo de miscibilidade é chamado de primeiro contato.
+ Já nos casos onde a miscibilidade dinâmica é alcançada pela vaporização 
+\shape italic
+in situ
+\shape default
+ dos componentes intermediários do óleo para o gás injetado,
+ o deslocamento miscível é conhecido como deslocamento por gás de alta pressão ou deslocamento por vaporização de gás.
+ Por último,
+ no deslocamento por gás enriquecido ou deslocamento por condensação de gás,
+ a transferência das frações intermediárias de hidrocarbonetos para o óleo da formação é o fator que promove a miscibilidade.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A miscibilidade ocorre ao uma determinada pressão ser atingida,
+ nomeada de pressão mínima de miscibilidade (
+\shape italic
+MMP
+\shape default
+ - 
+\shape italic
+\color black
+minimum miscibility pressure
+\shape default
+\color inherit
+).
+ A determinação da 
+\shape italic
+MMP 
+\shape default
+através de testes realizados em laboratório,
+ os Slim-tube tests,
+ são os mais confiáveis mas os mais custosos.
+ Em contrapartida,
+ modelos matemáticos utilizam uma equação de estado e dados de equilíbrio para determinar esta pressão,
+ fornecendo melhores resultados mas aplicando um procedimento mais rigoroso.
+ Na ausência de ambos procedimentos,
+ as correlações são recomendadas.
+ Embora tenham limitações,
+ apresentam facilidade em seu u
+\color black
+so.
+ A figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Mungan"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ apresenta previsões consistentes da
+\color inherit
+ pressão mínima de miscibilidade oferecidas pela 
+\color black
+combinação da correlação de Holm e Josendal,
+ de 1974,
+ com as extensões de Mungan,
+ 1981.
+
+\color inherit
+ Para a correlação,
+ 
+\color black
+leva-se em consideração a temperatura do formação e o peso molecular dos componentes C₅+ do óleo do reservatório,
+ este último estimado a partir da correlação de Lasater (1958),
+ figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:LasaterCorrelation"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Mungan.jpg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Correlação da pressão mínima de miscibilidade (
+\shape italic
+MMP
+\shape default
+) com a temperatura do reservatório e com o peso molecular (
+\shape italic
+M
+\shape default
+W) dos componentes C₅+.
+\color black
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\color inherit
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Mungan"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/LasaterCorrelation.jpg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Correlação de Lasater (1958) relacionando a gravidade do óleo com o peso molecular dos componentes C₅+.
+\color black
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\color inherit
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:LasaterCorrelation"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Dentre os gases utilizados para a injeção na RAP,
+ encontram-se o dióxido de carbono,
+ gases de nitrogênio e hidrocarbonetos.
+ Uma vez que a pressão mínima de miscibilidade do gás carbônico é menor que a dos demais gases,
+ muitos projetos estão utilizando a CO₂-RAP por métodos miscíveis.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+
+\color blue
+ 
+\color black
+De acordo com
+\color blue
+ 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\color black
+,
+ uma definição para a MMP baseada neste processo é apresentada como
+\color blue
+ 
+\color black
+a pressão na qual ocorre a recuperação de mais de 80% do óleo originalmente presente no reservatório (OIP) no momento do breakthrough do CO₂.
+ A recuperação aumenta rapidamente com o incremento da pressão,
+ conforme ilustrado na figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:MMPxR_HCPV"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ e se estabiliza quando a MMP é atingida.
+ 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/MMPxR_HCPV.jpg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Recuperações de petróleo em função do aumento da pressão de injeção,
+ para composição e temperaturas fixas do óleo.
+\color black
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\color inherit
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:MMPxR_HCPV"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+As propriedades físico-químicas do CO₂ são determinantes para o seu comportamento no reservatório.
+ Por isso,
+ compreender essas características é essencial para avaliar de forma completa os mecanismos envolvidos na recuperação avançada de petróleo por meio da injeção de CO₂.
+ A fase líquida do dióxido de carbono ocorre entre o ponto triplo e suas condições críticas de pressão e temperatura,
+ 5,1 atm e –56,6 °C,
+ respectivamente.
+ Por razões operacionais e econômicas,
+ o CO₂ é normalmente transportado em sua forma líquida,
+ o que facilita o manuseio,
+ armazenamento e injeção nos processos de recuperação avançada de petróleo.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+À pressão de 72,8 atm e temperatura de 31,1 °C,
+ as fases líquida e gasosa do dióxido de carbono coexistem,
+ caracterizando o ponto crítico da substância,
+ correspondente à sua pressão e temperatura críticas.
+ Acima desses valores,
+ esse gás encontra-se em estado supercrítico,
+ no qual sua viscosidade permanece muito baixa (entre 0,05 e 0,08 cP),
+ enquanto sua densidade se aproxima da de um líquido.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+ A densidade do dióxido de carbono varia com a profundidade em função do gradiente geotérmico,
+ comportamento que pode ser observado na figura 
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:DensidadeCO2xProfundidade"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color inherit
+.
+ Nela,
+ o volume relativo ocupado pelo gás é representado por cubos de diferentes tamanhos,
+ diminuindo de forma drástica à medida que a profundidade aumenta.
+ Sob as condições consideradas,
+ pressão hidrostática e gradiente geotérmico de 25 °C/km a partir de 15 °C na superfície,
+ verifica-se que,
+ por volta de 800 m de profundidade a densidade do CO₂ aumenta de forma acentuada,
+ indicando a transição para o seu estado supercrítico.
+ Até cerca de 1,5 km de profundidade,
+ a densidade e o volume específico do CO₂ apresentam variações significativas;
+ abaixo desse limite,
+ ambos se mantêm praticamente constantes.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/DensidadeCO2xProfundidade.jpg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Recuperação de petróleo em função do aumento da pressão de injeção,
+ considerando composição e temperatura fixas do óleo,
+ sob pressão hidrostática e gradiente geotérmico de 25 °C/km a partir de 15 °C na superfície.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DensidadeCO2xProfundidade"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+Constituintes do petróleo são extraídos mais facilmente pelo dióxido de carbono denso do que pelo gasoso 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+.
+ Além disso,
+ a viscosidade que ele adquire em seu estado supercrítico,
+ menor do que a do o petróleo e a da água,
+ aumenta sua mobilidade,
+ levando a saturações médias entre 30 e 60% de CO₂.
+ Contribuições na recuperação também vêm da redução da viscosidade do óleo provocada pela sua dissolução no CO₂.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+
+\color blue
+ 
+\color inherit
+Outros mecanismos de recuperação de óleo bastante presentes durante a injeção deste gás são a redução da tensão interfacial,
+ inchaço do óleo e mudança da molhabilidade.
+ A eficiência do método está diretamente relacionada à capacidade de alteração das propriedades do óleo pelo CO₂ em um determinado período,
+ onde esta velocidade de mudança é controlada pela taxa de transferência de massa de dióxido de carbono para um determinado óleo.
+ Quanto mais altas as pressões do reservatório,
+ mais baixas as temperaturas e mais leves os óleos,
+ maior é a transferência de massa.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Moskal_2019"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color black
+Em reservatórios com pressão acima da MMP,
+ a miscibilidade entre o CO₂ e o fluido do reservatório não ocorre no primeiro contato,
+ mas se desenvolve por múltiplos contatos progressivamente ao longo do processo de deslocamento à medida que o tempo avança,
+ chamada de miscibilidade dinâmica ou múltipla (
+\shape italic
+MCM
+\shape default
+ -
+\shape italic
+ Multiple Contact Miscibility
+\shape default
+).
+ O q
+\color inherit
+ue permite esse processo é a transferência de massa entre as duas fases,
+ que ocorre durante o processo de deslocamento por vaporização,
+ onde os componentes de peso intermediário e elevado do óleo se vaporizam para o CO₂,
+ e no deslocamento por condensação,
+ onde parte do gás injetado se dissolve no óleo do reservatório durante o deslocamento.
+ A figura 
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:ZonaTransmissaoCO2"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color inherit
+ ilustra uma zona de transição desenvolvida pela miscibilidade completa das duas fases.
+ Esta zona é miscível com o gás injetado na parte posterior e com o óleo na frente.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/ZonaTransmissaoCO2.jpg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Mecanismos do deslocamento miscível de CO₂.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:ZonaTransmissaoCO2"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+As figuras
+\color black
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Phase_envelope_Immiscible"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Phase_envelope_NearMiscible"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Phase_envelope_miscible"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color inherit
+ representam os diagramas ternários de deslocamentos de injeção simultânea de água e gás (
+\shape italic
+SWAG - Simultaneous Water and Gas Injection
+\shape default
+) imiscível,
+ próximo da miscibilidade e miscível,
+ respectivamente,
+ na presença de água móvel e com uma proporção de gás que maximiza tanto a recuperação de petróleo quanto eficiência do armazenamento de CO₂,
+ condição chamada de fração ótima de gás (
+\shape italic
+OGF - Optimal Gas Fraction
+\shape default
+).
+ A construção deles se dá pelo monitoramento da variação das composições do gás e do óleo em uma malha em torno do poço injetor e permitem avaliar o efeito do avanço da miscibilidade durante a transferência de massa e da pressão.
+ Desde que a fração de gás injetada seja apropriada,
+ o comportamento composicional das fases dos fluidos não é afetado pela existência de água no sistema e as variações das composições nos diagramas seguem um padrão semelhante ao observado na injeção de gás.
+ Observa-se que em todos os cenários de injeção,
+ a OGF aumenta com o aumento da pressão do reservatório,
+ o que pode contribuir para um maior volume de CO₂ transferido para a fase oleica,
+ e uma maior fração injetada simultaneamente com a água.
+ A razão para isso é que o aumento da pressão do sistema pode promover uma evolução mais rápida da MCM,
+ levando a alterações na viscosidade do gás causadas pela vaporização.
+ Nessas condições,
+ a frente de deslocamento se mantém estável e a OGF apresenta valores significativamente superiores aos de sistemas com pressão inferior ou próxima ao MMP.
+ De acordo com 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Kamali_and_Clinar_2014"
+literal "false"
+
+\end_inset
+
+,
+ 
+\color black
+foi concluído através de um modelo analítico que a medida da fração de gás miscível presente no sistema,
+ chamada de fator de gás miscível (
+\shape italic
+MGF - Miscible Gas Fraction
+\shape default
+),
+ em modelos de fluxo por vaporização ou condensação aumenta em função do aumento da pressão.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Phase_envelope_Immiscible.jpg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Envelope de fases e mudança composicional durante 
+\color inherit
+a injeção simultânea de água e gás imiscíve
+\color black
+l.
+ 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Kamali_and_Clinar_2014"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Phase_envelope_Immiscible"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Phase_envelope_NearMiscible.jpg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Envelope de fases e mudança composicional durante 
+\color inherit
+a injeção simultânea de água e gás próximo da miscibilidade.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Kamali_and_Clinar_2014"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Phase_envelope_NearMiscible"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Phase_envelope_miscible.jpg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Envelope de fases e mudança composicional durante a injeção simultânea de água e gás miscível.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Kamali_and_Clinar_2014"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Phase_envelope_miscible"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+À medida que a miscibilidade entre o CO₂ e o óleo diminui,
+ a capacidade de armazenamento de CO₂ também se reduz,
+ resultado da transferência de massa e da solubilidade do gás na fase oleosa.
+
+\color black
+ A fração de CO₂ armazenado diminui conforme cresce a razão gás-água (
+\shape italic
+GWR – Gas Water Ratio
+\shape default
+) no caso imiscível,
+ comportamento semelhante observado no regime quase miscível,
+ mas com valores mais baixos presentes.
+ Já na condição miscível,
+ há uma queda inicial da fração armazenada com o aumento da GWR,
+ causada pela dissolução do CO₂ no óleo produzido e pela alta mobilidade do gás,
+ tendência que persiste até que a quantidade de gás injetado seja suficiente para garantir um deslocamento estável.
+ 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Kamali_and_Clinar_2014"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+*O maior fator de gás ótimo (OGF – Optimum Gas Fraction – ponto em que a proporção de gás maximiza tanto a recuperação de petróleo quanto a eficiência do armazenamento de CO₂) no deslocamento miscível,
+ comparado ao próximo da miscibilidade,
+ aumenta a probabilidade de o CO₂ ocupar o espaço poroso após a depleção.
+ Como resultado,
+ a eficiência de armazenamento torna-se maior do que na condição próxima da miscibilidade.
+ Entretanto,
+ a produção de CO₂ como componente miscível na fase oleica mantém o fator de armazenamento inferior ao do deslocamento imiscível.
+ (Kamali and Clinar,
+ 2014)*
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+*A eficiência de armazenamento varia de forma distinta sob GWR = 50%.
+ Em todos os casos de injeção,
+ considerar uma GWR diferente da ótima implica em frente instável e menor eficiência de armazenamento de CO₂.
+ Nos cenários de injeção simultânea de água e gás (SWAG – Simultaneous Water And Gas injection – técnica de recuperação avançada que combina injeção de água e gás para aumentar a eficiência de varrido) imiscível e próximo da miscibilidade com GWR de 50% —
+ superior ao OGF —
+ não há volume suficiente de água para manter o CO₂ nos poros,
+ além de ocorrer o breakthrough precoce do CO₂.
+ Como resultado,
+ a eficiência de armazenamento cai significativamente.
+ Na condição miscível,
+ o OGF é superior a 50% e o coeficiente de armazenamento diminui porque o espaço poroso é ocupado por água em vez de CO₂.
+ De modo geral,
+ a tendência da eficiência de armazenamento de CO₂ não pode ser generalizada,
+ devido aos diferentes níveis de estabilidade,
+ características do óleo e intensidade da transferência de massa e solubilidade do CO₂ no óleo.
+ (Kamali and Clinar,
+ 2014)*
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+*A massa total de CO₂ armazenada no reservatório aumenta com o desenvolvimento da miscibilidade,
+ já que o OGF cresce significativamente.
+ Além disso,
+ com taxa de injeção de gás constante,
+ a massa injetada de CO₂ aumenta em pressões mais altas devido à maior densidade do CO₂.
+ Portanto,
+ a massa armazenada de CO₂ cresce com o desenvolvimento da miscibilidade,
+ apesar da menor eficiência de armazenamento.
+ Esse resultado é válido tanto para cenários de OGF quanto para GWR constante.
+ A eficiência de armazenamento de CO₂ na injeção contínua de gás (CGI – Continuous Gas Injection – processo em que apenas gás é injetado no reservatório) difere da SWAG,
+ pois aumenta com o desenvolvimento da miscibilidade no reservatório.
+ Isso pode ser explicado pela existência de apenas um fluido de injeção substituindo o espaço poroso em função da produção de óleo.
+ Assim,
+ a produção de óleo e,
+ consequentemente,
+ a eficiência de armazenamento de CO₂ aumentam com a miscibilidade.
+ (Kamali and Clinar,
+ 2014)*
+\end_layout
+
+\begin_layout Standard
+A Figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:MetodosInjGas"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ apresenta os diferentes métodos de recuperação existentes por injeção de gás.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+A injeção contínua de gás carbônico consiste na injeção de maneira contínua de um volume de CO₂ predeterminado.
+ Como forma de maximizar a segregação gravitacional,
+ pode-se injetar um gás mais leve após o dióxido de carbono,
+ como o nitrogênio.
+ O processo apresenta bom desempenho em reservatórios de óleo médio a leve para drenagem gravitacional,
+ além de formações sensíveis à inundação com água ou fortemente molháveis por água.
+ Em reservatórios moderadamente homogêneos ou de baixa permeabilidade,
+ escolhe-se injetar água após o volume total de CO₂ injetado para uma melhor eficiência de varrido,
+ processo chamado de injeção contínua de CO₂ seguida de água.
+ Ao injetar o gás em ciclos alternados com volumes iguais de água,
+ o método é nomeado de injeção alternada de água e gás (
+\shape italic
+\color black
+WAG - Water-Alternating-with-Gas
+\shape default
+)
+\color inherit
+.
+ A WAG teve sua primeira implementação em um reservatório arenítico em 1957 pela Mobil,
+ no Canadá,
+ com o intuito de melhorar a eficiência de varrido em processos de injeção de gás.
+ Esta técnica vem da combinação do método convencional de injeção de água (
+\shape italic
+WF - Water Flooding
+\shape default
+),
+ que tem como vantagem o aumento de eficiência de varrido macroscópico,
+ com a injeção de gás,
+ que traz alta eficiência de deslocamento.
+ Por a água ter uma maior densidade que o gás,
+ quando injetada após a injeção de gás,
+ a parte inferior do reservatório é varrida e a frente de deslocamento é estabilizada,
+ criando uma razão de mobilidade mais vantajosa.
+ Quando o contrário acontece,
+ o gás é injetado com o intuito de deslocar o óleo móvel que não foi deslocado pela água e o óleo residual preso pelas forças capilares e imobilizado.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Moskal_2019"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Afzali_2018"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/MetodosInjGas.jpg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Métodos de Recuperação Avançada de Petróleo por injeção de CO₂.
+ Cont.
+ = contínuo;
+ Cont./Água = CO₂ contínuo seguido de água;
+ WAG/Água = injeção alternada de CO₂ e água (WAG) seguida de água;
+ TWAG/Água = inundação de CO₂ com água alternada afunilada (tapered WAG) seguida de água;
+ WAG/Gás = WAG convencional seguido de gás.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:MetodosInjGas"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Mais de 90% da aplicação da recuperação avançada por CO₂ no mundo opera através da WAG.
+ Isso se dá devido a fenômenos desfavoráveis presentes durante o processo de injeção de gás contínuo em razão da diferença considerável entre a densidade do óleo e do gás e à baixa viscosidade do gás,
+ como a instabilidade da frente de fluidos (
+\shape italic
+viscous fingering
+\shape default
+,
+ por exemplo),
+ avanço precoce do gás (
+\shape italic
+early breakthrough
+\shape default
+) na área varrida de um reservatório e o desvio de uma porção do óleo por conta da baixa eficiência de varrido microscópico.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Afzali_2018"
+literal "false"
+
+\end_inset
+
+ Problemas que afetam o fluxo de fluidos em reservatórios já depletados,
+ como a 
+\color black
+incrustação (scale) e obstrução (
+\shape italic
+clogging
+\shape default
+) dos poros,
+ também podem ser enfrentados através deste método.
+ 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "DAI_ET_AL"
+literal "false"
+
+\end_inset
+
+
+\color blue
+ 
+\color inherit
+Outra vantagem vem da parte econômica do projeto,
+ por o uso da água reduzir a quantidade de gás necessária no processo,
+ por mais que a completação traga altos custos e as condições operacionais desafiadoras aumentem sua complexidade.
+ De acordo com 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Afzali_2018"
+literal "false"
+
+\end_inset
+
+,
+ 80% dos projetos WAG realizados nos Estados Unidos são bem-sucedidos e têm sido aplicados com sucesso em campos do Mar do Norte,
+ como South Brae,
+ Gullfaks,
+ Statfjord,
+ etc,
+ principalmente por injeção dip-down.
+ Um estudo feito em 59 campos com aplicação da injeção alternada revelou um aumento de até 10% de óleo original in situ (OOIP - Original Oil In Place).
+ Ilustrando os mecanismos que intensificam a recuperação de petróleo e os ciclos alternados de água e CO₂,
+ a figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Processo_CO2-EOR"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ apresenta uma seção transversal do processo de deslocamento em CO₂-RAP.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Moskal_2019"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Afzali_2018"
+literal "false"
+
+\end_inset
+
+ Esse método é adequado para a maioria dos reservatórios com contrastes de permeabilidade entre diferentes camadas (
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+),
+ e sua aplicação pode ser feita tanto por deslocamento vertical quanto horizontal (
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ALADASANI_2011"
+literal "false"
+
+\end_inset
+
+).
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Processo_CO2-EOR.png
+	lyxscale 50
+	scale 30
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Processo de deslocamento por CO₂ na recuperação avançada de petróleo.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Processo_CO2-EOR"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color black
+No método WAG afunilado,
+ há redução gradual do volume de CO₂ injetado em relação ao volume de água.
+ O volume de gás é o utilizado para produzir um barril de óleo,
+ podendo ser descrito tanto como volume bruto (incluindo o reciclado) quanto como volume líquido.
+ Esse projeto contribui para maior eficiência da inundação e para o atraso do breakthrough do dióxido de carbono,
+ diminuindo o volume reciclado e favorecendo a recuperação de óleo.
+ Por último,
+ o WAG seguido de gás trata-se da injeção de um gás mais econômico (ex:
+ nitrogênio) após a injeção completa do CO₂.
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+ O deslocamento do óleo e da água móvel ao o dióxido de carbono ser injetado no poço ocorre tanto verticalmente quanto lateralmente em torno do poço injetor.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+ Em um processo de injeção miscível vertical,
+ em que a injeção de gás é estabilizada pela gravidade (
+\shape italic
+\color black
+Gravity Stabilized Gas Injection - GSGI
+\shape default
+\color inherit
+),
+ espera-se um potencial de RAP entre 15 a 40% do 
+\shape italic
+OOIP
+\shape default
+ em comparação com injeção ascentende de água.
+ Na injeção miscível horizontal,
+ a técnica de 
+\color black
+WAG
+\color inherit
+ normalmente é aplicada,
+ esperando-se valores entre 5 a 15% de FR.
+ Dentre os fatores que afetam a eficiência da recuperação horizontal,
+ encontram-se o 
+\shape italic
+\color black
+viscous fingering
+\shape default
+\color inherit
+,
+ o
+\shape italic
+ gravity override
+\shape default
+,
+ consistindo no escapamento ascendente do gás injetado devido à gravidade,
+ e 
+\color black
+a incapacidade de controlar os perfis de injeção.
+
+\color inherit
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Gozalpour_2005"
+literal "false"
+
+\end_inset
+
+ Com o intuito de se aumentar a eficácia de um sistema CCUS,
+ a reciclagem de gás auxilia a reduzir a diferença entre a quantidade total de 
+\color black
+CO₂ injetado e sequestrado.
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Agarwal_et_al_2017"
+literal "false"
+
+\end_inset
+
+ A utilização do CO₂-RAP em reservatórios de gás não é considerada viável economicamente,
+ pois esses reservatórios já apresentam uma recuperação primária elevada,
+ em torno de 70%,
+ e exigem altos custos adicionais para a instalação de sistemas de injeção de dióxido de carbono.
+ Por esse motivo,
+ não há registros de aplicação de recuperação terciária em reservatórios de gás e,
+ portanto,
+ não serão abordados neste estudo.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Armazenamento Geológico de CO₂ em Reservatórios de Petróleo
+\end_layout
+
+\begin_layout Standard
+COLOCAR AS EQUAÇÕES DE TRANSFERENCIA E ACUMULO DE MASSA (equação de balanço de massa) DO MODELO BLACK OIL.
+ EM (Agarwal et al 2017) ELES COLOCARAM EQUAÇÕES MAIS COMPLEXAS,
+ O PROFESSOR DISSE QUE as do modelo black oil são mais especificas e melhor detalhadas do que essas.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-Principais mecanismos de armazenamento e escalas temporais,
+ etc.
+ Determinação da eficiência do armazenamento.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-Jenssen et al (2005),
+ Increasing CO2 storage in oil recovery
+\end_layout
+
+\begin_layout Standard
+ESCRITA AQUI ABAIXO
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- A acumulação subterrânea de dióxido de carbono (CO₂) é um fenômeno geológico amplamente difundido,
+ com aprisionamento natural de CO₂ em reservatórios subterrâneos.
+ O subsolo é o maior reservatório de carbono da Terra,
+ onde a vasta maioria do carbono mundial está contida em carvões,
+ petróleo,
+ gás,
+ folhelhos ricos em matéria orgânica e rochas carbonáticas.
+ O armazenamento geológico de CO₂ tem sido um processo natural na crosta superior da Terra por centenas de milhões de anos.
+ O dióxido de carbono derivado de atividade biológica,
+ atividade ígnea e reações químicas entre rochas e fluidos acumula-se no ambiente subterrâneo natural como minerais carbonáticos,
+ em solução ou em forma gasosa ou supercrítica,
+ seja como mistura gasosa ou como CO₂ puro.(srccs)
+\end_layout
+
+\begin_layout Standard
+-
+\color blue
+ A injeção planejada de CO₂ em formações geológicas subterrâneas foi realizada pela primeira vez no Texas,
+ EUA,
+ no início da década de 1970,
+ como parte de projetos de recuperação avançada de petróleo (EOR),
+ e continua desde então em diversos locais.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color green
+- Quando o potencial de recuperação é atingido,
+ a injeção de CO₂ pode continuar como um projeto de armazenamento puro,
+ reduzindo ainda mais a pegada total de CO₂ da produção de petróleo.
+ (ssrn)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- O armazenamento geológico de CO₂ antropogênico como opção de mitigação de gases de efeito estufa foi proposto pela primeira vez na década de 1970,
+ mas pouca pesquisa foi feita até o início da década de 1990,
+ quando a ideia ganhou credibilidade através do trabalho de indivíduos e grupos de pesquisa.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Em 1996,
+ o primeiro projeto de armazenamento em larga escala foi iniciado pela Statoil e seus parceiros no campo de gás Sleipner,
+ no Mar do Norte.
+ No final da década de 1990,
+ vários programas de pesquisa públicos e privados estavam em andamento nos Estados Unidos,
+ Canadá,
+ Japão,
+ Europa e Austrália.
+ Durante esse período,
+ embora menos publicamente,
+ várias empresas de petróleo tornaram-se cada vez mais interessadas no armazenamento geológico como opção de mitigação,
+ particularmente em campos de gás com alto teor natural de CO₂,
+ como Natuna na Indonésia,
+ In Salah na Argélia e Gorgon na Austrália.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Informações e experiências obtidas a partir da injeção e/ou armazenamento de CO₂ em diversos projetos existentes de recuperação avançada de petróleo (EOR) e de gás ácido,
+ bem como nos projetos Sleipner,
+ Weyburn e In Salah,
+ indicam que é viável armazenar CO₂ em formações geológicas como uma opção de mitigação.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color black
+- No quesito da recuperação,
+ usar CO₂ no processo
+\color blue
+ pode ajudar a manter a pressão nos poros do reservatório e reduzir o risco de sismicidade induzida,
+ que normalmente é uma preocupação em projetos de armazenamento geológico em larga escala de CO₂ em formações salinas.
+ (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Embora existam diferenças entre acumulações naturais e armazenamento projetado,
+ a injeção de CO₂ em formações geológicas profundas,
+ em locais cuidadosamente selecionados,
+ pode mantê-lo subterrâneo por longos períodos,
+ principalmente evitando poços deteriorados,
+ fraturas abertas ou falhas,
+ o CO₂ injetado pode ser retido por longos períodos.
+ Considera-se provável que 99% ou mais do CO₂ injetado seja retido por 1000 anos.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Apesar das incertezas,
+ a capacidade global de armazenamento subterrâneo de CO₂ é grande.
+ Reservatórios de petróleo e gás exauridos têm capacidade estimada de 675–900 GtCO₂.
+ 
+\color magenta
+Formações salinas profundas provavelmente possuem capacidade de pelo menos 1000 GtCO₂,
+ e alguns estudos sugerem que pode ser uma ordem de magnitude maior,
+ embora a quantificação do limite superior seja difícil sem estudos adicionais.
+ A capacidade de formações de carvão não mineráveis é incerta,
+ com estimativas variando de apenas 3 GtCO₂ até 200 GtCO₂.
+
+\color blue
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- O armazenamento geológico de CO₂ já é praticado hoje sob o Mar do Norte,
+ onde quase 1 MtCO₂ tem sido injetado anualmente em Sleipner desde 1996,
+ e na Argélia,
+ no campo de gás In Salah.
+ O CO₂ também é injetado para recuperação de petróleo:
+ cerca de 30 Mt de CO₂ não antropogênico são injetados anualmente,
+ principalmente no oeste do Texas,
+ em mais de 50 projetos individuais,
+ alguns iniciados na década de 1970.
+ O Projeto Weyburn,
+ no Canadá,
+ injeta atualmente 1–2 MtCO₂ por ano,
+ combinando EOR com um programa abrangente de monitoramento e modelagem para avaliar o armazenamento de CO₂.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Há um interesse renovado em armazenar CO₂ em locais de EOR porque o programa de Captura e Armazenamento de Carbono (CCS) do Departamento de Energia dos EUA foi modificado para incluir um componente de utilização (CCUS,
+ Captura,
+ Utilização e Armazenamento de Carbono).
+ Atualmente,
+ o CO₂-EOR responde por cerca de 5% da produção total de petróleo bruto dos Estados Unidos.(dai et al)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- O armazenamento geológico de CO₂ pode ser realizado em diversos ambientes geológicos em bacias sedimentares.
+ Dentro dessas bacias,
+ campos de petróleo,
+ reservatórios de gás exauridos,
+ camadas profundas de carvão e formações salinas são todas formações possíveis de armazenamento.
+ O armazenamento subterrâneo pode ser feito tanto em terra quanto no mar,
+ com locais offshore acessados por gasodutos a partir da costa ou de plataformas marítimas.
+ A plataforma continental e algumas bacias sedimentares marinhas profundas adjacentes são potenciais locais de armazenamento offshore,
+ mas a maioria dos sedimentos do fundo oceânico abissal é muito fina e impermeável para ser adequada.
+ Além das formações sedimentares,
+ também se considera o armazenamento em cavernas,
+ basaltos e folhelhos ricos em matéria orgânica.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Todas as litologias de reservatórios,
+ incluindo siliciclásticas,
+ carbonáticas e outras,
+ são adequadas para aplicação de 
+\color inherit
+CO₂-RAP
+\color blue
+,
+ desde que possuam espaço poroso interconectado para acumulação e fluxo de fluidos,
+ além de um selo adequado para aprisionar os hidrocarbonetos.
+ A geologia é um elemento crítico no desenvolvimento e na explotação de reservatórios,
+ particularmente quando se considera o 
+\color inherit
+CO₂-RAP
+\color blue
+.
+ A recuperação de petróleo é influenciada por características geológicas como propriedades da rocha e dos fluidos,
+ porosidade,
+ permeabilidade e aspectos estruturais ou estratigráficos,
+ como falhas e outras barreiras ao movimento de óleo ou gás.
+ Uma boa caracterização do reservatório leva a estimativas mais precisas dos valores de OOIP,
+ bem como a uma melhor compreensão do comportamento do reservatório.
+ Nem todos os reservatórios são adequados para CO₂-EOR e,
+ por isso,
+ são submetidos a uma triagem baseada em fatores como geologia do reservatório,
+ pressão mínima de miscibilidade (MMP),
+ gravidade e viscosidade do óleo,
+ a fim de identificar os candidatos mais prováveis para miscibilidade com CO₂.
+ (USGS 2015)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- A injeção de CO₂ em campos maduros reduz o risco de vazamento,
+ já que os reservatórios fornecem armadilhas naturais para fluidos ou gases mais leves que a água.
+ (ssrn)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-
+\color orange
+ COLOCAR ESSA PARTE AQUI PARA ARGUMENTARMOS O USO DE DADOS DE SAPINHOÁ NA CONSTRUÇÃO DO MODELO DE RESERVATÓRIO.
+\end_layout
+
+\begin_layout Standard
+O elevado potencial para aplicação do processo nas Bacias de Campos e Santos,
+ no Brasil,
+ com histórico comprovado de projetos bem-sucedidos,
+ vem fundamentalmente da produção de gás com alto teor de CO₂.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Iglesias_2015"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rockett_2013"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Ciotta_2021"
+literal "false"
+
+\end_inset
+
+
+\color blue
+ 
+\color black
+Por exemplo,
+ as frações molares aproximadas de CO₂ são 17,5% (gás associado) no campo de Sapinhoá,
+ 44% (gás associado) no campo de Libra e 55% (óleo) e 79% (capa de gás) no campo de Júpiter.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+(Fossen et al.,
+ 2020 - Fossen,
+ M.,
+ Pasqualette,
+ M.
+ A.,
+ and Carneiro,
+ J.
+ N.
+ (2020).
+ Phase Transitions and Separation Time Scales of CO2Crude Oil Fluid Systems:
+ Wheel Flow Loop Experiments and Modeling.
+ Energy & Fuels ,
+ 34(6):73407352).
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Reservatórios com profundidade média mínima de 3.000 pés ou mais favorecem a miscibilidade do CO₂ com o óleo do reservatório e também permitem acomodar a injeção de CO₂ em alta pressão,
+ pois a temperatura e a pressão nessa profundidade permitem isso.
+ Qualquer desvio desses critérios dependerá do tamanho do reservatório e do potencial de recuperação de hidrocarbonetos.
+ (USGS 2015)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Para armazenar CO₂ geologicamente,
+ ele deve primeiro ser comprimido,
+ geralmente até seu estado supercrítico,
+
+\color black
+ que acontece a cerca de 800 m ou mais e,
+ então,
+ injetado.
+ 
+\color blue
+A injeção aumenta a pressão próxima ao poço,
+ permitindo que o CO₂ ocupe os espaços porosos inicialmente preenchidos pelos fluidos da formação.
+ A quantidade e a distribuição espacial do aumento de pressão dependem da taxa de injeção,
+ da permeabilidade e espessura da formação,
+ da presença ou ausência de barreiras de permeabilidade e da geometria do sistema hidrogeológico regional.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Uma vez injetado,
+ os principais mecanismos de fluxo e transporte que controlam a dispersão do CO₂ incluem:
+ Fluxo em resposta a gradientes de pressão criados pela injeção;
+ Fluxo em resposta a gradientes hidráulicos naturais;
+ Flutuabilidade causada pela diferença de densidade entre CO₂ e fluidos da formação;
+ Difusão;
+ Dispersão e fingering devido a heterogeneidades da formação e contraste de mobilidade;
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- 
+\color black
+Em relação aos mecanismos de aprisionamento,
+ ele passa por 
+\series bold
+quatro
+\series default
+ como forma de
+\color blue
+ assegurar o armazenamento permanente dentro do reservatório,
+ sendo uma combinação de mecanismos físicos e geoquímicos,
+ representados na figura 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:TrappingMecanism."
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color blue
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/TrappingMecanism.jpg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color blue
+A segurança do armazenamento depende de uma combinação de aprisionamento físico e geoquímico.
+ Com o tempo,
+ os processos físicos de aprisionamento residual de CO₂ e os processos geoquímicos de aprisionamento por solubilidade e por mineralização tornam-se mais relevantes.
+
+\color inherit
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:TrappingMecanism."
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- 
+\color black
+aprisionamento estrutural ou estratigráfico
+\color blue
+ - é um Aprisionamento físico (sob uma camada impermeável de confinamento (caprock)).
+ Inicialmente,
+ o aprisionamento físico de CO₂ sob selos de baixa permeabilidade (caprocks),
+ como folhelhos de permeabilidade muito baixa ou camadas de sal,
+ é o principal meio de armazenar CO₂ em formações geológicas.
+ Em algumas áreas de alta latitude,
+ hidratos de gás rasos podem atuar como selos.
+ Bacias sedimentares possuem armadilhas fechadas,
+ fisicamente delimitadas,
+ ocupadas principalmente por água salina,
+ petróleo e gás.
+ Armadilhas estruturais incluem aquelas formadas por rochas dobradas ou fraturadas.
+ As falhas podem atuar como barreiras de permeabilidade em certas circunstâncias ou como caminhos preferenciais para o fluxo de fluidos em outras.
+ Armadilhas estratigráficas são formadas por mudanças no tipo de rocha causadas por variações no ambiente de deposição.
+ Ambos os tipos são adequados para armazenamento de CO₂,
+ embora seja necessário cuidado para não exceder a sobrepressão permitida,
+ evitando fraturar o caprock ou reativar falhas.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-Na figura 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:SimulacaoInjecaoCO2"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color blue
+ mostra-se a distribuição simulada de CO₂ injetado em uma formação heterogênea com camadas de baixa permeabilidade que bloqueiam a migração ascendente do CO₂.
+ Após dois anos de injeção.
+ Note que a distribuição simulada de CO₂ é fortemente influenciada pelas camadas de baixa permeabilidade que bloqueiam e atrasam o movimento ascendente do CO₂ (srccs)
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SimulacaoInjecaoCO2.jpg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color blue
+Distribuição simulada de CO₂ injetado em uma formação heterogênea com camadas de baixa permeabilidade que bloqueiam a migração ascendente do CO₂.(a) Ilustração de um modelo de grade de fácies de formação heterogênea.
+ A localização do poço de injeção é indicada pela linha vertical na parte inferior da grade.(b) Distribuição de CO₂ após dois anos de injeção.
+ Note que a distribuição simulada de CO₂ é fortemente influenciada pelas camadas de baixa permeabilidade que bloqueiam e atrasam o movimento ascendente do CO₂.
+
+\color inherit
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:SimulacaoInjecaoCO2"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- 
+\color black
+Quando o CO₂ é injetado em formações salinas
+\color blue
+ que não possuem armadilhas fechadas,
+ mas onde os fluidos migram muito lentamente por longas distâncias,
+ ele desloca a água salina da formação e migra para cima por flutuabilidade,
+ já que é menos denso que a água.
+ Ao atingir o topo da formação,
+ continua migrando como fase separada até ser aprisionado em armadilhas locais estruturais ou estratigráficas 
+\color black
+ou como saturação residual de CO₂,
+ mecanismo chamado de aprisionamento residual
+\color blue
+,
+ onde ele é retido como fase imóvel nos poros da formação,
+ podendo ser imobilizados até 15–25% do CO₂ em formações típicas.
+ Ao final da fase de injeção,
+ modelagens sugerem que mais de 60% do CO₂ pode ser aprisionado como saturação residual,
+ tornando-o efetivamente imóvel.
+ Antes que isso aconteça,
+ com o tempo,
+ o CO₂ que não é imobilizado pelo aprisionamento residual pode reagir com o fluido in situ para formar ácido carbônico (H₂CO₃ – chamado de 
+\color black
+aprisionamento por solubilidade
+\color blue
+,
+ que predomina de dezenas a centenas de anos).
+ O CO₂ dissolvido pode eventualmente reagir com minerais do reservatório,
+ se uma mineralogia apropriada for encontrada,
+ formando espécies iônicas contendo carbono,
+ HCO₃⁻ e CO₃²⁻,
+ aprisionamento chamado de
+\color black
+ iônico
+\color blue
+.
+ Simulações em escala de reservatório indicam que até 30% do CO₂ pode se dissolver em décadas,
+ e em escala de bacia,
+ toda a pluma pode se dissolver em séculos.).
+ A posterior decomposição desses minerais pode precipitar novos minerais carbonáticos que fixariam o CO₂ injetado em seu estado mais seguro (aprisionamento mineral – predominante ao longo de milhares a milhões de anos).
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+A dissolução do CO₂ na água da formação pode ser representada pela reação química
+\color inherit
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:DissolucaoCO2naAgua"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+CO_{2}(g)+H_{2}O\leftrightarrow H_{2}CO_{3}\leftrightarrow HCO_{3}^{-}+H^{+}\leftrightarrow CO_{3}^{2-}+2H^{+}\label{eq:DissolucaoCO2naAgua}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+A solubilidade do CO₂ na água da formação diminui com o aumento da temperatura e da salinidade.
+ A dissolução é rápida quando água e CO₂ compartilham o mesmo espaço poroso,
+ mas,
+ uma vez saturada,
+ a taxa passa a ser controlada por difusão e convecção.
+ A dissolução é mais lenta em estruturas fechadas sem fluxo de água.
+ A água saturada com CO₂ torna-se ligeiramente mais densa,
+ o que pode gerar convecção e acelerar a dissolução.
+ Dependendo da salinidade e profundidade,
+ entre 20–60 kg de CO₂ podem se dissolver em cada m³ de fluido da formação.
+ O benefício principal é que,
+ uma vez dissolvido,
+ o CO₂ deixa de existir como fase separada,
+ eliminando as forças de flutuabilidade que o impulsionam para cima.
+ Em seguida,
+ formam-se espécies iônicas à medida que a rocha se dissolve,
+ acompanhadas por aumento do pH.
+ O CO₂ dissolvido produz um ácido fraco,
+ que reage com minerais silicatados básicos de sódio e potássio ou com minerais carbonáticos e silicatados de cálcio,
+ magnésio e ferro,
+ formando íons bicarbonato.
+ Exemplo de reação
+\color inherit
+ em 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:DissolucaoCO2nosMinerais"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+3K\text{-feldspato}+2H_{2}O+2CO_{2}\leftrightarrow\text{Muscovita}+6\text{Quartzo}+2K^{+}+2HCO_{3}^{-}\label{eq:DissolucaoCO2nosMinerais}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Finalmente,
+ uma fração pode ser convertida em minerais carbonáticos estáveis (
+\color black
+aprisionamento mineral
+\color blue
+ (reagindo com minerais da formação e da rocha de cobertura para formar carbonatos.)),
+ a forma mais permanente de armazenamento geológico.
+ A reação do CO₂ dissolvido com minerais pode ser rápida (dias) no caso de alguns carbonatos,
+ mas lenta (centenas a milhares de anos) no caso de silicatos.
+ A formação de minerais carbonáticos ocorre pela reação contínua dos íons bicarbonato com cálcio,
+ magnésio e ferro de minerais como argilas,
+ micas,
+ cloritas e feldspatos presentes na matriz rochosa.
+ Estima-se que,
+ em 5000 anos,
+ todo o CO₂ injetado no campo de petróleo Weyburn se dissolverá ou será convertido em minerais carbonáticos (Perkins et al.,
+ 2005).
+ Além disso,
+ o caprock e as formações sobrejacentes possuem ainda maior capacidade de mineralização,
+ o que é significativo para avaliação de risco de vazamento.
+ Outro tipo de fixação ocorre quando o CO₂ é preferencialmente adsorvido em carvão ou folhelhos ricos em matéria orgânica.
+ Isso já foi observado em experimentos laboratoriais e em campo (Fenn Big Valley,
+ Canadá;
+ Bacia San Juan,
+ EUA).
+ Uma forma distinta de fixação pode ocorrer quando se formam hidratos de CO₂ no fundo oceânico profundo ou em regiões de permafrost.) (srccs)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Com o tempo,
+ o CO₂ torna-se menos móvel devido à ação combinada de múltiplos mecanismos de aprisionamento,
+ reduzindo ainda mais o risco de vazamento.
+
+\color inherit
+ A figura expressa 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:CO2Trapping"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color blue
+ o armazenamento as a combination of physical and geochemical trapping.
+ The level of security is proportional to distance from the origin.
+ Dashed lines are examples of million-year pathways.
+ Na figura,
+ os cenários A,
+ B e C mostram a injeção em armadilhas hidrodinâmicas,
+ essencialmente sistemas abertos ao fluxo lateral de fluidos e gás dentro do horizonte de injeção.
+ O cenário D representa a injeção em um regime de fluxo fisicamente restrito,
+ semelhante ao de muitos reservatórios de petróleo e gás em produção ou já esgotados.
+ No Cenário A,
+ o CO₂ injetado nunca é fisicamente contido lateralmente.
+ A pluma de CO₂ migra dentro do horizonte de injeção e é consumida por todos os tipos de mecanismos de aprisionamento geoquímico,
+ incluindo a mineralização carbonática.
+ O aprisionamento mineral e iônico predominam.
+ As proporções de CO₂ armazenadas em cada tipo de aprisionamento dependerão fortemente da mineralogia in situ,
+ da estrutura do espaço poroso e da composição da água.
+ No Cenário B,
+ a migração da pluma de CO₂ é semelhante à do Cenário A,
+ mas a mineralogia e a química da água são tais que a reação do CO₂ com os minerais é mínima,
+ predominando o aprisionamento por solubilidade e o aprisionamento hidrodinâmico.
+ No Cenário C,
+ o CO₂ é injetado em uma zona inicialmente semelhante à do Cenário B.
+ No entanto,
+ durante a migração lateral,
+ a pluma de CO₂ entra em uma zona de heterogeneidade física no horizonte de injeção.
+ Essa zona pode ser caracterizada por porosidade e permeabilidade variáveis causadas por uma mudança de fácies.
+ A mudança de fácies é acompanhada por uma mineralogia mais reativa que provoca uma alteração abrupta no caminho.
+ No estado final,
+ o aprisionamento iônico e mineral predominam.
+ O Cenário D ilustra a injeção de CO₂ em uma zona de fluxo bem restrita mas,
+ semelhante ao Cenário B,
+ não possui química de fluidos in situ nem mineralogia adequada para o aprisionamento iônico ou mineral.
+ A maior parte do CO₂ injetado é aprisionada geoquimicamente via solubilidade e fisicamente via aprisionamento estratigráfico ou estrutural.
+ (srccs)
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/CO2Trapping.jpg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Armazenamento expresso como uma combinação de aprisionamento físico e geoquímicos.
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:CO2Trapping"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+FALTOU A DETERMINAÇÃO DA EFICIÊNCIA DO ARMAZENAMENTO.
+\end_layout
+
+\begin_layout Section
+Simulação de Reservatórios e Solvente Todd & Longstaff
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- As simulações de reservatório fornecem características importantes,
+ como potenciais de armazenamento,
+ aumentos de pressão e caminhos de migração do CO₂,
+ sendo portanto uma ferramenta essencial para avaliar,
+ desenvolver,
+ otimizar e monitorar operações de armazenamento e CO₂-EOR.
+ (ssrn)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Também,
+ devido às grandes dimensões físicas dos reservatórios e aos longos períodos de tempo envolvidos nos projetos de CCUS em escala industrial,
+ não é viável analisá-los empiricamente para cada campo de petróleo de interesse.
+ Para estudar os efeitos da injeção de CO₂ em um grande reservatório ao longo de um longo período,
+ as simulações numéricas oferecem a única alternativa viável.
+ (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- As simulações orientam o posicionamento dos poços e fornecem estratégias otimizadas de injeção e/ou produção,
+ tanto em termos econômicos quanto na redução de riscos ambientais,
+ como evitar potenciais caminhos de vazamento.
+ 
+\color magenta
+Na nossa visão,
+ existem três pré-requisitos fundamentais para que um simulador seja útil:
+ primeiro,
+ seus resultados devem ser confiáveis,
+ 
+\series bold
+capturando com precisão os mecanismos físicos essenciais do problema.
+ Isso impõe fortes restrições tanto à descrição do modelo quanto à representação da incerteza dos parâmetros.
+ 
+\series default
+\color black
+(para explicarmos porque vamos modificar o modelo black oil com o todd e longstaff)
+\color magenta
+ Segundo,
+ deve fornecer resultados em tempo razoável —
+ um simulador que leva anos para concluir não é útil.
+ Terceiro,
+ deve se adequar aos fluxos de trabalho padrão de pré e pós-processamento existentes na indústria.
+ Todos esses pontos devem ser avaliados ao considerar a usabilidade de um simulador.
+
+\color blue
+ (ssrn)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Os processos pertinentes a serem considerados para simular com precisão EOR incluem a migração do CO₂ através do reservatório e a consequente migração de petróleo,
+ gás e/ou água para fora do reservatório,
+ dependendo da 
+\color black
+taxa e da pressão de injeção de CO₂
+\color blue
+,
+ bem como da 
+\color magenta
+pressão de fratura da formação
+\color blue
+.
+ (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+
+\color blue
+black oil:
+ da p colocar do proprio manual do opm o resumo do modelo blackoil,
+ falar no sentido da simulacao.
+\end_layout
+
+\begin_layout Plain Layout
+
+\color red
+O professor disse que temos que achar um argumento que nos permita a utilização desse modelo.
+ Que basicamente é tratar o CO2 como se fosse solvente,
+ porque a temperatura e pressao em que trabalhamos nesses reservatórios normalmente é tal tal tal,
+ então esse método é válido para esses casos.
+ Então por mais que co2 requeira um método composicional,
+ esse método nos permite trabalhar com o modelo blackoil.
+\end_layout
+
+\begin_layout Plain Layout
+
+\color purple
+Esse artigo está usando um valor fixo de fator de mistura W e alterando a viscosidade da brine injetada através da adição de Dextran para avaliar o efeito do mobility ratio no processo de deslocamento miscível.
+ A ideia é que,
+ ao aumentar ou reduzir a viscosidade da fase aquosa com Dextran,
+ é possível simular diferentes condições de estabilidade do front de deslocamento (mobilidade favorável,
+ neutra ou desfavorável).
+ Dessa forma,
+ os autores conseguem investigar como o controle da viscosidade influencia a eficiência da varredura e a ocorrência de instabilidades como o viscous fingering.
+\end_layout
+
+\begin_layout Plain Layout
+
+\color purple
+No caso de processos de WAG (Water-Alternating-Gas),
+ como a água é naturalmente mais viscosa que o CO₂,
+ essa alternância tende a melhorar a estabilidade do deslocamento,
+ equilibrando o mobility ratio e reduzindo a tendência ao fingering 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+-
+\color blue
+ 
+\color magenta
+Na nossa visão,
+ existem três pré-requisitos fundamentais para que um simulador seja útil:
+ primeiro,
+ seus resultados devem ser confiáveis,
+ 
+\series bold
+capturando com precisão os mecanismos físicos essenciais do problema.
+ Isso impõe fortes restrições tanto à descrição do modelo quanto à representação da incerteza dos parâmetros.
+ 
+\series default
+\color black
+(para explicarmos porque vamos modificar o modelo black oil com o todd e longstaff)
+\color magenta
+ Segundo,
+ deve fornecer resultados em tempo razoável —
+ um simulador que leva anos para concluir não é útil.
+ Terceiro,
+ deve se adequar aos fluxos de trabalho padrão de pré e pós-processamento existentes na indústria.
+ Todos esses pontos devem ser avaliados ao considerar a usabilidade de um simulador.
+
+\color blue
+ (ssrn)
+\end_layout
+
+\begin_layout Standard
+Um modelo matemático amplamente utilizado na simulação de reservatórios devido à sua simplicidade e alcance suficientemente preciso de resultados para estudos em escala de campo é o modelo Black-Oil.
+ Ele foi criado com o intuito de se viabilizarem as simulações,
+ uma vez que os dados experimentais disponíveis para a simulação são limitados em muitas situações,
+ somado ao fato de que o aumento da quantidade de componentes utilizados na simulação gera um crescimento quase que exponencial da complexidade computacional.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Vardcharragosad_2014"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Neste modelo,
+ os constituintes elementares dos fluidos do reservatório (C₁,
+ C₂,
+ CO₂,
+ etc) não são tratados individualmente.
+ Em contrapartida,
+ são considerados apenas 3 pseudocomponentes nas fases,
+ com propriedades provenientes de correlações empíricas como função,
+ somente,
+ da pressão.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Aziz_1979"
+literal "false"
+
+\end_inset
+
+ À fase aquosa pertence apenas um componente,
+ a água,
+ assim como na fase gasosa,
+ onde há apenas gás.
+ Na fase oleosa podem conter dois componentes:
+ gás dissolvido e óleo.
+ Admitem-se as premissas de que não há transferência entre as fases água e óleo,
+ e água e gás,
+ mas há transferência entre óleo e gás.
+ Apenas o gás se solubiliza na fase oleosa,
+ mas o óleo não se vaporiza na fase gasosa,
+ não havendo,
+ então,
+ gás condensado ou óleo vaporizado no modelo black oil.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "thomas_1982"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Estas premissas conduzem ao seguinte:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+C_{ww}=1;C_{ow}=0;C_{gw}=0;C_{wo}=0;C_{oo}=\frac{m_{o}}{m_{o}+m_{g}};C_{go}=\frac{m_{g}}{m_{o}+m_{g}};C_{wg}=0;C_{og}=0;C_{gg}=1\label{eq:4.41}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+no qual 
+\begin_inset Formula $C_{ij}$
+\end_inset
+
+ representa a fração mássica do componente i presente na fase j,
+ onde os subscritos 
+\begin_inset Formula $w$
+\end_inset
+
+,
+ 
+\begin_inset Formula $o$
+\end_inset
+
+ e 
+\begin_inset Formula $g$
+\end_inset
+
+ estão relacionados à água,
+ óleo e ao gás,
+ respectivamente,
+ e 
+\begin_inset Formula $m_{o}$
+\end_inset
+
+ e 
+\begin_inset Formula $m_{g}$
+\end_inset
+
+ representam as massas do óleo e do gás.
+\end_layout
+
+\begin_layout Standard
+Com base em 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "thomas_1982"
+literal "false"
+
+\end_inset
+
+,
+ considerando que o subscrito 
+\begin_inset Formula $s$
+\end_inset
+
+ se refere às condições de superfície,
+ 
+\begin_inset Formula $R_{s}$
+\end_inset
+
+ é a razão de solubilidade,
+ 
+\begin_inset Formula $B_{o}$
+\end_inset
+
+ 
+\begin_inset Formula $,B_{w}$
+\end_inset
+
+ e 
+\begin_inset Formula $B_{g}$
+\end_inset
+
+ são os fatores volumes de formação,
+ 
+\begin_inset Formula $V_{o}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $V_{w}$
+\end_inset
+
+e 
+\begin_inset Formula $V_{g}$
+\end_inset
+
+ são os volumes,
+ 
+\begin_inset Formula $ρ_{o}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $ρ_{w}$
+\end_inset
+
+e 
+\begin_inset Formula $ρ_{g}$
+\end_inset
+
+são as massas específicas e que 
+\begin_inset Formula $B_{o}=\frac{V_{o}}{V_{os}}=\frac{V_{o}ρ_{os}}{m_{o}}$
+\end_inset
+
+,
+ em que
+\begin_inset Formula $V_{o}=\frac{m_{o}+m_{g}}{\rho_{o}}$
+\end_inset
+
+,
+ então 
+\begin_inset Formula $B_{o}=\frac{(m_{o}+m_{g})\rho_{os}}{m_{o}\rho_{o}}$
+\end_inset
+
+,
+ assim:
+\begin_inset Formula 
+\begin{equation}
+C_{oo}=\frac{\rho_{os}}{\rho_{o}B_{o}}\label{eq:4.42}
+\end{equation}
+
+\end_inset
+
+De mesma maneira,
+ como 
+\begin_inset Formula $R_{s}=\frac{V_{gs}}{V_{os}}=\frac{(m_{g}/\rho_{gs})}{(m_{o}/\rho_{os})}=\frac{m_{g}\rho_{os}}{m_{o}\rho_{gs}}$
+\end_inset
+
+,
+ então 
+\begin_inset Formula $C_{go}=\frac{m_{o}}{m_{o}+m_{g}}\frac{m_{g}}{m_{o}}=\frac{C_{oo}V_{g}ρ_{gs}}{V_{o}ρ_{os}}=\frac{C_{oo}R_{s}\rho_{gs}}{\rho_{os}}$
+\end_inset
+
+.
+ Consequentemente:
+\begin_inset Formula 
+\begin{equation}
+C_{go}=\frac{R_{s}\rho_{gs}}{\rho_{o}B_{o}}\label{eq:4.43}
+\end{equation}
+
+\end_inset
+
+A equação de balanço de massa de um componente químico 
+\begin_inset Formula $i$
+\end_inset
+
+ em um sistema trifásico é representada pela equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:4.38"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ onde 
+\begin_inset Formula $k$
+\end_inset
+
+ é a permeabilidade absoluta do meio poroso,
+ 
+\begin_inset Formula $k_{rj}$
+\end_inset
+
+ é a permeabilidade relativa da fase,
+ 
+\begin_inset Formula $\nabla p_{j}$
+\end_inset
+
+ é o gradiente de pressão,
+ 
+\begin_inset Formula $γ_{j}\nabla d$
+\end_inset
+
+ é o termo gravitacional,
+ 
+\begin_inset Formula $g\text{̃}_{j}$
+\end_inset
+
+ é o termo de geração ou consumo do componente 
+\begin_inset Formula $i$
+\end_inset
+
+ na fase,
+ 
+\begin_inset Formula $\phi$
+\end_inset
+
+ é a porosidade e 
+\begin_inset Formula $S_{j}$
+\end_inset
+
+ é a saturação.
+ 
+\begin_inset Formula 
+\begin{equation}
+\nabla\cdot\left[\sum_{j=1}^{3}C_{ij}\rho_{j}\frac{kk_{rj}}{\mu_{j}}(\nabla p_{j}-γ_{j}\nabla d)\right]\pm\sum_{j=1}^{3}C_{ij}g\text{̃}_{j}=\frac{\partial}{\partial t}\left(\phi\sum_{j=1}^{3}C_{ij}\rho_{j}S_{j}\right)\label{eq:4.38}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Utilizando a equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:4.38"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ os conceitos de que 
+\begin_inset Formula $B_{w}=\frac{\rho_{ws}}{\rho_{w}}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $B_{g}=\frac{\rho_{gs}}{\rho_{g}}$
+\end_inset
+
+ e as equações 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:4.41"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+-
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:4.43"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ chegamos nas equações de conservação de massa para cada fase do modelo black-oil.
+\end_layout
+
+\begin_layout Standard
+Equação da água:
+ 
+\begin_inset Formula 
+\begin{equation}
+\nabla\cdot\left[\frac{[k]k_{rw}}{\mu_{w}B_{w}}(\nabla p_{w}-\gamma_{w}\nabla d)\right]\pm Q_{w}=\phi\frac{\partial}{\partial t}\left(\frac{S_{w}}{B_{w}}\right)\label{eq:4.44}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Equação do óleo:
+ 
+\begin_inset Formula 
+\begin{equation}
+\nabla\cdot\left[\frac{[k]k_{ro}}{\mu_{o}B_{o}}(\nabla p_{o}-\gamma_{o}\nabla d)\right]\pm Q_{o}=\phi\frac{\partial}{\partial t}\left(\frac{S_{o}}{B_{o}}\right)\label{eq:4.45}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Equação do gás:
+ 
+\begin_inset Formula 
+\begin{equation}
+\nabla\cdot\left[\frac{[k]k_{ro}R_{s}}{\mu_{o}B_{o}}(\nabla p_{o}-\gamma_{o}\nabla d)\right]+\nabla\cdot\left[\frac{[k]k_{rg}}{\mu_{g}B_{g}}(\nabla p_{g}-\gamma_{g}\nabla d)\right]\pm(R_{s}Q_{o}+Q_{g})=\phi\frac{\partial}{\partial t}\left(\frac{S_{g}}{B_{g}}+\frac{S_{o}R_{s}}{B_{o}}\right)\label{eq:4.46}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A previsão do desempenho de um reservatório submetido à injeção por métodos miscíveis tem se mostrado um desafio ao longo dos anos.
+ Isso ocorre porque o comportamento da miscibilidade entre fluidos apresenta diferenças significativas quando analisado em escala laboratorial em comparação com a escala real de um reservatório.
+ Tradicionalmente,
+ estudos com modelos físicos eram utilizados para esse propósito,
+ porém tais experimentos apresentam elevada complexidade,
+ especialmente no que se refere ao deslocamento miscível.
+ Além disso,
+ a construção e execução desses modelos demandam tempo e recursos financeiros consideráveis,
+ o que limita sua aplicação prática em estudos de maior abrangência.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Uma das particularidades que pode estar presente processo e que precisa ser adequadamente representada no simulador é a instabilidade da frente de deslocamento durante seu avanço,
+ causada pela acentuada diferença de densidade entre o solvente deslocante e o óleo e da razão de viscosidades desfavorável entre os fluidos.
+ Tal instabilidade pode se manifestar na forma de dedos viscosos (
+\shape italic
+viscous fingering
+\shape default
+) ou de línguas gravitacionais (
+\shape italic
+gravity tonguing
+\shape default
+),
+ evidenciada,
+ por exemplo,
+ na figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:InstabilidadeFrenteAvanco"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ onde a região varrida no momento do breakthrough do solvente em um arranjo de cinco poços é ilustrada.
+ Outra característica importante é a dispersão do solvente no óleo,
+ que suaviza as diferenças efetivas de viscosidade e densidade em relação às propriedades dos componentes puros.
+ Esse mecanismo atenua os impactos da instabilidade da frente de deslocamento,
+ tornando o efeito sobre a recuperação de óleo menos acentuado.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/InstabilidadeFrenteAvanço.jpg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Avanço da frente miscível em modelo de Hele-Shaw para padrão cinco poços (M ≈ 15).
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:InstabilidadeFrenteAvanco"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Em simuladores que utilizam o método imiscível,
+ as técnicas padrão de diferenças finitas usadas geram uma dispersão numérica na solução,
+ o que tende a distorcer ou ocultar os efeitos da dispersão física real do solvente no óleo.
+ Por esse motivo,
+ as tentativas de resolver numericamente as equações de transporte que descrevem a dispersão mútua de fluidos miscíveis em meios porosos obtiveram resultados limitados em estudos anteriores.
+ Além disso,
+ representar o avanço da frente de contato entre os fluidos dentro do reservatório exigiria o uso de uma malha numérica extremamente detalhada para que não ocorresse um efeito de mistura entre os blocos da grade.
+ Com esse efeito,
+ as instabilidades de fluxo são suavizadas artificialmente e os resultados numéricos superestimam o desempenho da recuperação de óleo.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+A simulação do deslocamento miscível através de simuladores composicionais tradicionais também não garante precisão nos resultados,
+ pois esses modelos não conseguem representar os efeitos dos dedos viscosos,
+ justamente onde ocorre a mistura entre o gás injetado e o óleo.
+
+\color blue
+ (ssrn)
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+ propuseram,
+ então,
+ a modificação de um simulador trifásico a fim de representar o processo de injeção miscível com maior precisão e menor custo.
+ Com o método desenvolvido consegue-se preservar os aspectos fundamentais do deslocamento miscível através de um modelo empírico.
+\end_layout
+
+\begin_layout Standard
+As formulações matemáticas para o escoamento miscível foram derivadas do modelo imiscível.
+ Inicialmente,
+ foi apresentado no artigo o modelo de dois componentes,
+ no qual óleo e gás são considerados componentes miscíveis da fase não molhante.
+ Nessa abordagem,
+ o gás atua como agente de deslocamento miscível ou solvente,
+ o que elimina a pressão capilar entre ele e o óleo.
+ A permeabilidade relativa de cada componente é determinada pela sua fração volumétrica na fase não molhante,
+ já que a presença de um não impede o movimento do outro,
+ apenas reduz a área disponível para o escoamento.
+ Esta formulação não contempla regimes intermitentes,
+ como o 
+\shape italic
+slug flow
+\shape default
+,
+ nem a injeção contínua de solvente.
+ 
+\color black
+Como este aspecto constitui o foco das análises da presente dissertação,
+ o modelo de três componentes,
+
+\color inherit
+ que é uma extensão do caso anterior,
+
+\color black
+ será detalhado nesta seção.
+ 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Em oposição às limitações comentadas,
+ neste modelo o óleo,
+ o solvente e o gás que impulsiona o deslocamento são considerados componentes miscíveis da fase não molhante,
+ enquanto a água permanece como fase molhante.
+ O solvente apresenta miscibilidade tanto com o óleo quanto com o gás de deslocamento,
+ mas este último não é miscível diretamente com o óleo.
+ Se não há água móvel no sistema,
+ a equação de conservação da água pode ser utilizada para o solvente no simulador trifásico existente,
+ caso contrário,
+ é requerida a adição de uma quarta equação de conservação.
+ Considerando,
+ então,
+ a ausência de água móvel,
+ as velocidades superficiais do óleo,
+ gás deslocante e do solvente no modelo miscível são obtidas a partir das equações de conservação e expressas,
+ respectivamente,
+ pelas equações 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Velocidadeo3componentes"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Velocidadeg3componentes"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:VelocidadeS3componentes"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+u_{o}=-\frac{kk_{ro}}{\mu_{o}}\left(\nabla p_{o}-\rho_{o}g\nabla D\right)\label{eq:Velocidadeo3componentes}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+u_{g}=-\frac{kk_{rg}}{\mu_{g}}\left(\nabla p_{g}-\rho_{g}g\nabla D\right)\label{eq:Velocidadeg3componentes}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+u_{s}=-\frac{kk_{rs}}{\mu_{s}}\left(\nabla p_{s}-\rho_{s}g\nabla D\right)\label{eq:VelocidadeS3componentes}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde 
+\begin_inset Formula $k$
+\end_inset
+
+ é a permeabilidade absoluta do meio poroso;
+ 
+\begin_inset Formula $k_{ro}$
+\end_inset
+
+,
+\begin_inset Formula $k_{rg}$
+\end_inset
+
+ e 
+\begin_inset Formula $k_{rs}$
+\end_inset
+
+ são as permeabilidades relativas do óleo,
+ gás e solvente,
+ respectivamente,
+ definidas conforme as Eqs.
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Kro"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Krg"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Krs"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+;
+ 
+\begin_inset Formula $\mu_{o},$
+\end_inset
+
+
+\begin_inset Formula $\mu_{g}$
+\end_inset
+
+ e 
+\begin_inset Formula $\mu_{s}$
+\end_inset
+
+ correspondem às viscosidades do óleo,
+ gás e solvente;
+ 
+\begin_inset Formula $p_{o},$
+\end_inset
+
+
+\begin_inset Formula $p_{g}$
+\end_inset
+
+ e 
+\begin_inset Formula $p_{s}$
+\end_inset
+
+representam as pressões de cada fase;
+ 
+\begin_inset Formula $\rho_{o},$
+\end_inset
+
+
+\begin_inset Formula $\rho_{g}$
+\end_inset
+
+ e 
+\begin_inset Formula $\rho_{s}$
+\end_inset
+
+são as densidades dos respectivos componentes;
+ 
+\begin_inset Formula $g$
+\end_inset
+
+ é a aceleração da gravidade;
+ e 
+\begin_inset Formula $D$
+\end_inset
+
+ corresponde à profundidade,
+ cujo gradiente está associado ao termo gravitacional.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+k_{ro}=\frac{S_{o}}{S_{n}}\,k_{rn}\label{eq:Kro}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+k_{rg}=\frac{S_{g}}{S_{n}}\,k_{rn}\label{eq:Krg}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+k_{rs}=\frac{S_{s}}{S_{n}}\,k_{rn}\label{eq:Krs}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde 
+\begin_inset Formula $S_{n}=S_{o}+S_{g}+S_{s}$
+\end_inset
+
+ é a saturação da fase não molhante;
+ 
+\begin_inset Formula $S_{o}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $S_{g}$
+\end_inset
+
+ e 
+\begin_inset Formula $S_{s}$
+\end_inset
+
+ correspondem às saturações de óleo,
+ gás e solvente,
+ respectivamente;
+ e 
+\begin_inset Formula $k_{rn}$
+\end_inset
+
+é a permeabilidade relativa da fase não molhante durante a imbibição,
+ dada por
+\begin_inset Formula $k_{rn}=k_{rn}(S_{w})$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+O deslocamento do óleo,
+ gás e solvente durante o escoamento conforme o avanço da frente de deslocamento,
+ sob as condições previamente descritas,
+ é representado na Figur
+\color black
+a 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:3Componentes_MiscibleDisplacement"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ As regiões onde o solvente e o óleo,
+ e o solvente e o gás foram misturados por dispersão foram simbolizados por cores claras.
+ Quando a taxa de dispersão entre os componentes é tão baixa que o tamanho da zona de mistura se torna pequeno em relação ao bloco da malha,
+ considera-se que essa zona é irrelevante e,
+ portanto,
+ as propriedades efetivas dos fluidos correspondem às de seus componentes puros.
+ Quando a taxa de dispersão é alta,
+ por outro lado,
+ assume-se que os componentes estão totalmente misturados e os parâmetros do bloco são calculados por regras de mistura,
+ onde a propriedade do solvente é igual a do fluido de mistura.
+ As propriedades efetivas reais dos fluidos,
+ então,
+ correspondem às de uma mistura parcial,
+ situando-se em um ponto intermediário entre os limites de mistura.
+
+\color inherit
+ Um modelo empírico foi proposto para representar este fenômeno descrito,
+ por K.
+ S.
+ Lee and E.
+ L.
+ Claridge da Shell DevelopmentCo.,
+ introduzindo um parâmetro de mistura nomeado 
+\begin_inset Formula $\omega$
+\end_inset
+
+.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/3Componentes_MiscibleDisplacement..jpg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Representação esquemática de um deslocamento miscível de três componentes em um bloco de malha arbitrário.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:3Componentes_MiscibleDisplacement"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O fator de mistura depende apenas da pressão do reservatório e da fração de CO₂,
+ reduzindo a complexidade da modelagem da troca de componentes entre fases em comparação com um modelo composicional completo.
+ Este parâmetro passa a ser a principal variável que controla as propriedades do sistema,
+ como a densidade dos hidrocarbonetos,
+ a permeabilidade relativa,
+ viscosidade,
+ saturações residuais e a pressão capilar.
+ 
+\color blue
+(ssrn) 
+\color inherit
+Aplicando este modelo,
+ pressupõe-se que a densidade e a viscosidade do óleo e do gás são alterados apenas pela presença do solvente,
+ enquanto as propriedades do solvente são influenciadas tanto pelo óleo quanto pelo gás,
+ em função das zonas de dispersão.
+ Consequentemente,
+ as equações para as viscosidades do óleo,
+ gás e solvente são descritas por 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Mi_ro"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Mi_rg"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Mi_rs"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\mu_{oe}=\mu_{o}^{\,1-\omega}\,\mu_{mos}^{\quad\omega}\label{eq:Mi_ro}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\mu_{ge}=\mu_{g}^{\,1-\omega}\,\mu_{msg}^{\quad\omega}\label{eq:Mi_rs}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\mu_{se}=\mu_{s}^{\,1-\omega}\,\mu_{m}^{\quad\omega}\label{eq:Mi_rg}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+onde,
+ com 
+\begin_inset Formula $S_{os}\equiv S_{o}+S_{s}$
+\end_inset
+
+ e 
+\begin_inset Formula $S_{sg}\equiv S_{s}+S_{g}$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\mu_{mos}=\frac{\mu_{o}\mu_{s}}{\left(\frac{S_{o}}{S_{os}}\mu_{s}^{1/4}+\frac{S_{s}}{S_{os}}\mu_{o}^{1/4}\right)^{4}}\label{eq:Mi_mos}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\mu_{msg}=\frac{\mu_{s}\mu_{g}}{\left(\frac{S_{s}}{S_{sg}}\mu_{g}^{1/4}+\frac{S_{g}}{S_{sg}}\mu_{s}^{1/4}\right)^{4}}\label{eq:Mi_msg}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\mu_{m}=\frac{\mu_{o}\mu_{s}\mu_{g}}{\left(\frac{S_{o}}{S_{n}}\mu_{s}^{1/4}\mu_{g}^{1/4}+\frac{S_{s}}{S_{n}}\mu_{o}^{1/4}\mu_{g}^{1/4}+\frac{S_{g}}{S_{n}}\mu_{o}^{1/4}\mu_{s}^{1/4}\right)^{4}}\label{eq:Mi_m}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Mi_m"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ representa a aplicação da regra de mistura de fluidez em potência 1/4 para três componentes miscíveis.
+ De forma análoga ao procedimento descrito ao longo do artigo,
+ as densidades efetivas dos três componentes miscíveis podem ser determinadas.
+ Enquanto o sistema permanece miscível a pressão capilar 
+\begin_inset Formula $P_{ego}$
+\end_inset
+
+ é nula e o modelo miscível pode ser utilizado para representar o deslocamento.
+ Porém,
+ quando as zonas de dispersão formadas pelas interações óleo\SpecialChar nobreakdash
+solvente e solvente\SpecialChar nobreakdash
+gás passam a se sobrepor,
+ ocorre a perda de miscibilidade,
+ ilustrada na figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:3Componentes_MiscibleDisplacement"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ e o modelo miscível deixa de ser aplicado.
+ Essa condição ocorre quando a saturação local de solvente cai abaixo de um valor crítico,
+ não sendo suficiente para sustentar as zonas de dispersão.
+ Esse limite varia no espaço e no tempo em função do crescimento dessas zonas,
+ que por serem geralmente pequenas em relação ao tamanho do bloco de malha,
+ adota\SpecialChar nobreakdash
+se,
+ para fins de simulação,
+ um valor baixo aproximado,
+ como 
+\begin_inset Formula $S_{s}/S_{n}=0,01$
+\end_inset
+
+.
+ Nesse caso,
+ o óleo e o gás passam a ser tratados como fases imiscíveis,
+ o solvente remanescente é considerado imóvel e as propriedades são obtidas diretamente das tabelas de dados de entrada de forma convencional.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Existem dois principais benefícios na abordagem escolhida de estender um modelo de óleo negro em vez de usar uma formulação totalmente composicional.
+ O primeiro é o tempo computacional reduzido que pode ser obtido a partir da física mais simples.
+ No entanto,
+ o segundo foi a principal motivação:
+ a simplicidade envolvida em incluir a injeção de CO₂ como um cenário em um modelo de simulação de reservatório existente.
+ A ideia é reduzir drasticamente a barreira para estudos e implementação de CO₂-EOR em campos de petróleo já existentes.
+ (ssrn)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- O problema fundamental na simulação de um sistema de EOR é determinar a quantidade total de petróleo líquido que pode ser recuperada de um reservatório por meio da injeção de CO₂ e a quantidade correspondente de CO₂ que pode ser injetada e armazenada no reservatório.
+ (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\color blue
+Diversos estudos foram feitos por simulação pra estudar o CO2 EOR e CCUS,
+ como tal que estudou isso,
+ tal que estudou aquilo,
+ etc.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- 
+\series bold
+\color black
+Dai et al
+\series default
+\color blue
+,
+ para avaliar quantitativamente os principais parâmetros operacionais e técnicos neste campo,
+ definiu um conjunto de funções objetivo para pós-processar os resultados da simulação de Monte Carlo e derivar superfícies de resposta.
+ Esses objetivos buscam maximizar (1) a quantidade líquida de CO₂ injetado (isto é,
+ a diferença entre o CO₂ bruto injetado e o CO₂ produzido,
+ que é diretamente equivalente ao CO₂ armazenado) e (2) a produção acumulada de óleo após cinco anos,
+ ou seja:
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+\begin_inset Formula 
+\begin{equation}
+\text{Objetivo 1}=\max_{p\in R}\sum_{i=1}^{N_{t}}\{C_{i}^{\text{inj}}(p)-C_{i}^{\text{prd}}(p)\}\Delta t_{i}\label{eq:Obj1}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+\begin_inset Formula 
+\begin{equation}
+\text{Objetivo 2}=\max_{p\in R}\sum_{i=1}^{N_{t}}q_{i}(p)\Delta t_{i}\label{eq:Obj1-2}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+onde
+\color inherit
+ 
+\begin_inset Formula $p$
+\end_inset
+
+
+\color blue
+ representa o parâmetro operacional,
+
+\color inherit
+ 
+\begin_inset Formula $R$
+\end_inset
+
+
+\color blue
+ é o espaço de parâmetros,
+
+\color inherit
+ 
+\begin_inset Formula $N_{t}$
+\end_inset
+
+
+\color blue
+ é o número de períodos de tempo,
+
+\color inherit
+ 
+\begin_inset Formula $C_{i}^{inj}$
+\end_inset
+
+
+\color blue
+ e
+\color inherit
+ 
+\begin_inset Formula $C_{i}^{prd}$
+\end_inset
+
+
+\color blue
+ são as taxas de injeção e produção de CO₂,
+ respectivamente,
+ no período
+\color inherit
+ 
+\begin_inset Formula $i$
+\end_inset
+
+
+\color blue
+,
+
+\color inherit
+ 
+\begin_inset Formula $\Delta t_{i}$
+\end_inset
+
+
+\color blue
+ é a duração (em dias) do período
+\color inherit
+ 
+\begin_inset Formula $i$
+\end_inset
+
+
+\color blue
+,
+ e
+\color inherit
+ 
+\begin_inset Formula $q_{i}$
+\end_inset
+
+
+\color blue
+ é a taxa de produção de óleo no período
+\color inherit
+ 
+\begin_inset Formula $i$
+\end_inset
+
+
+\color blue
+.
+ Ao desenvolver superfícies de resposta para os objetivos escolhidos,
+ conduzimos uma análise estatística para estimar a distância ótima de injeção de CO₂ e a razão de tempo para a injeção alternada de água e CO₂ no campo de Farnsworth.
+
+\color magenta
+ In reservoir simulations the WAG injection scheme is designed to identify the best time ratio 
+\begin_inset Formula $R_{WAG}$
+\end_inset
+
+ for alternatively injecting CO2 gas and water within each time period or cycle (such as 10 or 30 days).
+ This injection ratio is calculated as
+\color inherit
+ 
+\begin_inset Formula $R_{WAG}=\frac{\text{CO}_{2}\text{ injection time (days)}}{\text{water injection time (days)}}$
+\end_inset
+
+
+\color magenta
+.
+ When the sampled ratio changes,
+ the WAG scheme is changed correspondingly.
+ The numerical model sizes and grid numbers are varied with the sampled injection distances and reservoir thicknesses.
+ VAMOS USAR SE FORMOS VARIAR ESSAS PROPRIEDADES PRA VER A MELHOR MANEIRA.
+ For each realization,
+ postprocessing is conducted to compute the two objective functions or output variables:
+ net CO2 injection amount and cumulative oil production over the years.
+ (dai et al)
+\color blue
+ Os resultados encontrados por dai et al foram que a injeção líquida de CO₂ é mais sensível à permeabilidade do reservatório,
+ à razão de tempo do ciclo WAG (injeção alternada de água e gás) e à distância entre os poços de injeção e produção.
+ A porosidade e a profundidade do reservatório também têm impacto substancial sobre a injeção líquida de CO₂.
+ A produção acumulada de óleo no ano final é controlada principalmente pela permeabilidade do reservatório e pela distância de injeção,
+ além da profundidade,
+ da espessura e da razão de tempo do ciclo WAG.
+ A permeabilidade,
+ a porosidade,
+ a profundidade e a espessura são parâmetros intrínsecos do reservatório,
+ enquanto a 
+\color black
+distância de injeção e a razão WAG
+\color blue
+ são parâmetros operacionais.
+ Esses parâmetros operacionais 
+\color black
+devem ser otimizados de forma diferente
+\color blue
+ do que ocorre em sistemas tradicionais de recuperação avançada (EOR),
+ para 
+\color black
+melhorar a eficiência dos sistemas de CO₂-EOR
+\color blue
+.A distância de injeção e a razão WAG foram analisadas separadamente.
+ 
+\color magenta
+Note que,
+ quando as superfícies de resposta desenvolvidas foram usadas para plotar as duas funções objetivo em função dos parâmetros operacionais,
+ foram atribuídos valores médios para os parâmetros intrínsecos do reservatório (listados na Tabela 1).
+ Para maximizar tanto a produção de óleo quanto a injeção de CO₂,
+ os poços injetores devem ser localizados a aproximadamente 295 m do poço produtor (Figura 3a).
+ Se a distância de injeção for menor que isso,
+ mais CO₂ injetado seria produzido pelo poço produtor,
+ a produção acumulada de óleo seria reduzida e a quantidade líquida de armazenamento de CO₂ diminuiria.
+ Por outro lado,
+ se a distância for maior que 295 m,
+ a taxa de recuperação avançada de óleo diminuiria.
+ Os valores ótimos da razão WAG são diferentes para as duas funções objetivo:
+ 3,5 e 6,5,
+ respectivamente (Figura 3b).
+ Quando a razão WAG é maior que 3,5,
+ a taxa de produção acumulada de óleo começa a diminuir levemente,
+ enquanto a taxa de injeção líquida de CO₂ continua aumentando até atingir 6,5.
+ Um valor ideal da razão WAG deve estar entre 5 e 6,5 para equilibrar ambas as funções objetivo.
+ Os resultados bidimensionais mostrados nos painéis c e d da Figura 3 confirmam a distância ótima de injeção (295 m) obtida a partir da abordagem unidimensional e refinam a faixa da razão temporal do WAG.
+ Os resultados indicam que uma razão de tempo entre 5 e 6 será razoável,
+ o que representa um tempo de injeção de CO₂ de aproximadamente 83–85% durante um ciclo completo de WAG.(dai et al)
+\end_layout
+
+\begin_layout Standard
+- (
+\series bold
+\color black
+Agarwal et al 2017
+\series default
+\color inherit
+) 
+\color blue
+fez isso isso e isso
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+De acordo com Agarwal et al 2017 em um domínio computacional dividido em três camadas,
+ a injeção de CO₂ no reservatório ocorrendo na camada mais baixa e a produção de petróleo acontecendo nos cantos externos em todas as três camadas,
+ é gerada uma configuração que reduz a produção de CO₂ ao mesmo tempo em que alcança a máxima produção de petróleo através de todas as camadas.
+ (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Agarwal et al.
+ (2017) fez simulações variando o injection rate,
+ e chegou à conclusão de que não é só injetar mais gás que será produzido mais óleo.
+ A simulação deve ser interrompida quando o gas to oil ratio (GOR) —
+ que é a razão entre o volume de gás que sai dos poços produtores e o volume de óleo recuperado —
+ ultrapassa um valor especifico,
+ que para o caso analisado pelo autor,
+ o valor foi de 5.000.
+ Isso ocorre porque,
+ nesse ponto,
+ há uma contaminação significativa na corrente de produção devido ao escoamento de CO₂ pelo poço,
+ o que compromete a eficiência da recuperação de óleo,
+ onde a eficiência da produção de petróleo é dada por 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:EficienciaDeProducao"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\text{Eficiência da produção de óleo}=\frac{\text{Volume total de petróleo recuperado}}{\text{\ensuremath{\text{Volume total de CO₂ injetado}}}}\label{eq:EficienciaDeProducao}
+\end{equation}
+
+\end_inset
+
+
+\color blue
+Também foi mostrado pelo autor que o nível mais eficiente de injeção em termos de produção de petróleo por unidade de CO₂ injetado não é necessariamente aquele que resulta na maior quantidade de óleo recuperado ao longo de todo o ciclo de vida do reservatório.
+ Essa constatação foi obtida por meio da análise comparativa de diferentes taxas de injeção e da evolução da eficiência de produção ao longo do tempo.
+ Além disso,
+ os autores destacam a justificativa para o limite de GOR igual a 5.000:
+ a partir desse valor,
+ a quantidade de óleo produzida deixa de ser suficiente para justificar a continuidade da injeção de CO₂.
+ (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Também é ressaltada a importância da pressão de fratura do reservatório como parâmetro crítico para avaliar a viabilidade da operação.
+ Agarwal et al.
+ (2017) desenvolveram uma otimização considerando sistemas de injeção limitados por pressão,
+ nos quais a taxa de injeção de CO₂ varia ao longo do tempo em função da pressão de fundo do poço (BHP).
+ Para isso,
+ os autores estabeleceram um limite máximo de pressão de 2.500 psia,
+ mantiveram as demais características do reservatório constantes e aplicaram simulações até que o GOR atingisse 5.000 ou o tempo de 15 anos fosse alcançado.
+ Através dessa abordagem,
+ verificaram que o sistema limitado por pressão consegue reduzir o GOR,
+ prolongar o ciclo de vida da operação,
+ aumentar o volume total de CO₂ armazenado e elevar o fator de recuperação em comparação ao sistema de injeção constante.
+ Conclui-se,
+ portanto,
+ que a otimização baseada em restrições de pressão é mais eficiente e sustentável,
+ pois evita o risco de fraturas na formação e garante maior aproveitamento do reservatório - eficiência na recuperação de óleo + eficiência no armazenamento de CO₂.(Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+opm
+\end_layout
+
+\begin_layout Standard
+
+\color magenta
+- O simulador é implementado como parte da iniciativa Open Porous Media (OPM).
+ O objetivo da OPM é fornecer uma plataforma comum para o desenvolvimento de ferramentas de simulação de código aberto aplicadas a meios porosos.
+ Um modelo de desenvolvimento aberto melhora a colaboração,
+ permite a adaptação específica de modelos para diferentes aplicações e o uso de softwares existentes para adaptação eficiente ao hardware moderno,
+ apoiando assim o objetivo geral de um simulador preciso,
+ eficiente e utilizável.
+ Como o código é aberto para que qualquer pessoa teste em seus próprios problemas,
+ erros na implementação são mais facilmente identificados e corrigidos.
+ Além disso,
+ novos modelos mais precisos desenvolvidos por pesquisadores podem ser testados e implementados sem depender de fornecedores comerciais,
+ o que facilita a implementação mais rápida de novas tecnologias.
+ O desempenho do simulador se beneficia do desenvolvimento aberto na medida em que novos métodos e adaptações ao hardware moderno podem ser incorporados a partir de outros projetos abertos sem a necessidade de reimplementação completa.
+ O resultado é um simulador eficiente que utiliza arquiteturas modernas de hardware,
+ como múltiplos núcleos e vetorização.
+ O simulador em si é projetado como um substituto direto para simuladores comerciais,
+ permitindo estudos de CO₂-EOR em fluxos de trabalho já existentes das empresas de petróleo,
+ usando ferramentas comerciais padrão tanto para pré- quanto para pós-processamento.
+ Um trabalho significativo foi realizado para suportar funcionalidades utilizadas em modelagem de reservatórios.
+ Uma visão completa dos recursos suportados está disponível em nosso manual,
+ acessível através da página web [ (ssrn)
+\end_layout
+
+\begin_layout Standard
+\noindent
+\begin_inset CommandInset bibtex
+LatexCommand bibtex
+btprint "btPrintCited"
+bibfiles "bibliografia"
+options "abntex2-alf"
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document
