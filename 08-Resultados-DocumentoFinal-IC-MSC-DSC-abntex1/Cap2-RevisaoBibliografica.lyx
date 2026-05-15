@@ -3394,7 +3394,7 @@ literal "false"
  As simulações numéricas de reservatório,
  como alternativa viável,
  desempenham papel essencial na avaliação,
- no desenvolvimento e na otimização de operações de armazenamento e CO₂-EOR,
+ no desenvolvimento e na otimização de operações de armazenamento e CO₂-RAP,
  pois permitem identificar rotas de migração do CO₂,
  aumentos de pressão e potenciais de armazenamento.
  Dessa forma,
@@ -3426,7 +3426,7 @@ literal "false"
  tanto a representação das incertezas quanto a construção do modelo devem contemplar essa necessidade.
  Adicionalmente,
  é necessário que o tempo de simulação seja razoável e que a ferramenta esteja alinhada aos fluxos de trabalho convencionais de pré e pós-processamento adotados pela indústria.
- Uma simulação precisa de CO₂-EOR requer a consideração dos processos de deslocamento do CO₂ na rocha e da migração resultante dos fluidos contidos no reservatório,
+ Uma simulação precisa de CO₂-RAP requer a consideração dos processos de deslocamento do CO₂ na rocha e da migração resultante dos fluidos contidos no reservatório,
  determinada pela taxa e pela pressão de injeção,
  bem como pela pressão de fratura do meio.
 \begin_inset CommandInset citation
@@ -4547,7 +4547,7 @@ literal "false"
 \color black
 \begin_inset Formula 
 \begin{equation}
-\mu_{oe}=\mu_{o}^{\,1-\omega}\,\mu_{mos}^{\quad\omega}\label{eq:Mi_ro}
+\mu_{oe}={\color{black}\mu_{o}^{\,1-\omega}\,\mu_{mos}^{\quad\omega}}\label{eq:Mi_ro}
 \end{equation}
 
 \end_inset
@@ -4705,287 +4705,54 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+Na modelagem de um sistema de CO₂-RAP,
+ o ponto crucial é identificar a quantidade de CO₂ que pode ser armazenada e injetada no reservatório,
+ além de estimar o total de óleo que essa injeção pode recuperar 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Agarwal_et_al_2017"
+literal "false"
 
-\color blue
-- Existem dois principais benefícios na abordagem escolhida de estender um modelo de óleo negro em vez de usar uma formulação totalmente composicional.
- O primeiro é o tempo computacional reduzido que pode ser obtido a partir da física mais simples.
- No entanto,
- o segundo foi a principal motivação:
- a simplicidade envolvida em incluir a injeção de CO₂ como um cenário em um modelo de simulação de reservatório existente.
- A ideia é reduzir drasticamente a barreira para estudos e implementação de CO₂-EOR em campos de petróleo já existentes.
- (ssrn)
-\end_layout
+\end_inset
 
-\begin_layout Standard
-
-\color blue
-- O problema fundamental na simulação de um sistema de EOR é determinar a quantidade total de petróleo líquido que pode ser recuperada de um reservatório por meio da injeção de CO₂ e a quantidade correspondente de CO₂ que pode ser injetada e armazenada no reservatório.
- (Agarwal et al 2017)
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-\color blue
-Diversos estudos foram feitos por simulação pra estudar o CO2 EOR e CCUS,
- como tal que estudou isso,
- tal que estudou aquilo,
- etc.
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- 
-\series bold
-\color black
-Dai et al
-\series default
-\color blue
 ,
- para avaliar quantitativamente os principais parâmetros operacionais e técnicos neste campo,
- definiu um conjunto de funções objetivo para pós-processar os resultados da simulação de Monte Carlo e derivar superfícies de resposta.
- Esses objetivos buscam maximizar (1) a quantidade líquida de CO₂ injetado (isto é,
- a diferença entre o CO₂ bruto injetado e o CO₂ produzido,
- que é diretamente equivalente ao CO₂ armazenado) e (2) a produção acumulada de óleo após cinco anos,
- ou seja:
+ a fim de determinar os valores que maximizem simultaneamente o armazenamento,
+ a produção de óleo e a eficiência no uso do CO₂.
+ Nesse contexto,
+ diversos estudos têm sido conduzidos por meio de simulações para investigar os parâmetros que influenciam esses resultados e compreender quais condições operacionais podem levar a maior eficiência nos projetos de CO₂-EOR e CCUS.
 \end_layout
 
 \begin_layout Standard
 
-\color blue
-\begin_inset Formula 
-\begin{equation}
-\text{Objetivo 1}=\max_{p\in R}\sum_{i=1}^{N_{t}}\{C_{i}^{\text{inj}}(p)-C_{i}^{\text{prd}}(p)\}\Delta t_{i}\label{eq:Obj1}
-\end{equation}
-
-\end_inset
-
-
+\color orange
+FALAR DE MAIS AUTORES,
+ COMO O SPECASE
 \end_layout
 
 \begin_layout Standard
-
-\color blue
-\begin_inset Formula 
-\begin{equation}
-\text{Objetivo 2}=\max_{p\in R}\sum_{i=1}^{N_{t}}q_{i}(p)\Delta t_{i}\label{eq:Obj1-2}
-\end{equation}
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Agarwal_et_al_2017"
+literal "false"
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-onde
-\color inherit
- 
-\begin_inset Formula $p$
-\end_inset
-
-
-\color blue
- representa o parâmetro operacional,
-
-\color inherit
- 
-\begin_inset Formula $R$
-\end_inset
-
-
-\color blue
- é o espaço de parâmetros,
-
-\color inherit
- 
-\begin_inset Formula $N_{t}$
-\end_inset
-
-
-\color blue
- é o número de períodos de tempo,
-
-\color inherit
- 
-\begin_inset Formula $C_{i}^{inj}$
-\end_inset
-
-
-\color blue
- e
-\color inherit
- 
-\begin_inset Formula $C_{i}^{prd}$
-\end_inset
-
-
-\color blue
- são as taxas de injeção e produção de CO₂,
- respectivamente,
- no período
-\color inherit
- 
-\begin_inset Formula $i$
-\end_inset
-
-
-\color blue
-,
-
-\color inherit
- 
-\begin_inset Formula $\Delta t_{i}$
-\end_inset
-
-
-\color blue
- é a duração (em dias) do período
-\color inherit
- 
-\begin_inset Formula $i$
-\end_inset
-
-
-\color blue
-,
- e
-\color inherit
- 
-\begin_inset Formula $q_{i}$
-\end_inset
-
-
-\color blue
- é a taxa de produção de óleo no período
-\color inherit
- 
-\begin_inset Formula $i$
-\end_inset
-
-
-\color blue
-.
- Ao desenvolver superfícies de resposta para os objetivos escolhidos,
- conduzimos uma análise estatística para estimar a distância ótima de injeção de CO₂ e a razão de tempo para a injeção alternada de água e CO₂ no campo de Farnsworth.
-
-\color magenta
- In reservoir simulations the WAG injection scheme is designed to identify the best time ratio 
-\begin_inset Formula $R_{WAG}$
-\end_inset
-
- for alternatively injecting CO2 gas and water within each time period or cycle (such as 10 or 30 days).
- This injection ratio is calculated as
-\color inherit
- 
-\begin_inset Formula $R_{WAG}=\frac{\text{CO}_{2}\text{ injection time (days)}}{\text{water injection time (days)}}$
-\end_inset
-
-
-\color magenta
-.
- When the sampled ratio changes,
- the WAG scheme is changed correspondingly.
- The numerical model sizes and grid numbers are varied with the sampled injection distances and reservoir thicknesses.
- VAMOS USAR SE FORMOS VARIAR ESSAS PROPRIEDADES PRA VER A MELHOR MANEIRA.
- For each realization,
- postprocessing is conducted to compute the two objective functions or output variables:
- net CO2 injection amount and cumulative oil production over the years.
- (dai et al)
-\color blue
- Os resultados encontrados por dai et al foram que a injeção líquida de CO₂ é mais sensível à permeabilidade do reservatório,
- à razão de tempo do ciclo WAG (injeção alternada de água e gás) e à distância entre os poços de injeção e produção.
- A porosidade e a profundidade do reservatório também têm impacto substancial sobre a injeção líquida de CO₂.
- A produção acumulada de óleo no ano final é controlada principalmente pela permeabilidade do reservatório e pela distância de injeção,
- além da profundidade,
- da espessura e da razão de tempo do ciclo WAG.
- A permeabilidade,
- a porosidade,
- a profundidade e a espessura são parâmetros intrínsecos do reservatório,
- enquanto a 
+ realizaram uma simulação de CO₂ supercrítico em um reservatório parcialmente depletado,
+ adotando um padrão de 
+\shape italic
+five-spot
+\shape default
+ de injeção-produção.
+ O domínio computacional foi dividido em três camadas de mesma espessura,
+ com a injeção de CO₂ ocorrendo na camada inferior e a produção de petróleo nos cantos externos de todas as camadas,
+ e tal configuração mostrou-se capaz de maximizar a produção de petróleo em todas as camadas,
+ ao mesmo tempo em que reduziu a produção de CO₂.
+ Os autores definiram a eficiência da produção de petróleo como sen
 \color black
-distância de injeção e a razão WAG
-\color blue
- são parâmetros operacionais.
- Esses parâmetros operacionais 
-\color black
-devem ser otimizados de forma diferente
-\color blue
- do que ocorre em sistemas tradicionais de recuperação avançada (EOR),
- para 
-\color black
-melhorar a eficiência dos sistemas de CO₂-EOR
-\color blue
-.A distância de injeção e a razão WAG foram analisadas separadamente.
- 
-\color magenta
-Note que,
- quando as superfícies de resposta desenvolvidas foram usadas para plotar as duas funções objetivo em função dos parâmetros operacionais,
- foram atribuídos valores médios para os parâmetros intrínsecos do reservatório (listados na Tabela 1).
- Para maximizar tanto a produção de óleo quanto a injeção de CO₂,
- os poços injetores devem ser localizados a aproximadamente 295 m do poço produtor (Figura 3a).
- Se a distância de injeção for menor que isso,
- mais CO₂ injetado seria produzido pelo poço produtor,
- a produção acumulada de óleo seria reduzida e a quantidade líquida de armazenamento de CO₂ diminuiria.
- Por outro lado,
- se a distância for maior que 295 m,
- a taxa de recuperação avançada de óleo diminuiria.
- Os valores ótimos da razão WAG são diferentes para as duas funções objetivo:
- 3,5 e 6,5,
- respectivamente (Figura 3b).
- Quando a razão WAG é maior que 3,5,
- a taxa de produção acumulada de óleo começa a diminuir levemente,
- enquanto a taxa de injeção líquida de CO₂ continua aumentando até atingir 6,5.
- Um valor ideal da razão WAG deve estar entre 5 e 6,5 para equilibrar ambas as funções objetivo.
- Os resultados bidimensionais mostrados nos painéis c e d da Figura 3 confirmam a distância ótima de injeção (295 m) obtida a partir da abordagem unidimensional e refinam a faixa da razão temporal do WAG.
- Os resultados indicam que uma razão de tempo entre 5 e 6 será razoável,
- o que representa um tempo de injeção de CO₂ de aproximadamente 83–85% durante um ciclo completo de WAG.(dai et al)
-\end_layout
-
-\begin_layout Standard
-- (
-\series bold
-\color black
-Agarwal et al 2017
-\series default
-\color inherit
-) 
-\color blue
-fez isso isso e isso
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-De acordo com Agarwal et al 2017 em um domínio computacional dividido em três camadas,
- a injeção de CO₂ no reservatório ocorrendo na camada mais baixa e a produção de petróleo acontecendo nos cantos externos em todas as três camadas,
- é gerada uma configuração que reduz a produção de CO₂ ao mesmo tempo em que alcança a máxima produção de petróleo através de todas as camadas.
- (Agarwal et al 2017)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-Agarwal et al.
- (2017) fez simulações variando o injection rate,
- e chegou à conclusão de que não é só injetar mais gás que será produzido mais óleo.
- A simulação deve ser interrompida quando o gas to oil ratio (GOR) —
- que é a razão entre o volume de gás que sai dos poços produtores e o volume de óleo recuperado —
- ultrapassa um valor especifico,
- que para o caso analisado pelo autor,
- o valor foi de 5.000.
- Isso ocorre porque,
- nesse ponto,
- há uma contaminação significativa na corrente de produção devido ao escoamento de CO₂ pelo poço,
- o que compromete a eficiência da recuperação de óleo,
- onde a eficiência da produção de petróleo é dada por 
-\color inherit
-
+do 
 \begin_inset CommandInset ref
 LatexCommand ref
-reference "eq:EficienciaDeProducao"
+reference "eq:EficienciaDeProducao-1"
 plural "false"
 caps "false"
 noprefix "false"
@@ -4997,42 +4764,155 @@ nolink "false"
 \end_layout
 
 \begin_layout Standard
+
+\color black
 \begin_inset Formula 
 \begin{equation}
-\text{Eficiência da produção de óleo}=\frac{\text{Volume total de petróleo recuperado}}{\text{\ensuremath{\text{Volume total de CO₂ injetado}}}}\label{eq:EficienciaDeProducao}
+\text{Eficiência da produção de óleo}=\frac{\text{Volume total de petróleo recuperado}}{\text{\ensuremath{\text{Volume total de CO₂ injetado}}}}\label{eq:EficienciaDeProducao-1}
 \end{equation}
 
 \end_inset
 
 
-\color blue
-Também foi mostrado pelo autor que o nível mais eficiente de injeção em termos de produção de petróleo por unidade de CO₂ injetado não é necessariamente aquele que resulta na maior quantidade de óleo recuperado ao longo de todo o ciclo de vida do reservatório.
- Essa constatação foi obtida por meio da análise comparativa de diferentes taxas de injeção e da evolução da eficiência de produção ao longo do tempo.
- Além disso,
- os autores destacam a justificativa para o limite de GOR igual a 5.000:
- a partir desse valor,
- a quantidade de óleo produzida deixa de ser suficiente para justificar a continuidade da injeção de CO₂.
- (Agarwal et al 2017)
+\end_layout
+
+\begin_layout Standard
+Essa equação é fundamental,
+ pois fornece a métrica que será utilizada para calcular a eficiência neste trabalho.
+ Embora estratégias de otimização não sejam aplicadas aqui,
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Agarwal_et_al_2017"
+literal "false"
+
+\end_inset
+
+ também utilizaram uma ferramenta de inteligência computacional para modelar o comportamento da injeção de gás e da produção de petróleo,
+ para descobrir como injetar CO₂ da forma mais eficiente possível.
+ Foi realizada,
+ por exemplo,
+ a variação da taxa de injeção e consequente análise dos fatores de recuperação obtidos.
+ Os resultados mostraram que a partir de um ponto ocorre significativa contaminação da corrente de produção pelo escoamento de CO₂,
+ comprometendo a eficiência da recuperação.
+ Assim,
+ conclui-se que a simples elevação da taxa de injeção de gás não garante maior produção de óleo,
+ a simulação deve ser interrompida quando o gas-to-oil ratio (GOR) ultrapassa esse valor específico.
+\end_layout
+
+\begin_layout Standard
+Na mesma linha de estudos voltados à otimização,
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "DAI_ET_AL"
+literal "false"
+
+\end_inset
+
+ realizaram uma análise,
+ através de funções objetivo,
+ envolvendo parâmetros intrínsecos do reservatório,
+ como permeabilidade,
+ porosidade,
+ profundidade e espessura,
+ e parâmetros operacionais,
+ como a distância de injeção e a razão WAG (
+\color black
+
+\begin_inset Formula $R_{WAG}$
+\end_inset
+
+
+\color inherit
+),
+ definida pela equação 
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:R_WAG"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ O objetivo foi avaliar a influência desses fatores em processos de CO₂-RAP e identificar condições que pudessem levar a melhores resultados.
+ Constatou-se que a injeção líquida de CO₂ é mais sensível à permeabilidade do reservatório,
+ à razão de tempo do ciclo WAG e à distância entre os poços de injeção e produção.
 \end_layout
 
 \begin_layout Standard
 
-\color blue
-Também é ressaltada a importância da pressão de fratura do reservatório como parâmetro crítico para avaliar a viabilidade da operação.
- Agarwal et al.
- (2017) desenvolveram uma otimização considerando sistemas de injeção limitados por pressão,
- nos quais a taxa de injeção de CO₂ varia ao longo do tempo em função da pressão de fundo do poço (BHP).
- Para isso,
- os autores estabeleceram um limite máximo de pressão de 2.500 psia,
- mantiveram as demais características do reservatório constantes e aplicaram simulações até que o GOR atingisse 5.000 ou o tempo de 15 anos fosse alcançado.
- Através dessa abordagem,
- verificaram que o sistema limitado por pressão consegue reduzir o GOR,
- prolongar o ciclo de vida da operação,
- aumentar o volume total de CO₂ armazenado e elevar o fator de recuperação em comparação ao sistema de injeção constante.
- Conclui-se,
- portanto,
- que a otimização baseada em restrições de pressão é mais eficiente e sustentável,
- pois evita o risco de fraturas na formação e garante maior aproveitamento do reservatório - eficiência na recuperação de óleo + eficiência no armazenamento de CO₂.(Agarwal et al 2017)
+\color black
+\begin_inset Formula 
+\begin{equation}
+R_{WAG}=\frac{\text{tempo de injeção de CO}_{2}}{\text{tempo de injeção de água}}\label{eq:R_WAG}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A razão 
+\shape slanted
+WAG
+\shape default
+ controla o tempo relativo de injeção de CO₂ e água em cada ciclo.
+ Valores muito baixos favorecem o controle de mobilidade,
+ mas reduzem o efeito miscível do CO₂,
+ já valores intermediários promovem equilíbrio entre varrido,
+ recuperação de óleo e armazenamento.
+ Valores muito altos aumentam o armazenamento e a miscibilidade,
+ mas geram maior 
+\shape italic
+breakthrough 
+\shape default
+e menor eficiência de varrido.
+ Como conclusão,
+ a 
+\color black
+
+\begin_inset Formula $R_{WAG}$
+\end_inset
+
+ influencia diretamente o equilíbrio entre eficiência de varrido,
+ mobilidade do CO₂,
+ produção de óleo e armazenamento.
+
+\color inherit
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "DAI_ET_AL"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A distância entre os poços também é determinante:
+ poços muito próximos resultam em breakthrough precoce de CO₂,
+ maior reciclo de gás e menor armazenamento líquido,
+ enquanto distâncias muito grandes reduzem a eficiência de recuperação.
+ Em reservatórios mais permeáveis,
+ o CO₂ alcança o poço produtor mais rapidamente,
+ de modo que o aumento da distância entre injetor e produtor pode favorecer os resultados.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "DAI_ET_AL"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
