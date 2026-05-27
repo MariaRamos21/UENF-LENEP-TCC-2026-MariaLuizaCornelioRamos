@@ -2861,6 +2861,17 @@ literal "false"
 Por exemplo,
  as frações molares aproximadas de CO₂ são 17,5% (gás associado) no campo de Sapinhoá,
  44% (gás associado) no campo de Libra e 55% (óleo) e 79% (capa de gás) no campo de Júpiter.
+ 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Fossen_et_al_2020"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -2880,6 +2891,7 @@ Por exemplo,
  Wheel Flow Loop Experiments and Modeling.
  Energy & Fuels ,
  34(6):73407352).
+ 
 \end_layout
 
 \begin_layout Standard

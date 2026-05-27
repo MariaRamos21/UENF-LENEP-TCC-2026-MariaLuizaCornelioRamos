@@ -125,6 +125,389 @@ name "chap:Metodologia"
 \end_layout
 
 \begin_layout Standard
+A metodologia científica aplicada no desenvolvimento deste trabalho é apresentada neste capítulo,
+ incluindo informações sobre a classificação da pesquisa,
+ instrumentos e dados utilizados e as formas de interpretação e análise.
+\end_layout
+
+\begin_layout Section
+Classificação da Pesquisa
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Classificação da Pesquisa
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Classificacao-da-Pesquisa-1"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O tipo de pesquisa pode ser classificado levando-se em consideração diversos aspectos.
+ Para este trabalho,
+ a classificação será feita a partir de sua finalidade,
+ tipo de modelagem e tipo de análise.
+ Quanto ao fim,
+ sua natureza é do tipo pesquisa aplicada,
+ uma vez que seu foco é empregar conceitos e ferramentas de simulação numérica para resolver um problema prático da engenharia de reservatórios,
+ envolvendo a avaliação da injeção de CO₂ como método de RAP e armazenamento geológico de carbono.
+\end_layout
+
+\begin_layout Standard
+O embasamento teórico e metodológico desta engenharia situa-se na área de Engenharia Mecânica,
+ área número 30500001 da tabela de Áreas do Conhecimento do CNPq,
+ mais especificamente na especialidade de Mecânica dos Fluidos,
+ 30501024,
+ da subárea de Fenômenos de Transporte,
+ 30501008.
+ Para a simulação de processos de injeção de gases em reservatórios,
+ o estudo do escoamento multifásico em meios porosos é de grande relevância,
+ combinando a transferência de massa entre as fases,
+ com a dinâmica de fluidos e as interações entre rocha e fluido.
+ Tais aspectos são descritos por equações típicas dos estudos de Mecânica dos Fluidos e Fenômenos de Transporte,
+ como a equação de conservação de massa,
+ momento e energia.
+ Assim,
+ os fundamentos necessários para compreender,
+ modelar e simular o comportamento do dióxido de carbono e dos hidrocarbonetos nos processos de injeção e armazenamento em reservatórios petrolíferos são contemplados por estas áreas.
+ O presente estudo está subordinado,
+ também,
+ às áreas do conhecimento científico da Engenharia de Petróleo e Ciências ambientais,
+ ao considerar sua contribuição na diminuição das emissões de carbono e,
+ consequentemente,
+ na transição energética.
+\end_layout
+
+\begin_layout Standard
+O estudo conduzido é de caráter numérico-computacional,
+ pois se fundamenta no uso de modelos de simulação baseados em equações de balanço de massa e fluxo multifásico em meios porosos,
+ implementados através do simulador “Open Porous Media Flow”.
+ Embora fundamentos teóricos da modelagem físico-matemática sejam utilizados,
+ o ponto central do problema científico é o desenvolvimento,
+ configuração e análise de modelos numéricos capazes de reproduzir o comportamento de reservatórios de petróleo sob injeção de fluidos.
+ A investigação proposta adota uma análise analítica e dedutiva.
+ É analítica na medida em que busca compreender a influência de diferentes parâmetros físicos e métodos envolvidos na operação de injeção no desempenho do reservatório,
+ em quesitos da recuperação de óleo concomitante com a retenção de CO₂ na formação.
+ É dedutiva pois procura testar conceitos gerais da simulação de reservatórios em cenários específicos na procura do melhor resultado para a RAP e CCUS.
+\end_layout
+
+\begin_layout Standard
+Quanto às limitações do trabalho,
+ o estudo será desenvolvido usando um modelo geológico sintético e simplificado do reservatório,
+ ou seja,
+ não representa aplicação em um caso real,
+ mas sim um caso idealizado que permite a avaliação dos efeitos fundamentais dos processos de simulação.
+ Em adição,
+ os efeitos da mudança de composição nas propriedades dos fluidos durante a simulação serão tratados de maneira simplificada através do modelo black oil,
+ devido à complexidade envolvida no uso do modelo composicional e da falta de recursos computacionais mais complexos,
+ sendo eleito,
+ então,
+ um software gratuito e de código aberto que permite a adaptação necessária para efetividade do projeto.
+\end_layout
+
+\begin_layout Section
+Procedimentos Técnicos
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+ProcedimentosTecnicos
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:ProcedimentosTecnicos"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O
+\end_layout
+
+\begin_layout Section
+Hipóteses
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Hipóteses
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Hipoteses-1"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Os dados selecionados para as simulações serão sintéticos e as propriedades serão escolhidas levando em consideração parâmetros típicos de reservatórios petrolíferos do Pré-sal,
+ como os do campo de Sapinhoá,
+ uma vez que de acordo com 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Fossen_et_al_2020"
+literal "false"
+
+\end_inset
+
+ ele apresenta cerca de 17,5% d
+\color black
+e CO₂ associado à produção de reservatórios do pré-sal e por isso,
+ possui alto potencial de CO₂-EOR,
+
+\color inherit
+ extraídos de bases de dados públicas e referências da literatura técnica.
+ Admite-se que estes dados estão corretos e reproduzem de maneira adequada o comportamento das rochas e dos fluidos.
+ As curvas de pressão capilar e as propriedades PVT são representativas de um reservatório homogêneo de óleo subsaturado,
+ sendo baseadas em informações de trabalhos anteriores.
+ Assume-se um modelo geológico hipotético,
+ além de condições isotérmicas e comportamento idealizado dos fluidos durante todas as simulações.
+\end_layout
+
+\begin_layout Subsection
+Hipóteses subjacentes
+\end_layout
+
+\begin_layout Itemize
+Infere-se que simplificações incorporadas no modelo,
+ como o uso de somente três camadas rochosas de permeabilidades distintas e a homogeneidade horizontal,
+ não compromete de maneira significativa o estudo da segregação gravitacional e do mecanismo de varrido.
+\end_layout
+
+\begin_layout Itemize
+O uso do modelo black-oil em alternativa ao composicional permite avaliar de forma estimada as principais tendências do processo de injeção de gás carbônico,
+ estando associada uma margem de erro pequena e aceitável para os objetivos deste trabalho.
+\end_layout
+
+\begin_layout Itemize
+É assumido que não há variação significativa das propriedades dos fluidos e rochas ao longo do tempo de simulação.
+\end_layout
+
+\begin_layout Subsection
+Hipóteses de trabalho - Simplificadoras
+\end_layout
+
+\begin_layout Enumerate
+As reações químicas entre o CO₂,
+ a rocha e o óleo são desconsideradas.
+\end_layout
+
+\begin_layout Enumerate
+O sistema é isotérmico,
+ não havendo troca significativa de calor.
+\end_layout
+
+\begin_layout Enumerate
+O modelo geológico é horizontalmente homogêneo e composto por três camadas com permeabilidades distintas ente si.
+\end_layout
+
+\begin_layout Enumerate
+São desprezados efeitos geomecânicos e deformações da rocha.
+\end_layout
+
+\begin_layout Enumerate
+As propriedades PVT variam apenas em função da pressão.
+\end_layout
+
+\begin_layout Enumerate
+Não há influência de aquíferos externos e as fronteiras do modelo são fechadas.
+\end_layout
+
+\begin_layout Section
+Instrumentos
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Intrumentos-1"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para este trabalho,
+ o instrumento utilizado será um software de simulação de reservatórios,
+ nomeado de Open Porous Media Flow (OPM Flow).
+ Ele é amplamente usado em pesquisas acadêmicas por ser uma alternativa aos softwares utilizados na indústria para a simulação de reservatórios e não favoráveis dado ao elevado custo de sua licença e complexidade,
+ como o Eclipse,
+ aceitando também entrada de arquivos deste formato.
+ O OPM Flow,
+ em contrapartida,
+ é uma ferramenta gratuita,
+ de código aberto e de fácil entendimento.
+ Para as simulações,
+ foi adquirida a versão mais recente do software,
+ de 2025,
+ através do site oficial da OPM:
+ https://opm-project.org/.
+ Embora se reconheçam limitações em relação à precisão termodinâmica quando comparado a simuladores composicionais comerciais,
+ todas as funcionalidades de um simulador black-oil estão integradas a ele,
+ não comprometendo a efetividade do projeto e viabilizando o estudo.
+ 
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Como um trabalho científico precisa ser repetido e modelos diferentes de equipamentos podem fazer as coisas de forma diferente;
+ é fundamental informar com clareza os dados dos equipamentos utilizados.
+ Viabiliza-se desta forma a repetitibilidade do experimento.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Dados
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Dados/Amostras
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Dados-1"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Serão utilizados dados sintéticos,
+ desenvolvidos com fundamento em propriedades médias de reservatórios de óleo subsaturado registrados na literatura.
+ Eles serão organizados em tabelas,
+ as quais conterão a porosidade,
+ permeabilidade,
+ pressão inicial,
+ viscosidade dos fluidos e as propriedades PVT.
+ Serão realizados casos suficientes para se analisar a sensibilidade dos parâmetros.
+\end_layout
+
+\begin_layout Section
+Experimentos
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Experimentos
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Experimentos-Ensaios-e-Simulacoes-1"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O modelo adotado para as simulações no OPM Flow será o de um padrão five-spot,
+ onde há quatro poços produtores nas extremidades e um injetor no centro.
+ Como este padrão é simétrico,
+ consegue-se representar o comportamento global do modelo usando somente uma fração dele:
+ um poço injetor em uma diagonal e um produtor em outra.
+ Três cenários serão avaliados:
+\end_layout
+
+\begin_layout Itemize
+Injeção contínua de água (caso base)
+\end_layout
+
+\begin_layout Itemize
+Injeção contínua de gás carbônico
+\end_layout
+
+\begin_layout Itemize
+Injeção alternada água-gás (WAG)
+\end_layout
+
+\begin_layout Standard
+A análise envolverá a observação dos efeitos de segregação gravitacional,
+ eficiência de varrido e retenção de CO₂ em cada caso,
+ varrido os períodos de injeção para analisar,
+ também,
+ o comportamento do sistema.
+ Para representar a miscibilidade parcial entre o óleo e o dióxido de carbono,
+ serão aplicadas simplificações do modelo de Todd & Longstaff.
+\end_layout
+
+\begin_layout Section
+Estudos Estatísticos
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Estudos Estatísticos
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Estudos-Estatisticos-1"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Os resultados serão avaliados de forma comparativa entre os diferentes casos simulados.
+ As variações de óleo recuperado do reservatório e CO₂ armazenado serão analisadas,
+ além de curvas de produção acumulada e saturação.
+ Serão feitas,
+ também,
+ comparações gráficas entre os cenários para verificar tendências de melhoria de eficiência.
+ Múltiplas simulações serão executadas a fim de garantir repetibilidade,
+ e o erro numérico será avaliado pelo comportamento de convergência do simulador.
+\end_layout
+
+\begin_layout Standard
 \begin_inset ERT
 status open
 
@@ -147,18 +530,26 @@ thepage}
 \end_layout
 
 \begin_layout Standard
+
+\color orange
 EM AZUL OQ EU QUERO USAR
 \end_layout
 
 \begin_layout Standard
+
+\color orange
 EM ROSA O QUE EU POSSO USAR
 \end_layout
 
 \begin_layout Standard
+
+\color orange
 EM VERMELHO O QUE VEIO NO MODELO DE TCC.
 \end_layout
 
 \begin_layout Standard
+
+\color orange
 Metodologia:
  Modelos base 2D e 3D,
  formados por um quadrante de um arranjo de 5 poços,
@@ -171,6 +562,8 @@ Metodologia:
 \end_layout
 
 \begin_layout Standard
+
+\color orange
 - No modelo 2D,
  estudar a influência da estratégia de injeção:
  Injeção contínua,
@@ -178,10 +571,102 @@ Metodologia:
 \end_layout
 
 \begin_layout Standard
+
+\color orange
 - No modelo 3D,
  estudar os efeitos da gravidade,
  efeitos da injeção de CO₂ e de água nas camadas de fundo e nas camadas rasas (variações),
  injeção ao longo de toda a completação (CAPICO PASSOU)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-Several papers in the literature describe past work with CO₂ injection as a tertiary displacement process.
+ FALAR UM A UM OQ CADA PAPER FEZ.
+ 1- SPE-6117-PA presented experimentalstudies of the miscible CO2 process.
+ (spe 6117)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-A four-component,
+ miscible,
+ black oil model,
+ mixing-parameter reservoir simulator was used to investigate the factors that govern COi tertiary oil recovery for both EOR and CO2 storage.
+ Neste trabalho,
+ utilizou-se um simulador de reservatório do tipo black oil convencional,
+ reformulado para um modelo miscível de quatro componentes com parâmetros de mistura,
+ similar to the one described by Todd and Longstaff.
+ Essa reformulação permitiu representar de forma adequada tanto eor quanto co2 storage.
+ (spe 6117) 
+\end_layout
+
+\begin_layout Standard
+- w (Todd and Longstaff:
+ suggested that w= 0.67 for laboratory experiments and w= 0.33 for field studies.) Capico disse que é dificil prevermos isso então vamos usar um padrão,
+ de 0.6.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- O simulador de reservatórios Tnavigator foi utilizado para simular a injeção de CO₂ e a produção de óleo e gás no campo ao longo de 
+\color red
+5
+\color blue
+ anos,
+ considerando 
+\color red
+2000
+\color blue
+ realizações.(dai et al)
+\end_layout
+
+\begin_layout Standard
+PRINT DAS TABELAS DE PERMEABILIDADE RELATIVA E PRESSAO CAPILAR.
+ FALAR QUE NÓS CONSTRUÍMOS O MODELO.
+ se o encontro das curvas está antes dos 50%,
+ o óleo é o molhante.
+ Curva da pressao capilar tamos usando dados da drenagem,
+ q é qnd o oleo desloca o gas .
+ vms usar a funcao interp do matlab para interpolar os valores.
+ Propriedades do gas vamos ter que gerar com o modelo de stone II .
+ Permeabilidade trifasica (PROF VAI FZR).
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+A 
+\color black
+20x 20x 3
+\color blue
+ cross-section grid,
+ de 
+\color black
+1km por 1km por 60m de comprimento largura e espessura consequentemente
+\color blue
+ was used in the simulator to make the quarter-of-a-five-spot calculations.
+
+\color magenta
+ Appendix B describes the runs that were carried out to check the sensitivity of these calculations to grid size and grid configuration.
+ From this sensitivity work,
+ we concluded that a 25X 1X 5 grid gave an adequate number of cells and ran within an acceptable amount of computer time.
+ In the 25x 1x 5 grid,
+ variable AYwidths (see Fig.I) were included so that the proper widths to correspond to the quafler-of-a-five-spot no-flow boundaries were approximated.
+ The inclusion of the variable AYshould not be construed as an attempt to include arealsweepout effects.
+ The two main reasons for including variable AY are that (1) variable AYmeans that the velocity of the fluids will varybetween the injector and the producer—
+ a real effect that leads to a better approximation of the timing of oil recovery and carbon aioxide production,
+ and (2) variable AYallows for a variable area through whichgravity segregation of different-chsity fluids may occur.
+
+\color blue
+ (spe 6117)
+\end_layout
+
+\begin_layout Standard
+COLOCAR PNG DO SIMULADOR
 \end_layout
 
 \begin_layout Standard
@@ -221,6 +706,15 @@ Grandes quantidades de CO₂ estão associadas à produção de alguns reservat�
 \end_layout
 
 \begin_layout Standard
+- O melhor seria que voce já tivesse tambem umas curvas de permeabilidade relativa e pressão capilar 
+\end_layout
+
+\begin_layout Standard
+- Precisa de uma curva de pressão capilar de drenagem primaria e das curvas de permeabilidade relativa,
+ de preferencia de imbebição.
+\end_layout
+
+\begin_layout Standard
 
 \color magenta
 - The ranges of rock and fluid properties to which the results of this study apply include porosities from 15to 25 percent,
@@ -251,212 +745,41 @@ formation thicknesses from 15 to 40 ft.
 \end_layout
 
 \begin_layout Standard
-COLOCAR AQ OS DADOS DE SAPINHOÁ:
+DADOS ESCOLHIDOS:
 \end_layout
 
-\begin_layout Itemize
-Poço Petrobras 9SPS 0077A SP;
- Poço ANP 9-BRSA-928-SPS.
- Amostras do tipo Plug.
+\begin_layout Standard
+- Com porosidade decrescrente da camada do topo para a da base,
+ de 0,25 ,
+ 0,20 e 0,15.
+\end_layout
+
+\begin_layout Standard
+- Com permeabilidade decrescrente da camada do topo para a da base,
+ de 3000,
+ 2000,
+ 1000.
+\end_layout
+
+\begin_layout Standard
+- Os dados da Water saturation functions --k relativa da agua com o óleo,
+ Gas saturation functions e oil saturation functions foram coletados na literatura.
 \end_layout
 
 \begin_layout Standard
 
-\bar under
-ANTES:
-\end_layout
-
-\begin_layout Standard
-DZ
-\end_layout
-
-\begin_layout Standard
-49*
-\color red
-20
-\color inherit
- 49*
-\color red
-30
-\color inherit
- 49*
-\color red
-50
-\end_layout
-
-\begin_layout Standard
-/
-\end_layout
-
-\begin_layout Standard
-PORO
-\end_layout
-
-\begin_layout Standard
-147*0.3
-\end_layout
-
-\begin_layout Standard
-/
-\end_layout
-
-\begin_layout Standard
--- coloque as camadas em ordem decrescente de permeabilidade primeiro
-\end_layout
-
-\begin_layout Standard
-PERMX
-\end_layout
-
-\begin_layout Standard
-49*500 49*50 49*200
-\end_layout
-
-\begin_layout Standard
-/
-\end_layout
-
-\begin_layout Standard
-PERMY
-\end_layout
-
-\begin_layout Standard
-49*500 49*50 49*200
-\end_layout
-
-\begin_layout Standard
-/
-\end_layout
-
-\begin_layout Standard
-PERMZ
-\end_layout
-
-\begin_layout Standard
-49*50 49*50 49*25
-\end_layout
-
-\begin_layout Standard
-/
-\end_layout
-
-\begin_layout Standard
-TOPS
-\end_layout
-
-\begin_layout Standard
-49*
-\color red
-8325
-\end_layout
-
-\begin_layout Standard
-/
+\color blue
+- Além das propriedades PVT padrão do CO₂ puro,
+ como densidade e viscosidade,
+ precisamos fornecer ao simulador dados sobre a miscibilidade do CO₂ na fase óleo em função da pressão e da fração de CO₂.
+ (ssrn)
 \end_layout
 
 \begin_layout Standard
 
-\bar under
-APÓS ANÁLISES DOS DADOS DE SAPINHOÁ:
-\end_layout
-
-\begin_layout Standard
-DZ
-\end_layout
-
-\begin_layout Standard
-49*
-\series bold
-30
-\series default
- 49*
-\series bold
-60
-\series default
- 49*
-\series bold
-100
-\end_layout
-
-\begin_layout Standard
-/
-\end_layout
-
-\begin_layout Standard
-PORO
-\end_layout
-
-\begin_layout Standard
-147*0.3
-\end_layout
-
-\begin_layout Standard
-/
-\end_layout
-
-\begin_layout Standard
-PERMX
-\end_layout
-
-\begin_layout Standard
-49*500 49*50 49*200
-\end_layout
-
-\begin_layout Standard
-/
-\end_layout
-
-\begin_layout Standard
-PERMY
-\end_layout
-
-\begin_layout Standard
-49*500 49*50 49*200
-\end_layout
-
-\begin_layout Standard
-/
-\end_layout
-
-\begin_layout Standard
-PERMZ
-\end_layout
-
-\begin_layout Standard
-49*50 49*50 49*25
-\end_layout
-
-\begin_layout Standard
-/
-\end_layout
-
-\begin_layout Standard
-TOPS
-\end_layout
-
-\begin_layout Standard
-49*
-\series bold
-5000
-\end_layout
-
-\begin_layout Standard
-/
-\end_layout
-
-\begin_layout Standard
-- O melhor seria que voce já tivesse tambem umas curvas de permeabilidade relativa e pressão capilar 
-\end_layout
-
-\begin_layout Standard
-- Precisa de uma curva de pressão capilar de drenagem primaria e das curvas de permeabilidade relativa,
- de preferencia de imbebição.
-\end_layout
-
-\begin_layout Standard
-- Talvez consideremos o caso base com injeçao de água,
- pois hoje não se produz um reservatório apenas por mecanismos primarios.
- Se começa a injetar agua desde os primeiros poços
+\color blue
+- Table 1 Physical properties and modeling parameters used in the reservoir simulator.
+ Modelo na (Agarwal et al 2017).
 \end_layout
 
 \begin_layout Standard
@@ -470,82 +793,33 @@ TOPS
 \begin_layout Standard
 
 \color blue
--Several papers in the literature describe past work with CO₂ injection as a tertiary displacement process.
- FALAR UM A UM OQ CADA PAPER FEZ.
- 1- SPE-6117-PA presented experimentalstudies of the miscible CO2 process.
- (spe 6117)
+- Como o CO₂ torna-se supercrítico em temperaturas acima de 31,1 °C e pressões de aproximadamente 72,8 atm,
+ nas condições estabelecidas do reservatório ...
+ o CO2 está em seu estado supercrítico.
 \end_layout
 
 \begin_layout Standard
+COLOCAR PNG DO SIMULADOR DAS TABELAS DE PERMEABILIDADE 2D E POROSIDADE E PERMEABILIDADE 3D
+\end_layout
 
+\begin_layout Standard
+- As tabelas PVT foram retiradas de 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Mello2015_TESE"
+literal "false"
+
+\end_inset
+
+,
+ uma vez que se trata de FALAR DOQ SE TRATA
+\end_layout
+
+\begin_layout Standard
+- 
 \color blue
--A four-component,
- miscible,
- black oil model,
- mixing-parameter reservoir simulator was used to investigate the factors that govern COi tertiary oil recovery for both EOR and CO2 storage.
- Neste trabalho,
- utilizou-se um simulador de reservatório do tipo black oil convencional,
- reformulado para um modelo miscível de quatro componentes com parâmetros de mistura,
- similar to the one described by Todd and Longstaff.
- Essa reformulação permitiu representar de forma adequada tanto eor quanto co2 storage.
- (spe 6117) 
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-Como reservatórios de gás são pouco atrativos economicamente,
- apenas reservatórios de petróleo serão incluídos na avaliação.
- (USGS 2015)
-\end_layout
-
-\begin_layout Standard
-
-\color magenta
-- In our version,
- the fith component is miscible with the gas under all conditions and miscible with the oil if certain miscibility criteria are satisfied (TEM QUE VER ISSO AQ,
- MAS PRECISO ESTUDAR AQUILO DE PRESSAO MINIMA DE MISCIBILIDADE PRA VER SE TEM ISSO NO NOSSO CASO).
- (spe 6117)
-\end_layout
-
-\begin_layout Standard
-- w (Todd and Longstaff:
- suggested that w= 0.67 for laboratory experiments and w= 0.33 for field studies.) Capico disse que é dificil prevermos isso então vamos usar um padrão.
-\end_layout
-
-\begin_layout Standard
-PRINT DAS TABELAS DE PERMEABILIDADE RELATIVA E PRESSAO CAPILAR.
- FALAR QUE NÓS CONSTRUÍMOS O MODELO.
- se o encontro das curvas está antes dos 50%,
- o óleo é o molhante.
- Curva da pressao capilar tamos usando dados da drenagem,
- q é qnd o oleo desloca o gas .
- vms usar a funcao interp do matlab para interpolar os valores.
- Propriedades do gas vamos ter que gerar com o modelo de stone II .
- Permeabilidade trifasica (PROF VAI FZR).
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-A 
-\color red
-25x 1x 5
-\color blue
- cross-section grid was used in the simulator to make the quarter-of-a-five-spot calculations.
-
-\color magenta
- Appendix B describes the runs that were carried out to check the sensitivity of these calculations to grid size and grid configuration.
- From this sensitivity work,
- we concluded that a 25X 1X 5 grid gave an adequate number of cells and ran within an acceptable amount of computer time.
- In the 25x 1x 5 grid,
- variable AYwidths (see Fig.I) were included so that the proper widths to correspond to the quafler-of-a-five-spot no-flow boundaries were approximated.
- The inclusion of the variable AYshould not be construed as an attempt to include arealsweepout effects.
- The two main reasons for including variable AY are that (1) variable AYmeans that the velocity of the fluids will varybetween the injector and the producer—
- a real effect that leads to a better approximation of the timing of oil recovery and carbon aioxide production,
- and (2) variable AYallows for a variable area through whichgravity segregation of different-chsity fluids may occur.
-
-\color blue
+-It was assumed in this study that the reservoir was maintained above the miscibility pressure of the reservoir crude oil and CO.
+ óleo subsaturado.
  (spe 6117)
 \end_layout
 
@@ -570,78 +844,44 @@ A grade computacional,
 \end_layout
 
 \begin_layout Standard
+- Os poços injetores de água,
+ INJ-W,
+ e de solvente,
+ INJ-S foram colocados um em cima do outro em uma das extremidades do quadrante de simulação,
+ enquanto o produtor PRODUCER foi colocado na outra.
+ As configurações de completação dos poços,
+ todos verticais,
+ se deram conforme figura COLOCAR FIGURA DO OPM COM AS COMPLETAÇÕES APENAS,
+ onde para o INJ-S se completaram as duas últimas camadas,
+ para o INJ-W as duas primeiras e para o produtor,
+ todas as camadas.
+\end_layout
 
-\color blue
-- Além das propriedades PVT padrão do CO₂ puro,
- como densidade e viscosidade,
- precisamos fornecer ao simulador dados sobre a miscibilidade do CO₂ na fase óleo em função da pressão e da fração de CO₂.
- (ssrn)
+\begin_layout Standard
+- 20 anos de simulação a partir de 1 'JAN' 2026 
 \end_layout
 
 \begin_layout Standard
 
-\color blue
-- Table 1 Physical properties and modeling parameters used in the reservoir simulator.
- Modelo na (Agarwal et al 2017).
-\end_layout
-
-\begin_layout Standard
-
-\color blue
+\color magenta
 - Como forma de reduzir a produção de CO₂ e ao mesmo tempo alcançar a máxima produção de petróleo através de todas as camadas,
  (Agarwal et al 2017) diz que a injeção de CO₂ no reservatório deve ocorrer na camada mais baixa e a produção de petróleo acontecendo nos cantos externos em todas as três camadas.
  Isso será provado ao longo das simulações.
  Primeiramente,
- a injeção de CO₂ no reservatório ocorreu na camada mais baixa a uma taxa de 
-\color red
-5.000 MSCF/dia
-\color blue
-,
+ a injeção de CO₂ no reservatório ocorreu na camada mais baixa a uma taxa de 5.000 MSCF/dia,
  e a produção de petróleo acontece nos cantos externos em todas as três camadas...
  (Agarwal et al 2017)
 \end_layout
 
 \begin_layout Standard
 
-\color blue
-- O simulador de reservatórios Tnavigator foi utilizado para simular a injeção de CO₂ e a produção de óleo e gás no campo ao longo de 
-\color red
-5
-\color blue
- anos,
- considerando 
-\color red
-2000
-\color blue
- realizações.(dai et al)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
+\color magenta
 - Conforme estipulado por Agarwal et al.
  s(2017),
  para que não haja contaminação significativa na corrente de produção devido ao escoamento de CO₂ pelos poços,
  a simulação é finalizada quando o gas to oil ratio (GOR) —
  razão entre o volume de gás produzido e o volume de óleo recuperado —
  ultrapassa o valor de 5.000 (Agarwal et al 2017)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Como o CO₂ torna-se supercrítico em temperaturas acima de 31,1 °C e pressões de aproximadamente 72,8 atm,
- nas condições estabelecidas do reservatório ...
- o CO2 está em seu estado supercrítico.
-\end_layout
-
-\begin_layout Standard
-
-\color magenta
-- Oil recovery figures are shown inTable 3.
- All thenumbers are expressed in terms of original oil in place.
- This table shows that the total recovery from the setwosteps is not significantly affected by the variation in parametersgiven here (caso o oleo recuperado seja muito similar em todos os casos).
- (spe 6117)
 \end_layout
 
 \begin_layout Standard
@@ -781,6 +1021,27 @@ Métodos de Recuperação Avançada de Petróleo por injeção de CO₂.
  bancos iguais,
  bancos diferentes,
  etc) (USGS) 
+\end_layout
+
+\begin_layout Standard
+-
+\end_layout
+
+\begin_layout Standard
+POSSIVEIS CONCLUSOES
+\end_layout
+
+\begin_layout Standard
+
+\color magenta
+- Oil recovery figures are shown inTable 3.
+ All thenumbers are expressed in terms of original oil in place.
+ This table shows that the total recovery from the setwosteps is not significantly affected by the variation in parametersgiven here (caso o oleo recuperado seja muito similar em todos os casos).
+ (spe 6117)
+\end_layout
+
+\begin_layout Standard
+-
 \end_layout
 
 \begin_layout Standard
