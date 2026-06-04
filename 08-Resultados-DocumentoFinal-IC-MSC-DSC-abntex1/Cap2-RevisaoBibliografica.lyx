@@ -2585,252 +2585,167 @@ Armazenamento Geológico de CO₂ em Reservatórios de Petróleo
 \end_layout
 
 \begin_layout Standard
-COLOCAR AS EQUAÇÕES DE TRANSFERENCIA E ACUMULO DE MASSA (equação de balanço de massa) DO MODELO BLACK OIL.
- EM (Agarwal et al 2017) ELES COLOCARAM EQUAÇÕES MAIS COMPLEXAS,
- O PROFESSOR DISSE QUE as do modelo black oil são mais especificas e melhor detalhadas do que essas.
-\end_layout
 
-\begin_layout Standard
-
-\color blue
--Principais mecanismos de armazenamento e escalas temporais,
- etc.
- Determinação da eficiência do armazenamento.
-\end_layout
-
-\begin_layout Standard
-
-\color blue
--Jenssen et al (2005),
- Increasing CO2 storage in oil recovery
-\end_layout
-
-\begin_layout Standard
+\color orange
 ESCRITA AQUI ABAIXO
 \end_layout
 
 \begin_layout Standard
 
-\color blue
-- A acumulação subterrânea de dióxido de carbono (CO₂) é um fenômeno geológico amplamente difundido,
- com aprisionamento natural de CO₂ em reservatórios subterrâneos.
- O subsolo é o maior reservatório de carbono da Terra,
- onde a vasta maioria do carbono mundial está contida em carvões,
- petróleo,
- gás,
- folhelhos ricos em matéria orgânica e rochas carbonáticas.
- O armazenamento geológico de CO₂ tem sido um processo natural na crosta superior da Terra por centenas de milhões de anos.
- O dióxido de carbono derivado de atividade biológica,
- atividade ígnea e reações químicas entre rochas e fluidos acumula-se no ambiente subterrâneo natural como minerais carbonáticos,
- em solução ou em forma gasosa ou supercrítica,
- seja como mistura gasosa ou como CO₂ puro.(srccs)
-\end_layout
+\color black
+Por centenas de milhões de anos,
+ o aprisionamento de dióxido de carbônico na crosta superior da Terra ocorre de forma natural,
+ derivado de reações químicas entre fluidos e rochas,
+ processos ígneos e atividades biológicas.
+ Este gás encontra-se no petróleo,
+ em carvões,
+ folhelhos ricos em matéria orgânica,
+ gás e como minerais carbonáticos em rochas carbonáticas.
 
-\begin_layout Standard
--
-\color blue
- A injeção planejada de CO₂ em formações geológicas subterrâneas foi realizada pela primeira vez no Texas,
+\color inherit
+ O aumento das preocupações ambientais nos anos 1970,
+ diante das elevadas emissões de gases de efeito estufa,
+ levou à sugestão de se armazenar geologicamente o CO₂ antropogênico.
+ A proposta se apoiava no fato de que reservatórios subterrâneos já continham naturalmente esse gás e que os campos de petróleo haviam demonstrado sua capacidade de aprisionar fluidos por milhares de anos.
+
+\color black
+ Embora a primeira injeção planejada de CO₂ tenha sido implementada no Texas,
  EUA,
- no início da década de 1970,
- como parte de projetos de recuperação avançada de petróleo (EOR),
- e continua desde então em diversos locais.
- (srccs)
-\end_layout
-
-\begin_layout Standard
-
-\color green
-- Quando o potencial de recuperação é atingido,
- a injeção de CO₂ pode continuar como um projeto de armazenamento puro,
- reduzindo ainda mais a pegada total de CO₂ da produção de petróleo.
- (ssrn)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- O armazenamento geológico de CO₂ antropogênico como opção de mitigação de gases de efeito estufa foi proposto pela primeira vez na década de 1970,
- mas pouca pesquisa foi feita até o início da década de 1990,
- quando a ideia ganhou credibilidade através do trabalho de indivíduos e grupos de pesquisa.
- (srccs)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Em 1996,
- o primeiro projeto de armazenamento em larga escala foi iniciado pela Statoil e seus parceiros no campo de gás Sleipner,
+ em projetos de RAP,
+ o primeiro projeto de armazenamento em larga escala só foi concretizado em 1996 pela Statoil e parceiros no campo de gás Sleipner,
  no Mar do Norte.
- No final da década de 1990,
- vários programas de pesquisa públicos e privados estavam em andamento nos Estados Unidos,
- Canadá,
- Japão,
- Europa e Austrália.
- Durante esse período,
- embora menos publicamente,
- várias empresas de petróleo tornaram-se cada vez mais interessadas no armazenamento geológico como opção de mitigação,
- particularmente em campos de gás com alto teor natural de CO₂,
- como Natuna na Indonésia,
- In Salah na Argélia e Gorgon na Austrália.
- (srccs)
-\end_layout
+\color inherit
 
-\begin_layout Standard
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
 
-\color blue
-- Informações e experiências obtidas a partir da injeção e/ou armazenamento de CO₂ em diversos projetos existentes de recuperação avançada de petróleo (EOR) e de gás ácido,
- bem como nos projetos Sleipner,
- Weyburn e In Salah,
- indicam que é viável armazenar CO₂ em formações geológicas como uma opção de mitigação.
- (srccs)
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
 
 \color black
-- No quesito da recuperação,
- usar CO₂ no processo
-\color blue
- pode ajudar a manter a pressão nos poros do reservatório e reduzir o risco de sismicidade induzida,
- que normalmente é uma preocupação em projetos de armazenamento geológico em larga escala de CO₂ em formações salinas.
- (Agarwal et al 2017)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Embora existam diferenças entre acumulações naturais e armazenamento projetado,
- a injeção de CO₂ em formações geológicas profundas,
- em locais cuidadosamente selecionados,
- pode mantê-lo subterrâneo por longos períodos,
- principalmente evitando poços deteriorados,
- fraturas abertas ou falhas,
- o CO₂ injetado pode ser retido por longos períodos.
- Considera-se provável que 99% ou mais do CO₂ injetado seja retido por 1000 anos.
- (srccs)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Apesar das incertezas,
- a capacidade global de armazenamento subterrâneo de CO₂ é grande.
- Reservatórios de petróleo e gás exauridos têm capacidade estimada de 675–900 GtCO₂.
+Apesar das diferenças entre a retenção natural de fluidos e os métodos projetados de armazenamento em reservatórios,
+ considera-se que cerca de 99% ou mais do CO₂ injetado em estruturas geológicas profundas cuidadosamente selecionadas pode permanecer confinado por 1000 anos.
  
-\color magenta
-Formações salinas profundas provavelmente possuem capacidade de pelo menos 1000 GtCO₂,
- e alguns estudos sugerem que pode ser uma ordem de magnitude maior,
- embora a quantificação do limite superior seja difícil sem estudos adicionais.
- A capacidade de formações de carvão não mineráveis é incerta,
- com estimativas variando de apenas 3 GtCO₂ até 200 GtCO₂.
-
-\color blue
- (srccs)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- O armazenamento geológico de CO₂ já é praticado hoje sob o Mar do Norte,
- onde quase 1 MtCO₂ tem sido injetado anualmente em Sleipner desde 1996,
- e na Argélia,
- no campo de gás In Salah.
- O CO₂ também é injetado para recuperação de petróleo:
- cerca de 30 Mt de CO₂ não antropogênico são injetados anualmente,
- principalmente no oeste do Texas,
- em mais de 50 projetos individuais,
- alguns iniciados na década de 1970.
- O Projeto Weyburn,
- no Canadá,
- injeta atualmente 1–2 MtCO₂ por ano,
- combinando EOR com um programa abrangente de monitoramento e modelagem para avaliar o armazenamento de CO₂.
- (srccs)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Há um interesse renovado em armazenar CO₂ em locais de EOR porque o programa de Captura e Armazenamento de Carbono (CCS) do Departamento de Energia dos EUA foi modificado para incluir um componente de utilização (CCUS,
- Captura,
- Utilização e Armazenamento de Carbono).
- Atualmente,
- o CO₂-EOR responde por cerca de 5% da produção total de petróleo bruto dos Estados Unidos.(dai et al)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- O armazenamento geológico de CO₂ pode ser realizado em diversos ambientes geológicos em bacias sedimentares.
- Dentro dessas bacias,
- campos de petróleo,
- reservatórios de gás exauridos,
- camadas profundas de carvão e formações salinas são todas formações possíveis de armazenamento.
- O armazenamento subterrâneo pode ser feito tanto em terra quanto no mar,
- com locais offshore acessados por gasodutos a partir da costa ou de plataformas marítimas.
- A plataforma continental e algumas bacias sedimentares marinhas profundas adjacentes são potenciais locais de armazenamento offshore,
- mas a maioria dos sedimentos do fundo oceânico abissal é muito fina e impermeável para ser adequada.
- Além das formações sedimentares,
- também se considera o armazenamento em cavernas,
- basaltos e folhelhos ricos em matéria orgânica.
- (srccs)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Todas as litologias de reservatórios,
- incluindo siliciclásticas,
- carbonáticas e outras,
- são adequadas para aplicação de 
 \color inherit
-CO₂-RAP
-\color blue
-,
- desde que possuam espaço poroso interconectado para acumulação e fluxo de fluidos,
- além de um selo adequado para aprisionar os hidrocarbonetos.
- A geologia é um elemento crítico no desenvolvimento e na explotação de reservatórios,
- particularmente quando se considera o 
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+
+\color black
+No contexto da recuperação avançada de petróleo a utilização do CO₂ no processo pode auxiliar na estabilização da pressão porosa do reservatório,
+ além de contribuir para a redução do risco de sismicidade induzida,
+ frequentemente associado a projetos de retenção de CO₂ em formações salinas,
+ por exemplo.
+
 \color inherit
-CO₂-RAP
-\color blue
-.
- A recuperação de petróleo é influenciada por características geológicas como propriedades da rocha e dos fluidos,
- porosidade,
- permeabilidade e aspectos estruturais ou estratigráficos,
- como falhas e outras barreiras ao movimento de óleo ou gás.
- Uma boa caracterização do reservatório leva a estimativas mais precisas dos valores de OOIP,
- bem como a uma melhor compreensão do comportamento do reservatório.
- Nem todos os reservatórios são adequados para CO₂-EOR e,
- por isso,
- são submetidos a uma triagem baseada em fatores como geologia do reservatório,
- pressão mínima de miscibilidade (MMP),
- gravidade e viscosidade do óleo,
- a fim de identificar os candidatos mais prováveis para miscibilidade com CO₂.
- (USGS 2015)
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Agarwal_et_al_2017"
+literal "false"
+
+\end_inset
+
+ O direcionamento para o armazenamento de CO₂ em locais de RAP se intensificou com a incorporação do componente de utilização ao programa de Captura e Armazenamento de Carbono (CCS) do Departamento de Energia dos EUA,
+ que passou a ser denominado de Captura,
+ Utilização e Armazenamento de Carbono (CCUS).
+\begin_inset CommandInset citation
+LatexCommand cite
+key "DAI_ET_AL"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
 
-\color blue
-- A injeção de CO₂ em campos maduros reduz o risco de vazamento,
- já que os reservatórios fornecem armadilhas naturais para fluidos ou gases mais leves que a água.
- (ssrn)
+\color black
+Em nível mundial,
+ o subsolo apresenta grande potencial para armazenar CO₂.
+ A capacidade de retenção de formações salinas profundas é de pelo menos 1000 GtCO₂,
+ enquanto a de formações de carvão não mineráveis varia entre 3 a 200 GtCO₂.
+ Já reservatórios de petróleo exauridos,
+ conforme destacado por
+\color inherit
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+ apresentam capacidade estimada de 675 a 900
+\color black
+ GtCO₂.
+ Nos campos de Sleipner,
+ no Mar do Norte,
+ e In Salah,
+ na Argélia,
+ cerca de 1 MtCO₂ é injetado anualmente desde 1996.
+ Nos Estados Unidos,
+ especialmente no oeste do Texas,
+ mais de 50 projetos de RAP utilizam CO₂ não antropogênico,
+ resultando em aproximadamente 30 Mt injetados por ano.
+ No Canadá,
+ o projeto Weyburn injeta entre 1 e 2 MtCO₂ por ano,
+ integrando atividades de modelagem e monitoramento para avaliar a eficácia do armazenamento de dióxido de carbono.
 \end_layout
 
 \begin_layout Standard
 
-\color blue
--
-\color orange
- COLOCAR ESSA PARTE AQUI PARA ARGUMENTARMOS O USO DE DADOS DE SAPINHOÁ NA CONSTRUÇÃO DO MODELO DE RESERVATÓRIO.
-\end_layout
+\color black
+Com o avanço de iniciativas de pesquisa internacionais,
+ o interesse no aprisionamento desse gás em campos de gás com alto teor natural de CO₂ aumentou,
+ como Natuna na Indonésia,
+ In Salah na Argélia e Gorgon na Austrália.
 
-\begin_layout Standard
-O elevado potencial para aplicação do processo nas Bacias de Campos e Santos,
+\color inherit
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+ As Bacias de Campos e Santos,
  no Brasil,
- com histórico comprovado de projetos bem-sucedidos,
- vem fundamentalmente da produção de gás com alto teor de CO₂.
+ também se destacam pela produção de gás com alto teor de gás carbônico,
+ apresentando elevado potencial para aplicação do processo de CO₂-RAP.
  
+\color black
+Por exemplo,
+ as frações molares aproximadas de CO₂ são 17,5% (gás associado) no campo de Sapinhoá,
+ 44% (gás associado) no campo de Libra e 55% (óleo) e 79% (capa de gás) no campo de Júpiter.
+ 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Fossen_et_al_2020"
+literal "false"
+
+\end_inset
+
+ Elas possuem histórico comprovado de projetos bem-sucedidos 
+\color orange
+COLOCAR HISTÓRICO
+\color inherit
+
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Iglesias_2015"
@@ -2855,18 +2770,85 @@ literal "false"
 \end_inset
 
 
-\color blue
- 
+\end_layout
+
+\begin_layout Standard
+Cavernas,
+ folhelhos orgânicos,
+ basaltos,
+ camadas profundas de carvão e formações salinas também figuram entre os ambientes geológicos com potencial de armazenamento de CO₂.
+ Nas bacias sedimentares,
+ os campos de petróleo e reservatórios de gás exauridos se destacam,
+ com possibilidade de retenção em ambientes onshore e offshore.
+ No ambiente offsho
 \color black
-Por exemplo,
- as frações molares aproximadas de CO₂ são 17,5% (gás associado) no campo de Sapinhoá,
- 44% (gás associado) no campo de Libra e 55% (óleo) e 79% (capa de gás) no campo de Júpiter.
- 
+re,
+ o armazenamento subterrâneo pode ser acessado por gasodutos a partir da costa ou de plataformas marítimas,
+ embora os sedimentos abissais sejam geralmente finos e impermeáveis,
+ o que limita sua adequação.
 \color inherit
 
 \begin_inset CommandInset citation
 LatexCommand cite
-key "Fossen_et_al_2020"
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A geologia desempenha papel fundamental no desenvolvimento e na explotação de reservatórios,
+ especialmente no contexto da Recuperação Avançada de Petróleo por injeção de CO₂.
+ Nesse sentido,
+ fatores como falhas e outras barreiras ao fluxo de fluidos,
+ associadas a aspectos estruturais e estratigráficos,
+ assim como propriedades petrofísicas da rocha e dos fluidos como porosidade e permeabilidade,
+ exercem influência direta sobre a eficiência do processo.
+ Com relação à litologia,
+ desde que um reservatório apresente sistema poroso interconectado e um selo eficaz para a retenção dos hidrocarbonetos,
+ não há restrição litológica significativa.
+ Entretanto,
+ nem todos os reservatórios apresentam condições adequadas para a aplicação de CO₂-EOR.
+ Com o intuito de selecionar aqueles com maior potencial de miscibilidade com o dióxido de carbono,
+ uma triagem é exigida,
+ considerando fatores como a pressão mínima de miscibilidade,
+ a geologia da formação,
+ viscosidade e gravidade do petróleo.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O dióxido de carbono atinge o seu estado supercrítico a cerca de 800m de profundidade,
+ e,
+ por conta disso,
+ os reservatórios selecionados para o armazenamento precisam ter essa profundidade média mínima.
+ A injeção de CO₂ comprimido eleva a pressão ao redor do poço,
+ permitindo que o gás ocupe os poros anteriormente preenchidos pelos fluidos da rocha.
+ A forma como essa pressão se distribui e o volume armazenado são influenciados pela taxa de injeção,
+ da presença ou ausência de barreiras de permeabilidade,
+ da espessura e permeabilidade da formação e da geometria do sistema hidrogeológico regional.
+ O impacto dessas variáveis varia conforme o tamanho do reservatório e seu potencial de recuperação de petróleo.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "USGS_2015"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
 literal "false"
 
 \end_inset
@@ -2876,82 +2858,17 @@ literal "false"
 
 \begin_layout Standard
 
-\color blue
-(Fossen et al.,
- 2020 - Fossen,
- M.,
- Pasqualette,
- M.
- A.,
- and Carneiro,
- J.
- N.
- (2020).
- Phase Transitions and Separation Time Scales of CO2Crude Oil Fluid Systems:
- Wheel Flow Loop Experiments and Modeling.
- Energy & Fuels ,
- 34(6):73407352).
- 
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Reservatórios com profundidade média mínima de 3.000 pés ou mais favorecem a miscibilidade do CO₂ com o óleo do reservatório e também permitem acomodar a injeção de CO₂ em alta pressão,
- pois a temperatura e a pressão nessa profundidade permitem isso.
- Qualquer desvio desses critérios dependerá do tamanho do reservatório e do potencial de recuperação de hidrocarbonetos.
- (USGS 2015)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Para armazenar CO₂ geologicamente,
- ele deve primeiro ser comprimido,
- geralmente até seu estado supercrítico,
-
 \color black
- que acontece a cerca de 800 m ou mais e,
- então,
- injetado.
- 
-\color blue
-A injeção aumenta a pressão próxima ao poço,
- permitindo que o CO₂ ocupe os espaços porosos inicialmente preenchidos pelos fluidos da formação.
- A quantidade e a distribuição espacial do aumento de pressão dependem da taxa de injeção,
- da permeabilidade e espessura da formação,
- da presença ou ausência de barreiras de permeabilidade e da geometria do sistema hidrogeológico regional.
- (srccs)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Uma vez injetado,
- os principais mecanismos de fluxo e transporte que controlam a dispersão do CO₂ incluem:
- Fluxo em resposta a gradientes de pressão criados pela injeção;
- Fluxo em resposta a gradientes hidráulicos naturais;
- Flutuabilidade causada pela diferença de densidade entre CO₂ e fluidos da formação;
- Difusão;
- Dispersão e fingering devido a heterogeneidades da formação e contraste de mobilidade;
- (srccs)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- 
-\color black
-Em relação aos mecanismos de aprisionamento,
- ele passa por 
-\series bold
-quatro
-\series default
- como forma de
-\color blue
- assegurar o armazenamento permanente dentro do reservatório,
- sendo uma combinação de mecanismos físicos e geoquímicos,
- representados na figura 
+Uma vez injetado,
+ o CO₂ se movimenta dentro da formação em função de gradientes de pressão criados pela injeção e hidráulicos naturais.
+ A diferença de densidade entre o gás injetado e os fluidos contidos na rocha também pode servir como mecanismo de fluxo e transporte através do fenômeno da flutuabilidade.
+ Por fim,
+ mecanismos como a difusão,
+ dispersão e fingering causado por heterogeneidades da formação e contraste de mobilidade contribuem para a complexidade do deslocamento do CO₂ no meio poroso.
+ Quanto aos mecanismos de aprisionamento,
+ o CO₂ é retido por quatro processos principais que asseguram sua permanência no reservatório.
+ Esses processos combinam mecanismos físicos e geoquímicos,
+ conforme ilustrado na figura 
 \color inherit
 
 \begin_inset CommandInset ref
@@ -2964,9 +2881,16 @@ nolink "false"
 
 \end_inset
 
+.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
 
-\color blue
- (srccs)
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -2993,17 +2917,18 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-
-\color blue
-A segurança do armazenamento depende de uma combinação de aprisionamento físico e geoquímico.
- Com o tempo,
- os processos físicos de aprisionamento residual de CO₂ e os processos geoquímicos de aprisionamento por solubilidade e por mineralização tornam-se mais relevantes.
-
-\color inherit
- 
+Evolução dos mecanismos de aprisionamento de CO₂ e aumento da segurança do armazenamento ao longo do tempo.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:TrappingMecanism."
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
 
 \end_inset
 
@@ -3022,29 +2947,39 @@ name "fig:TrappingMecanism."
 
 \begin_layout Standard
 
-\color blue
-- 
 \color black
-aprisionamento estrutural ou estratigráfico
-\color blue
- - é um Aprisionamento físico (sob uma camada impermeável de confinamento (caprock)).
- Inicialmente,
- o aprisionamento físico de CO₂ sob selos de baixa permeabilidade (caprocks),
- como folhelhos de permeabilidade muito baixa ou camadas de sal,
- é o principal meio de armazenar CO₂ em formações geológicas.
- Em algumas áreas de alta latitude,
- hidratos de gás rasos podem atuar como selos.
- Bacias sedimentares possuem armadilhas fechadas,
- fisicamente delimitadas,
- ocupadas principalmente por água salina,
- petróleo e gás.
- Armadilhas estruturais incluem aquelas formadas por rochas dobradas ou fraturadas.
- As falhas podem atuar como barreiras de permeabilidade em certas circunstâncias ou como caminhos preferenciais para o fluxo de fluidos em outras.
- Armadilhas estratigráficas são formadas por mudanças no tipo de rocha causadas por variações no ambiente de deposição.
- Ambos os tipos são adequados para armazenamento de CO₂,
- embora seja necessário cuidado para não exceder a sobrepressão permitida,
- evitando fraturar o caprock ou reativar falhas.
- (srccs)
+O principal meio de armazenar CO₂ em formações geológicas é a imobilização física deste gás abaixo de uma camada impermeável de confinamento,
+ processo chamado de aprisionamento estrutural ou estratigráfico.
+
+\color inherit
+ 
+\color black
+Este aprisionamento ocorre por armadilhas fechadas presentes nas Bacias sedimentares,
+ seja por aspectos estratigráficos,
+ como a presença de rochas capeadoras ou camadas de sal,
+ seja pela presença de Armadilhas estruturais,
+ como as formadas por rochas dobradas ou fraturadas
+\color inherit
+.
+ Em certos casos,
+ falhas podem desempenhar o papel de barreiras de permeabilidade,
+ enquanto em regiões de alta latitude,
+ hidratos de gás rasos podem atuar como selos adicionais.
+ As armadilhas estratigráficas surgem de mudanças no tipo de rocha associadas a variações deposicionais.
+ Em qualquer caso,
+ é necessário evitar sobrepressão para não comprometer a rocha selante ou reativar falhas.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+.
 \end_layout
 
 \begin_layout Standard
@@ -4735,10 +4670,95 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+\begin_inset CommandInset citation
+LatexCommand cite
+key "SPE_6117"
+literal "false"
 
-\color orange
-FALAR DE MAIS AUTORES,
- COMO O SPECASE
+\end_inset
+
+ realizaram simulações em reservatórios hipotéticos construídos com propriedades típicas de arenitos quase esgotados por 
+\shape italic
+waterflooding
+\shape default
+ através de um simulador de reservatório similar ao descrito por 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+.
+ Embora semelhante,
+ incorpo
+\color black
+ra ao deslocamento por um fluido miscível os conceitos de uma saturação residual de óleo,
+ pressão de miscibilidade e a adsorção de CO₂ pela fase aquosa.
+ Foram avaliados diferentes modos de injeção de 
+\color inherit
+CO₂ no reservatório com o objetivo de determinar o mais eficiente,
+ considerando maior produção de óleo,
+ produção em menor tempo e uso mais eficiente do gás injetado.
+ Para assegur
+\color black
+ar que a pressão média do reservatório permanecesse estável em torno de 1.900 psi durante todo o processo,
+ o reservatório foi operado de forma a garantir a reposição integral do volume produzido em todas as simulações,
+ mantendo um balanço de 300 barris de reservatório por dia (RB/D).
+\end_layout
+
+\begin_layout Standard
+
+\color black
+Primeiramente foi aplicada a injeção direta de CO₂,
+ onde o gás carbônico foi injetado continuamente até o poço produtor atingir um GOR de 25 Mcf/STB.
+ Em seguida,
+ foi aplicado o processo de slug de CO₂,
+ no qual o dióxido de carbono foi injetado até que a porcentagem desejada do volume poroso ocupado por hidrocarbonetos (HCPV - 
+\shape italic
+Hydrocarbon Pore Volume
+\shape default
+) fosse atingida.
+ Após esse ponto,
+ o poço passou a receber injeção de água,
+ mantendo a reposição de volume.
+ O processo foi encerrado quando a razão água/óleo (WOR - 
+\shape italic
+Water Oil Rate
+\shape default
+) alcançou o valor de 30.
+
+\color inherit
+ Posteriormente,
+ realizou-se a injeção de um slug de 5% HCPV de CO₂,
+ seguido da aplicação de um processo de WAG com slugs menores variando de 1 a 4% HCPV.
+ A relação de alternância entre água e gás se deu conforme a relação desejada,
+ onde para uma relação CO₂:H₂O de 1:2,
+ por exemplo,
+ slugs de 1% HCPV de CO₂ foram alternados com slugs de 2% HCPV de água.
+ Após atingir o volume total planejado de CO₂,
+ o processo foi concluído com injeção de água até que a razão água/óleo (WOR) alcançasse o valor de 30.
+ Por fim,
+ foi conduzido o processo de injeção simultânea de CO₂ e água.
+ Inicialmente,
+ aplicou-se um slug de 5% HCPV de CO₂.
+ Na sequência,
+ iniciou-se a injeção simultânea,
+ distribuindo água nos três estratos superiores e CO₂ nos dois estratos inferiores do reservatório.
+ Após atingir o volume total de CO₂ estabelecido,
+ o processo foi finalizado com injeção contínua de água até que a WOR atingisse 30.
+ A principal conclusão do estudo foi que o processo mais eficiente foi a injeção simultânea de CO₂ e água em proporção 1:2,
+ que recuperou cerca de 47% do óleo terciário potencial,
+ seguido da injeção alternada de slugs,
+ com 37,3% de óleo terciário potencial recuperado.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "SPE_6117"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -4898,19 +4918,7 @@ e menor eficiência de varrido.
  produção de óleo e armazenamento.
 
 \color inherit
- 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "DAI_ET_AL"
-literal "false"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-A distância entre os poços também é determinante:
+ A distância entre os poços também é determinante:
  poços muito próximos resultam em breakthrough precoce de CO₂,
  maior reciclo de gás e menor armazenamento líquido,
  enquanto distâncias muito grandes reduzem a eficiência de recuperação.
@@ -4928,32 +4936,120 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-opm
+
+\color black
+Após a revisão de diversos trabalhos que exploraram diferentes abordagens de simulação para processos de injeção de CO₂ e recuperação avançada de petróleo,
+ é importante destacar o artigo de 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ssrn"
+literal "false"
+
+\end_inset
+
+
+\color black
+.
+ Ele apresenta a demonstração e validação do simulador OPM Flow para aplicações de CO₂-EOR,
+ 
+\color inherit
+um software gratuito e de código aberto
+\color black
+ baseado no modelo miscível simplificado black-oil estendido de 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+,
+
+\color black
+ que será utilizado neste trabalho
+\color inherit
+.
+ Para isso,
+ os resultados obtidos com o OPM foram comparados com os de simulações realizadas a partir de um modelo composicional completo implementado no Eclipse,
+ software comercial amplamente utilizado pela indústria.
 \end_layout
 
 \begin_layout Standard
 
-\color magenta
-- O simulador é implementado como parte da iniciativa Open Porous Media (OPM).
- O objetivo da OPM é fornecer uma plataforma comum para o desenvolvimento de ferramentas de simulação de código aberto aplicadas a meios porosos.
- Um modelo de desenvolvimento aberto melhora a colaboração,
- permite a adaptação específica de modelos para diferentes aplicações e o uso de softwares existentes para adaptação eficiente ao hardware moderno,
- apoiando assim o objetivo geral de um simulador preciso,
- eficiente e utilizável.
- Como o código é aberto para que qualquer pessoa teste em seus próprios problemas,
- erros na implementação são mais facilmente identificados e corrigidos.
+\color black
+Um estudo de caso no campo Norne,
+ no Mar do Norte,
+ Noruega,
+ foi aplicado usando um conjunto de 100 cenários do modelo com o fim de representar incertezas geológicas.
+ Foram comparados cenários de injeção de gás de formação versus injeção de CO₂,
+ avaliando produção de óleo,
+ tempos de simulação e armazenamento de CO₂.
+ O simulador mostrou excelente desempenho e robustez,
+ rodando os 100 modelos em cerca de 51 horas,
+ contra 251 horas do Eclipse,
+ permitindo otimização robusta e tomada de decisão mais confiável,
+ já que considera múltiplas realizações do reservatório.
  Além disso,
- novos modelos mais precisos desenvolvidos por pesquisadores podem ser testados e implementados sem depender de fornecedores comerciais,
- o que facilita a implementação mais rápida de novas tecnologias.
- O desempenho do simulador se beneficia do desenvolvimento aberto na medida em que novos métodos e adaptações ao hardware moderno podem ser incorporados a partir de outros projetos abertos sem a necessidade de reimplementação completa.
- O resultado é um simulador eficiente que utiliza arquiteturas modernas de hardware,
- como múltiplos núcleos e vetorização.
- O simulador em si é projetado como um substituto direto para simuladores comerciais,
- permitindo estudos de CO₂-EOR em fluxos de trabalho já existentes das empresas de petróleo,
- usando ferramentas comerciais padrão tanto para pré- quanto para pós-processamento.
- Um trabalho significativo foi realizado para suportar funcionalidades utilizadas em modelagem de reservatórios.
- Uma visão completa dos recursos suportados está disponível em nosso manual,
- acessível através da página web [ (ssrn)
+ o OPM Flow demonstrou consistência nos resultados e capacidade de representar adequadamente os mecanismos de miscibilidade por meio do modelo black-oil estendido.
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ssrn"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O OPM Flow é um simulador numérico de reservatórios de código aberto,
+ desenvolvido pela Open Porous Media (OPM) em colaboração com instituições como Equinor,
+ SINTEF,
+ NORCE e universidades europeias.
+ A OPM foi criada em 2009 com o objetivo de promover inovação aberta e garantir a reprodutibilidade em pesquisas de simulação de fluxo em meios porosos.
+ O simulador é uma plataforma de prototipagem e pesquisa de novos métodos computacionais e de novos modelos,
+ integrando cenários realistas e relevantes para a indústria.
+ Ele totalmente implícito,
+ baseado no modelo black-oil,
+ incluindo também conjuntos de dados abertos que facilitam validações de métodos computacionais e modelos matemáticos,
+ testes e comparações.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "OPMflowmanual"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Dentre os cenários de injeção presentes encontram-se a injeção miscível de gases como CO₂ e nitrogênio,
+ possuindo módulos específicos para representar propriedades de mistura e dissolução em salmouras,
+ processos químicos como injeção de polímeros e solventes,
+ métodos térmicos,
+ métodos experimentais como formação de espuma ou precipitação induzida por microrganismos,
+ e entre outros.
+ Sua compatibilidade com modelos padrão da indústria permite o processamento dos resultados tanto em softwares comerciais,
+ como o Eclipse,
+ quanto na ferramenta de pós-processamento própria,
+ o OPM ResInsight.
+ Esta última será a ferramenta utilizada nesta pesquisa.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "OPMflowmanual"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
