@@ -2586,12 +2586,6 @@ Armazenamento Geológico de CO₂ em Reservatórios de Petróleo
 
 \begin_layout Standard
 
-\color orange
-ESCRITA AQUI ABAIXO
-\end_layout
-
-\begin_layout Standard
-
 \color black
 Por centenas de milhões de anos,
  o aprisionamento de dióxido de carbônico na crosta superior da Terra ocorre de forma natural,
@@ -2737,34 +2731,6 @@ Por exemplo,
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Fossen_et_al_2020"
-literal "false"
-
-\end_inset
-
- Elas possuem histórico comprovado de projetos bem-sucedidos 
-\color orange
-COLOCAR HISTÓRICO
-\color inherit
-
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Iglesias_2015"
-literal "false"
-
-\end_inset
-
-
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Rockett_2013"
-literal "false"
-
-\end_inset
-
-
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Ciotta_2021"
 literal "false"
 
 \end_inset
@@ -2979,15 +2945,9 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-.
-\end_layout
 
-\begin_layout Standard
-
-\color blue
--Na figura 
-\color inherit
-
+\color black
+Em 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:SimulacaoInjecaoCO2"
@@ -2998,11 +2958,22 @@ nolink "false"
 
 \end_inset
 
+,
+ a figura (a) ilustra um modelo de grade de fácies de um depósito heterogêneo,
+ destacando camadas de baixa permeabilidade e um poço de injeção identificado pela linha vertical na base da grade.
+ Na figura (b),
+ observa-se a distribuição do CO₂ após dois anos de injeção.
+ Nota-se que as zonas de baixa permeabilidade restringem e atrasam o movimento ascendente do gás.
+\color inherit
 
-\color blue
- mostra-se a distribuição simulada de CO₂ injetado em uma formação heterogênea com camadas de baixa permeabilidade que bloqueiam a migração ascendente do CO₂.
- Após dois anos de injeção.
- Note que a distribuição simulada de CO₂ é fortemente influenciada pelas camadas de baixa permeabilidade que bloqueiam e atrasam o movimento ascendente do CO₂ (srccs)
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -3030,10 +3001,10 @@ status open
 
 \begin_layout Plain Layout
 
-\color blue
-Distribuição simulada de CO₂ injetado em uma formação heterogênea com camadas de baixa permeabilidade que bloqueiam a migração ascendente do CO₂.(a) Ilustração de um modelo de grade de fácies de formação heterogênea.
- A localização do poço de injeção é indicada pela linha vertical na parte inferior da grade.(b) Distribuição de CO₂ após dois anos de injeção.
- Note que a distribuição simulada de CO₂ é fortemente influenciada pelas camadas de baixa permeabilidade que bloqueiam e atrasam o movimento ascendente do CO₂.
+\color black
+Representação da simulação de injeção de CO₂:
+ (a) Modelo de grade de fácies com poço de injeção indicado na base pela linha vertical;
+ (b) Distribuição do CO₂ após dois anos de injeção.
 
 \color inherit
  
@@ -3044,6 +3015,14 @@ name "fig:SimulacaoInjecaoCO2"
 \end_inset
 
 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -3057,58 +3036,85 @@ name "fig:SimulacaoInjecaoCO2"
 \end_layout
 
 \begin_layout Standard
-
-\color blue
-- 
-\color black
-Quando o CO₂ é injetado em formações salinas
-\color blue
- que não possuem armadilhas fechadas,
- mas onde os fluidos migram muito lentamente por longas distâncias,
- ele desloca a água salina da formação e migra para cima por flutuabilidade,
- já que é menos denso que a água.
- Ao atingir o topo da formação,
- continua migrando como fase separada até ser aprisionado em armadilhas locais estruturais ou estratigráficas 
-\color black
-ou como saturação residual de CO₂,
- mecanismo chamado de aprisionamento residual
-\color blue
-,
- onde ele é retido como fase imóvel nos poros da formação,
- podendo ser imobilizados até 15–25% do CO₂ em formações típicas.
- Ao final da fase de injeção,
- modelagens sugerem que mais de 60% do CO₂ pode ser aprisionado como saturação residual,
- tornando-o efetivamente imóvel.
- Antes que isso aconteça,
- com o tempo,
- o CO₂ que não é imobilizado pelo aprisionamento residual pode reagir com o fluido in situ para formar ácido carbônico (H₂CO₃ – chamado de 
-\color black
-aprisionamento por solubilidade
-\color blue
-,
- que predomina de dezenas a centenas de anos).
- O CO₂ dissolvido pode eventualmente reagir com minerais do reservatório,
- se uma mineralogia apropriada for encontrada,
- formando espécies iônicas contendo carbono,
- HCO₃⁻ e CO₃²⁻,
- aprisionamento chamado de
-\color black
- iônico
-\color blue
-.
- Simulações em escala de reservatório indicam que até 30% do CO₂ pode se dissolver em décadas,
- e em escala de bacia,
- toda a pluma pode se dissolver em séculos.).
- A posterior decomposição desses minerais pode precipitar novos minerais carbonáticos que fixariam o CO₂ injetado em seu estado mais seguro (aprisionamento mineral – predominante ao longo de milhares a milhões de anos).
- (srccs)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-A dissolução do CO₂ na água da formação pode ser representada pela reação química
-\color inherit
+Nas formações salinas sem armadilhas definidas,
+ o CO₂ injetado percorre longas distâncias,
+ deslocando a água salina.
+ Ele sobe por flutuabilidade por ser menos denso,
+ e,
+ ao alcançar o topo da formação,
+ continua migrando como fase separada até ser aprisionado em armadilhas estruturais,
+ estratigráficas ou como saturação residual.
+ Se o CO₂ fica aprisionado de forma imóvel nos poros da formação,
+ o mecanismo é chamado de aprisionamento residual.
+ Formações típicas permitem a imobilização de 15 a 25% do gás injetado,
+ e modelagens indicam que mais de 60% pode ser retido sob a forma de saturação residual,
+ assegurando sua imobilidade ao final da injeção.
  
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Com o passar do tempo,
+ o dióxido de carbono que não é imobilizado por esse mecanismo pode ser aprisionado na rocha por solubilidade ao reagir com o fluido presente na formação e gerar ácido carbônico (H₂CO₃).
+ 
+\color black
+À medida que a salinidade e a temperatura dessa água aumentam,
+ a solubilidade do CO₂ na água da formação diminui.
+
+\color inherit
+ A dissolução é rápida quando há compartilhamento do espaço poroso entre fluidos,
+ mas lenta em estruturas fechadas sem circulação de água.
+ Isso ocorre porque a água saturada em CO₂ é mais densa,
+ gerando convecção que acelera o processo.
+ Dependen
+\color black
+do das condições de salinidade e profundidade,
+ entre 20 e 60 kg de CO₂ podem se dissolver por metro cúbico de fluido.
+
+\color inherit
+ Resultados de simulação apontam que em escala de reservatório até 30% do CO₂ pode se dissolver em um período de décadas,
+ enquanto a dissolução completa da pluma,
+ em escala de bacia,
+ pode levar séculos.
+ Uma vez dissolvido,
+ o CO₂ perde a flutuabilidade e deixa de migrar como fase livre,
+ principal benefício desse mecanismo de retenção.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Na presença de mineralogia apropriada,
+ o CO₂ dissolvido 
+\color black
+produz um ácido fraco que pode interagir com minerais carbonáticos e silicatados de cálcio,
+ magnésio e ferro ou com minerais silicatados básicos de sódio e potássio do reservatório,
+ gerando espécies iônicas contendo carbono,
+ como bicarbonato (HCO₃⁻) e carbonato (CO₃²⁻).
+ Esse processo caracteriza caracteriza o aprisionamento iônico.
+ Conforme aponta 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+,
+ a dissolução do CO₂ na água da formação pode ser expressa pela reação química 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "eq:DissolucaoCO2naAgua"
@@ -3119,48 +3125,10 @@ nolink "false"
 
 \end_inset
 
-.
+,
  
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula 
-\begin{equation}
-CO_{2}(g)+H_{2}O\leftrightarrow H_{2}CO_{3}\leftrightarrow HCO_{3}^{-}+H^{+}\leftrightarrow CO_{3}^{2-}+2H^{+}\label{eq:DissolucaoCO2naAgua}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-A solubilidade do CO₂ na água da formação diminui com o aumento da temperatura e da salinidade.
- A dissolução é rápida quando água e CO₂ compartilham o mesmo espaço poroso,
- mas,
- uma vez saturada,
- a taxa passa a ser controlada por difusão e convecção.
- A dissolução é mais lenta em estruturas fechadas sem fluxo de água.
- A água saturada com CO₂ torna-se ligeiramente mais densa,
- o que pode gerar convecção e acelerar a dissolução.
- Dependendo da salinidade e profundidade,
- entre 20–60 kg de CO₂ podem se dissolver em cada m³ de fluido da formação.
- O benefício principal é que,
- uma vez dissolvido,
- o CO₂ deixa de existir como fase separada,
- eliminando as forças de flutuabilidade que o impulsionam para cima.
- Em seguida,
- formam-se espécies iônicas à medida que a rocha se dissolve,
- acompanhadas por aumento do pH.
- O CO₂ dissolvido produz um ácido fraco,
- que reage com minerais silicatados básicos de sódio e potássio ou com minerais carbonáticos e silicatados de cálcio,
- magnésio e ferro,
- formando íons bicarbonato.
- Exemplo de reação
 \color inherit
- em 
+enquanto um exemplo de reação iônica está ilustrado em 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "eq:DissolucaoCO2nosMinerais"
@@ -3176,9 +3144,22 @@ nolink "false"
 \end_layout
 
 \begin_layout Standard
+
+\color black
 \begin_inset Formula 
 \begin{equation}
-3K\text{-feldspato}+2H_{2}O+2CO_{2}\leftrightarrow\text{Muscovita}+6\text{Quartzo}+2K^{+}+2HCO_{3}^{-}\label{eq:DissolucaoCO2nosMinerais}
+CO_{2}(g)+H_{2}O\leftrightarrow H_{2}CO_{3}\leftrightarrow HCO_{3}^{-}+H^{+}\leftrightarrow CO_{3}^{2-}+2H^{+}\label{eq:DissolucaoCO2naAgua}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+{\color{black}3K\text{-feldspato}+2H_{2}O+2CO_{2}\leftrightarrow\text{Muscovita}+6\text{Quartzo}+2K^{+}+2HCO_{3}^{-}}\label{eq:DissolucaoCO2nosMinerais}
 \end{equation}
 
 \end_inset
@@ -3188,44 +3169,48 @@ nolink "false"
 
 \begin_layout Standard
 
-\color blue
-Finalmente,
- uma fração pode ser convertida em minerais carbonáticos estáveis (
 \color black
-aprisionamento mineral
-\color blue
- (reagindo com minerais da formação e da rocha de cobertura para formar carbonatos.)),
- a forma mais permanente de armazenamento geológico.
- A reação do CO₂ dissolvido com minerais pode ser rápida (dias) no caso de alguns carbonatos,
- mas lenta (centenas a milhares de anos) no caso de silicatos.
- A formação de minerais carbonáticos ocorre pela reação contínua dos íons bicarbonato com cálcio,
- magnésio e ferro de minerais como argilas,
- micas,
- cloritas e feldspatos presentes na matriz rochosa.
- Estima-se que,
- em 5000 anos,
- todo o CO₂ injetado no campo de petróleo Weyburn se dissolverá ou será convertido em minerais carbonáticos (Perkins et al.,
- 2005).
- Além disso,
- o caprock e as formações sobrejacentes possuem ainda maior capacidade de mineralização,
- o que é significativo para avaliação de risco de vazamento.
- Outro tipo de fixação ocorre quando o CO₂ é preferencialmente adsorvido em carvão ou folhelhos ricos em matéria orgânica.
- Isso já foi observado em experimentos laboratoriais e em campo (Fenn Big Valley,
- Canadá;
- Bacia San Juan,
- EUA).
- Uma forma distinta de fixação pode ocorrer quando se formam hidratos de CO₂ no fundo oceânico profundo ou em regiões de permafrost.) (srccs)
+A reação contínua dos íons bicarbonato com magnésio,
+ cálcio e ferro de minerais como micas,
+ argilas,
+ feldspatos e cloritas presentes na matriz rochosa pode resultar na formação de novos carbonatos,
+ mecanismo que fixa o CO₂ de forma duradoura.
+ Esse processo,
+ denominado aprisionamento mineral,
+ predomina em escalas de tempo geológicas,
+ de milhares a milhões de anos
+\color inherit
+.
+ Enquanto carbonatos podem reagir rapidamente,
+ em questão de dias,
+ silicatos necessitam de períodos muito mais longos,
+ entre centenas e milhares de anos.
+ 
+\color black
+As estimativas para o campo de petróleo Weyburn apontam que o CO₂ injetado será completamente dissolvido ou transformado em minerais carbonáticos ao longo de 5000 anos.
+ Como a capacidade de mineralização da rocha selante e das formações sobrejacentes é ainda maior,
+ reduz-se o o risco de vazamento.
+
+\color inherit
+ 
+\color black
+Há ainda mecanismos adicionais de aprisionamento,
+ como a adsorção preferencial do gás de injeção em folhelhos ricos em matéria orgânica ou em carvão,
+ e a formação de hidratos de gás carbônico em regiões de permafrost ou em ambientes oceânicos profundos.
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
-
-\color blue
-- Com o tempo,
- o CO₂ torna-se menos móvel devido à ação combinada de múltiplos mecanismos de aprisionamento,
- reduzindo ainda mais o risco de vazamento.
-
-\color inherit
- A figura expressa 
+A figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:CO2Trapping"
@@ -3236,42 +3221,73 @@ nolink "false"
 
 \end_inset
 
-
-\color blue
- o armazenamento as a combination of physical and geochemical trapping.
- The level of security is proportional to distance from the origin.
- Dashed lines are examples of million-year pathways.
- Na figura,
- os cenários A,
- B e C mostram a injeção em armadilhas hidrodinâmicas,
- essencialmente sistemas abertos ao fluxo lateral de fluidos e gás dentro do horizonte de injeção.
- O cenário D representa a injeção em um regime de fluxo fisicamente restrito,
- semelhante ao de muitos reservatórios de petróleo e gás em produção ou já esgotados.
+ ilustra o armazenamento geológico como uma combinação de múltiplos mecanismos geoquímicos e físicos de aprisionamento,
+ onde quanto maior a distância da origem,
+ maior é o nível de segurança na retenção geológica.
+ Com o passar dp tempo,
+ essa combinação reduz a mobilidade do CO₂ e,
+ consequentemente,
+ o risco de vazamento.
+ As linhas tracejadas da figura representam cenários de injeção de CO₂ em escala de milhões de anos,
+ tanto em armadilhas hidrodinâmicas,
+ sistemas abertos ao fluxo lateral de fluidos e gás,
+ quanto em regimes de fluxo restrito,
+ comparáveis aos de reservatórios de petróleo e gás ativos ou esgotados.
  No Cenário A,
- o CO₂ injetado nunca é fisicamente contido lateralmente.
- A pluma de CO₂ migra dentro do horizonte de injeção e é consumida por todos os tipos de mecanismos de aprisionamento geoquímico,
- incluindo a mineralização carbonática.
- O aprisionamento mineral e iônico predominam.
- As proporções de CO₂ armazenadas em cada tipo de aprisionamento dependerão fortemente da mineralogia in situ,
- da estrutura do espaço poroso e da composição da água.
- No Cenário B,
- a migração da pluma de CO₂ é semelhante à do Cenário A,
- mas a mineralogia e a química da água são tais que a reação do CO₂ com os minerais é mínima,
- predominando o aprisionamento por solubilidade e o aprisionamento hidrodinâmico.
- No Cenário C,
- o CO₂ é injetado em uma zona inicialmente semelhante à do Cenário B.
- No entanto,
- durante a migração lateral,
- a pluma de CO₂ entra em uma zona de heterogeneidade física no horizonte de injeção.
- Essa zona pode ser caracterizada por porosidade e permeabilidade variáveis causadas por uma mudança de fácies.
- A mudança de fácies é acompanhada por uma mineralogia mais reativa que provoca uma alteração abrupta no caminho.
- No estado final,
- o aprisionamento iônico e mineral predominam.
- O Cenário D ilustra a injeção de CO₂ em uma zona de fluxo bem restrita mas,
- semelhante ao Cenário B,
- não possui química de fluidos in situ nem mineralogia adequada para o aprisionamento iônico ou mineral.
- A maior parte do CO₂ injetado é aprisionada geoquimicamente via solubilidade e fisicamente via aprisionamento estratigráfico ou estrutural.
- (srccs)
+ observa-se a injeção de CO₂ em armadilhas hidrodinâmicas,
+ resultando em armazenamento por diversos mecanismos geoquímicos,
+ sobretudo mineral e iônico.
+ A mineralogia in situ,
+ a composição da água e a estrutura do espaço poroso determinam significativamente a distribuição do CO₂ entre os diferentes tipos de armazenamento.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O Cenário B se assemelha ao A quanto à migração de gases,
+ também em armadilhas hidrodinâmicas,
+ porém o armazenamento ocorre predominantemente por aprisionamento hidrodinâmico e por solubilidade,
+ em função da química da água e da mineralogia presente.
+ 
+\color black
+Inicialmente,
+ o gás carbônico é injetado 
+\color inherit
+em armadilhas hidrodinâmicas
+\color black
+ no Cenário C em uma zona equivalente à do cenário B,
+ mas,
+ ao migrar lateralmente,
+ a pluma encontra uma área de heterogeneidade física,
+ definida por porosidade e permeabilidade variáveis em função de alterações de fácies.
+
+\color inherit
+ Essas mudanças resultam em uma modificação brusca no caminho,
+ causada pela maior reatividade mineral que a transição de fácies traz,
+ predominando,
+ então,
+ os mecanismos iônico e mineral de aprisionamento.
+ No Cenário D,
+ observa-se a injeção de CO₂ em condições de fluxo restrito.
+ O armazenamento ocorre predominantemente por solubilidade e por aprisionamento físico,
+ seja estratigráfico ou estrutural.
+ De modo semelhante ao Cenário B,
+ não há composição de fluidos nem mineralogia propícia ao aprisionamento iônico ou mineral.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -3316,10 +3332,6 @@ name "fig:CO2Trapping"
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
-FALTOU A DETERMINAÇÃO DA EFICIÊNCIA DO ARMAZENAMENTO.
 \end_layout
 
 \begin_layout Section
