@@ -127,7 +127,8 @@ name "chap:Metodologia"
 \begin_layout Standard
 A metodologia científica aplicada no desenvolvimento deste trabalho é apresentada neste capítulo,
  incluindo informações sobre a classificação da pesquisa,
- instrumentos e dados utilizados e as formas de interpretação e análise.
+ instrumentos e dados utilizados,
+ simulações e as formas de interpretação e análise.
 \end_layout
 
 \begin_layout Section
@@ -156,34 +157,37 @@ name "sec:Classificacao-da-Pesquisa-1"
 \begin_layout Standard
 O tipo de pesquisa pode ser classificado levando-se em consideração diversos aspectos.
  Para este trabalho,
- a classificação será feita a partir de sua finalidade,
+ a classificação foi feita a partir de sua finalidade,
  tipo de modelagem e tipo de análise.
- Quanto ao fim,
- sua natureza é do tipo pesquisa aplicada,
- uma vez que seu foco é empregar conceitos e ferramentas de simulação numérica para resolver um problema prático da engenharia de reservatórios,
- envolvendo a avaliação da injeção de CO₂ como método de RAP e armazenamento geológico de carbono.
 \end_layout
 
 \begin_layout Standard
-O embasamento teórico e metodológico desta engenharia situa-se na área de Engenharia Mecânica,
- área número 30500001 da tabela de Áreas do Conhecimento do CNPq,
- mais especificamente na especialidade de Mecânica dos Fluidos,
- 30501024,
- da subárea de Fenômenos de Transporte,
- 30501008.
- Para a simulação de processos de injeção de gases em reservatórios,
- o estudo do escoamento multifásico em meios porosos é de grande relevância,
- combinando a transferência de massa entre as fases,
- com a dinâmica de fluidos e as interações entre rocha e fluido.
- Tais aspectos são descritos por equações típicas dos estudos de Mecânica dos Fluidos e Fenômenos de Transporte,
- como a equação de conservação de massa,
- momento e energia.
- Assim,
- os fundamentos necessários para compreender,
- modelar e simular o comportamento do dióxido de carbono e dos hidrocarbonetos nos processos de injeção e armazenamento em reservatórios petrolíferos são contemplados por estas áreas.
+Quanto ao fim,
+ sua natureza é do tipo pesquisa aplicada,
+ uma vez que seu foco foi empregar conceitos e ferramentas de simulação numérica para resolver um problema prático da engenharia de reservatórios,
+ envolvendo a avaliação da injeção de CO₂ como método de RAP e armazenamento geológico de carbono.
+ O embasamento teórico e metodológico necessários para compreender,
+ modelar e simular o comportamento do dióxido de carbono e dos hidrocarbonetos nos processos de injeção e armazenamento em reservatórios petrolíferos são contemplados pelas áreas de engenharia de reservatórios,
+ mecânica dos fluidos e termodinâmica,
+ ao tratar da mobilidade relativa,
+ miscibilidade,
+ tensão interfacial e propriedades físico-químicas do CO₂ em condições críticas e supercríticas.
+\end_layout
+
+\begin_layout Standard
+Complementarmente,
+ a petrofísica e a geologia de reservatórios fornecem a base para a análise da heterogeneidade,
+ permeabilidade e eficiência de varrido,
+ enquanto a química aplicada contribui para o entendimento das interações entre fluidos e rocha,
+ como alteração de molhabilidade e uso de polímeros.
+ Esses campos,
+ em conjunto,
+ sustentam a modelagem dos mecanismos de recuperação avançada por injeção de CO₂ e WAG,
+ permitindo avaliar a eficiência de deslocamento,
+ varrido volumétrico e armazenamento de carbono.
  O presente estudo está subordinado,
  também,
- às áreas do conhecimento científico da Engenharia de Petróleo e Ciências ambientais,
+ à área do conhecimento científico de Ciências ambientais,
  ao considerar sua contribuição na diminuição das emissões de carbono e,
  consequentemente,
  na transição energética.
@@ -207,7 +211,7 @@ Quanto às limitações do trabalho,
  o estudo será desenvolvido usando um modelo geológico sintético e simplificado do reservatório,
  ou seja,
  não representa aplicação em um caso real,
- mas sim um caso idealizado que permite a avaliação dos efeitos fundamentais dos processos de simulação.
+ mas sim em um caso idealizado que permite a avaliação dos efeitos fundamentais dos processos de simulação.
  Em adição,
  os efeitos da mudança de composição nas propriedades dos fluidos durante a simulação serão tratados de maneira simplificada através do modelo black oil,
  devido à complexidade envolvida no uso do modelo composicional e da falta de recursos computacionais mais complexos,
@@ -240,7 +244,117 @@ name "sec:ProcedimentosTecnicos"
 \end_layout
 
 \begin_layout Standard
-O
+Esta monografia foi desenvolvida a partir de uma pesquisa bibliográfica direcionada ao tema da recuperação avançada de petróleo por injeção de dióxido de carbono e ao armazenamento geológico de carbono.
+ Inicialmente,
+ foram coletados artigos e publicações que abordam a relevância do tema e os principais mecanismos envolvidos,
+ com destaque para estudos de simulação de reservatórios que tratam da injeção de CO₂ por meio de simplificações.
+ Entre os trabalhos analisados,
+ destacam-se casos da SPE,
+ como 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "SPE_6117"
+literal "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+,
+ além de artigos como 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Agarwal_et_al_2017"
+literal "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "DAI_ET_AL"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Para complementar a bibliografia,
+ foram utilizados livros clássicos da engenharia de reservatórios,
+ como 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+,
+ e publicações sobre captura e armazenamento de carbono,
+ como 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "srccs_2005"
+literal "false"
+
+\end_inset
+
+,
+ que forneceram a base teórica para compreender os fenômenos físicos e químicos relacionados à RAP,
+ ao armazenamento geológico e à simulação da injeção de CO₂.
+\end_layout
+
+\begin_layout Standard
+O processo metodológico foi estruturado nas seguintes fases:
+\end_layout
+
+\begin_layout Itemize
+Coleta de dados:
+ Nesta etapa foi realizada uma busca ampla por artigos científicos e publicações técnicas relacionadas à recuperação avançada de petróleo por CO₂ (RAP-CO₂) e ao armazenamento geológico de carbono (CCS).
+ Foram selecionados trabalhos que tratam de simulações de reservatórios e diferentes padrões de injeção,
+ além de livros e relatórios que fornecem os fundamentos da engenharia de reservatórios e dos fenômenos envolvidos.
+ As referências foram organizadas de forma a construir o embasamento teórico necessário para o desenvolvimento do estudo.
+\end_layout
+
+\begin_layout Itemize
+Definição do reservatório:
+ A partir da análise da bibliografia,
+ foi escolhido um tipo de reservatório representativo para ser modelado.
+ A decisão levou em consideração a relevância prática da técnica no contexto brasileiro.
+\end_layout
+
+\begin_layout Itemize
+Construção do modelo:
+ Busca de dados PVT dos fluidos,
+ propriedades físico-químicas do CO₂ e propriedades das rochas,
+ seguidos da montagem do modelo computacional e realização de testes para validação do caso base.
+\end_layout
+
+\begin_layout Itemize
+Simulações comparativas:
+ Execução de simulações do caso base e aplicação de diferentes esquemas de injeção (injeção contínua,
+ WAG,
+ variações de razão gás-água).
+\end_layout
+
+\begin_layout Itemize
+Análise e discussão dos resultados:
+ Interpretação dos gráficos gerados e comparação entre os modelos,
+ visando identificar as estratégias mais eficientes tanto para a recuperação de óleo quanto para o armazenamento de CO₂.
+\end_layout
+
+\begin_layout Standard
+Assim,
+ a integração entre revisão bibliográfica e simulação computacional conferiu validade metodológica ao trabalho,
+ permitindo examinar de forma fundamentada os diversos métodos de injeção de CO₂ em reservatórios.
 \end_layout
 
 \begin_layout Section
@@ -280,10 +394,10 @@ literal "false"
  ele apresenta cerca de 17,5% d
 \color black
 e CO₂ associado à produção de reservatórios do pré-sal e por isso,
- possui alto potencial de CO₂-EOR,
-
+ possui alto potencial de CO₂-EOR
 \color inherit
- extraídos de bases de dados públicas e referências da literatura técnica.
+.
+ Foram extraídos de bases de dados públicas e referências da literatura técnica.
  Admite-se que estes dados estão corretos e reproduzem de maneira adequada o comportamento das rochas e dos fluidos.
  As curvas de pressão capilar e as propriedades PVT são representativas de um reservatório homogêneo de óleo subsaturado,
  sendo baseadas em informações de trabalhos anteriores.
@@ -352,37 +466,26 @@ name "sec:Intrumentos-1"
 \end_layout
 
 \begin_layout Standard
-Para este trabalho,
+No desenvolvimento desta pesquisa,
  o instrumento utilizado será um software de simulação de reservatórios,
  nomeado de Open Porous Media Flow (OPM Flow).
- Ele é amplamente usado em pesquisas acadêmicas por ser uma alternativa aos softwares utilizados na indústria para a simulação de reservatórios e não favoráveis dado ao elevado custo de sua licença e complexidade,
- como o Eclipse,
- aceitando também entrada de arquivos deste formato.
- O OPM Flow,
+ Ele é amplamente usado em pesquisas acadêmicas por ser uma alternativa aos softwares utilizados na indústria para a simulação de reservatórios,
+ que devido ao elevado custo de licença e complexidade,
+ não são favoráveis.
+ O Eclipse é um exemplo de software industrial,
+ cujos arquivos de entrada são aceitos no OPM Flow.
+ Este,
  em contrapartida,
  é uma ferramenta gratuita,
  de código aberto e de fácil entendimento.
  Para as simulações,
- foi adquirida a versão mais recente do software,
+ foi adquirida a versão mais recente do software no início dos estudos,
  de 2025,
  através do site oficial da OPM:
  https://opm-project.org/.
  Embora se reconheçam limitações em relação à precisão termodinâmica quando comparado a simuladores composicionais comerciais,
  todas as funcionalidades de um simulador black-oil estão integradas a ele,
  não comprometendo a efetividade do projeto e viabilizando o estudo.
- 
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-Como um trabalho científico precisa ser repetido e modelos diferentes de equipamentos podem fazer as coisas de forma diferente;
- é fundamental informar com clareza os dados dos equipamentos utilizados.
- Viabiliza-se desta forma a repetitibilidade do experimento.
-\end_layout
-
-\end_inset
-
-
 \end_layout
 
 \begin_layout Section
@@ -409,9 +512,95 @@ name "sec:Dados-1"
 \end_layout
 
 \begin_layout Standard
-Serão utilizados dados sintéticos,
- desenvolvidos com fundamento em propriedades médias de reservatórios de óleo subsaturado registrados na literatura.
- Eles serão organizados em tabelas,
+O primeiro estágio em uma simulação é o de inicialização.
+ Nele,
+ o modelo computacional é criado a partir da definição de propriedades do sistema fluido/rocha e PVT dos fluidos,
+ da geometria e de diversos outros parâmetros e instruções através de um arquivo de texto,
+ o qual é lido e processado.
+ Esses dados são processados para calcular o volume poroso dos blocos,
+ as suas profundidades,
+ as conexões entre eles e as suas transmissibilidades.
+ A extensão do arquivo é do tipo .DATA,
+ e é divido em sessões de acordo com a sua aplicabilidade.
+ Para este trabalho,
+ fora
+\color black
+m utilizados dados sintéticos,
+ desenvolvidos com fundamento na literatura e em artigos desenvolvidos na linha de pesquisa da simulação da injeção de gás carbônico
+\color inherit
+ em reservatórios.
+\end_layout
+
+\begin_layout Standard
+
+\color black
+Um modelo miscível de quatro componentes do tipo black oil com parâmetro de mistura no simulador de reservatórios,
+ similar ao descrito por 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+,
+
+\color black
+ foi reformulado para representar de forma adequada os fatores que governam a recuperação terciária de óleo por CO₂,
+ tanto no contexto de recuperação avançada quanto de armazenamento de carbono
+\color blue
+.
+\end_layout
+
+\begin_layout Standard
+A primeira sessão do arquivo de texto é a RUNSPEC,
+ onde armazena-se o Título,
+ as dimensões do problema,
+ modelos e fases presentes.
+ 
+\end_layout
+
+\begin_layout Standard
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+ sugeriram valores para o parâmetro de mistura,
+ representado por TLMIXPAR na sessão PROPS de 0.67 para experimentos laboratoriais e 0,33 para estudos de campo.
+ O valor escolhido para as simulações desta pesquisa foram de
+\color black
+ 
+\begin_inset Formula $w=0,6$
+\end_inset
+
+
+\color inherit
+.
+\end_layout
+
+\begin_layout Standard
+.
+\end_layout
+
+\begin_layout Standard
+
+\color black
+em propriedades médias de reservatórios de óleo subsaturado registrados na literatura.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Eles serão organizados em tabelas,
  as quais conterão a porosidade,
  permeabilidade,
  pressão inicial,
@@ -419,209 +608,8 @@ Serão utilizados dados sintéticos,
  Serão realizados casos suficientes para se analisar a sensibilidade dos parâmetros.
 \end_layout
 
-\begin_layout Section
-Experimentos
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Experimentos
-\end_layout
-
-\end_inset
-
-
-\begin_inset CommandInset label
-LatexCommand label
-name "sec:Experimentos-Ensaios-e-Simulacoes-1"
-
-\end_inset
-
-
-\end_layout
-
 \begin_layout Standard
-O modelo adotado para as simulações no OPM Flow será o de um padrão five-spot,
- onde há quatro poços produtores nas extremidades e um injetor no centro.
- Como este padrão é simétrico,
- consegue-se representar o comportamento global do modelo usando somente uma fração dele:
- um poço injetor em uma diagonal e um produtor em outra.
- Três cenários serão avaliados:
-\end_layout
-
-\begin_layout Itemize
-Injeção contínua de água (caso base)
-\end_layout
-
-\begin_layout Itemize
-Injeção contínua de gás carbônico
-\end_layout
-
-\begin_layout Itemize
-Injeção alternada água-gás (WAG)
-\end_layout
-
-\begin_layout Standard
-A análise envolverá a observação dos efeitos de segregação gravitacional,
- eficiência de varrido e retenção de CO₂ em cada caso,
- varrido os períodos de injeção para analisar,
- também,
- o comportamento do sistema.
- Para representar a miscibilidade parcial entre o óleo e o dióxido de carbono,
- serão aplicadas simplificações do modelo de Todd & Longstaff.
-\end_layout
-
-\begin_layout Section
-Estudos Estatísticos
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Estudos Estatísticos
-\end_layout
-
-\end_inset
-
-
-\begin_inset CommandInset label
-LatexCommand label
-name "sec:Estudos-Estatisticos-1"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Os resultados serão avaliados de forma comparativa entre os diferentes casos simulados.
- As variações de óleo recuperado do reservatório e CO₂ armazenado serão analisadas,
- além de curvas de produção acumulada e saturação.
- Serão feitas,
- também,
- comparações gráficas entre os cenários para verificar tendências de melhoria de eficiência.
- Múltiplas simulações serão executadas a fim de garantir repetibilidade,
- e o erro numérico será avaliado pelo comportamento de convergência do simulador.
-\end_layout
-
-\begin_layout Standard
-\begin_inset ERT
-status open
-
-\begin_layout Plain Layout
-
-
-\backslash
-lhead{
-\backslash
-thechapter-Metodologia} 
-\backslash
-rhead{
-\backslash
-thepage} 
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-EM AZUL OQ EU QUERO USAR
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-EM ROSA O QUE EU POSSO USAR
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-EM VERMELHO O QUE VEIO NO MODELO DE TCC.
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-Metodologia:
- Modelos base 2D e 3D,
- formados por um quadrante de um arranjo de 5 poços,
- com uma camada e com três camadas,
- respectivamente.
- No modelo 3D,
- as porosidades e permeabilidades decrescem com a profundidade.
- Modelos com propriedades petrofísicas e PVT similares aos campos brasileiros.
- Hipóteses e simplificações.
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-- No modelo 2D,
- estudar a influência da estratégia de injeção:
- Injeção contínua,
- Injeção alternada com água (WAG) e injeção simultânea (dois poços injetores no mesmo lugar).
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-- No modelo 3D,
- estudar os efeitos da gravidade,
- efeitos da injeção de CO₂ e de água nas camadas de fundo e nas camadas rasas (variações),
- injeção ao longo de toda a completação (CAPICO PASSOU)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
--Several papers in the literature describe past work with CO₂ injection as a tertiary displacement process.
- FALAR UM A UM OQ CADA PAPER FEZ.
- 1- SPE-6117-PA presented experimentalstudies of the miscible CO2 process.
- (spe 6117)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
--A four-component,
- miscible,
- black oil model,
- mixing-parameter reservoir simulator was used to investigate the factors that govern COi tertiary oil recovery for both EOR and CO2 storage.
- Neste trabalho,
- utilizou-se um simulador de reservatório do tipo black oil convencional,
- reformulado para um modelo miscível de quatro componentes com parâmetros de mistura,
- similar to the one described by Todd and Longstaff.
- Essa reformulação permitiu representar de forma adequada tanto eor quanto co2 storage.
- (spe 6117) 
-\end_layout
-
-\begin_layout Standard
-- w (Todd and Longstaff:
- suggested that w= 0.67 for laboratory experiments and w= 0.33 for field studies.) Capico disse que é dificil prevermos isso então vamos usar um padrão,
- de 0.6.
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- O simulador de reservatórios Tnavigator foi utilizado para simular a injeção de CO₂ e a produção de óleo e gás no campo ao longo de 
-\color red
-5
-\color blue
- anos,
- considerando 
-\color red
-2000
-\color blue
- realizações.(dai et al)
+.
 \end_layout
 
 \begin_layout Standard
@@ -735,7 +723,9 @@ formation thicknesses from 15 to 40 ft.
  e nesse trabalho foi dada uma tabela com os ranges e valores escolhidos.
  (DAI ET AL) -
 \color black
- fazer a tabela para 3 camadas,
+ 
+\color blue
+fazer a tabela para 3 camadas,
  com os valores de phi,
  kx,
  kz,
@@ -745,16 +735,22 @@ formation thicknesses from 15 to 40 ft.
 \end_layout
 
 \begin_layout Standard
+
+\color blue
 DADOS ESCOLHIDOS:
 \end_layout
 
 \begin_layout Standard
+
+\color blue
 - Com porosidade decrescrente da camada do topo para a da base,
  de 0,25 ,
  0,20 e 0,15.
 \end_layout
 
 \begin_layout Standard
+
+\color blue
 - Com permeabilidade decrescrente da camada do topo para a da base,
  de 3000,
  2000,
@@ -762,8 +758,38 @@ DADOS ESCOLHIDOS:
 \end_layout
 
 \begin_layout Standard
+
+\color blue
 - Os dados da Water saturation functions --k relativa da agua com o óleo,
- Gas saturation functions e oil saturation functions foram coletados na literatura.
+ e oil saturation functions foram coletados na literatura (dados da tabela do ceia).
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+-as curvas de Krgo em função de Sg utilizadas foram as do spe 5 case 2:
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "spe5"
+literal "false"
+
+\end_inset
+
+,
+ que foi um estudo feito para avaliar a eficiência de diferentes simuladores de injeção miscível (modelos de quatro componentes e modelos composicionais completos) em condições variadas de pressão e miscibilidade.
+ Onde foram definidos três cenários de injeção WAG (Water Alternating Gas) em um reservatório hipotético de óleo volátil com pressão mantida acima da pressão mínima de miscibilidade durante toda a simulação.
+ A motivação era entender em quais situações cada tipo de simulador representava melhor o comportamento real do reservatório,
+ já que na prática a escolha do modelo muitas vezes dependia de tempo,
+ custo ou disponibilidade de dados,
+ e não de critérios técnicos claros.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- -- PVT properties of the solvent.
+ Pure CO2 - properties from miniREFPROP
 \end_layout
 
 \begin_layout Standard
@@ -772,7 +798,7 @@ DADOS ESCOLHIDOS:
 - Além das propriedades PVT padrão do CO₂ puro,
  como densidade e viscosidade,
  precisamos fornecer ao simulador dados sobre a miscibilidade do CO₂ na fase óleo em função da pressão e da fração de CO₂.
- (ssrn)
+ (ssrn) -- suggested in the appendix of Todd & Longstaff (1972)
 \end_layout
 
 \begin_layout Standard
@@ -786,7 +812,9 @@ DADOS ESCOLHIDOS:
 
 \color blue
 -It was assumed in this study that the reservoir was maintained above the miscibility pressure of the reservoir crude oil and CO.
- óleo subsaturado.
+ óleo subsaturado (gás todo dissolvido no óleo,
+ a qualquer pressão acima da pressão de bolha,
+ temos somente fase oleica).
  (spe 6117)
 \end_layout
 
@@ -799,11 +827,19 @@ DADOS ESCOLHIDOS:
 \end_layout
 
 \begin_layout Standard
+
+\color blue
 COLOCAR PNG DO SIMULADOR DAS TABELAS DE PERMEABILIDADE 2D E POROSIDADE E PERMEABILIDADE 3D
 \end_layout
 
 \begin_layout Standard
-- As tabelas PVT foram retiradas de 
+
+\color blue
+- As tabelas PVT (P,
+ Bo,
+ mu_o,
+ RS,
+ Bg) foram retiradas de 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Mello2015_TESE"
@@ -812,15 +848,191 @@ literal "false"
 \end_inset
 
 ,
- uma vez que se trata de FALAR DOQ SE TRATA
+ uma vez que se trata de FALAR DOQ SE TRATA...
+ MAS NÃO TINHA A VISCOSIDADE DO GÁS mu_g.
+ 
 \end_layout
 
 \begin_layout Standard
-- 
+
+\color blue
+- Para o mu_g,
+ que nao foi dado na tesde de mello:
+ Em 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "EliasJunior2015"
+literal "false"
+
+\end_inset
+
+ achei a massa especifica do gás na condição padrão e com isso determinei a massa molecular equivalente.
+ Com rho e Ma e a temperatura,
+ gerei a viscosidade com a correlação de lee,
+ gonzalez e eakin 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+.
+ usei o rho que aparece na pagina 71 da tese de 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "EliasJunior2015"
+literal "false"
+
+\end_inset
+
+ e a temperatura de 96 Celcius.
+ rho_STD = 0.0011733 g/cm3,
+ então Ma = 27.5
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+p (psia) rho (g/cm3) mu_g (cp)
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+9000,0 0,3961 0,0714
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+7500,0 0,3735 0,0585 
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+6000,0 0,3468 0,0475
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+5403,6 0,3321 0,0423
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+4977,0 0,3205 0,0385
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+4266,0 0,2962 0,0320
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+3555,0 0,2685 0,0266
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+2844,0 0,2333 0,0218
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+2133,0 0,1888 0,0182
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+1422,0 0,1322 0,0156
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+711,0 0,0667 0,0142
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- o rho da segunda coluna gerei com a equação de estado do gás real e um Z obtido de correlação de Kareem,
+ Iwalewa and Al-Marhoun (2016),
+ New explicit correlation for the 
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+% compressibility factor of natural gas:
+ linearized z-factor isotherms,
+ 
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+% Journal of Petroleum Exploration and Production Technology,
+ Volume 6,
+ 
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+% Issue 3,
+ pp 481–492
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+mas voce não vai precisar desse rho ou do Z no simulador.
+ para voce servem apenas p,
+ Bg (da tese) e a viscosidade
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+% Lee,
+ A.
+ L.,
+ Gonzalez,
+ M.
+ H.,
+ and Eakin,
+ B.
+ E.,
+ The Viscosity of Natural
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+% Gases,
+ JPT,
+ August 1966,
+ pp.
+ 997–1000.
+\end_layout
+
+\begin_layout Standard
+
 \color blue
 -It was assumed in this study that the reservoir was maintained above the miscibility pressure of the reservoir crude oil and CO.
  óleo subsaturado.
- (spe 6117)
+ (spe 6117) - Inicialmente saturado com óleo subsaturado e água irredutível.
 \end_layout
 
 \begin_layout Standard
@@ -837,6 +1049,8 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+
+\color blue
 A grade computacional,
  incluindo o posicionamento dos poços,
  é mostrada na Figura ...
@@ -844,12 +1058,430 @@ A grade computacional,
 \end_layout
 
 \begin_layout Standard
+
+\color blue
 - Os poços injetores de água,
  INJ-W,
  e de solvente,
  INJ-S foram colocados um em cima do outro em uma das extremidades do quadrante de simulação,
- enquanto o produtor PRODUCER foi colocado na outra.
- As configurações de completação dos poços,
+ enquanto o produtor PRODUCER foi colocado na outra,
+ todos poços verticais.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Para as simulações trabalharemos com um caso base com injeção de água continuamente,
+ WAG...
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+- Todas as simulações serão feitas começando do dia 1 'JAN' 2026 e com duração de 10 anos,
+ com injeção equivalente a duas vezes o Hidrocarbon Pore Volume (2 x HCPV).
+ Esse critério significa que o volume acumulado de fluido injetado será duas vezes maior que o volume inicial de hidrocarbonetos contido nos poros da rocha.
+ Este valor pode ser descoberto,
+ barris de reservatório,
+ ao abrir o arquivo .EGRID e,
+ no property editor,
+ em Static,
+ marcar PORV e ver em cada bloco o volume total contido nos poros para cada bloco de cada camada,
+ realizar a soma de todos esses valores e retirar o volume da água irredutível,
+ multiplicando por (1-Siw) => (400*78622.6) + (400*62898.1) + (400*47173.6) = 75.077.720 rb * (1 - 0,27) = 
+\series bold
+54.806.735,6 rb
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+A injeção de um mesmo volume em todos os casos será garatida pela alteração da vazão entre os casos,
+ dado pela equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:vazaoSimulacao"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ onde q é a vazão de injeção,
+ em rb/d e t o tempo total de injeção em dias.
+ Ou seja,
+ o método de controle do poço se dá por vazão total em condição de reservatório,
+ representado pelo quarto argumento de WCONINJE (cntl = RESV).
+ A vazão de injeção no reservatório é o alvo e a restrição é a pressão de fundo (bottom hole pressure - BHP).
+ A pressão de fundo de restição foi definida como 150% da pressão inicial.
+ Dessa forma,
+ o simulador busca manter a vazão-alvo de injeção,
+ mas limita a operação caso a pressão de fundo ultrapasse o valor estipulado,
+ evitando cenários não realistas de sobrepressão e assegurando que o critério de injeção de 2 × HCPV seja atingido dentro de condições operacionais plausíveis.
+ Como a pressão inicial escolhida foi de (6000 psia) em 'EQUIL' na sessão 'SOLUTION',
+ o valor de BHP foi de 9000 psi.
+ 
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+2 HCPV não funcionou e nem 1 HCPV.
+ Para ter certeza de quanto injetar em VP durante os 10 anos,
+ veja no livro do grafico de Caudle do rosa,
+ dado pela M x Efici
+\begin_inset Quotes erd
+\end_inset
+
+encia de Varrido Horizontal,
+ onde com a razão de mobilidades M da para antecipar este valor no momento da irrupção de água.
+ Por exemplo,
+ para M = 1 a irrupção ocorre em 0.7*VP injetados.
+ Não precisaria injetar nem um vp que a agua já seria produzida.
+ Acredito que seu óleo seja leve,
+ então vai precisar um pouco mais.
+ A ideia é que nos 10 anos voce tenha uma produção sem quantidades significativas de água e ao mesmo tempo uma vazão de óleo boa.
+ No nosso caso,
+ M foi calculado na pressão inicial de 6000psi,
+ resultando em M=0,4089859.
+ Pelo gráfico,
+ em M = 0,4,
+ subindo até interceptar a linha de breakthrough,
+ vemos que ela cruza aproximadamente em 𝑉𝑖/𝑉𝐷𝐿 ≈ 0,875.
+ Isso significa que,
+ quando a água injetada atinge cerca de 87,5% do volume deslocável,
+ começa a ser produzida no poço,
+ ou seja,
+ é o ponto de irrupção.
+ Podemos,
+ então,
+ injetar até cerca de 0,85 × V_DL antes da irrupção,
+ mas para evitar que ela aconteça nos 10 anos de simulação,
+ injetaremos um volume ligeiramente menor,
+ por exemplo 0,8 × V_DL,
+ e dividiremos por 10 para obter a vazão de injeção anual.
+ Depois,
+ ajustaremos a pressão de fundo do produtor para manter uma vazão de produção compatível com esse regime.
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+O gráfico de Caudle (1968 - pag 691 rosa),
+ mostra a relação entre a razão de mobilidades (Mobility Ratio,
+ M) e a razão de condutividade (Conductivity Ratio) em um padrão de injeção tipo five\SpecialChar nobreakdash
+spot.
+ O objetivo é prever o momento da irrupção de água (breakthrough) e ajustar a vazão de injeção para que o deslocamento seja eficiente.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+\begin_inset Formula 
+\begin{equation}
+q=\frac{2HCPV}{t}\label{eq:vazaoSimulacao}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+Em todos os casos,
+ o controle do poço produtor será por controle por pressão de fundo.
+ Como iremos comparar cenários mantendo a injeção constante,
+ controlar o poço desta forma,
+ em vez de impor uma vazão fixa no produtor,
+ permite que a produção responda às condições do reservatório,
+ sendo uma consequência física do escoamento,
+ da mobilidade,
+ da pressão e da heterogeneidade,
+ o que é especialmente relevante em CO₂ contínuo e WAG,
+ onde canalização,
+ breakthrough de gás,
+ corte de água e capacidade de armazenamento variam bastante entre os casos.
+ Essa leitura é compatível com a literatura de simulação e com a própria lógica de controle de poços em simuladores.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Liu_et_al"
+literal "false"
+
+\end_inset
+
+,
+ por exemplo,
+ simularam diferentes estratégias de desenvolvimento para reservatórios de óleo ultrabaixa permeabilidade.
+ Neles,
+ a produção típica por energia natural perde eficiência devido ao gradiente de pressão de limiar e à sensibilidade à tensão da rocha,
+ resultando em declínio rápido da vazão produtiva após o fraturamento inicial.
+ Assim,
+ eles compararam a produção tradicional por depleção natural com novos modelos de produção controlados via BHP,
+ e reportaram que reduzir a BHP favoreceu a recuperação e que o modelo com controle por BHP apresentou a maior recuperação,
+ superando a depleção em 7,404%.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Deng_et_al_2024"
+literal "false"
+
+\end_inset
+
+,
+ avaliaram múltiplos cenários de injeção e produção em um reservatório de baixa permeabilidade sensível à água,
+ considerando explicitamente a pressão de fundo dos poços produtores como uma das variáveis de controle do sistema.
+ Os resultados mostram que o desempenho ótimo está associado a condições específicas de BHP,
+ que,
+ em conjunto com os demais parâmetros,
+ maximizam a recuperação e melhoram o controle da canalização de CO₂.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+O método de controle do poço produtor por pressão de fundo no simulador é representado pelo terceiro argumento de WCONPROD (ctrl mode = BHP).
+ A pressão de fundo alvo foi 4500psi,
+ definida como 75% da pressão inicial.
+ 
+\end_layout
+
+\begin_layout Section
+Experimentos
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Experimentos
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Experimentos-Ensaios-e-Simulacoes-1"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O modelo adotado para as simulações no OPM Flow será o de um padrão five-spot,
+ onde há quatro poços produtores nas extremidades e um injetor no centro.
+ Como este padrão é simétrico,
+ consegue-se representar o comportamento global do modelo usando somente uma fração dele:
+ um poço injetor em uma diagonal e um produtor em outra.
+ Três cenários serão avaliados:
+\end_layout
+
+\begin_layout Itemize
+Injeção contínua de água (caso base)
+\end_layout
+
+\begin_layout Itemize
+Injeção contínua de gás carbônico
+\end_layout
+
+\begin_layout Itemize
+Injeção alternada água-gás (WAG)
+\end_layout
+
+\begin_layout Standard
+A análise envolverá a observação dos efeitos de segregação gravitacional,
+ eficiência de varrido e retenção de CO₂ em cada caso,
+ varrido os períodos de injeção para analisar,
+ também,
+ o comportamento do sistema.
+ Para representar a miscibilidade parcial entre o óleo e o dióxido de carbono,
+ serão aplicadas simplificações do modelo de Todd & Longstaff.
+\end_layout
+
+\begin_layout Section
+Estudos Estatísticos
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Estudos Estatísticos
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Estudos-Estatisticos-1"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Os resultados serão avaliados de forma comparativa entre os diferentes casos simulados.
+ As variações de óleo recuperado do reservatório e CO₂ armazenado serão analisadas,
+ além de curvas de produção acumulada e saturação.
+ Serão feitas,
+ também,
+ comparações gráficas entre os cenários para verificar tendências de melhoria de eficiência.
+ Múltiplas simulações serão executadas a fim de garantir repetibilidade,
+ e o erro numérico será avaliado pelo comportamento de convergência do simulador.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lhead{
+\backslash
+thechapter-Metodologia} 
+\backslash
+rhead{
+\backslash
+thepage} 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+* Durante o processo deve 
+\color orange
+monitorar a RGO e o corte de água 
+\color inherit
+(VER COMO ISSO FOI FEITO EM ARGAWAL) e estabelecer um limite para parar a simulação.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+0 - CASO BASE:
+\end_layout
+
+\begin_layout Standard
+As configurações de completação dos poços se deram conforme figura COLOCAR FIGURA DO OPM COM AS COMPLETAÇÕES APENAS,
+ onde para o INJ-W todas as camadas foram completadas e para o produtor,
+ também.
+\end_layout
+
+\begin_layout Standard
+
+\color black
+\begin_inset Formula 
+\begin{equation}
+q=\frac{2HCPV}{t}=\frac{2HCPV}{3652}=\frac{2*54.806.735,6}{3652}=30.014,6416[rb/d]\label{eq:vazaoSimulacao-1}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color black
+\begin_inset Formula 
+\begin{equation}
+q=\frac{0,8HCPV}{t}=\frac{0,8HCPV}{3652}=\frac{0,8*54.806.735,6}{3652}=12.005,8566[rb/d]\label{eq:vazaoSimulacao-1-1}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+1 - INJ CONTINUA DE CO2:
+\end_layout
+
+\begin_layout Standard
+As configurações de completação dos poços se deram conforme figura COLOCAR FIGURA DO OPM COM AS COMPLETAÇÕES APENAS,
+ onde para o INJ-S todas as camadas foram completadas e para o produtor,
+ também.
+\end_layout
+
+\begin_layout Standard
+
+\color black
+\begin_inset Formula 
+\begin{equation}
+q=\frac{2HCPV}{t}\label{eq:vazaoSimulacao-2}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+2 - INJ WAG 1:1
+\series default
+\color black
+
+\begin_inset Formula 
+\begin{equation}
+q_{W}=\frac{HCPV}{t}\label{eq:vazaoSimulacao-3}
+\end{equation}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{equation}
+q_{S}=\frac{HCPV}{t}\label{eq:vazaoSimulacao-4}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+2.1 - INJ WAG 1:1 - TODAS AS CAMADAS
+\end_layout
+
+\begin_layout Standard
+As configurações de completação dos poços se deram conforme figura COLOCAR FIGURA DO OPM COM AS COMPLETAÇÕES APENAS,
+ onde para o INJ-W e o INJ-S todas as camadas foram completadas e para o produtor,
+ também.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+2.2 - INJ WAG 1:1 - GAS EM BAIXO E W EM CIMA
+\end_layout
+
+\begin_layout Standard
+- As configurações de completação dos poços,
  todos verticais,
  se deram conforme figura COLOCAR FIGURA DO OPM COM AS COMPLETAÇÕES APENAS,
  onde para o INJ-S se completaram as duas últimas camadas,
@@ -858,7 +1490,26 @@ A grade computacional,
 \end_layout
 
 \begin_layout Standard
-- 20 anos de simulação a partir de 1 'JAN' 2026 
+
+\series bold
+2.3 - INJ WAG 1:1 - W EM BAIXO E S EM CIMA
+\end_layout
+
+\begin_layout Standard
+- As configurações de completação dos poços,
+ todos verticais,
+ se deram conforme figura COLOCAR FIGURA DO OPM COM AS COMPLETAÇÕES APENAS,
+ onde para o INJ-S se completaram as duas primeiras camadas,
+ para o INJ-W as duas últimas e para o produtor,
+ todas as camadas.
+\end_layout
+
+\begin_layout Standard
+- Na injeção simultanea e WAG tambem pode ser comparada a injeção ao longo de todas a espessura,
+ com a injeção do gás nas duas camadas inferiores e da água nas duas superiores e viceversa.
+ nestes casos pode criar tres regioes,
+ uma por cada camada,
+ e analisar o problema camada por camada e como um todo.
 \end_layout
 
 \begin_layout Standard
@@ -886,6 +1537,66 @@ A grade computacional,
 
 \begin_layout Standard
 
+\series bold
+3 - INJ WAG 2:1 - TODAS AS CAMADAS
+\end_layout
+
+\begin_layout Standard
+As configurações de completação dos poços se deram conforme figura COLOCAR FIGURA DO OPM COM AS COMPLETAÇÕES APENAS,
+ onde para o INJ-W e o INJ-S todas as camadas foram completadas e para o produtor,
+ também.
+\color black
+
+\begin_inset Formula 
+\begin{equation}
+q_{W}=\frac{4HCPV}{3t}\label{eq:vazaoSimulacao-3-1}
+\end{equation}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{equation}
+q_{S}=\frac{2CPV}{3}\label{eq:vazaoSimulacao-4-1}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+4 - INJ WAG 1:2 - TODAS AS CAMADAS
+\end_layout
+
+\begin_layout Standard
+As configurações de completação dos poços se deram conforme figura COLOCAR FIGURA DO OPM COM AS COMPLETAÇÕES APENAS,
+ onde para o INJ-W e o INJ-S todas as camadas foram completadas e para o produtor,
+ também.
+\color black
+
+\begin_inset Formula 
+\begin{equation}
+q_{W}=\frac{2HCPV}{3t}\label{eq:vazaoSimulacao-3-1-1}
+\end{equation}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{equation}
+q_{S}=\frac{4CPV}{3}\label{eq:vazaoSimulacao-4-1-1}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
 \color blue
 -Os aspectos usados para comparar os processos terciários de recuperação de óleo com CO₂ foram:
  
@@ -905,6 +1616,12 @@ A grade computacional,
 .
 \color magenta
 (spe 6117)
+\end_layout
+
+\begin_layout Standard
+-Assumindo que não temos nenhuma restrição em relação à disponibilidade de CO2 ou de água para injetar,
+ os critérios de comparação entre os casos podem ser o volume poroso total injetado.
+ 
 \end_layout
 
 \begin_layout Standard
@@ -1028,6 +1745,38 @@ Métodos de Recuperação Avançada de Petróleo por injeção de CO₂.
 \end_layout
 
 \begin_layout Standard
+- 
+\color orange
+Metodologia:
+ Modelos base 2D e 3D,
+ formados por um quadrante de um arranjo de 5 poços,
+ com uma camada e com três camadas,
+ respectivamente.
+ No modelo 3D,
+ as porosidades e permeabilidades decrescem com a profundidade.
+ Modelos com propriedades petrofísicas e PVT similares aos campos brasileiros.
+ Hipóteses e simplificações.
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+- No modelo 2D,
+ estudar a influência da estratégia de injeção:
+ Injeção contínua,
+ Injeção alternada com água (WAG) e injeção simultânea (dois poços injetores no mesmo lugar).
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+- No modelo 3D,
+ estudar os efeitos da gravidade,
+ efeitos da injeção de CO₂ e de água nas camadas de fundo e nas camadas rasas (variações),
+ injeção ao longo de toda a completação (CAPICO PASSOU)
+\end_layout
+
+\begin_layout Standard
 POSSIVEIS CONCLUSOES
 \end_layout
 
@@ -1038,1894 +1787,6 @@ POSSIVEIS CONCLUSOES
  All thenumbers are expressed in terms of original oil in place.
  This table shows that the total recovery from the setwosteps is not significantly affected by the variation in parametersgiven here (caso o oleo recuperado seja muito similar em todos os casos).
  (spe 6117)
-\end_layout
-
-\begin_layout Standard
--
-\end_layout
-
-\begin_layout Standard
-
-\color red
-Apresenta-se neste capítulo a metodologia científica a ser utilizada no desenvolvimento deste trabalho.
- Inclui-se informações sobre a motivação para o tema,
- classificação da pesquisa (área da pesquisa),
- intrumentos utilizados (materiais,
- equipamentos,
- softwares),
- dados/amostras,
- experimentos/ensaios/simulações e formas de análise e interpretação,
- incluindo estudos estatísticos.
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Descreva de forma objetiva a metodologia do trabalho a ser desenvolvido,
- a sequência científica,
- de forma que outros autores possam reproduzir seu trabalho.
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-O objetivo deste capítulo é:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-Indicar a motivação para o tema;
- a classificação da pesquisa;
- o método utilizado,
- a área e sub-área de concentração.
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Descrever hipóteses,
- pressupostos,
- variáveis.
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Anunciar as ideias mestras adotadas e o plano de trabalho seguido.
- Pode ser em forma de indagação.
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Instrumentos:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-Materiais:
- Como foram obtidos/selecionados,
- classificados (ex:
- artigos/livros/manuais).
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Equipamentos:
- Listar equipamentos,
- fabricantes,
- modelos,
- série.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Softwares:
- Listar softwares utilizados,
- sites,
- versões.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Dados/Amostras:
- Indicar a origem dos dados/amostras,
- como foram/serão obtidos,
- como serão organizados e usados nos processos,
- como serão analisados.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Descrever a ordem em que experimentos,
- ensaios e simulações serão realizados.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Estudos estatísticos,
- testes e validações:
- Indicar como os resultados serão processados e analisados.
- Comparação com a bibliografia.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Note que todas estas informações esclarecem aos outros e ao próprio autor o caminho a ser seguido.
- Lembrando sempre que num trabalho científico um caminho é uma guia e não um dogma.
- Ao longo do caminho o autor pode identificar problemas e repensar a sequência.
-\end_layout
-
-\begin_layout Section
-
-\color red
-Motivação Para o Tema
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Motivação Para o Tema
-\end_layout
-
-\end_inset
-
-
-\begin_inset CommandInset label
-LatexCommand label
-name "sec:Motivacao-Para-o-Tema"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Envolvimento anterior do graduando/mestrando/doutorando com o tema:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-Conhecimentos adquiridos nas disciplinas;
- lista das disciplinas feitas.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Trabalhos que já fez e que estão relacionados ao tema.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-A ideia aqui é mostrar que você tem domínio dos conhecimentos necessários ao desenvolvimento do trabalho.
- Muitas vezes o orientador pode achar que você domina algo que na verdade não domina e isto pode gerar confusões e atrasos.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Fonte de interesse atual pelo tema:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-Discussões com o orientador dos processos físicos envolvidos,
- realização de exercícios preliminares sobre o assunto.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-A ideia é identificar se,
- de fato,
- você tem interesse pelo tema.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Facilidades pessoais do aluno para a abordagem do tema:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-Facilidade no estudo dos conceitos matemáticos/físicos/químicos envolvidos no processo.
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Facilidade na aplicação dos processos com a utilização de simulação no computador.
- Prática no uso de programas de computador.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Facilidade no uso dos equipamentos experimentais.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-A ideia aqui é ter a certeza de que já conhece/domina e tem facilidade com as atividades de rotina.
- Note que se você não domina uma ferramenta matemática,
- um software ou um equipamento,
- isto não o impede de fazer o trabalho,
- basta correr atrás,
- aprender o necessário.
- Mas esta informação é fundamental para definir o cronograma das atividades;
- por exemplo,
- se não souber usar um equipamento de laboratório,
- uma das atividades será ir até um local onde tenha o equipamento e fazer o treinamento necessário.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Dificuldades atuais do aluno que podem ser minoradas a partir do trabalho:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-Dificuldades no trato de língua inglesa;
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Necessidade de ampliar conhecimentos em matemática/física/química...
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Não saber programar;
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Não saber usar corretamente/adequadamente/com eficiência equipamentos experimentais.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Ampliação do conhecimento de alguns conceitos envolvidos no processo.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Usos futuros do conhecimento na área em estudo por parte do aluno:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-Elaboração de softwares aplicativos considerando os conceitos analisados.
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Como tema base para a realização de mestrado/doutorado.
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Análise de outros materiais/equipamentos/sistemas considerando o mesmo processo metodológico.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Estudo e aperfeiçoamento das variáveis envolvidas.
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Formulação de processo de cálculo simplificado para a aplicação dos conceitos apresentados.
- Isto ocorre em trabalhos mais tecnológicos,
- em que ocorrem simplificações no problema e adotam-se procedimentos mais práticos.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-A ideia aqui é mostrar,
- de forma clara,
- que aquilo que esta sendo estudado trará benefícios ao aluno que vão além do aprendizado do método científico e do trabalho em sí;
- o que estudou e aprendeu poderá ser usado/aplicado em outras situações.
-\end_layout
-
-\end_deeper
-\begin_layout Section
-
-\color red
-Classificação da Pesquisa
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Classificação da Pesquisa
-\end_layout
-
-\end_inset
-
-
-\begin_inset CommandInset label
-LatexCommand label
-name "sec:Classificacao-da-Pesquisa"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color red
-Podemos classificar o tipo de pesquisa sob diferentes aspectos,
- a seguir,
- fazemos a classificação deste trabalho quanto ao fim,
- quando ao tipo de modelagem e quanto ao tipo de análise.
-\end_layout
-
-\begin_layout Subsection
-
-\color red
-Quanto ao fim,
- área,
- sub-área,
- tema específico e disciplinas relacionadas
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Quanto ao fim:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-Pura
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Aplicada
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Área e sub-área de estudo:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-indique a área e sub-área da pesquisa,
- tome como base a definição das áreas de pesquisa do CNPq.
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-Dica:
- entre no seu curriculun lattes e cadastre seu trabalho,
- lá terá de informar vários itens.
-\end_layout
-
-\end_deeper
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Subordinação do tema a áreas do conhecimento científico:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-indique as áreas do conhecimento científico as quais o trabalho esta relacionado.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Disciplinas relacionadas:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-indique disciplinas relacionadas,
- note que é diferente das disciplinas feitas;
- liste apenas as que serão efetivamente utilizadas no seu trabalho.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Áreas não incluidas:
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-indique áreas correlacionadas mas que no seu caso não serão consideradas/utilizadas por algum motivo,
- como falta de tempo.
-\end_layout
-
-\end_deeper
-\begin_layout Subsection
-
-\color red
-Quanto ao tipo de modelagem
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Tipo de modelagem
-\end_layout
-
-\end_inset
-
-
-\begin_inset CommandInset label
-LatexCommand label
-name "subsec:Quanto-ao-tipo-de-modelagem"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color red
-O presente trabalho é de caráter ...
-\end_layout
-
-\begin_layout Subsubsection
-
-\color red
-Modelagem Teórica
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-...
- teórico pois envolve o estudo de modelos físicos e matemáticos,
- e o desenvolvimento de equações diferenciais que dão resposta ao problema proposto.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Embora possam ser utilizados modelos experimentais e mesmo numérico-computacionais,
- a essência do problema científico é tratada através do modelo físico-matemático.
-\end_layout
-
-\begin_layout Subsubsection
-
-\color red
-Modelagem Numérico-Computacional
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-...
- numérico-computacional pois envolve o estudo de modelos numérico-computacionais,
- e o desenvolvimento de algoritmos e programas que dão resposta ao problema proposto.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Embora possam ser utilizados modelos experimentais e mesmo físico-matemático,
- a essência do problema científico é tratada através do modelo numérico-computacional.
-\end_layout
-
-\begin_layout Subsubsection
-
-\color red
-Modelagem Experimental
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-....
- experimental,
- pois envolve a montagem e/ou utilização de aparelhos experimentais,
- incluindo sua concepção e instalação física.
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Embora possam ser utilizados modelos numérico-computacionais e mesmo físico-matemático,
- a essência do problema científico é tratada através do modelo experimental.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Note que um trabalho pode ser misto.
-\end_layout
-
-\begin_layout Subsection
-
-\color red
-Quanto ao tipo de análise
-\begin_inset CommandInset label
-LatexCommand label
-name "subsec:Quanto-ao-tipo-de-analise"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color red
-Quanto ao tipo de análise podemos classificar a pesquisa em ....
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-indutiva,
- dedutiva ou analítica.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsubsection
-
-\color red
-Indutiva
-\begin_inset CommandInset nomenclature
-LatexCommand nomenclature
-symbol "Indução"
-description "Indução"
-literal "true"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-A análise indutiva parte do conhecimento de alguns casos e depois generaliza para o todo.
- Parte de algumas amostras e conclui para toda a população.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Os resultados devem ser analisados estatisticamente e comparados com modelos numéricos e modelos conceituais (físico-matemáticos).
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Note que requer uma análise estatística detalhada.
-\end_layout
-
-\begin_layout Subsubsection
-
-\color red
-Dedutiva
-\begin_inset CommandInset nomenclature
-LatexCommand nomenclature
-symbol "Dedução"
-description "Dedução"
-literal "true"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-A análise dedutiva parte de conhecimentos gerais e procura particularizar algo.
- Parte da população para uma amostra.
-\end_layout
-
-\begin_layout Subsubsection
-
-\color red
-Analítica - analise e síntese
-\begin_inset CommandInset nomenclature
-LatexCommand nomenclature
-symbol "Análise e síntese"
-description "Análise e síntese"
-literal "true"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Analisar um fenômeno consiste em partilhar o mesmo de forma a através do estudo das partes chegar as conclusões para o todo.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Sintetizar é reagrupar os grupos de dados analisados em separado.
-\end_layout
-
-\begin_layout Subsection
-
-\color red
-Limitações do trabalho
-\begin_inset CommandInset label
-LatexCommand label
-name "subsec:Limitacao-do-trabalho"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color red
-Apresenta-se nesta seção as limitações deste trabalho.
-\end_layout
-
-\begin_layout Subsubsection
-
-\color red
-Limitações
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Limitações
-\end_layout
-
-\end_inset
-
- espaciais:
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Todo o trabalho será desenvolvido no LENEP/CCT/UENF.
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Os dados adotados e usados nos desenvolvimentos terão como região especifica .....
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-deve-se aqui delimitar claramente o trabalho nos seus aspectos espaciais.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsubsection
-
-\color red
-Limitações temporais
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Os dados coletados cobrem o período de ...
- até ...
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-deve-se aqui delimitar temporalmente o período de coleta dos dados;
- também considerar prazos para processamentos e análises
-\end_layout
-
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Subsubsection
-
-\color red
-Limitações quanto ao setor da indústria
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-O presente trabalho estabelece um estudo ligado a ...
- e a setores ....
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-indicar quais partes da indústria de petróleo estão relacionadas direta e indiretamente ao seu trabalho;
- note que o CNPq/Lattes tem um cadastro dos setores;
- definimos isso quando cadastramos um novo trabalho no lattes.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsubsection
-
-\color red
-Limitações quanto a fase do empreendimento atingida
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Exemplo:
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Neste trabalho não se pretende chegar as formulações exatas do problema.
- Será analizado um único lote de dados.
- 
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-geralmente nosso trabalho esta inserido numa subárea de pesquisa mais ampla,
- e numa linha de pesquisa mais ampla;
- você deve deliminar claramente qual a fase atingida pelo seu trabalho,
- como o mesmo se insere na linha/sub-área de pesquisa.
- Deixar claro o que não vai ser feito por você!
-\end_layout
-
-\begin_layout Plain Layout
-Se a linha de pesquisa esta com vários orientados,
- pode-se falar do trabalho do grupo e deixar claro qual sua parte.
- Jamais misture tudo,
- colocando coisas dos outros como tendo sido feitas por você.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsubsection
-
-\color red
-Limitações quanto aos componentes atingidos
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-Muitas vezes os objetivos gerais e o contexto do trabalho dão uma falsa ideia de que irão resolver várias coisas,
- quando na realidade pretendemos resolver apenas alguns de seus aspectos.
- 
-\end_layout
-
-\begin_layout Plain Layout
-Se seu trabalho envolver vários aspectos de um problema,
- ou usar dados de vários equipamentos/sistemas,
- indicar quais dados serão efetivamente/realmente alvo do seu trabalho.
-\end_layout
-
-\begin_layout Plain Layout
-Que partes dos equipamentos/sistemas serão realmente analisadas e consideradas no trabalho.
-\end_layout
-
-\begin_layout Plain Layout
-Novamente é importante deixar claro o que você fez e o que o grupo fez.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsection
-
-\color red
-Pressupostos
-\begin_inset CommandInset label
-LatexCommand label
-name "subsec:Pressupostos"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Para o presente estudo vamos trabalhar sobre dados disponíveis de ....
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Todas as formulações e dados conseguidos na bibliografia estão corretos ....
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Os dados climáticos utilizados serão fornecidos por medições realizadas na .....
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-Se você vai usar dados de terceiros,
- deve assumir como hipótese que os mesmos estão corretos!
- a não ser no caso em que queira provar que os mesmos estão errados/equivocados.
-\end_layout
-
-\begin_layout Plain Layout
-Também deve considerar que os dados são suficientes para embasar suas conclusões,
- caso negativo,
- deve deixar clara a necessidade de análises adicionais.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Section
-
-\color red
-Hipóteses
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Hipóteses
-\end_layout
-
-\end_inset
-
-
-\begin_inset CommandInset label
-LatexCommand label
-name "sec:Hipoteses"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color red
-Nesta seção apresentaremos as hipóteses do trabalho.
-\end_layout
-
-\begin_layout Subsection
-
-\color red
-Hipóteses subjacentes
-\end_layout
-
-\begin_layout Standard
-
-\color red
-Estabelecer que a margem de erro ao não se considerar ....
- trás um erro global pequeno,
- para justificar a sua inclusão nos estudos.
-\end_layout
-
-\begin_layout Standard
-
-\color red
-Os estudos demonstram que a consideração de ...
- são insignificantes.
-\end_layout
-
-\begin_layout Subsection
-
-\color red
-Hipóteses de trabalho - Simplificadoras
-\end_layout
-
-\begin_layout Enumerate
-
-\color red
-Exemplos:
-\end_layout
-
-\begin_layout Enumerate
-
-\color red
-Desconsideram-se efeitos gravitacionais.
-\end_layout
-
-\begin_layout Enumerate
-
-\color red
-Não ocorrem reações químicas.
-\end_layout
-
-\begin_layout Enumerate
-
-\color red
-Não ocorre variação dimensional no tamanho dos poros da telha em função da variação da temperatura.
-\end_layout
-
-\begin_layout Enumerate
-
-\color red
-O coeficiente de condução 
-\begin_inset Formula $k(h)$
-\end_inset
-
- leva em consideração a transferência de calor devido a diferença de temperatura e a transferência de conteúdo de líquido entre os volumes de controle.
-\end_layout
-
-\begin_layout Enumerate
-
-\color red
-Nas medições dos valores de 
-\begin_inset Formula $wl$
-\end_inset
-
-(conteúdo de massa mássico) são desconsideradas quaisquer variações decorrentes de mudanças no formato dos poros.
-\end_layout
-
-\begin_layout Section
-
-\color red
-Intrumentos
-\begin_inset CommandInset label
-LatexCommand label
-name "sec:Intrumentos"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color red
-Apresenta-se nesta seção os materiais,
- equipamentos e sotfwares utilizados.
-\end_layout
-
-\begin_layout Subsection
-
-\color red
-Materiais
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Materiais
-\end_layout
-
-\end_inset
-
-
-\begin_inset CommandInset label
-LatexCommand label
-name "subsec:Materiais"
-
-\end_inset
-
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Materiais utilizados nos experimentos (ex:
- reagentes).
- Como foram obtidos/selecionados,
- classificados.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Exemplo:
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Fiz ensaios de adsorção e dessorção no mestrado os mesmos usavam sais com pureza PA.
- Foi colocada tabela com as características dos sais usados,
- isto viabiliza reprodução dos experimentos.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-sempre prever que o ensaio pode dar errado e que vai precisar de mais reagente...ou outro material utilizado
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsection
-
-\color red
-Equipamentos
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Equipamentos
-\end_layout
-
-\end_inset
-
-
-\begin_inset CommandInset label
-LatexCommand label
-name "subsec:Equipamentos"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Listar equipamentos,
- fabricantes,
- modelos,
- série.
- Isto é importante pois versões mais novas tem funcionalidades e as vezes precisões diferentes.
- Em alguns casos a forma como a medida é realizada sofreu alterações,
- o que significa que os resultados obtidos podem ser um pouco diferentes.
- Isto deve ser comentado.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-Como um trabalho científico precisa ser repetido e modelos diferentes de equipamentos podem fazer as coisas de forma diferente;
- é fundamental informar com clareza os dados dos equipamentos utilizados.
- Viabiliza-se desta forma a repetitibilidade do experimento.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsection
-
-\color red
-Softwares
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Softwares
-\end_layout
-
-\end_inset
-
-
-\begin_inset CommandInset label
-LatexCommand label
-name "subsec:Softwares"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Listar softwares utilizados,
- sites,
- versões.
- 
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-Isto também é importante pois softwares tem bugs,
- tem diferenças entre versões diferentes.
- A forma de uso pode sofrer modificações;
- o formato dos arquivos de entrada/saída podem sofrer modificações.
- Um arquivo antigo pode não mais funcionar.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-
-\color red
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-Como um trabalho científico precisa ser repetido e diferentes softwares podem fazer as coisas de forma diferente;
- é fundamental informar com clareza os dados dos softwares utilizados (incluindo versão).
- Viabiliza-se desta forma a repetitibilidade das simulações.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Section
-
-\color red
-Dados/Amostras
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Dados/Amostras
-\end_layout
-
-\end_inset
-
-
-\begin_inset CommandInset label
-LatexCommand label
-name "sec:Dados"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Faça cálculos para definir a quantidade mínima necessária de amostras,
- primeiro considerando o caso ideal,
- em que tudo da certo.
- A seguir considere a ocorrência de amostras danificadas e a necessidade de repetir alguns ensaios.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Indicar a origem dos dados/amostras (local/período/contatos fornecedor).
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Como foram/serão obtidos.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Como serão organizados e classificados.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Como serão analisados e usados nos processos.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Deve-se estar atento para a questão da repetitibilidade,
- tanto por outros autores como por você mesmo - no caso de algumas amostras serem danificadas ou insuficientes.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Se tiver algumas amostras disponíveis,
- faça estudos pilotos com o objetivo de testar os equipamentos,
- procedimentos e metodologia adotada.
- Mas tome o cuidado para não transformar o piloto em resultado final.
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Note que quando for submeter o resultado do seu trabalho a uma revista é possível que algum revisor peça novos experimentos.
- Considere isso!
-\end_layout
-
-\begin_layout Section
-
-\color red
-Experimentos
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Experimentos
-\end_layout
-
-\end_inset
-
- - Ensaios e Simulações
-\begin_inset CommandInset label
-LatexCommand label
-name "sec:Experimentos-Ensaios-e-Simulacoes"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color red
-Nesta seção .
-\end_layout
-
-\begin_layout Subsection
-
-\color red
-Ensaios
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Ensaios
-\end_layout
-
-\end_inset
-
- laboratoriais
-\begin_inset CommandInset label
-LatexCommand label
-name "subsec:Ensaios-laboratoriais"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Sobre inovação em ensaios laboratoriais
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-O leiaute do experimento pode ser inovador,
- ou pode repetir outros trabalhos (para testes e validações,
- variações e comparações).
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-A inovação pode estar no 
-\emph on
-design
-\emph default
- do experimento,
- seja no redesenho do experimento todo,
- seja no desenvolvimento ou uso de novos elementos no equipamento (como o desenvolvimento e substituição de peças).
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-A inovação também pode estar na formulação de novas amostras,
- no caso de amostras compostas,
- como exemplo novas composições de fluidos de perfuração.
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Note que se você esta usando equipamentos de mercado,
- comuns nos laboratórios de engenharia,
- não existe nenhuma inovação.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-A coleta de uma amostra diferente,
- numa região diferente,
- também não se caracteriza como algo inovador.
- 
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-Uma exceção seria desenvolver uma nova metodologia de coleta das amostras,
- por exemplo,
- quando se pretende reduzir algum tipo de contaminação das amostras.
-\end_layout
-
-\end_deeper
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Listar ensaios a serem realizados.
- Caso necessário indicar ordem.
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-Na maioria dos casos a ordem é fundamental!
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Definir os procedimentos experimentais (principalmente as inovações).
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-É fundamental a criação de um roteiro (sequência) para a realização dos experimentos,
- de forma a diminuir os riscos de erros.
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Verifique se os ensaios a serem realizados tem alguma norma,
- nacional - ABNT,
- ou internacional - ISO.
- Caso tenha siga rigorosamente os procedimentos definidos na norma.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Deve-se tomar todos os cuidados possíveis na sua instalação dos equipamentos,
- siga as recomendações dos fabricantes.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Informar a necessidade de pré-ensaios e calibração dos equipamentos.
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-Sempre calibre os equipamentos antes de uma bateria de ensaios.
- Ensaios sem calibração não tem valor.
- Ou seja,
- calibre antes e não depois de identificar/constatar problemas!
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Informar como os resultados dos ensaios serão classificados,
- analisados e validados.
- Tome como referência outros trabalhos científicos da área.
- O normal é gerar as tabelas e gráficos usando o mesmo formato dos outros autores.
- 
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-Fazer um gráfico ou tabela mais colorido ou com formatação diferente não ajuda em nada,
- na verdade só dificulta a comparação de resultados!
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Deve-se estar preparado para erros nas experiências,
- o que leva a necessidade de conseguir/comprar uma quantidade extra de insumos e amostras,
- para sua repetição.
-\end_layout
-
-\begin_layout Subsection
-
-\color red
-Simulações
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Simulações
-\end_layout
-
-\end_inset
-
- computacionais
-\begin_inset CommandInset label
-LatexCommand label
-name "subsec:Simulações-computacionais"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Sobre inovação em modelagem numérica-computacional
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-Note que se você esta usando softwares de mercado,
- comuns nos laboratórios de engenharia,
- não existe nenhuma inovação.
- Não existe inovação apenas na mudança dos parâmetros de uma simulação.
- A inovação seria desenvolver novos modelos físico-matemáticos,
- sua discretização,
- implementação,
- testes e documentação.
- A inovação seria usar modelos de discretização diferentes,
- com novos layouts.
- A inovação seria a implementação usando recursos computacionais inovadores,
- algoritmos que visem otimizar memória e/ou tempo de processamento,
- como exemplo uso de modernas técnicas de processamento paralelo e concorrente.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Sobre validação na modelagem numérica-computacional
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-a validação dos modelos passa por diversas etapas,
- incluindo:
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-a validação do modelo físico,
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-a validação das equações,
- isto é,
- as equações correspondem ao modelo físico.
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-a validação das discretizações realizadas,
- elas estão corretas?
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-o modelo numérico adotado é adequado para este tipo de problema?
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-a implementação computacional (programa) esta correta?
- 
-\begin_inset Separator latexpar
-\end_inset
-
-
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-
-\color red
-foram eliminados os bugs?
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-existem testes para casos simples?
- 
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-os dados de entrada foram verificados?
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-foram adicionadas saídas parciais para chegar problemas de convergência,
- instabilidades numéricas?
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-.
-\end_layout
-
-\end_deeper
-\end_deeper
-\begin_layout Itemize
-
-\color red
-Inclua em apêndice informações de como o software pode ser acessado,
- baixado,
- compilado e instalado.
- Se for um software de sua autoria,
- fruto do trabalho,
- coloque em DVD anexado as cópias do trabalho enviado para banca (e final).
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Informar como a instalação do software será testada (testes básicos para verificar se foi corretamente instalado e se funciona para casos mais simples).
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Informar como serão feitas análises de sensibilidade.
- O objetivo é definir a variação dos dados de entrada e o número de simulações.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Listar previamente as simulações que serão realizadas e seus objetivos.
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-a ideia é evitar que o aluno saia fazendo centenas de simulações inúteis!
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Informar formato dos resultados.
- Pode-se adicionar no apêndice que fala da instalação do software,
- exemplos de arquivos de entrada e saída.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Informar como os resultados das simulações serão classificados,
- analisados e validados.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Note que estes passos devem seguir exemplos de outros autores,
- por exemplo,
- o formato de entrada/saída dos resultados deve ser,
- na medida do possível,
- compatível com outros softwares.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Se você usou um software comercial inacessível para os membros da banca ou terceiros - possíveis leitores do seu trabalho,
- isto complica muito a questão da possibilidade da banca verificar seu trabalho e a possibilidade de outros autores no futuro darem continuidade ao trabalho.
- De fato,
- muitas revistas não aceitam artigos que façam referência a softwares comerciais.
-\end_layout
-
-\begin_layout Section
-
-\color red
-Estudos Estatísticos
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Estudos Estatísticos
-\end_layout
-
-\end_inset
-
-
-\begin_inset CommandInset label
-LatexCommand label
-name "sec:Estudos-Estatisticos"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Testes e validações:
- Indicar como os resultados serão processados e analisados.
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Indicar quais métodos e estudos estatísticos serão realizados sobre os dados levantados.
- Isto é,
- tipo de análise estatística.
- Exemplo,
- média e desvio padrão;
- testes de hipóteses;...;
- análise de variância;...
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-Indicar critérios para verificação dos erros envolvidos (limites dos erros) e a necessidade ou não de novos ensaios/simulações,
- novos levantamentos de dados....
-\end_layout
-
-\begin_layout Itemize
-
-\color red
-A questão da repetitividade do experimento e de um número mínimo de execuções é fundamental num trabalho para que o mesmo possa ser considerado sério.
- Note que nos casos em que temos poucos resultados não poderemos fazer generalizações por causa da falta de dados.
- .
 \end_layout
 
 \end_body

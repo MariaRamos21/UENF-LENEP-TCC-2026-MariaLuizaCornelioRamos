@@ -4723,7 +4723,16 @@ ar que a pressão média do reservatório permanecesse estável em torno de 1.90
 
 \color black
 Primeiramente foi aplicada a injeção direta de CO₂,
- onde o gás carbônico foi injetado continuamente até o poço produtor atingir um GOR de 25 Mcf/STB.
+ onde o gás carbônico foi injetado continuamente até o poço produtor atingir uma razão gás-óleo 
+\color inherit
+(GOR - 
+\shape italic
+gas-to-oil ratio
+\shape default
+)
+\color black
+ de 25 Mcf/STB,
+ que é a razão entre o volume de gás que sai dos poços de produção e o volume de óleo recuperado.
  Em seguida,
  foi aplicado o processo de slug de CO₂,
  no qual o dióxido de carbono foi injetado até que a porcentagem desejada do volume poroso ocupado por hidrocarbonetos (HCPV - 
@@ -4841,7 +4850,7 @@ literal "false"
  comprometendo a eficiência da recuperação.
  Assim,
  conclui-se que a simples elevação da taxa de injeção de gás não garante maior produção de óleo,
- a simulação deve ser interrompida quando o gas-to-oil ratio (GOR) ultrapassa esse valor específico.
+ a simulação deve ser interrompida quando o GOR ultrapassa esse valor específico.
 \end_layout
 
 \begin_layout Standard
@@ -4996,7 +5005,7 @@ literal "false"
 Um estudo de caso no campo Norne,
  no Mar do Norte,
  Noruega,
- foi aplicado usando um conjunto de 100 cenários do modelo com o fim de representar incertezas geológicas.
+ foi aplicado usando u m conjunto de 100 cenários do modelo com o fim de representar incertezas geológicas.
  Foram comparados cenários de injeção de gás de formação versus injeção de CO₂,
  avaliando produção de óleo,
  tempos de simulação e armazenamento de CO₂.
