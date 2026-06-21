@@ -1458,7 +1458,7 @@ literal "false"
  
 \color black
 a pressão na qual ocorre a recuperação de mais de 80% do óleo originalmente presente no reservatório (OIP) no momento do breakthrough do CO₂.
- A recuperação aumenta rapidamente com o incremento da pressão,
+ A recuperação aumenta rapidamente com o incremento da pressão durante o deslocamento imiscível,
  conforme ilustrado na figura 
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -1471,7 +1471,8 @@ nolink "false"
 \end_inset
 
 ,
- e se estabiliza quando a MMP é atingida.
+ e se estabiliza quando a MMP é atingida,
+ momento em que o sistema passa a ser miscível.
  
 \color inherit
 
@@ -3335,7 +3336,7 @@ name "fig:CO2Trapping"
 \end_layout
 
 \begin_layout Section
-Simulação de Reservatórios e Solvente Todd & Longstaff
+Simulação de Reservatórios utilizando o Modelo Miscível de Todd-Longstaff
 \end_layout
 
 \begin_layout Standard

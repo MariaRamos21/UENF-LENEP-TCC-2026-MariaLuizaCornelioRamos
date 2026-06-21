@@ -528,13 +528,31 @@ O primeiro estágio em uma simulação é o de inicialização.
 m utilizados dados sintéticos,
  desenvolvidos com fundamento na literatura e em artigos desenvolvidos na linha de pesquisa da simulação da injeção de gás carbônico
 \color inherit
- em reservatórios.
+ em reservatórios,
+ a fim de representar 
+\color black
+reservatórios de óleo subsaturado.
 \end_layout
 
 \begin_layout Standard
 
 \color black
-Um modelo miscível de quatro componentes do tipo black oil com parâmetro de mistura no simulador de reservatórios,
+Os reservatórios hipotéticos analisados neste trabalho foram elaborados de modo a refletir propriedades de rocha e de fluidos características de campos do pré-sal brasileiro,
+ devido ao elevado teor de CO₂ associado a esses sistemas,
+ conforme exposto por 
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Fossen_et_al_2020"
+literal "false"
+
+\end_inset
+
+.
+
+\color black
+ Um modelo miscível de quatro componentes do tipo black oil com parâmetro de mistura no simulador de reservatórios,
  similar ao descrito por 
 \color inherit
 
@@ -555,18 +573,1015 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-A primeira sessão do arquivo de texto é a RUNSPEC,
+A primeira seção do arquivo de texto é a RUNSPEC,
  onde armazena-se o Título,
  as dimensões do problema,
  modelos e fases presentes.
- 
-\end_layout
+ Para a representação da rocha reservatório,
+ foi criada uma malha de 20 × 20 × 3,
+ definida a partir da palavra chave DIMENS,
+ para representar uma formação com 3 camadas geológicas.
+ As dimensões de cada uma,
+ inseridas na seção GRID,
+ foram de 2 km por 2 km por 60 m de comprimento,
+ largura e espessura,
+ respectivamente,
+ conforme figura extraída do simulador 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:GRID"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
 
-\begin_layout Standard
+\end_inset
+
 .
 \end_layout
 
 \begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Malha de simulação visualizada através do ResInsight.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:GRID"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Foi adotado o sistema de medidas field,
+ amplamente utilizado na indústria de petróleo.
+ Esse sistema emprega unidades como pés,
+ barris e psi,
+ garantindo compatibilidade com os dados de entrada e com os padrões de referência presentes na literatura técnica e nos simuladores empregados.
+ As fases incluídas no modelo foram a fase oleica (óleo),
+ aquosa (água),
+ gasosa (gás livre),
+ gás dissolvido na fase oleica e solvente (CO₂),
+ e o comando MISCIBLE foi utilizado para ativar o tratamento miscível dos hidrocarbonetos.
+ Essa configuração assegura que o modelo represente corretamente o deslocamento miscível e a interação entre óleo,
+ água,
+ gás e solvente.
+\end_layout
+
+\begin_layout Standard
+Em GRID,
+ os parâmetros estáticos da formação foram definidos de acordo com 
+\color black
+propriedades médias de reservatórios de óleo subsaturado registrados na literatura,
+ apresentados 
+\color inherit
+na tabela 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:PropriedadesRocha"
+nolink "false"
+
+\end_inset
+
+.
+ De acordo com 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "estrella2011presalt"
+literal "false"
+
+\end_inset
+
+,
+ a profundidade de reservatórios do pré-sal varia de 5000 a 6000 metros abaixo do nível do mar.
+ A porosidade de 6,8 a 18,7% e a permeabilidade de 30 a 2233 mD.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Mello2015_TESE"
+literal "false"
+
+\end_inset
+
+ No modelo,
+ a porosidade e a permeabilidade
+\color black
+ foram escolhidas de forma decrescente da camada do topo para a da base,
+ representados na figuras 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:POROmalha"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:kMalha"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement h
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Propriedades estáticas do modelo de rocha.
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:PropriedadesRocha"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\noindent
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="6">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Camada
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Profundidade (m)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Espessura (m)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Permeabilidade horizontal (mD)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Permeabilidade vertical (mD)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Porosidade
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5029,2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+20
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+500
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+50
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0,18
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5049,2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+20
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+400
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+40
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0,12
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5069,2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+20
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+300
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+30
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0,08
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Porosidades das camadas representadas na malha de simulação no ResInsight.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:POROmalha"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Permeabilidades das camadas representadas na malha de simulação no ResInsight.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:kMalha"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+As curvas de permeabilidade relativa do óleo e da água em função da saturação foram representadas na figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:CurvasPermeabilidade"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ As Funções de saturação da água com o óleo 
+\color orange
+SWFN
+\color inherit
+,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:kro"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ foram criadas em compatibilidade com a literatura,
+ já as do gás,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:krg"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ foram replicadas da simulação feita por 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "spe5"
+literal "false"
+
+\end_inset
+
+,
+ mas 
+\color black
+com unidades convertidas para o sistema field.
+ Essa escolha teve como base a similaridade entre as simulações contidas nesta pesquisa,
+ que consistiu na avaliação da eficiência de diferentes simuladores de injeção miscível (modelos de quatro componentes e modelos composicionais completos) em condições variadas de pressão e miscibilidade,
+ aplicados a um reservatório hipotético de óleo volátil com pressão mantida acima da pressão mínima de miscibilidade durante toda a simulação.
+\color inherit
+
+\begin_inset Float table
+placement h
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Funções de saturação do óleo e da água.
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:kro"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\noindent
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+S
+\begin_inset script subscript
+
+\begin_layout Plain Layout
+w
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+k
+\begin_inset script subscript
+
+\begin_layout Plain Layout
+rw
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+p
+\begin_inset script subscript
+
+\begin_layout Plain Layout
+cow
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement h
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Funções de saturação de gás.
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:krg"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\noindent
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+S
+\begin_inset script subscript
+
+\begin_layout Plain Layout
+g
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+k
+\begin_inset script subscript
+
+\begin_layout Plain Layout
+rg
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+p
+\begin_inset script subscript
+
+\begin_layout Plain Layout
+cgo
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Curvas de permeabilidade relativa do óleo e da água em função da saturação.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:CurvasPermeabilidade"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para os dados relacionados à miscibilidade do solvente,
+ os sugeridos no appendix de 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "ToddLongstaff1971"
@@ -574,8 +1589,24 @@ literal "false"
 
 \end_inset
 
- sugeriram valores para o parâmetro de mistura,
- representado por TLMIXPAR na sessão PROPS de 0.67 para experimentos laboratoriais e 0,33 para estudos de campo.
+ foram adicionados ao arquivo de texto,
+ como a tabela de funções de miscibilidade,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:FuncoesMisc"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ e o parâmetro de mistura.
+ Para este último,
+ representado por TLMIXPAR na seção PROPS,
+ o autor sugere o valor de 0.67 para experimentos laboratoriais e 0,33 para estudos de campo.
  O valor escolhido para as simulações desta pesquisa foram de
 \color black
  
@@ -588,258 +1619,369 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-.
+\begin_inset Float table
+placement h
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Tabela de funções de miscibilidade.
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:FuncoesMisc"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\noindent
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fração de solvente
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fração de miscibilidade
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0.00
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0.0
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0.01
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1.0
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1.00
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1.0
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
 
 \color black
-em propriedades médias de reservatórios de óleo subsaturado registrados na literatura.
-\end_layout
+Na tabela 
+\color inherit
 
-\begin_layout Standard
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:PMisc"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
 
-\color blue
-Eles serão organizados em tabelas,
- as quais conterão a porosidade,
- permeabilidade,
- pressão inicial,
- viscosidade dos fluidos e as propriedades PVT.
- Serão realizados casos suficientes para se analisar a sensibilidade dos parâmetros.
-\end_layout
+\end_inset
 
-\begin_layout Standard
-.
-\end_layout
 
-\begin_layout Standard
-PRINT DAS TABELAS DE PERMEABILIDADE RELATIVA E PRESSAO CAPILAR.
- FALAR QUE NÓS CONSTRUÍMOS O MODELO.
- se o encontro das curvas está antes dos 50%,
- o óleo é o molhante.
- Curva da pressao capilar tamos usando dados da drenagem,
- q é qnd o oleo desloca o gas .
- vms usar a funcao interp do matlab para interpolar os valores.
- Propriedades do gas vamos ter que gerar com o modelo de stone II .
- Permeabilidade trifasica (PROF VAI FZR).
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-A 
 \color black
-20x 20x 3
-\color blue
- cross-section grid,
- de 
-\color black
-1km por 1km por 60m de comprimento largura e espessura consequentemente
-\color blue
- was used in the simulator to make the quarter-of-a-five-spot calculations.
-
-\color magenta
- Appendix B describes the runs that were carried out to check the sensitivity of these calculations to grid size and grid configuration.
- From this sensitivity work,
- we concluded that a 25X 1X 5 grid gave an adequate number of cells and ran within an acceptable amount of computer time.
- In the 25x 1x 5 grid,
- variable AYwidths (see Fig.I) were included so that the proper widths to correspond to the quafler-of-a-five-spot no-flow boundaries were approximated.
- The inclusion of the variable AYshould not be construed as an attempt to include arealsweepout effects.
- The two main reasons for including variable AY are that (1) variable AYmeans that the velocity of the fluids will varybetween the injector and the producer—
- a real effect that leads to a better approximation of the timing of oil recovery and carbon aioxide production,
- and (2) variable AYallows for a variable area through whichgravity segregation of different-chsity fluids may occur.
-
-\color blue
- (spe 6117)
-\end_layout
-
-\begin_layout Standard
-COLOCAR PNG DO SIMULADOR
-\end_layout
-
-\begin_layout Standard
-
-\color blue
--The hypothetical reservoirs analyzed here were constructed to incorporate rock and fluid properties representative of many pre-salt oil reservoirs (porque foi explicado na introdução que os reservatorios do pre-sal têm alto indice de co2).
- (spe 6117) 
+,
+ definida através de PMISC no simulador,
+ os valores foram definidos a partir de diferentes fontes e restrições:
+ a pressão mínima de 
 \color orange
-FALAR ABAIXO QUE O MODELO FOI CONSTRÍDO A PARTIR DE DADOS DE SAPINHOÁ
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-JUSTIFICATIVA:
-
-\series default
- 
-\color blue
-Grandes quantidades de CO₂ estão associadas à produção de alguns reservatórios do pré-sal.
- Por exemplo,
- as frações molares aproximadas de CO₂ são 17,5% (gás associado) no campo de Sapinhoá,
- 44% (gás associado) no campo de Libra e 55% (óleo) e 79% (capa de gás) no campo de Júpiter (Fossen et al.,
- 2020 - Fossen,
- M.,
- Pasqualette,
- M.
- A.,
- and Carneiro,
- J.
- N.
- (2020).
- Phase Transitions and Separation Time Scales of CO2Crude Oil Fluid Systems:
- Wheel Flow Loop Experiments and Modeling.
- Energy & Fuels ,
- 34(6):73407352).
-\end_layout
-
-\begin_layout Standard
-- O melhor seria que voce já tivesse tambem umas curvas de permeabilidade relativa e pressão capilar 
-\end_layout
-
-\begin_layout Standard
-- Precisa de uma curva de pressão capilar de drenagem primaria e das curvas de permeabilidade relativa,
- de preferencia de imbebição.
-\end_layout
-
-\begin_layout Standard
-
-\color magenta
-- The ranges of rock and fluid properties to which the results of this study apply include porosities from 15to 25 percent,
- pemeabilities from 30 to 500 md,
-\end_layout
-
-\begin_layout Standard
-
-\color magenta
-formation thicknesses from 15 to 40 ft.
- well spacings of....
- (CASO EU VEJA QUE MEU MODELO SÓ SE APLICA A CERTOS CASOS,
- SE AO EU GERAR OS RESULTADOS AOCNTECER ALGUMA DIVERGENCIA,
- ETC) (spe 6117)
-\color orange
- Para estimar as porosidades usadas,
- podemos fazer que nem foi feito em DAI ET AL em que foi escolhido o valor no meio desses ranges,
- e nesse trabalho foi dada uma tabela com os ranges e valores escolhidos.
- (DAI ET AL) -
+1000
 \color black
- 
-\color blue
-fazer a tabela para 3 camadas,
- com os valores de phi,
- kx,
- kz,
- espessura,
- profundidade,
- etc
-\end_layout
+ psi foi adotada como limite operacional do poço produtor;
+ o ponto de 1500 psi representa uma condição abaixo da miscibilidade;
+ a pressão de 
+\color orange
+2302,3 psi (FALTA ACHAR A MMP DO MEU OLEO - uma definição para a MMP baseada neste processo é apresentada como a pressão na qual ocorre a recuperação de mais de 80% do óleo originalmente presente no reservatório (OIP) no momento do breakthrough do CO₂ 
+\color inherit
 
-\begin_layout Standard
-
-\color blue
-DADOS ESCOLHIDOS:
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Com porosidade decrescrente da camada do topo para a da base,
- de 0,25 ,
- 0,20 e 0,15.
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Com permeabilidade decrescrente da camada do topo para a da base,
- de 3000,
- 2000,
- 1000.
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Os dados da Water saturation functions --k relativa da agua com o óleo,
- e oil saturation functions foram coletados na literatura (dados da tabela do ceia).
-\end_layout
-
-\begin_layout Standard
-
-\color blue
--as curvas de Krgo em função de Sg utilizadas foram as do spe 5 case 2:
- 
 \begin_inset CommandInset citation
 LatexCommand cite
-key "spe5"
+key "USGS_2015"
 literal "false"
 
 \end_inset
 
+
+\color orange
+)
+\color black
+ corresponde à pressão mínima de miscibilidade (MMP),
+ obtida da referência SPE-7477-PA;
+ e o valor máximo de 9243 psi foi extraído da tabela PVTO,
+ assegurando consistência com os dados PVT utilizados.
+ O bloco PMISC descreve a evolução da miscibilidade conforme a pressão,
+ representando a passagem progressiva do regime imiscível para o miscível.
+ Abaixo da MMP o processo é imiscível,
+ e acima dela o simulador trata como miscível.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement h
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Tabela de miscibilidade em função da pressão.
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:PMisc"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\noindent
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Pressão
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fator de miscibilidade
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A tabela 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:PVTs"
+nolink "false"
+
+\end_inset
+
+ mostra as propriedades PVT definidas para o solvente,
+ CO₂ puro,
+ obtidas a partir do miniREFPROP,
+ uma ferramenta gratuita que permite calcular propriedades termodinâmicas de fluidos puros,
+ como densidade,
+ entalpia,
+ entropia,
+ calor específico e equilíbrio de fases,
+ em diferentes condições de pressão e temperatura.
+ Já as propriedades PVT do óleo e do gás,
+ tabelas 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:PVTs"
+nolink "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:PVTs"
+nolink "false"
+
+\end_inset
+
 ,
- que foi um estudo feito para avaliar a eficiência de diferentes simuladores de injeção miscível (modelos de quatro componentes e modelos composicionais completos) em condições variadas de pressão e miscibilidade.
- Onde foram definidos três cenários de injeção WAG (Water Alternating Gas) em um reservatório hipotético de óleo volátil com pressão mantida acima da pressão mínima de miscibilidade durante toda a simulação.
- A motivação era entender em quais situações cada tipo de simulador representava melhor o comportamento real do reservatório,
- já que na prática a escolha do modelo muitas vezes dependia de tempo,
- custo ou disponibilidade de dados,
- e não de critérios técnicos claros.
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- -- PVT properties of the solvent.
- Pure CO2 - properties from miniREFPROP
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Além das propriedades PVT padrão do CO₂ puro,
- como densidade e viscosidade,
- precisamos fornecer ao simulador dados sobre a miscibilidade do CO₂ na fase óleo em função da pressão e da fração de CO₂.
- (ssrn) -- suggested in the appendix of Todd & Longstaff (1972)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Table 1 Physical properties and modeling parameters used in the reservoir simulator.
- Modelo na (Agarwal et al 2017).
-\end_layout
-
-\begin_layout Standard
-
-\color blue
--It was assumed in this study that the reservoir was maintained above the miscibility pressure of the reservoir crude oil and CO.
- óleo subsaturado (gás todo dissolvido no óleo,
- a qualquer pressão acima da pressão de bolha,
- temos somente fase oleica).
- (spe 6117)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Como o CO₂ torna-se supercrítico em temperaturas acima de 31,1 °C e pressões de aproximadamente 72,8 atm,
- nas condições estabelecidas do reservatório ...
- o CO2 está em seu estado supercrítico.
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-COLOCAR PNG DO SIMULADOR DAS TABELAS DE PERMEABILIDADE 2D E POROSIDADE E PERMEABILIDADE 3D
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- As tabelas PVT (P,
- Bo,
- mu_o,
- RS,
- Bg) foram retiradas de 
+ derivam de 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Mello2015_TESE"
@@ -848,17 +1990,16 @@ literal "false"
 \end_inset
 
 ,
- uma vez que se trata de FALAR DOQ SE TRATA...
- MAS NÃO TINHA A VISCOSIDADE DO GÁS mu_g.
- 
+ por envolver simulações voltadas à injeções de CO₂ por meio de WAG em reservatórios carbonáticos do pré-sal com óleos leves ricos em CO₂ sob alta pressão.
 \end_layout
 
 \begin_layout Standard
-
-\color blue
-- Para o mu_g,
- que nao foi dado na tesde de mello:
- Em 
+Como a viscosidade do gás não foi dada na tese
+\color black
+,
+ ela foi calculada.
+ Para isso,
+ a massa especifica do gás na condição padrão foi coletada de 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "EliasJunior2015"
@@ -866,10 +2007,27 @@ literal "false"
 
 \end_inset
 
- achei a massa especifica do gás na condição padrão e com isso determinei a massa molecular equivalente.
- Com rho e Ma e a temperatura,
- gerei a viscosidade com a correlação de lee,
- gonzalez e eakin 
+,
+ 
+\begin_inset Formula $𝜌_{STD}=0,0011733 𝑔/𝑐𝑚3$
+\end_inset
+
+,
+ e,
+ com ela,
+ a massa molecular equivalente foi determinada,
+ 
+\begin_inset Formula $𝑀_{a}=27,5$
+\end_inset
+
+
+\color inherit
+.
+ Com esses valores e à temperatura de 96 °C,
+ a viscosidade foi calculada utilizando a correlação de Lee,
+ Gonzalez e Eakin descrita em 
+\color blue
+
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Rosa_1953"
@@ -877,210 +2035,952 @@ literal "false"
 
 \end_inset
 
+
+\color inherit
 .
- usei o rho que aparece na pagina 71 da tese de 
+ A nível de compatibilidade com o simulador,
+ os dados foram convertidos para a unidade field.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement h
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Propriedades PVT do solvente puro.
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:PVTs"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\noindent
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Pressão
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fator volume de formação do solvente
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Viscosidade do solvente
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement h
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Propriedades PVT do óleo.
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:PVTo"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\noindent
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="4">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Razão de solubilidade
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Pressão
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fator volume de formação do óleo
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Viscosidade do óleo
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement h
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Propriedades PVT do gás seco.
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:PVTg"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\noindent
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Pressão
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fator volume de formação do gás
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Viscosidade do gás
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+As propriedades físicas e parâmetros de modelagem utilizados no simulador estão presentes na tabela 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:PVTs"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement h
+alignment document
+wide false
+sideways true
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Propriedades físicas e parâmetros de modelagem do modelo de reservatório.
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:PropFisicas-1"
+
+\end_inset
+
+
+\color orange
+EXEMPLO EM ARGAWAL
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\noindent
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="15" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="3cm">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Descrição
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Tipo de modelo
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\color black
+Modelo miscível de quatro componentes do tipo black oil de Todd-Longstaff
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Dimensões do domínio em padrão five\SpecialChar nobreakdash
+spot
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6561,68 ft ×6561,68 ft
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Pressão inicial a 16532,80ft
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6000 psia
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Pressão inicial do ponto de bolha
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5759,1 psia
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Volume Original de Óleo no Reservatório
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+InitialCO2volumefraction
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0%?
+ Pois falamos que reservatórios do pre-sal tem alta porcentagem de co2.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fração volumétrica inicial de óleo
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fração volumétrica inicial de água
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\color blue
+água irredutível?
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fração volumétrica inicial de gás
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Grau API do óleo
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Gravidade específica do gás hidrocarboneto
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Salinidade da água
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Pressão de fundo do poço injetor
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Vazão de produção máxima
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+A seção SCHEDULE concentra as especificações das operações de injeção e produção,
+ além do cronograma de execução.
+ O padrão de injeção escolhido para as operações foi 
+\color black
+o convenciona
+\color inherit
+A seção SOLUTION define as especificações das condições iniciais no reservatório.
+ O reservatório simulado é
+\color black
+ de óleo subsaturado,
+ então definiu-se uma pressão inicial superior à pressão de bolha,
+ coletada na tabela PVT do óleo como a pressão na qual a razão de solubilidade atingiu o valor máximo e iniciou a liberação de gás livre.
+
+\color inherit
+ Como o modelo utilizado para este estudo foi o miscível de 
+\color black
+Todd-Longstaff,
+ a pressão do reservatório foi mantida acima da pressão mínima de miscibilidade a fim de garantir a miscibilidade por múltiplos contatos entre o solvente e o óleo,
+ e manter o deslocamento contínuo e quase completo.
+
+\color inherit
+ Conforme discutido na revisão bibliográfica,
+ injetar o gás carbônico em seu estado supercrítico aumenta a recuperação por torná-lo mais denso e mais móvel e,
+ como consequência,
+ extrair com maior eficiência os constituintes do petróleo e reduzir a viscosidade do óleo.
+
+\color black
+ O CO₂ torna-se supercrítico em temperaturas acima de 31,1 °C e pressões de aproximadamente 1069,86 psi nas condições estabelecidas do reservatório,
+ então esta condição foi garantida.
+\color blue
+
 \begin_inset CommandInset citation
 LatexCommand cite
-key "EliasJunior2015"
+key "USGS_2015,srccs_2005"
 literal "false"
 
 \end_inset
 
- e a temperatura de 96 Celcius.
- rho_STD = 0.0011733 g/cm3,
- então Ma = 27.5
-\end_layout
 
-\begin_layout Standard
-
-\color blue
-p (psia) rho (g/cm3) mu_g (cp)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-9000,0 0,3961 0,0714
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-7500,0 0,3735 0,0585 
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-6000,0 0,3468 0,0475
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-5403,6 0,3321 0,0423
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-4977,0 0,3205 0,0385
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-4266,0 0,2962 0,0320
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-3555,0 0,2685 0,0266
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-2844,0 0,2333 0,0218
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-2133,0 0,1888 0,0182
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-1422,0 0,1322 0,0156
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-711,0 0,0667 0,0142
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- o rho da segunda coluna gerei com a equação de estado do gás real e um Z obtido de correlação de Kareem,
- Iwalewa and Al-Marhoun (2016),
- New explicit correlation for the 
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-% compressibility factor of natural gas:
- linearized z-factor isotherms,
+\color inherit
  
 \end_layout
 
 \begin_layout Standard
-
+O Volume Original de Óleo no Reservatório
 \color blue
-% Journal of Petroleum Exploration and Production Technology,
- Volume 6,
- 
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-% Issue 3,
- pp 481–492
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-mas voce não vai precisar desse rho ou do Z no simulador.
- para voce servem apenas p,
- Bg (da tese) e a viscosidade
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-% Lee,
- A.
- L.,
- Gonzalez,
- M.
- H.,
- and Eakin,
- B.
- E.,
- The Viscosity of Natural
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-% Gases,
- JPT,
- August 1966,
- pp.
- 997–1000.
-\end_layout
-
-\begin_layout Standard
-
-\color blue
--It was assumed in this study that the reservoir was maintained above the miscibility pressure of the reservoir crude oil and CO.
- óleo subsaturado.
- (spe 6117) - Inicialmente saturado com óleo subsaturado e água irredutível.
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Em um padrão convencional de cinco pontos (Figura 1 - figura mostrando o five spot e a separação em 4 quadrantes ja q usaremos so um),
- o poço de produção está localizado no centro,
- cercado por quatro poços de injeção posicionados nos cantos do arranjo.
- A heterogeneidade na área do modelo é assumida como simétrica em todos os quatro quadrantes do padrão de recuperação avançada (EOR).
- Dessa forma,
- apenas um quarto do padrão de cinco pontos é necessário no modelo,
- contendo um poço de injeção e um quarto do poço de produção.
- (dai et al)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-A grade computacional,
- incluindo o posicionamento dos poços,
- é mostrada na Figura ...
- PRINT DO POÇOS NO MODELO
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Os poços injetores de água,
- INJ-W,
- e de solvente,
- INJ-S foram colocados um em cima do outro em uma das extremidades do quadrante de simulação,
- enquanto o produtor PRODUCER foi colocado na outra,
- todos poços verticais.
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Para as simulações trabalharemos com um caso base com injeção de água continuamente,
- WAG...
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Todas as simulações serão feitas começando do dia 1 'JAN' 2026 e com duração de 10 anos,
- com injeção equivalente a duas vezes o Hidrocarbon Pore Volume (2 x HCPV).
- Esse critério significa que o volume acumulado de fluido injetado será duas vezes maior que o volume inicial de hidrocarbonetos contido nos poros da rocha.
  Este valor pode ser descoberto,
  barris de reservatório,
  ao abrir o arquivo .EGRID e,
@@ -1096,8 +2996,305 @@ A grade computacional,
 \begin_layout Standard
 
 \color blue
-A injeção de um mesmo volume em todos os casos será garatida pela alteração da vazão entre os casos,
- dado pela equação 
+...
+\end_layout
+
+\begin_layout Standard
+A seção SCHEDULE concentra as especificações das operações de injeção e produção,
+ além do cronograma de execução.
+ O padrão de injeção escolhido para as operações foi 
+\color black
+o convencional de cinco pontos
+\color inherit
+ pela sua ampla difusão em operações de recuperação secundária pela eficiência e simplicidade de aplicação
+\color black
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+,
+ além de sua elevada aplicação em processos de 
+\color inherit
+CO₂-RAP,
+ como em 
+\color black
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ToddLongstaff1971"
+literal "false"
+
+\end_inset
+
+,
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "DAI_ET_AL"
+literal "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "SPE_6117"
+literal "false"
+
+\end_inset
+
+.
+ Este padrão é composto por um poço produtor localizado no centro e quatro poços injetores posicionados nos cantos de uma malha quadrada.
+
+\color inherit
+ Para a simulação,
+ a utilização de somente um quarto do padrão five\SpecialChar nobreakdash
+spot é suficiente ao considerar simetria da heterogeneidade em todos os quadrantes do arranjo,
+ como pode ser visto na ilustra 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:5spotPadrao"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+
+\color blue
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/5spotpadrao.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Ilustração simplificada de um padrão five\SpecialChar nobreakdash
+spot
+\shape italic
+ five-spot
+\shape default
+.
+ 
+\shape italic
+Imagem criada por IA (ChatGPT) e adaptada pelo autor.
+
+\shape default
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:5spotPadrao"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+Uma vez que será injetado tanto água quanto solvente,
+ dois poços injetores foram definidos,
+ INJ-W e INJ-S,
+ respectivamente,
+ colocados na mesma localização da malha.
+ A posição dos poços no arquivo de texto é definida por WELSPECS.
+
+\color black
+ Logo,
+ a grade computacional,
+ incluindo o posicionamento dos poços,
+ é mostrada 
+\color inherit
+em 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:5spotSimulador"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Posicionamento dos poços de produção e injeção através da malha de injeção 
+\shape italic
+five-spot
+\shape default
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:5spotSimulador"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A completação dos poços é definida pela palavra-chave COMPDAT,
+ que especifica as posições dos blocos nos quais os poços estão em conexão com o reservatório.
+ Para o caso base,
+ as três camadas dos poços foram completadas.
+ A abertura do poço produtor é controlada por WCONPROD e a dos poços injetores em WCONINJE através de 'OPEN' para poço aberto e 'SHUT' para poço fechado.
+\end_layout
+
+\begin_layout Standard
+A partir destas palavras-chave,
+ o controle do poço é estipulado.
+
+\color black
+ Com o objetivo de permitir uma comparação verdadeira da eficiência das operações realizadas entre a injeção de líquidos (água) e gases (solvente),
+ um mesmo volume de fluido ocupado pelos poros da formação foi injetado em todos os casos durante o mesmo período,
+ garantido pela alteração da vazão entre as simulações.
+\end_layout
+
+\begin_layout Standard
+
+\color black
+Para isso,
+ o método de controle dos poços injetores foi por vazão total em barris de reservatório por dia (rb/d),
+ representado pelo quarto argumento de WCONINJE (cntl = RESV),
+ durante o mesmo período,
+ conforme relação confirmada através da equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Mi_m"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+
+\color black
+\begin_inset Formula 
+\begin{equation}
+V_{res}[rb]=q_{res}[\frac{\text{rb}}{\text{d}}]\cdot t[d]\label{eq:vazaoSimulacao-5}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Já a restrição dos poços de injeção foi dada pela pressão de fundo (
+\shape italic
+\color black
+BHP 
+\shape default
+\color inherit
+-
+\shape italic
+\color black
+ bottom hole pressure
+\shape default
+\color inherit
+),
+ definida como
+\color black
+ 150% da pressão inicial.
+ Dessa forma,
+ o simulador busca manter a vazão-alvo de injeção,
+ mas limita a operação caso a pressão de fundo ultrapasse o valor estipulado,
+ evitando cenários não realistas de sobrepressão e assegurando que o critério de injeção.
+\end_layout
+
+\begin_layout Standard
+O volume injetado no tempo
+\color black
+ 
+\begin_inset Formula $t$
+\end_inset
+
+ foi definido a partir de uma fração 
+\begin_inset Formula $f$
+\end_inset
+
+ do 
+\color inherit
+volume inicial de hidrocarbonetos contido nos poros,
+ chamado de 
+\shape italic
+\color black
+HCPV (Hidrocarbon Pore Volume
+\shape default
+\color inherit
+),
+ seguindo a fór
+\color black
+mula 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "eq:vazaoSimulacao"
@@ -1108,21 +3305,195 @@ nolink "false"
 
 \end_inset
 
-,
- onde q é a vazão de injeção,
- em rb/d e t o tempo total de injeção em dias.
- Ou seja,
- o método de controle do poço se dá por vazão total em condição de reservatório,
- representado pelo quarto argumento de WCONINJE (cntl = RESV).
- A vazão de injeção no reservatório é o alvo e a restrição é a pressão de fundo (bottom hole pressure - BHP).
- A pressão de fundo de restição foi definida como 150% da pressão inicial.
- Dessa forma,
- o simulador busca manter a vazão-alvo de injeção,
- mas limita a operação caso a pressão de fundo ultrapasse o valor estipulado,
- evitando cenários não realistas de sobrepressão e assegurando que o critério de injeção de 2 × HCPV seja atingido dentro de condições operacionais plausíveis.
- Como a pressão inicial escolhida foi de (6000 psia) em 'EQUIL' na sessão 'SOLUTION',
- o valor de BHP foi de 9000 psi.
+.
+\end_layout
+
+\begin_layout Standard
+
+\color black
+\begin_inset Formula 
+\begin{equation}
+q_{res}=\frac{fHCPV}{t}\label{eq:vazaoSimulacao}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color black
+Esta fração pode ser definida através do gráfico
+\color inherit
  
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:caudle"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ Ele permite avaliar como a razão de mobilidades influencia a eficiência de varrido,
+ indicando o ponto em que o fluido deslocante atinge o poço produtor e ocorre a irrupção de água.
+ Dessa forma,
+ a razão de mobilidades no momento inicial foi calculada,
+ chegando a um valor de
+\color black
+ 
+\begin_inset Formula $M=0,4089859$
+\end_inset
+
+
+\color inherit
+,
+ chegando então a um valor aproximado de
+\color black
+ 
+\begin_inset Formula $𝑉_{i}/𝑉_{DL}=0,875$
+\end_inset
+
+.
+ Isso significa que,
+ quando a água injetada atinge cerca de 87,5% do volume deslocável,
+ começa a ser produzida no poço produtor.
+ Para evitar que a irrupção aconteça durante os 10 anos de simulação,
+ foi injetada uma fração ligeiramente menor,
+ de 
+\color orange
+COLOCAR
+\color black
+.
+\end_layout
+
+\begin_layout Standard
+
+\color black
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/caudle.jpg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Eficiência de varrido horizontal para um modelo 
+\shape italic
+five-spot
+\shape default
+.
+ em função da razão de mobilidades 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:caudle"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color black
+O controle do poço produtor será por controle por pressão de fundo.
+ Como iremos comparar cenários mantendo a injeção constante,
+ controlar o poço desta forma,
+ em vez de impor uma vazão fixa no produtor,
+ permite que a produção responda às condições do reservatório,
+ sendo uma consequência física do escoamento,
+ da mobilidade,
+ da pressão e da heterogeneidade,
+ o que é especialmente relevante em CO₂ contínuo e WAG,
+ onde canalização,
+ breakthrough de gás,
+ corte de água e capacidade de armazenamento variam bastante entre os casos.
+ Essa leitura é compatível com a literatura de simulação e com a própria lógica de controle de poços em simuladores.
+\end_layout
+
+\begin_layout Standard
+
+\color black
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Liu_et_al"
+literal "false"
+
+\end_inset
+
+,
+ por exemplo,
+ simularam diferentes estratégias de desenvolvimento para reservatórios de óleo ultrabaixa permeabilidade.
+ Neles,
+ a produção típica por energia natural perde eficiência devido ao gradiente de pressão de limiar e à sensibilidade à tensão da rocha,
+ resultando em declínio rápido da vazão produtiva após o fraturamento inicial.
+ Assim,
+ eles compararam a produção tradicional por depleção natural com novos modelos de produção controlados via BHP,
+ e reportaram que reduzir a BHP favoreceu a recuperação e que o modelo com controle por BHP apresentou a maior recuperação,
+ superando a depleção em 7,404%.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Deng_et_al_2024"
+literal "false"
+
+\end_inset
+
+,
+ avaliaram múltiplos cenários de injeção e produção em um reservatório de baixa permeabilidade sensível à água,
+ considerando explicitamente a pressão de fundo dos poços produtores como uma das variáveis de controle do sistema.
+ Os resultados mostram que o desempenho ótimo está associado a condições específicas de BHP,
+ que,
+ em conjunto com os demais parâmetros,
+ maximizam a recuperação e melhoram o controle da canalização de CO₂.
+\end_layout
+
+\begin_layout Standard
+A fração de gás carbônico contido no solvente injetado foi representada através da palavra-chave WSOLVENT,
+ estipulado como um para o poço INJ-S pela injeção ser de 100% de 
+\color black
+CO₂.
+ Por último,
+ foi estabelecido um tempo de injeção de 10 anos.
 \end_layout
 
 \begin_layout Standard
@@ -1170,90 +3541,6 @@ encia de Varrido Horizontal,
 
 \color orange
 .
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-O gráfico de Caudle (1968 - pag 691 rosa),
- mostra a relação entre a razão de mobilidades (Mobility Ratio,
- M) e a razão de condutividade (Conductivity Ratio) em um padrão de injeção tipo five\SpecialChar nobreakdash
-spot.
- O objetivo é prever o momento da irrupção de água (breakthrough) e ajustar a vazão de injeção para que o deslocamento seja eficiente.
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-\begin_inset Formula 
-\begin{equation}
-q=\frac{2HCPV}{t}\label{eq:vazaoSimulacao}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-Em todos os casos,
- o controle do poço produtor será por controle por pressão de fundo.
- Como iremos comparar cenários mantendo a injeção constante,
- controlar o poço desta forma,
- em vez de impor uma vazão fixa no produtor,
- permite que a produção responda às condições do reservatório,
- sendo uma consequência física do escoamento,
- da mobilidade,
- da pressão e da heterogeneidade,
- o que é especialmente relevante em CO₂ contínuo e WAG,
- onde canalização,
- breakthrough de gás,
- corte de água e capacidade de armazenamento variam bastante entre os casos.
- Essa leitura é compatível com a literatura de simulação e com a própria lógica de controle de poços em simuladores.
- 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Liu_et_al"
-literal "false"
-
-\end_inset
-
-,
- por exemplo,
- simularam diferentes estratégias de desenvolvimento para reservatórios de óleo ultrabaixa permeabilidade.
- Neles,
- a produção típica por energia natural perde eficiência devido ao gradiente de pressão de limiar e à sensibilidade à tensão da rocha,
- resultando em declínio rápido da vazão produtiva após o fraturamento inicial.
- Assim,
- eles compararam a produção tradicional por depleção natural com novos modelos de produção controlados via BHP,
- e reportaram que reduzir a BHP favoreceu a recuperação e que o modelo com controle por BHP apresentou a maior recuperação,
- superando a depleção em 7,404%.
- 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Deng_et_al_2024"
-literal "false"
-
-\end_inset
-
-,
- avaliaram múltiplos cenários de injeção e produção em um reservatório de baixa permeabilidade sensível à água,
- considerando explicitamente a pressão de fundo dos poços produtores como uma das variáveis de controle do sistema.
- Os resultados mostram que o desempenho ótimo está associado a condições específicas de BHP,
- que,
- em conjunto com os demais parâmetros,
- maximizam a recuperação e melhoram o controle da canalização de CO₂.
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-O método de controle do poço produtor por pressão de fundo no simulador é representado pelo terceiro argumento de WCONPROD (ctrl mode = BHP).
- A pressão de fundo alvo foi 4500psi,
- definida como 75% da pressão inicial.
- 
 \end_layout
 
 \begin_layout Section
