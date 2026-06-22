@@ -160,7 +160,7 @@ literal "false"
 
 \end_layout
 
-\begin_layout Standard
+\begin_layout Enumerate
 
 \color blue
 A razão WAG controla o tempo relativo de injeção de CO₂ e água em cada ciclo.
@@ -187,6 +187,61 @@ literal "false"
 - Injetamos 2 HCPV e estava injetando muita água.
  No primeiro ano já a água apareceu no povo produtor e isso vimos pelo water cut.
  
+\color orange
+2 HCPV não funcionou e nem 1 HCPV.
+ Para ter certeza de quanto injetar em VP durante os 10 anos,
+ veja no livro do grafico de Caudle do rosa,
+ dado pela M x Efici
+\begin_inset Quotes erd
+\end_inset
+
+encia de Varrido Horizontal,
+ onde com a razão de mobilidades M da para antecipar este valor no momento da irrupção de água.
+ Por exemplo,
+ para M = 1 a irrupção ocorre em 0.7*VP injetados.
+ Não precisaria injetar nem um vp que a agua já seria produzida.
+ Acredito que seu óleo seja leve,
+ então vai precisar um pouco mais.
+ A ideia é que nos 10 anos voce tenha uma produção sem quantidades significativas de água e ao mesmo tempo uma vazão de óleo boa.
+ No nosso caso,
+ M foi calculado na pressão inicial de 6000psi,
+ resultando em M=0,4089859.
+ Pelo gráfico,
+ em M = 0,4,
+ subindo até interceptar a linha de breakthrough,
+ vemos que ela cruza aproximadamente em 𝑉𝑖/𝑉𝐷𝐿 ≈ 0,875.
+ Isso significa que,
+ quando a água injetada atinge cerca de 87,5% do volume deslocável,
+ começa a ser produzida no poço,
+ ou seja,
+ é o ponto de irrupção.
+ Podemos,
+ então,
+ injetar até cerca de 0,85 × V_DL antes da irrupção,
+ mas para evitar que ela aconteça nos 10 anos de simulação,
+ injetaremos um volume ligeiramente menor,
+ por exemplo 0,8 × V_DL,
+ e dividiremos por 10 para obter a vazão de injeção anual.
+ Depois,
+ ajustaremos a pressão de fundo do produtor para manter uma vazão de produção compatível com esse regime.
+ ESSE GRAFICO TB NAO FUNCIONOU.
+\end_layout
+
+\begin_layout Standard
+- Estudo dos efeitos de gravidade ao alternar a injeção das camadas
+\end_layout
+
+\begin_layout Standard
+POSSIVEIS CONCLUSOES
+\end_layout
+
+\begin_layout Standard
+
+\color magenta
+- Oil recovery figures are shown inTable 3.
+ All thenumbers are expressed in terms of original oil in place.
+ This table shows that the total recovery from the setwosteps is not significantly affected by the variation in parametersgiven here (caso o oleo recuperado seja muito similar em todos os casos).
+ (spe 6117)
 \end_layout
 
 \begin_layout Chapter

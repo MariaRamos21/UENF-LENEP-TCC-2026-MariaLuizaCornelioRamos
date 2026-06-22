@@ -486,6 +486,101 @@ No desenvolvimento desta pesquisa,
  Embora se reconheçam limitações em relação à precisão termodinâmica quando comparado a simuladores composicionais comerciais,
  todas as funcionalidades de um simulador black-oil estão integradas a ele,
  não comprometendo a efetividade do projeto e viabilizando o estudo.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "OPMflowmanual"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A visualização das simulações realizadas com o OPM Flow é feita por meio do ResInsight,
+ um software que oferece suporte à integração direta com esse simulador.
+ Com o ResInsight pode-se utilizar dados de entrada de casos de malha existentes ou arquivos em disco,
+ adicionar novos poços de simulação,
+ incluir datas adicionais e controlar a abertura de poços durante a execução.
+ Após o término da simulação,
+ tanto os resultados de malha quanto os resultados de resumo podem ser carregados automaticamente e exibidos na interface do ResInsight.
+ Além disso,
+ é possível exportar modelos setoriais a partir de uma malha existente e conectá-los diretamente a um novo job do OPM Flow,
+ o que facilita análises mais detalhadas e integradas.
+ A visualização do OPM Flow através do ResInsight pode ser visualizada em 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:OPM_ResInsight"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ResInsight"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/OPM E RESINSIGHT.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Integração do ResInsight com o OPM Flow.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ResInsight"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:OPM_ResInsight"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Section
@@ -532,6 +627,9 @@ m utilizados dados sintéticos,
  a fim de representar 
 \color black
 reservatórios de óleo subsaturado.
+ Foi criado um arquivo base representando o reservatório,
+ as propriedades do fluido e as condições de operação,
+ o qual foi posteriormente modificado para variação das simulações.
 \end_layout
 
 \begin_layout Standard
@@ -659,6 +757,7 @@ Foi adotado o sistema de medidas field,
  Essa configuração assegura que o modelo represente corretamente o deslocamento miscível e a interação entre óleo,
  água,
  gás e solvente.
+ O tempo inicial da simulação foi estipulado para o dia 01 de janeiro de 2026.
 \end_layout
 
 \begin_layout Standard
@@ -1000,9 +1099,6 @@ Porosidade
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
 \begin_inset Float figure
 placement document
 alignment document
@@ -1089,7 +1185,7 @@ name "fig:kMalha"
 
 \end_inset
 
-.
+
 \end_layout
 
 \begin_layout Standard
@@ -1774,7 +1870,7 @@ nolink "false"
  o ponto de 1500 psi representa uma condição abaixo da miscibilidade;
  a pressão de 
 \color orange
-2302,3 psi (FALTA ACHAR A MMP DO MEU OLEO - uma definição para a MMP baseada neste processo é apresentada como a pressão na qual ocorre a recuperação de mais de 80% do óleo originalmente presente no reservatório (OIP) no momento do breakthrough do CO₂ 
+2302,3 psi (FALTA ACHAR A MMP DO MEU OLEO - uma definição para a MMP baseada neste processo é apresentada como a pressão na qual ocorre a recuperação de mais de 80% do óleo originalmente presente no reservatório (OIP) no momento do breakthrough do CO₂ q = 30576.84 para 0.8 
 \color inherit
 
 \begin_inset CommandInset citation
@@ -2737,7 +2833,7 @@ Volume Original de Óleo no Reservatório
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+139.583.300 rb
 \end_layout
 
 \end_inset
@@ -2748,7 +2844,9 @@ Volume Original de Óleo no Reservatório
 \begin_inset Text
 
 \begin_layout Plain Layout
-InitialCO2volumefraction
+Fração volumétrica inicial de 
+\color black
+CO₂
 \end_layout
 
 \end_inset
@@ -2778,7 +2876,7 @@ Fração volumétrica inicial de óleo
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+73%
 \end_layout
 
 \end_inset
@@ -2798,9 +2896,9 @@ Fração volumétrica inicial de água
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+27%
 \color blue
-água irredutível?
+ água irredutível?
 \end_layout
 
 \end_inset
@@ -2820,7 +2918,7 @@ Fração volumétrica inicial de gás
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+0%
 \end_layout
 
 \end_inset
@@ -2840,7 +2938,21 @@ Grau API do óleo
 \begin_inset Text
 
 \begin_layout Plain Layout
+97,4° API 
+\color magenta
+densidade entre 27 e 30 API 
+\color blue
 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Mello2015_TESE"
+literal "false"
+
+\end_inset
+
+
+\color inherit
+ A densidade do óleo nas condições de superfície para 30 °API é aproximadamente 54.6 lb/ft³
 \end_layout
 
 \end_inset
@@ -2935,12 +3047,6 @@ Vazão de produção máxima
 
 \end_inset
 
-A seção SCHEDULE concentra as especificações das operações de injeção e produção,
- além do cronograma de execução.
- O padrão de injeção escolhido para as operações foi 
-\color black
-o convenciona
-\color inherit
 A seção SOLUTION define as especificações das condições iniciais no reservatório.
  O reservatório simulado é
 \color black
@@ -2979,24 +3085,107 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-O Volume Original de Óleo no Reservatório
-\color blue
- Este valor pode ser descoberto,
- barris de reservatório,
- ao abrir o arquivo .EGRID e,
- no property editor,
- em Static,
- marcar PORV e ver em cada bloco o volume total contido nos poros para cada bloco de cada camada,
- realizar a soma de todos esses valores e retirar o volume da água irredutível,
- multiplicando por (1-Siw) => (400*78622.6) + (400*62898.1) + (400*47173.6) = 75.077.720 rb * (1 - 0,27) = 
-\series bold
-54.806.735,6 rb
+O Volume Original de Óleo no Reservatório (OOIP - 
+\shape italic
+Original Oil in Place
+\shape default
+) é dado pelo simulador através da visualização do arquivo com extensão EGRID no ResInsight,
+ ao clicar na visualização das propriedades estáticas em cada bloco e em PORV,
+ conforme 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:GRID-1"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
 
-\color blue
-...
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Visualização do volume poroso de cada bloco no ResInsight.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:GRID-1"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Este é o parâmetro do volume poroso de cada bloco em unidades de barris de reservatório.
+ Como cada camada é composta de 400 blocos e apresenta um valor de PORV por bloco,
+ a soma de todos os volumes porosos com a exclusão da água inicial,
+
+\color black
+ 
+\begin_inset Formula $s_{w}=0,27$
+\end_inset
+
+,
+
+\color inherit
+ representa o OOIP,
+ como representado por
+\color black
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:PORV"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\begin_inset Formula 
+\begin{equation}
+{\color{orange}OOIP=[(400\cdot226433)+(400\cdot150955)+(400\cdot100637)]\cdot(1-0,27)=139.583.300rb}\label{eq:PORV}
+\end{equation}
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -3054,7 +3243,7 @@ literal "false"
  Para a simulação,
  a utilização de somente um quarto do padrão five\SpecialChar nobreakdash
 spot é suficiente ao considerar simetria da heterogeneidade em todos os quadrantes do arranjo,
- como pode ser visto na ilustra 
+ como pode ser visto na ilustração 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:5spotPadrao"
@@ -3123,7 +3312,7 @@ name "fig:5spotPadrao"
 
 \end_inset
 
-Uma vez que será injetado tanto água quanto solvente,
+Uma vez que foi injetado tanto água quanto solvente,
  dois poços injetores foram definidos,
  INJ-W e INJ-S,
  respectivamente,
@@ -3224,7 +3413,7 @@ Para isso,
  conforme relação confirmada através da equação 
 \begin_inset CommandInset ref
 LatexCommand ref
-reference "eq:Mi_m"
+reference "eq:Vres"
 plural "false"
 caps "false"
 noprefix "false"
@@ -3240,7 +3429,7 @@ nolink "false"
 \color black
 \begin_inset Formula 
 \begin{equation}
-V_{res}[rb]=q_{res}[\frac{\text{rb}}{\text{d}}]\cdot t[d]\label{eq:vazaoSimulacao-5}
+V_{res}[rb]=q_{res}[\frac{\text{rb}}{\text{d}}]\cdot t[d]\label{eq:Vres}
 \end{equation}
 
 \end_inset
@@ -3493,7 +3682,8 @@ A fração de gás carbônico contido no solvente injetado foi representada atra
 \color black
 CO₂.
  Por último,
- foi estabelecido um tempo de injeção de 10 anos.
+ foi estabelecido um tempo de injeção de 10 anos,
+ onde o comportamento em cada ano foi o mesmo.
 \end_layout
 
 \begin_layout Standard
@@ -3540,6 +3730,12 @@ encia de Varrido Horizontal,
 \begin_layout Standard
 
 \color orange
+TAMBÉM PRECISAMOS DECOBRIR A PPM.
+\end_layout
+
+\begin_layout Standard
+
+\color orange
 .
 \end_layout
 
@@ -3567,34 +3763,519 @@ name "sec:Experimentos-Ensaios-e-Simulacoes-1"
 \end_layout
 
 \begin_layout Standard
-O modelo adotado para as simulações no OPM Flow será o de um padrão five-spot,
- onde há quatro poços produtores nas extremidades e um injetor no centro.
- Como este padrão é simétrico,
- consegue-se representar o comportamento global do modelo usando somente uma fração dele:
- um poço injetor em uma diagonal e um produtor em outra.
- Três cenários serão avaliados:
+Com o objetivo de encontrar a melhor situação operacional que provoque maior produção de óleo e maior quantidade de dióxido de carbono armazenada,
+ diferentes estratégias de injeção e completação foram simuladas.
+ Primeiramente,
+ a fim de comparação entre métodos de recuperação avançada com métodos convencionais de recuperação secundária,
+ o caso base representou a injeção contínua de água e produção em todas as camadas do reservatório.
+ Em seguida,
+ os demais casos simularam a injeção contínua de gás carbônico,
+ a injeção alternada de água e gás,
+ com variação da completação dos poços de injeção e da razão entre os volumes de água e gás injetados,
+ e a injeção simultânea.
+ Assim,
+ os cenários de injeção avaliados foram:
 \end_layout
 
-\begin_layout Itemize
-Injeção contínua de água (caso base)
+\begin_layout Enumerate
+Injeção contínua de água
 \end_layout
 
-\begin_layout Itemize
+\begin_layout Enumerate
 Injeção contínua de gás carbônico
 \end_layout
 
-\begin_layout Itemize
-Injeção alternada água-gás (WAG)
+\begin_layout Enumerate
+Injeção alternada de água e gás 1:1
+\end_layout
+
+\begin_deeper
+\begin_layout Enumerate
+com completação dos poços injetores em todas as camadas
+\end_layout
+
+\begin_layout Enumerate
+com injeção de água nas duas primeiras camadas e injeção de gás nas últimas duas camadas
+\end_layout
+
+\begin_layout Enumerate
+com injeção de gás nas duas primeiras camadas e injeção de água nas últimas duas camadas
+\end_layout
+
+\end_deeper
+\begin_layout Enumerate
+Injeção alternada de água e gás 2:1 com completação dos poços injetores em todas as camadas
+\end_layout
+
+\begin_layout Enumerate
+Injeção alternada de água e gás 1:2 com completação dos poços injetores em todas as camadas
+\end_layout
+
+\begin_layout Enumerate
+Injeção simultânea de água e gás
 \end_layout
 
 \begin_layout Standard
-A análise envolverá a observação dos efeitos de segregação gravitacional,
- eficiência de varrido e retenção de CO₂ em cada caso,
- varrido os períodos de injeção para analisar,
- também,
- o comportamento do sistema.
- Para representar a miscibilidade parcial entre o óleo e o dióxido de carbono,
- serão aplicadas simplificações do modelo de Todd & Longstaff.
+Com o arquivo base criado,
+ modificações foram feitas para representar cada caso.
+ Para o cenário 1,
+ o poço INJ-S foi fechado e a vazão de injeção foi calculada a fim de injetar 
+\color orange
+X
+\color inherit
+ HCPV de água em 10 anos,
+ conforme 
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:vazaoSimulacao-1"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+
+\color inherit
+ No caso 2,
+ INJ-W foi fechado e INJ-W foi aberto,
+ e a vazão se deu pelo mesmo cálculo anterior a fim de manter o mesmo volume poroso de fluido injetado.
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+\begin_inset Formula 
+\begin{equation}
+q=\frac{XHCPV}{t}=\frac{2HCPV}{3652}=\frac{2*54.806.735,6}{3652}=30.014,6416[rb/d]\label{eq:vazaoSimulacao-1}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Já no caso 3,
+ como 2 fluidos serão injetados alternadamente,
+ com tempo de alternância escolhido de 3 meses entre cada fluido,
+ a abertura dos poços foi reprogramada no arquivo .INC.
+ No momento inicial,
+ INJ-S foi fechado e INJ-W aberto e,
+ após 3 meses,
+ INJ-W foi fechado e INJ-S aberto.
+ O comportamento foi repetido até que completasse um ano,
+ e o .INC foi chamada 10 vezes no arquivo .DATA para que a simulação durasse 10 anos.
+ Para a vazão,
+ a soma do volume de água injetada com o volume de solvente injetado deve ser equivalente ao volume poroso total no 10 anos.
+ Assim,
+ para o WAG 1:1,
+ as vazões de cada fluido são dadas por 
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:vazaoSimulacao-2"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:vazaoSimulacao-3"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+\begin_inset Formula 
+\begin{equation}
+q_{W}=\frac{HCPV}{t}\label{eq:vazaoSimulacao-2}
+\end{equation}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{equation}
+q_{S}=\frac{HCPV}{t}\label{eq:vazaoSimulacao-3}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color black
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Agarwal_et_al_2017"
+literal "false"
+
+\end_inset
+
+ comprovaram que para reduzir a produção de CO₂ e ao mesmo tempo alcançar a máxima produção de petróleo,
+ a injeção de CO₂ no reservatório deve ocorrer na camada mais baixa e a produção de petróleo acontecendo nos cantos externos em todas as três camadas.
+ A completação dos poços foi variada para confirmar este estudo e estudar os efeitos da gravidade.
+ 
+\color inherit
+Em 3 (a),
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:CompletacaoInj3a"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ todas as camadas dos poços injetores foram completadas,
+ em 3 (b),
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:CompletacaoInj3b"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ apenas as duas primeiras camadas do poço injetor de água foram completadas enquanto que as duas últimas do injetor de solvente receberam completação,
+ e o oposto foi estipulado para 3 (c),
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:CompletacaoInj3c"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Completação dos poços injetores nas três camadas.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:CompletacaoInj3a"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Completação do poços injetor de água nas duas primeiras camadas e nas duas últimas do injetor de solvente.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:CompletacaoInj3b"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Completação do poços injetor de solvente nas duas primeiras camadas e nas duas últimas do injetor de água.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:CompletacaoInj3c"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O caso 4 consistiu na WAG,
+ mas com variação da razão de injeção entre os fluidos com o intuito de determinar a razão e o efeito de deslocamento de óleo mais eficiente.
+ Todas as camadas foram completadas para os poços injetores e o poço produtor.
+ O padrão 2:1 corresponde à injeção de duas partes de água para cada parte de gás,
+ intensificando o varrido por água e reduzindo o efeito miscível do gás.
+ Então,
+ mantendo o mesmo volume injetado ao final dos 10 anos,
+ as vazões são dadas por 
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:vazaoSimulacao-4"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:vazaoSimulacao-5"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+\begin_inset Formula 
+\begin{equation}
+q_{W}=\frac{4HCPV}{3t}\label{eq:vazaoSimulacao-4}
+\end{equation}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{equation}
+q_{S}=\frac{2CPV}{3}\label{eq:vazaoSimulacao-5}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O caso 5 foi equivalente ao caso 4,
+ porém com vazões alternadas por o padrão 1:2 representar a injeção de duas partes de gás para cada parte de água,
+ obtendo-se 
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:vazaoSimulacao-6"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:vazaoSimulacao-7"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\color orange
+
+\begin_inset Formula 
+\begin{equation}
+q_{W}=\frac{2HCPV}{3t}\label{eq:vazaoSimulacao-6}
+\end{equation}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{equation}
+q_{S}=\frac{4CPV}{3}\label{eq:vazaoSimulacao-7}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Por último,
+ o cenário 6 realizou a simulação da injeção simultânea de água e solvente,
+ onde os poços injetores foram colocados um sob o outro com operação contínua durante os 10 anos.
+ Logo,
+ as vazões fora,
+ de 
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:vazaoSimulacao-8"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:vazaoSimulacao-9"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+\begin_inset Formula 
+\begin{equation}
+q_{W}=\frac{4HCPV}{3t}\label{eq:vazaoSimulacao-8}
+\end{equation}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{equation}
+q_{S}=\frac{2CPV}{3}\label{eq:vazaoSimulacao-9}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+TENHO QUE REVER ESSES CALCULOS DE VAZAO PRA VER A DIFERENÇA ENTRE A VAZÃO NO CASO SIMULTANEO E A VAZÃO NO WAG
 \end_layout
 
 \begin_layout Section
@@ -3621,7 +4302,18 @@ name "sec:Estudos-Estatisticos-1"
 \end_layout
 
 \begin_layout Standard
-Os resultados serão avaliados de forma comparativa entre os diferentes casos simulados.
+-A análise envolverá a observação dos efeitos de segregação gravitacional,
+ eficiência de varrido e retenção de CO₂ em cada caso,
+ varrido os períodos de injeção para analisar,
+ também,
+ o comportamento do sistema.
+ Nestes casos pode criar tres regioes,
+ uma por cada camada,
+ e analisar o problema camada por camada e como um todo.
+\end_layout
+
+\begin_layout Standard
+-Os resultados serão avaliados de forma comparativa entre os diferentes casos simulados.
  As variações de óleo recuperado do reservatório e CO₂ armazenado serão analisadas,
  além de curvas de produção acumulada e saturação.
  Serão feitas,
@@ -3629,6 +4321,12 @@ Os resultados serão avaliados de forma comparativa entre os diferentes casos si
  comparações gráficas entre os cenários para verificar tendências de melhoria de eficiência.
  Múltiplas simulações serão executadas a fim de garantir repetibilidade,
  e o erro numérico será avaliado pelo comportamento de convergência do simulador.
+\end_layout
+
+\begin_layout Standard
+-Assumindo que não há restrição em relação à disponibilidade de CO₂ ou água para injetar,
+ os critérios de comparação entre os casos podem ser o volume poroso total injetado.
+ 
 \end_layout
 
 \begin_layout Standard
@@ -3663,227 +4361,6 @@ monitorar a RGO e o corte de água
 
 \begin_layout Standard
 
-\series bold
-0 - CASO BASE:
-\end_layout
-
-\begin_layout Standard
-As configurações de completação dos poços se deram conforme figura COLOCAR FIGURA DO OPM COM AS COMPLETAÇÕES APENAS,
- onde para o INJ-W todas as camadas foram completadas e para o produtor,
- também.
-\end_layout
-
-\begin_layout Standard
-
-\color black
-\begin_inset Formula 
-\begin{equation}
-q=\frac{2HCPV}{t}=\frac{2HCPV}{3652}=\frac{2*54.806.735,6}{3652}=30.014,6416[rb/d]\label{eq:vazaoSimulacao-1}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color black
-\begin_inset Formula 
-\begin{equation}
-q=\frac{0,8HCPV}{t}=\frac{0,8HCPV}{3652}=\frac{0,8*54.806.735,6}{3652}=12.005,8566[rb/d]\label{eq:vazaoSimulacao-1-1}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-1 - INJ CONTINUA DE CO2:
-\end_layout
-
-\begin_layout Standard
-As configurações de completação dos poços se deram conforme figura COLOCAR FIGURA DO OPM COM AS COMPLETAÇÕES APENAS,
- onde para o INJ-S todas as camadas foram completadas e para o produtor,
- também.
-\end_layout
-
-\begin_layout Standard
-
-\color black
-\begin_inset Formula 
-\begin{equation}
-q=\frac{2HCPV}{t}\label{eq:vazaoSimulacao-2}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-2 - INJ WAG 1:1
-\series default
-\color black
-
-\begin_inset Formula 
-\begin{equation}
-q_{W}=\frac{HCPV}{t}\label{eq:vazaoSimulacao-3}
-\end{equation}
-
-\end_inset
-
-
-\begin_inset Formula 
-\begin{equation}
-q_{S}=\frac{HCPV}{t}\label{eq:vazaoSimulacao-4}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-2.1 - INJ WAG 1:1 - TODAS AS CAMADAS
-\end_layout
-
-\begin_layout Standard
-As configurações de completação dos poços se deram conforme figura COLOCAR FIGURA DO OPM COM AS COMPLETAÇÕES APENAS,
- onde para o INJ-W e o INJ-S todas as camadas foram completadas e para o produtor,
- também.
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-2.2 - INJ WAG 1:1 - GAS EM BAIXO E W EM CIMA
-\end_layout
-
-\begin_layout Standard
-- As configurações de completação dos poços,
- todos verticais,
- se deram conforme figura COLOCAR FIGURA DO OPM COM AS COMPLETAÇÕES APENAS,
- onde para o INJ-S se completaram as duas últimas camadas,
- para o INJ-W as duas primeiras e para o produtor,
- todas as camadas.
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-2.3 - INJ WAG 1:1 - W EM BAIXO E S EM CIMA
-\end_layout
-
-\begin_layout Standard
-- As configurações de completação dos poços,
- todos verticais,
- se deram conforme figura COLOCAR FIGURA DO OPM COM AS COMPLETAÇÕES APENAS,
- onde para o INJ-S se completaram as duas primeiras camadas,
- para o INJ-W as duas últimas e para o produtor,
- todas as camadas.
-\end_layout
-
-\begin_layout Standard
-- Na injeção simultanea e WAG tambem pode ser comparada a injeção ao longo de todas a espessura,
- com a injeção do gás nas duas camadas inferiores e da água nas duas superiores e viceversa.
- nestes casos pode criar tres regioes,
- uma por cada camada,
- e analisar o problema camada por camada e como um todo.
-\end_layout
-
-\begin_layout Standard
-
-\color magenta
-- Como forma de reduzir a produção de CO₂ e ao mesmo tempo alcançar a máxima produção de petróleo através de todas as camadas,
- (Agarwal et al 2017) diz que a injeção de CO₂ no reservatório deve ocorrer na camada mais baixa e a produção de petróleo acontecendo nos cantos externos em todas as três camadas.
- Isso será provado ao longo das simulações.
- Primeiramente,
- a injeção de CO₂ no reservatório ocorreu na camada mais baixa a uma taxa de 5.000 MSCF/dia,
- e a produção de petróleo acontece nos cantos externos em todas as três camadas...
- (Agarwal et al 2017)
-\end_layout
-
-\begin_layout Standard
-
-\color magenta
-- Conforme estipulado por Agarwal et al.
- s(2017),
- para que não haja contaminação significativa na corrente de produção devido ao escoamento de CO₂ pelos poços,
- a simulação é finalizada quando o gas to oil ratio (GOR) —
- razão entre o volume de gás produzido e o volume de óleo recuperado —
- ultrapassa o valor de 5.000 (Agarwal et al 2017)
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-3 - INJ WAG 2:1 - TODAS AS CAMADAS
-\end_layout
-
-\begin_layout Standard
-As configurações de completação dos poços se deram conforme figura COLOCAR FIGURA DO OPM COM AS COMPLETAÇÕES APENAS,
- onde para o INJ-W e o INJ-S todas as camadas foram completadas e para o produtor,
- também.
-\color black
-
-\begin_inset Formula 
-\begin{equation}
-q_{W}=\frac{4HCPV}{3t}\label{eq:vazaoSimulacao-3-1}
-\end{equation}
-
-\end_inset
-
-
-\begin_inset Formula 
-\begin{equation}
-q_{S}=\frac{2CPV}{3}\label{eq:vazaoSimulacao-4-1}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-4 - INJ WAG 1:2 - TODAS AS CAMADAS
-\end_layout
-
-\begin_layout Standard
-As configurações de completação dos poços se deram conforme figura COLOCAR FIGURA DO OPM COM AS COMPLETAÇÕES APENAS,
- onde para o INJ-W e o INJ-S todas as camadas foram completadas e para o produtor,
- também.
-\color black
-
-\begin_inset Formula 
-\begin{equation}
-q_{W}=\frac{2HCPV}{3t}\label{eq:vazaoSimulacao-3-1-1}
-\end{equation}
-
-\end_inset
-
-
-\begin_inset Formula 
-\begin{equation}
-q_{S}=\frac{4CPV}{3}\label{eq:vazaoSimulacao-4-1-1}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
 \color blue
 -Os aspectos usados para comparar os processos terciários de recuperação de óleo com CO₂ foram:
  
@@ -3903,12 +4380,6 @@ q_{S}=\frac{4CPV}{3}\label{eq:vazaoSimulacao-4-1-1}
 .
 \color magenta
 (spe 6117)
-\end_layout
-
-\begin_layout Standard
--Assumindo que não temos nenhuma restrição em relação à disponibilidade de CO2 ou de água para injetar,
- os critérios de comparação entre os casos podem ser o volume poroso total injetado.
- 
 \end_layout
 
 \begin_layout Standard
@@ -4025,55 +4496,6 @@ Métodos de Recuperação Avançada de Petróleo por injeção de CO₂.
  bancos iguais,
  bancos diferentes,
  etc) (USGS) 
-\end_layout
-
-\begin_layout Standard
--
-\end_layout
-
-\begin_layout Standard
-- 
-\color orange
-Metodologia:
- Modelos base 2D e 3D,
- formados por um quadrante de um arranjo de 5 poços,
- com uma camada e com três camadas,
- respectivamente.
- No modelo 3D,
- as porosidades e permeabilidades decrescem com a profundidade.
- Modelos com propriedades petrofísicas e PVT similares aos campos brasileiros.
- Hipóteses e simplificações.
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-- No modelo 2D,
- estudar a influência da estratégia de injeção:
- Injeção contínua,
- Injeção alternada com água (WAG) e injeção simultânea (dois poços injetores no mesmo lugar).
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-- No modelo 3D,
- estudar os efeitos da gravidade,
- efeitos da injeção de CO₂ e de água nas camadas de fundo e nas camadas rasas (variações),
- injeção ao longo de toda a completação (CAPICO PASSOU)
-\end_layout
-
-\begin_layout Standard
-POSSIVEIS CONCLUSOES
-\end_layout
-
-\begin_layout Standard
-
-\color magenta
-- Oil recovery figures are shown inTable 3.
- All thenumbers are expressed in terms of original oil in place.
- This table shows that the total recovery from the setwosteps is not significantly affected by the variation in parametersgiven here (caso o oleo recuperado seja muito similar em todos os casos).
- (spe 6117)
 \end_layout
 
 \end_body
