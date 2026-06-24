@@ -1860,19 +1860,14 @@ nolink "false"
 
 \color black
 ,
- definida através de PMISC no simulador,
- os valores foram definidos a partir de diferentes fontes e restrições:
- a pressão mínima de 
-\color orange
-1000
-\color black
- psi foi adotada como limite operacional do poço produtor;
- o ponto de 1500 psi representa uma condição abaixo da miscibilidade;
- a pressão de 
-\color orange
-2302,3 psi (FALTA ACHAR A MMP DO MEU OLEO - uma definição para a MMP baseada neste processo é apresentada como a pressão na qual ocorre a recuperação de mais de 80% do óleo originalmente presente no reservatório (OIP) no momento do breakthrough do CO₂ q = 30576.84 para 0.8 
-\color inherit
-
+ determinada através de PMISC no simulador,
+ a miscibilidade é definida em função da pressão.
+ O bloco PMISC descreve a evolução da miscibilidade conforme a pressão,
+ representando a passagem progressiva do regime imiscível para o miscível.
+ Abaixo da pressão mínima de miscibilidade o processo é imiscível,
+ e acima dela,
+ miscível.
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "USGS_2015"
@@ -1880,18 +1875,29 @@ literal "false"
 
 \end_inset
 
+ Os pontos 1000 e 1500 psi representam uma condição abaixo da miscibilidade e o terceiro ponto representa a MMP,
+ o qual foi definido através do gráfico 
+\color inherit
 
-\color orange
-)
-\color black
- corresponde à pressão mínima de miscibilidade (MMP),
- obtida da referência SPE-7477-PA;
- e o valor máximo de 9243 psi foi extraído da tabela PVTO,
- assegurando consistência com os dados PVT utilizados.
- O bloco PMISC descreve a evolução da miscibilidade conforme a pressão,
- representando a passagem progressiva do regime imiscível para o miscível.
- Abaixo da MMP o processo é imiscível,
- e acima dela o simulador trata como miscível.
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:MMP"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ Como o reservatório se encontra a cerca de 200°F,
+ a MMP é dada por aproximadamente 2400 psi,
+ a menos que seja menor que a pressão de bolha.
+ Para este caso,
+ a pressão de bolha de 5759,1 psia equivale,
+ então,
+ à MMP.
+ Já o último valor representa o máximo valor listado na tabela PVT.
 \end_layout
 
 \begin_layout Standard
@@ -2039,6 +2045,48 @@ Fator de miscibilidade
 \end_inset
 
 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/MMP.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Curvas de permeabilidade relativa do óleo e da água em função da saturação.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:MMP"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -2077,7 +2125,7 @@ nolink "false"
 \end_inset
 
 ,
- derivam de 
+ derivam dos dados de liberação diferencial de óleo de 27,83º API com 23,47% de CO₂ em um reservatório a 204,8 ºF de 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Mello2015_TESE"
@@ -2086,7 +2134,8 @@ literal "false"
 \end_inset
 
 ,
- por envolver simulações voltadas à injeções de CO₂ por meio de WAG em reservatórios carbonáticos do pré-sal com óleos leves ricos em CO₂ sob alta pressão.
+ por envolver simulações voltadas a injeções de CO₂ por meio de WAG em reservatórios carbonáticos do pré-sal com óleos leves ricos em CO₂ sob alta pressão.
+ As densidades do óleo e do gás também foram retiradas desta tese.
 \end_layout
 
 \begin_layout Standard
@@ -2793,7 +2842,7 @@ Pressão inicial a 16532,80ft
 \begin_inset Text
 
 \begin_layout Plain Layout
-6000 psia
+6500 psia
 \end_layout
 
 \end_inset
@@ -2805,6 +2854,46 @@ Pressão inicial a 16532,80ft
 
 \begin_layout Plain Layout
 Pressão inicial do ponto de bolha
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5759,1 psia
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Temperatura inicial do reservatório
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+204,8 °F
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Pressão mínima de miscibilidade
 \end_layout
 
 \end_inset
@@ -2844,9 +2933,9 @@ Volume Original de Óleo no Reservatório
 \begin_inset Text
 
 \begin_layout Plain Layout
-Fração volumétrica inicial de 
+Porcentagem de
 \color black
-CO₂
+ CO₂ presente no óleo
 \end_layout
 
 \end_inset
@@ -2855,8 +2944,7 @@ CO₂
 \begin_inset Text
 
 \begin_layout Plain Layout
-0%?
- Pois falamos que reservatórios do pre-sal tem alta porcentagem de co2.
+23,47%
 \end_layout
 
 \end_inset
@@ -2867,7 +2955,7 @@ CO₂
 \begin_inset Text
 
 \begin_layout Plain Layout
-Fração volumétrica inicial de óleo
+Saturação inicial de óleo
 \end_layout
 
 \end_inset
@@ -2887,7 +2975,7 @@ Fração volumétrica inicial de óleo
 \begin_inset Text
 
 \begin_layout Plain Layout
-Fração volumétrica inicial de água
+Saturação inicial de água
 \end_layout
 
 \end_inset
@@ -2897,8 +2985,6 @@ Fração volumétrica inicial de água
 
 \begin_layout Plain Layout
 27%
-\color blue
- água irredutível?
 \end_layout
 
 \end_inset
@@ -2909,7 +2995,7 @@ Fração volumétrica inicial de água
 \begin_inset Text
 
 \begin_layout Plain Layout
-Fração volumétrica inicial de gás
+Saturação inicial de gás
 \end_layout
 
 \end_inset
@@ -2929,7 +3015,7 @@ Fração volumétrica inicial de gás
 \begin_inset Text
 
 \begin_layout Plain Layout
-Grau API do óleo
+Massa específica do óleo
 \end_layout
 
 \end_inset
@@ -2938,21 +3024,7 @@ Grau API do óleo
 \begin_inset Text
 
 \begin_layout Plain Layout
-97,4° API 
-\color magenta
-densidade entre 27 e 30 API 
-\color blue
-
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Mello2015_TESE"
-literal "false"
-
-\end_inset
-
-
-\color inherit
- A densidade do óleo nas condições de superfície para 30 °API é aproximadamente 54.6 lb/ft³
+55,4 lb/ft³
 \end_layout
 
 \end_inset
@@ -2963,7 +3035,7 @@ literal "false"
 \begin_inset Text
 
 \begin_layout Plain Layout
-Gravidade específica do gás hidrocarboneto
+Massa específica do gás hidrocarboneto
 \end_layout
 
 \end_inset
@@ -2972,47 +3044,7 @@ Gravidade específica do gás hidrocarboneto
 \begin_inset Text
 
 \begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Salinidade da água
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Pressão de fundo do poço injetor
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
+0.083 lb/ft³
 \end_layout
 
 \end_inset
@@ -3023,7 +3055,7 @@ Pressão de fundo do poço injetor
 \begin_inset Text
 
 \begin_layout Plain Layout
-Vazão de produção máxima
+Pressão de fundo do poço injetor
 \end_layout
 
 \end_inset
@@ -3032,7 +3064,7 @@ Vazão de produção máxima
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+5000 psi
 \end_layout
 
 \end_inset
@@ -3180,7 +3212,7 @@ nolink "false"
 .
 \begin_inset Formula 
 \begin{equation}
-{\color{orange}OOIP=[(400\cdot226433)+(400\cdot150955)+(400\cdot100637)]\cdot(1-0,27)=139.583.300rb}\label{eq:PORV}
+{\color{black}{\color{black}{\color{orange}{\color{black}{\color{darkgray}OOIP=[(400\cdot226433)+(400\cdot150955)+(400\cdot100637)]\cdot(1-0,27)=139.583.300rb}}}}}\label{eq:PORV}
 \end{equation}
 
 \end_inset
@@ -3189,8 +3221,12 @@ nolink "false"
 \end_layout
 
 \begin_layout Standard
+
+\color black
 A seção SCHEDULE concentra as especificações das operações de injeção e produção,
- além do cronograma de execução.
+ além do cro
+\color inherit
+nograma de execução.
  O padrão de injeção escolhido para as operações foi 
 \color black
 o convencional de cinco pontos
@@ -3513,7 +3549,7 @@ q_{res}=\frac{fHCPV}{t}\label{eq:vazaoSimulacao}
 \begin_layout Standard
 
 \color black
-Esta fração pode ser definida através do gráfico
+Esta fração pode ser prevista para reservatórios homogêneos através do gráfico
 \color inherit
  
 \begin_inset CommandInset ref
@@ -3529,12 +3565,57 @@ nolink "false"
 .
  Ele permite avaliar como a razão de mobilidades influencia a eficiência de varrido,
  indicando o ponto em que o fluido deslocante atinge o poço produtor e ocorre a irrupção de água.
- Dessa forma,
- a razão de mobilidades no momento inicial foi calculada,
- chegando a um valor de
+ Para o cálculo da razão de mobilidades (
 \color black
+
+\begin_inset Formula $M$
+\end_inset
+
+
+\color inherit
+),
+ equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:RazãoMobilidade"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ foram utilizadas a viscosidade do fluido deslocante de 
+\color black
+
+\begin_inset Formula $\mu_{w}=0,39202cp$
+\end_inset
+
+ proveniente da tabela PVTW,
+ a viscosidade do fluido deslocado na pressão inicial coletada na tabela PVTO,
  
-\begin_inset Formula $M=0,4089859$
+\begin_inset Formula $\mu_{o}=0,5503cp$
+\end_inset
+
+,
+ e as maiores permeabilidades relativas da tabela do óleo e da água,
+ 
+\begin_inset Formula $k_{ro}=0,377md$
+\end_inset
+
+ e 
+\begin_inset Formula $k_{rw}=0,37md$
+\end_inset
+
+.
+
+\color inherit
+ Dessa forma,
+ 
+\color black
+
+\begin_inset Formula $M=1,43$
 \end_inset
 
 
@@ -3543,20 +3624,20 @@ nolink "false"
  chegando então a um valor aproximado de
 \color black
  
-\begin_inset Formula $𝑉_{i}/𝑉_{DL}=0,875$
+\begin_inset Formula $𝑉_{i}/𝑉_{DL}=0,475$
 \end_inset
 
 .
  Isso significa que,
- quando a água injetada atinge cerca de 87,5% do volume deslocável,
+ quando a água injetada atinge cerca de 47,5% do volume deslocável,
  começa a ser produzida no poço produtor.
  Para evitar que a irrupção aconteça durante os 10 anos de simulação,
  foi injetada uma fração ligeiramente menor,
- de 
-\color orange
-COLOCAR
-\color black
-.
+ de 0,4.
+ Como nosso reservatório não é homogêneo,
+ para que a irrupção não aconteça antes do tempo estipulado,
+ o valor utilizado para esta fração foi de 0,2093087.
+ 
 \end_layout
 
 \begin_layout Standard
@@ -3686,59 +3767,6 @@ CO₂.
  onde o comportamento em cada ano foi o mesmo.
 \end_layout
 
-\begin_layout Standard
-
-\color orange
-2 HCPV não funcionou e nem 1 HCPV.
- Para ter certeza de quanto injetar em VP durante os 10 anos,
- veja no livro do grafico de Caudle do rosa,
- dado pela M x Efici
-\begin_inset Quotes erd
-\end_inset
-
-encia de Varrido Horizontal,
- onde com a razão de mobilidades M da para antecipar este valor no momento da irrupção de água.
- Por exemplo,
- para M = 1 a irrupção ocorre em 0.7*VP injetados.
- Não precisaria injetar nem um vp que a agua já seria produzida.
- Acredito que seu óleo seja leve,
- então vai precisar um pouco mais.
- A ideia é que nos 10 anos voce tenha uma produção sem quantidades significativas de água e ao mesmo tempo uma vazão de óleo boa.
- No nosso caso,
- M foi calculado na pressão inicial de 6000psi,
- resultando em M=0,4089859.
- Pelo gráfico,
- em M = 0,4,
- subindo até interceptar a linha de breakthrough,
- vemos que ela cruza aproximadamente em 𝑉𝑖/𝑉𝐷𝐿 ≈ 0,875.
- Isso significa que,
- quando a água injetada atinge cerca de 87,5% do volume deslocável,
- começa a ser produzida no poço,
- ou seja,
- é o ponto de irrupção.
- Podemos,
- então,
- injetar até cerca de 0,85 × V_DL antes da irrupção,
- mas para evitar que ela aconteça nos 10 anos de simulação,
- injetaremos um volume ligeiramente menor,
- por exemplo 0,8 × V_DL,
- e dividiremos por 10 para obter a vazão de injeção anual.
- Depois,
- ajustaremos a pressão de fundo do produtor para manter uma vazão de produção compatível com esse regime.
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-TAMBÉM PRECISAMOS DECOBRIR A PPM.
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-.
-\end_layout
-
 \begin_layout Section
 Experimentos
 \begin_inset Index idx
@@ -3847,10 +3875,10 @@ nolink "false"
 
 \begin_layout Standard
 
-\color orange
+\color black
 \begin_inset Formula 
 \begin{equation}
-q=\frac{XHCPV}{t}=\frac{2HCPV}{3652}=\frac{2*54.806.735,6}{3652}=30.014,6416[rb/d]\label{eq:vazaoSimulacao-1}
+q=\frac{X\cdot HCPV}{t}=\frac{0,2093087\cdot139583300}{3652}=8000[rb/d]\label{eq:vazaoSimulacao-1}
 \end{equation}
 
 \end_inset
@@ -3902,18 +3930,20 @@ nolink "false"
 
 \begin_layout Standard
 
-\color orange
+\color black
 \begin_inset Formula 
 \begin{equation}
-q_{W}=\frac{HCPV}{t}\label{eq:vazaoSimulacao-2}
+q_{W}=\frac{X}{2}\frac{HCPV}{t}=\frac{0,104654\cdot139583300}{3652}=4000[rb/d]\label{eq:vazaoSimulacao-2}
 \end{equation}
 
 \end_inset
 
 
+\color orange
+
 \begin_inset Formula 
 \begin{equation}
-q_{S}=\frac{HCPV}{t}\label{eq:vazaoSimulacao-3}
+{\color{black}q_{W}=\frac{X}{2}\frac{HCPV}{t}=\frac{0,104654\cdot139583300}{3652}=4000[rb/d]}\label{eq:vazaoSimulacao-3}
 \end{equation}
 
 \end_inset
@@ -4154,7 +4184,7 @@ nolink "false"
 \color orange
 \begin_inset Formula 
 \begin{equation}
-q_{W}=\frac{4HCPV}{3t}\label{eq:vazaoSimulacao-4}
+q_{W}=\frac{2X}{3}\frac{HCPV}{t}\label{eq:vazaoSimulacao-4}
 \end{equation}
 
 \end_inset
@@ -4162,7 +4192,7 @@ q_{W}=\frac{4HCPV}{3t}\label{eq:vazaoSimulacao-4}
 
 \begin_inset Formula 
 \begin{equation}
-q_{S}=\frac{2CPV}{3}\label{eq:vazaoSimulacao-5}
+q_{S}=\frac{X}{3}\frac{HCPV}{t}\label{eq:vazaoSimulacao-5}
 \end{equation}
 
 \end_inset
@@ -4202,7 +4232,7 @@ nolink "false"
 
 \begin_inset Formula 
 \begin{equation}
-q_{W}=\frac{2HCPV}{3t}\label{eq:vazaoSimulacao-6}
+q_{W}=\frac{X}{3}\frac{HCPV}{t}\label{eq:vazaoSimulacao-6}
 \end{equation}
 
 \end_inset
@@ -4210,7 +4240,7 @@ q_{W}=\frac{2HCPV}{3t}\label{eq:vazaoSimulacao-6}
 
 \begin_inset Formula 
 \begin{equation}
-q_{S}=\frac{4CPV}{3}\label{eq:vazaoSimulacao-7}
+q_{S}=\frac{2X}{3}\frac{HCPV}{t}\label{eq:vazaoSimulacao-7}
 \end{equation}
 
 \end_inset
@@ -4256,7 +4286,7 @@ nolink "false"
 \color orange
 \begin_inset Formula 
 \begin{equation}
-q_{W}=\frac{4HCPV}{3t}\label{eq:vazaoSimulacao-8}
+q_{W}=\frac{X}{2}\frac{HCPV}{t}\label{eq:vazaoSimulacao-8}
 \end{equation}
 
 \end_inset
@@ -4264,18 +4294,12 @@ q_{W}=\frac{4HCPV}{3t}\label{eq:vazaoSimulacao-8}
 
 \begin_inset Formula 
 \begin{equation}
-q_{S}=\frac{2CPV}{3}\label{eq:vazaoSimulacao-9}
+q_{S}=\frac{X}{2}\frac{HCPV}{t}\label{eq:vazaoSimulacao-9}
 \end{equation}
 
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-TENHO QUE REVER ESSES CALCULOS DE VAZAO PRA VER A DIFERENÇA ENTRE A VAZÃO NO CASO SIMULTANEO E A VAZÃO NO WAG
 \end_layout
 
 \begin_layout Section
@@ -4302,7 +4326,640 @@ name "sec:Estudos-Estatisticos-1"
 \end_layout
 
 \begin_layout Standard
--A análise envolverá a observação dos efeitos de segregação gravitacional,
+Para a análise do método de injeção será considerada a avaliação da eficiência de varrido visualmente através do modelo 3D e três parâmetros principais analisados através de gráficos 2D gerados pelo simulador:
+ o fator de recuperação,
+ que indica a fração de óleo efetivamente produzida em relação ao volume originalmente presente no reservatório através do método utilizado;
+ a quantidade de CO₂ armazenado,
+ representando o potencial de sequestro de carbono associado ao processo de injeção;
+ e a eficiência do CO₂ injetado,
+ que avalia o aproveitamento do gás introduzido no sistema em termos de contribuição para a recuperação de óleo.
+\end_layout
+
+\begin_layout Standard
+Com o arquivo de dados preparado para cada caso,
+ o passo inicial consistiu em rodar a simulação e visualizá-la através da leitura do arquivo .EGRID no ResInsight.
+ Ao permitir o avanço do modelo ao longo dos intervalos de tempo definidos com visualização da propriedade dinâmica da saturação do óleo 
+\begin_inset Quotes eld
+\end_inset
+
+SOIL
+\begin_inset Quotes erd
+\end_inset
+
+,
+ foi possível acompanhar a evolução do comportamento do poço produtor,
+ observar a resposta da malha de injeção e analisar a dinâmica do fluido deslocado no reservatório em razão da injeção dos fluidos.
+ Um exemplo de visualização é apresentada na figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:SimulaçãoRodando"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SimulaçãoRodando.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Exemplo de simulação avançando ao longo do tempo no ResInsight.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:SimulaçãoRodando"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+A 
+\begin_inset Quotes eld
+\end_inset
+
+Plot Window
+\begin_inset Quotes erd
+\end_inset
+
+ no ResInsight,
+ figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:PlotWindow"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ é a janela dedicada à visualização de gráficos de resultados da simulação.
+ Nela é possível criar e organizar curvas de produção,
+ pressões e saturações,
+ comparar variáveis entre diferentes poços ou cenários,
+ identificar fenômenos como breakthrough de água e gás,
+ além de exportar os gráficos para relatórios.
+ A ferramenta também permite criar expressões matemáticas personalizadas,
+ possibilitando o cálculo de indicadores de desempenho conforme o objetivo do estudo.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/PlotWindow.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Janela de visualização de gráficos no ResInsight.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:PlotWindow"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+Para analisar o tempo de irrupção da água foi analisado através do gráfico de corte de água pelo tempo,
+ onde o ponto de início do aumento do corte de água representa o período em que a água chegou ao poço produtor.
+ No exemplo da imagem 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:WCUT"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ a irrupção ocorreu no final de 2028.
+ Como o objetivo deste trabalho era analisar antes da irrupção,
+ a quantidade de água injetada,
+ estipulada pela vazão de injeção,
+ foi ajustada em todos os casos para que o breakthrough não ocorresse antes do tempo final da simulação.
+ Já para os casos contendo gás,
+ a razão gás-óleo foi acompanhada através do gráfico da RGO pelo tempo,
+ conforme em 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:RGO"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/WCUT.jpeg
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráfico do corte de água pelo tempo na janela de visualização de gráficos no ResInsight.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:WCUT"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/RGO.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráfico da razão gás-óleo pelo tempo na janela de visualização de gráficos no ResInsight.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:RGO"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para o cálculo do fator de recuperação de cada caso,
+ dado pela equação 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:FatorRecuperacao"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ foi realizada a divisão do volume total de óleo produzido no tempo final da simulação,
+ dado pela variável 
+\begin_inset Quotes eld
+\end_inset
+
+Field Oil Production Total
+\begin_inset Quotes erd
+\end_inset
+
+ através da funcionalidade 
+\begin_inset Quotes eld
+\end_inset
+
+show plot data
+\begin_inset Quotes erd
+\end_inset
+
+,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:FOPT"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ pelo volume original de petróleo no reservatório,
+ calculado na etapa de coleta dos dados.
+ Comparando os fatores de recuperação,
+ pode-se verificar qual cenário alcançou maior volume de petróleo produzido.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/FOPT.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Exemplo de coleta do volume total de óleo produzido no tempo final da simulação na janela de visualização de gráficos no ResInsight.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:FOPT"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A diferença entre o solvente que foi injetado,
+ representado pela variável 
+\begin_inset Quotes eld
+\end_inset
+
+Field Nitrogen Injection Total
+\begin_inset Quotes erd
+\end_inset
+
+,
+ e o que foi produzido no instante final,
+ 
+\begin_inset Quotes eld
+\end_inset
+
+Field Nitrogen Production Total
+\begin_inset Quotes erd
+\end_inset
+
+,
+ equivale à quantidade de CO₂ que foi armazenado.
+ Uma expressão matemática,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:ExprMath_CO2_armaz"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ foi realizada com essas variáveis,
+ possibilitando o acompanhamento da retenção de gás ao longo do tempo,
+ e o valor no último momento foi coletado,
+ como no exemplo 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:CO2_armazenado"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ Assim,
+ em todos os cenários esse cálculo foi conduzido para determinar qual método demonstrou melhor desempenho na retenção geológica de dióxido de carbono.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/ExprMath_CO2_armaz.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Criação da expressão matemática para calcular o gás carbônico armazenado ao longo do tempo na janela de visualização de gráficos no ResInsight.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:ExprMath_CO2_armaz"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/CO2_armazenado.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Exemplo de coleta da quantidade de gás carbônico que foi armazenada no tempo final da simulação na janela de visualização de gráficos no ResInsight.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:CO2_armazenado"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+.
+\end_layout
+
+\begin_layout Standard
+.
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+a fim de avaliar se compensa usar mais gás ou menos para armazenar gás,
+ eficiencia de armaz
+\end_layout
+
+\begin_layout Standard
+
+\color black
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:EficienciaDeProducao-1"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ Field Oil Production Total 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:FOPT"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color black
+ / Field Nitrogen Injection Total 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:FNIT"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/FNIT.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Exemplo de coleta da quantidade de gás carbônico que foi injetada no tempo final da simulação na janela de visualização de gráficos no ResInsight.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:FNIT"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+.
+\end_layout
+
+\begin_layout Standard
+.
+\end_layout
+
+\begin_layout Standard
+ANÁLISE NA TROCA DAS CAMADAS:
+\end_layout
+
+\begin_layout Standard
+A análise envolverá a observação dos efeitos de segregação gravitacional,
  eficiência de varrido e retenção de CO₂ em cada caso,
  varrido os períodos de injeção para analisar,
  também,
@@ -4310,17 +4967,6 @@ name "sec:Estudos-Estatisticos-1"
  Nestes casos pode criar tres regioes,
  uma por cada camada,
  e analisar o problema camada por camada e como um todo.
-\end_layout
-
-\begin_layout Standard
--Os resultados serão avaliados de forma comparativa entre os diferentes casos simulados.
- As variações de óleo recuperado do reservatório e CO₂ armazenado serão analisadas,
- além de curvas de produção acumulada e saturação.
- Serão feitas,
- também,
- comparações gráficas entre os cenários para verificar tendências de melhoria de eficiência.
- Múltiplas simulações serão executadas a fim de garantir repetibilidade,
- e o erro numérico será avaliado pelo comportamento de convergência do simulador.
 \end_layout
 
 \begin_layout Standard
@@ -4380,17 +5026,6 @@ monitorar a RGO e o corte de água
 .
 \color magenta
 (spe 6117)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Caso simples.
-\end_layout
-
-\begin_layout Standard
-- Todos os membros do conjunto usam a mesma grade,
- mas TAL TAL TAL PARÂMETROS são variados para representar ...
 \end_layout
 
 \begin_layout Standard
@@ -4458,44 +5093,6 @@ a partir desse valor,
 Manter depois a pressão de fundo de poço (BHP) como o limite para não ultrapassar a pressão de fratura da formação e analisar os dados da tabela 4 para ver se chegamos à conclusao de um injection rate que melhore tanto a eficiência na recuperação de óleo quanto a eficiência no armazenamento de CO₂
 \color blue
  (Agarwal et al 2017)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Alternar 
-\color black
-distância de injeção e a razão WAG
-\color blue
- para 
-\color black
-melhorar a eficiência dos sistemas de CO₂-EOR
-\color blue
- - one
-\end_layout
-
-\begin_layout Standard
-
-\color blue
--dimensional approach results in relation to the injection distance and the WAG ratio separately,
- fig 3 mostrado a injeção de co2 e a com oil production plotada em razão da distancia e dps em razao do Rwag..(dai et al) 
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Comparar as estrategias desse artigo,
- como acontece cm o co2 puro,
- a curva de pressao de miscibilidade (a partir de uma pressao é totalmente miscivel) comparar as estratageias da fig 7 (fig 
-\color inherit
-Métodos de Recuperação Avançada de Petróleo por injeção de CO₂.
-
-\color blue
- desse artigo),
- escolher 3 dessa figura mas tem q conter continua simulaneo (dois pocos no mesmo lugar e injetando coisas diferentes) e WAG (fazer 3 difeentes p ver oq ta acontecendo,
- bancos iguais,
- bancos diferentes,
- etc) (USGS) 
 \end_layout
 
 \end_body
