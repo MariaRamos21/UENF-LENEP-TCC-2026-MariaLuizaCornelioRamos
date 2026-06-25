@@ -114,7 +114,7 @@ Resultados
 
 \end_inset
 
- e Análises
+ e Discussões
 \begin_inset Index idx
 range none
 pageformat default
@@ -142,35 +142,1134 @@ Análises
 \end_layout
 
 \begin_layout Standard
+Neste capítulo,
+ os resultados e análises das simulações realizadas com os diferentes cenários de injeção são apresentados,
+ incluindo a avaliação do comportamento 3D do modelo de reservatório em função das operações realizadas,
+ dos gráficos gerados e cálculos obtidos.
+\end_layout
 
-\color blue
-O domínio computacional foi dividido em três camadas de mesma espessura,
- com a injeção de CO₂ ocorrendo na camada inferior e a produção de petróleo nos cantos externos de todas as camadas,
- e tal configuração mostrou-se capaz de maximizar a produção de petróleo em todas as camadas,
- ao mesmo tempo em que reduziu a produção de CO₂.
+\begin_layout Standard
+Na etapa de coleta dos dados,
+ os gráficos do corte de água foram gerados para conferência do tempo de irrupção,
+ e a vazão de injeção do caso base foi ajustada até que esse tempo deixasse de acontecer antes do fim da simulação.
+ O valor ideal da vazão calculada para meios homogêneos a partir do gráfico 
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:caudle"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ 
+\color inherit
+18.000 rb/d
+\color black
+,
+ foi inicialmente testado,
+ obtendo-se como resposta o gráfico de corte de água da ilustração 
 \color inherit
 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Agarwal_et_al_2017"
-literal "false"
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:WCUT_18000"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ Como o ano de irrupção,
+ representado pelo aumento do valor do corte de água partindo de zero,
+ ocorreu 4 anos antes do final da simulação,
+ um valor menor de vazão correspondente a 10.000 rb/d foi aplicado,
+ tendo como resultado um breakthrough no ano de 2035,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:WCUT_10000"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ Por último,
+ os valores de 9.000 rb/d,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:WCUT_9000"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ e 8.000 rb/d,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:WCUT_8000"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ foram testados,
+ e o último valor foi escolhido por não apresentar chegada de água no poço produtor antes de 2036.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
 
 \end_inset
 
 
 \end_layout
 
-\begin_layout Enumerate
+\begin_layout Plain Layout
+\begin_inset Caption Standard
 
-\color blue
-A razão WAG controla o tempo relativo de injeção de CO₂ e água em cada ciclo.
- Valores muito baixos favorecem o controle de mobilidade,
- mas reduzem o efeito miscível do CO₂;
- valores intermediários promovem equilíbrio entre varrido,
- recuperação de óleoY e armazenamento;
- valores muito altos aumentam o armazenamento e a miscibilidade,
- mas geram maior breakthrough e menor eficiência de varrido.
+\begin_layout Plain Layout
+Gráfico do corte de água resultante da injeção de água a uma vazão de 18.000 rb/d,
+ resultando na irrupção na metade de 2032.
  
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:WCUT_18000"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráfico do corte de água resultante da injeção de água a uma vazão de 10.000 rb/d,
+ resultando na irrupção no ano de 2035.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:WCUT_10000"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráfico do corte de água resultante da injeção de água a uma vazão de 9.000 rb/d,
+ resultando na irrupção na metade de 2035.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:WCUT_9000"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráfico do corte de água resultante da injeção de água a uma vazão de 8.000 rb/d,
+ não ocorrendo irrupção.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:WCUT_8000"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A distribuição do óleo e do gás carbônico através do modelo de reservatório simulado em todos os cenários 
+\color black
+no instante inicial,
+ após 5 anos de injeção e após 10 anos de injeção foram apresentadas nas figuras 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:DistribuicaoOleoCase1"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+-
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:DistribuicaoCO2Case6"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção contínua de água:
+ (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoOleoCase1"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção contínua de CO₂:
+ (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoOleoCase2"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do gás carbônico a partir da injeção contínua de CO₂:
+ (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoCO2Case2"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção alternada de água e CO₂ em todas as camadas,
+ com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoOleoCase3_1"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do gás carbônico a partir da injeção alternada de água e CO₂ em todas as camadas,
+ com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoCO2Case3_1"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoOleoCase3_2"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do gás carbônico a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoCO2Case3_2"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de agua nas últimas duas camadas,
+ com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoOleoCase3_3"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do gás carbônico a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+ com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoCO2Case3_3"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção alternada de água e CO₂ em todas as camadas,
+ com razão 2:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoOleoCase4"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do gás carbônico a partir da injeção alternada de água e CO₂ em todas as camadas,
+ com razão 2:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoCO2Case4"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção alternada de água e CO₂ em todas as camadas,
+ com razão 1:2 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoOleoCase5"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do gás carbônico a partir da injeção alternada de água e CO₂ em todas as camadas,
+ com razão 1:2 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoCO2Case5"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção simultânea de água e CO₂ em todas as camadas:
+ (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoOleoCase6"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do gás carbônico a partir da injeção simultânea de água e CO₂ em todas as camadas:
+ (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoCO2Case6"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+Analisando visualmente os modelos 3D,
+ é possível observar que o caso que apresenta deslocamento de óleo de forma mais homogênea entre o poço injetor e o produtor é o caso 
+\color orange
+1,
+ da injeção contínua de água
+\color inherit
+ e,
+ em contrapartida,
+ a presença do gás nos demais casos restringiu o arraste do óleo nas regiões iniciais de passagem do fluido de injeção gasoso,
+ além de tornar o arraste mais heterogêneo.
+ Esse comportamento ocorre devido às propriedades intrínsecas do gás.
+ Isso pode ser observado no caso 2 em que apenas gás carbônico foi injetado durante toda a simulação,
+ com saturação de óleo inalterada próxima ao poço injetor,
+ e nos cenários com WAG,
+ marcados pela alternância de sessões com menor e maior saturação de óleo.
+ 
+\color orange
+Pode-se perceber,
+ também,
+ que o aumento da razão provocou...
+ 
+\color inherit
+Conforme exposto por 
+\color black
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Afzali_2018"
+literal "false"
+
+\end_inset
+
+,
+ a injeção de água juntamente com o gás apresenta maior aplicação na indústria em comparação com a injeção de apenas gás de maneira contínua pela diferença considerável entre a densidade do óleo e do gás e pela baixa viscosidade do gás,
+ que ocasiona o fenômeno de avanço precoce do gás na área varrida de um reservatório,
+ a baixa eficiência de varrido microscópico e a instabilidade da frente de fluidos.
+\end_layout
+
+\begin_layout Standard
+
+\color black
+Com relação à razão WAG,
+ valores muito altos aumentam o armazenamento e a miscibilidade,
+ mas geram menor eficiência de varrido.
+\color inherit
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "DAI_ET_AL"
+literal "false"
+
+\end_inset
+
+
+\color black
+ Isso foi evidenciado no 
+\color orange
+cenário 4
+\color black
+,
+ onde e o gás carbônico apresentou
+\color orange
+ maior saturação
+\color black
+.
+ Já valores muito baixos favorecem o controle de mobilidade,
+ mas reduzem o efeito miscível do CO₂,
+ conforme o 
+\color orange
+cenário 
+\color black
+5 onde 
+\color orange
+...
+\color black
+.
 \color inherit
 
 \begin_inset CommandInset citation
@@ -184,235 +1283,1200 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
+.
+\end_layout
+
+\begin_layout Standard
+
+\color orange
+FALAR DA SATURAÇÃO DE CO2 NAS IMAGENS (AINDA NAO TESTEI PRA TER UMA NOÇÃO) 
+\end_layout
+
+\begin_layout Standard
+.
+\end_layout
+
+\begin_layout Standard
+A visualização das mudanças ocasionadas no reservatório em cada camada devido à variação da completação dos poços de injeção 
+\color black
+no instante inicial,
+ após 5 anos de injeção e após 10 anos de injeção foram apresentadas nas figuras 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:DistribuicaoOleoCase3_1-PORCAMADA"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+-
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:DistribuicaoCO2Case6"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ a fim de melhor evidenciação dos efeitos da segregação gravitacional.
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo em cada camada a partir da injeção alternada de água e CO₂ em todas as camadas,
+ com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoOleoCase3_1-PORCAMADA"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do gás carbônico em cada camada a partir da injeção alternada de água e CO₂ em todas as camadas,
+ com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoCO2Case3_1-PORCAMADA"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo em cada camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoOleoCase3_2-PORCAMADA"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do gás carbônico em cada camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoCO2Case3_2-PORCAMADA"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de agua nas últimas duas camadas,
+ com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoOleoCase3_3-PORCAMADA"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do gás carbônico em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+ com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+\color inherit
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoCO2Case3_3-PORCAMADA"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Notou-se que a varredura do óleo foi mais eficiente com a injeção do gás nas camadas inferiores e da água nas superiores,
+ cenário 3 (b).
+ Isso ocorre pois o gás,
+ por ser menos denso,
+ tende a ocupar as regiões superiores,
+ enquanto a água se concentra nas zonas inferiores e o óleo permanece em posição intermediária.
+ A eficiência desta configuração foi comprovada por 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Agarwal_et_al_2017"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+O fator de recuperação,
+ a quantidade de 
+\color black
+CO₂
+\color inherit
+ armazenado e a eficiência do 
+\color black
+CO₂
+\color inherit
+ injetado,
+ parâmetros que servirão para a comparação entre as situações de simulação,
+ estão distribuídos na tabela 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:ResultadosGerais"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ assim como os resultados necessários para estes cálculos.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement h
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Resultados dos principais parâmetros analisados em cada cenário.
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:ResultadosGerais"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\noindent
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="9" columns="8">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Cenário
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+FOPT (STB)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+FNIT (MSCF)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+FNPT (MSCF)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+CO₂ Armazenado (MSCF)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+FR (%)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+CO₂ Armazenado (Porcentagem de HCPV)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+Eficiência da produção de óleo (%)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3.1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3.2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3.3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+Analisando todos os parâmetros,
+ a condição que apresentou maior recuperação de petróleo concomitante com o armazenamento de gás carbônico e uso mais eficiente do 
+\color black
+CO₂ para a produção de óleo foi o cenário 
+\color orange
+X
+\color black
+.
+\end_layout
+
+\begin_layout Standard
+Em alinhamento com 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Agarwal_et_al_2017"
+literal "false"
+
+\end_inset
+
+
+\color black
+,
+ a situação 3 (b) com a injeção de CO₂ ocorrendo na camada inferior e a produção de petróleo nos cantos externos de todas as camadas promoveu maior produção de óleo em todas as camadas,
+ paralelamente à 
+\color orange
+redução da produção de CO₂.
+ TEM QUE FAZER COMEÇAR A PRODUZIR
+\end_layout
+
+\begin_layout Standard
+Analisando os casos 3,
+ 4 e 5 em que houve alteração das razões de injeção de
+\color black
+ CO₂ e água em cada ciclo,
+ valores intermediários promovem equilíbrio entre varrido,
+ recuperação de óleo e armazenamento.
+ O cenário 3,
+ com razão 1:1,
+ resultou em melhores resultados de FR e retenção de gás que em 4 e 5,
+ validando esta afirmação.
+
+\color inherit
+ Por sua vez
+\color black
+,
+ razões mais altas aumentam o armazenamento,
+ como analisado no cenário 4 com razão 2:1 que apresentou um resultado maior de CO₂ armazenado que em 3 e 4.
+ Já valores muito baixos favorecem o controle de mobilidade,
+ mas reduzem o efeito miscível do CO₂,
+ demonstrado pelo caso 5 com razão 1:2
+\color inherit
+.
+ Com isso,
+ comprova-se o que foi estudado por 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "DAI_ET_AL"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
 - Injetamos 2 HCPV e estava injetando muita água.
  No primeiro ano já a água apareceu no povo produtor e isso vimos pelo water cut.
  
 \color orange
 2 HCPV não funcionou e nem 1 HCPV.
- Para ter certeza de quanto injetar em VP durante os 10 anos,
- veja no livro do grafico de Caudle do rosa,
- dado pela M x Efici
-\begin_inset Quotes erd
-\end_inset
-
-encia de Varrido Horizontal,
- onde com a razão de mobilidades M da para antecipar este valor no momento da irrupção de água.
- Por exemplo,
- para M = 1 a irrupção ocorre em 0.7*VP injetados.
- Não precisaria injetar nem um vp que a agua já seria produzida.
- Acredito que seu óleo seja leve,
- então vai precisar um pouco mais.
- A ideia é que nos 10 anos voce tenha uma produção sem quantidades significativas de água e ao mesmo tempo uma vazão de óleo boa.
- No nosso caso,
- M foi calculado na pressão inicial de 6000psi,
- resultando em M=0,4089859.
- Pelo gráfico,
- em M = 0,4,
- subindo até interceptar a linha de breakthrough,
- vemos que ela cruza aproximadamente em 𝑉𝑖/𝑉𝐷𝐿 ≈ 0,875.
- Isso significa que,
- quando a água injetada atinge cerca de 87,5% do volume deslocável,
- começa a ser produzida no poço,
- ou seja,
- é o ponto de irrupção.
- Podemos,
- então,
- injetar até cerca de 0,85 × V_DL antes da irrupção,
- mas para evitar que ela aconteça nos 10 anos de simulação,
- injetaremos um volume ligeiramente menor,
- por exemplo 0,8 × V_DL,
- e dividiremos por 10 para obter a vazão de injeção anual.
  Depois,
  ajustaremos a pressão de fundo do produtor para manter uma vazão de produção compatível com esse regime.
- ESSE GRAFICO TB NAO FUNCIONOU.
-\end_layout
-
-\begin_layout Standard
-- Estudo dos efeitos de gravidade ao alternar a injeção das camadas
-\end_layout
-
-\begin_layout Standard
-POSSIVEIS CONCLUSOES
 \end_layout
 
 \begin_layout Standard
 
 \color magenta
-- Oil recovery figures are shown inTable 3.
- All thenumbers are expressed in terms of original oil in place.
- This table shows that the total recovery from the setwosteps is not significantly affected by the variation in parametersgiven here (caso o oleo recuperado seja muito similar em todos os casos).
- (spe 6117)
-\end_layout
-
-\begin_layout Chapter
-\begin_inset CommandInset label
-LatexCommand label
-name "chap:Resultados-e-Analises"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Neste capítulo ...
-\begin_inset ERT
-status open
-
-\begin_layout Plain Layout
-
-
-\backslash
-lhead{
-\backslash
-thechapter Resultados e Análises} 
-\backslash
-rhead{
-\backslash
-thepage} 
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Section
-Resultados
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Resultados
-\end_layout
-
-\end_inset
-
-
-\begin_inset CommandInset label
-LatexCommand label
-name "sec:Resultados"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Apresenta-se nesta seção ...
-\end_layout
-
-\begin_layout Itemize
-[coloque aqui os principais resultados de sua tese]
-\end_layout
-
-\begin_layout Itemize
-[na versão para o orientador coloque todos os resultados,
- a versão final costuma ser mais resumida].
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-não pode filtrar os dados ruins!
- o trabalho tem que ser completo,
- com notícias boas e ruins!
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Section
-Análise
-\begin_inset Index idx
-range none
-pageformat default
-status open
-
-\begin_layout Plain Layout
-Análise
-\end_layout
-
-\end_inset
-
- Resultados
-\begin_inset CommandInset label
-LatexCommand label
-name "sec:Analise-Resultados"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Apresenta-se nesta seção ...
-\end_layout
-
-\begin_layout Itemize
-Criar uma seção ou capítulo separado para análise dos resultados.
-\end_layout
-
-\begin_layout Itemize
-Analisar criteriosamente e criticamente os resultados obtidos,
- de forma a indicar correções e sugestões de novos trabalhos.
-\end_layout
-
-\begin_layout Itemize
-Todas as figuras devem ser comentadas e analisadas,
- não pode ter figura solta,
- não referenciada no texto e não comentada.
-\end_layout
-
-\begin_layout Itemize
-Todas tabela deve ser comentada e analisada,
- não pode ter tabela solta,
- não referenciada e não comentada.
-\end_layout
-
-\begin_layout Itemize
-As análises devem ser consistentes,
- isto é,
- deve-se adotar um padrão para análise dos resultados.
-\end_layout
-
-\begin_layout Itemize
-Como vimos no capítulo de metodologia,
- se todas as análises apontam para uma tendência,
- você pode tentar generalizar o resultado.
- Mas sempre destacando (deixando claro),
- que sua conclusão/generalização é para os casos estudados,
- e que novas análises precisam ser feitas.
-\end_layout
-
-\begin_layout Itemize
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-É comum o aluno levantar uma grande quantidade de resultados e depois ficar com medo de colocar claramente os mesmos e suas conclusões.
- Confira os dados de entrada,
- as hipóteses adotadas,
- os resultados obtidos,
- e não tenha medo de afirmar o que esta vendo.
-\end_layout
-
-\end_inset
-
-
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-O que não pode é inventar conclusões que não estão de acordo com os dados/resultados.
-\end_layout
-
-\end_inset
-
-.
+Esta tabela mostra que a recuperação total obtida a partir das duas etapas não é significativamente afetada pela variação dos parâmetros fornecidos (caso o óleo recuperado seja muito semelhante em todos os cenários).
+ (SPE 6117)
 \end_layout
 
 \end_body

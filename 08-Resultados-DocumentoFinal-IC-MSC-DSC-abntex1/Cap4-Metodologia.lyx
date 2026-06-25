@@ -2761,7 +2761,7 @@ EXEMPLO EM ARGAWAL
 \noindent
 \align center
 \begin_inset Tabular
-<lyxtabular version="3" rows="15" columns="2">
+<lyxtabular version="3" rows="16" columns="2">
 <features tabularvalignment="middle">
 <column alignment="center" valignment="top" width="3cm">
 <column alignment="center" valignment="top">
@@ -2913,7 +2913,27 @@ Pressão mínima de miscibilidade
 \begin_inset Text
 
 \begin_layout Plain Layout
-Volume Original de Óleo no Reservatório
+Volume Original de Óleo no Reservatório (OOIP)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Volume de Poros de Hidrocarbonetos (HCPV)
 \end_layout
 
 \end_inset
@@ -3117,16 +3137,17 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-O Volume Original de Óleo no Reservatório (OOIP - 
+O volume original de óleo no reservatório (OOIP - 
 \shape italic
 Original Oil in Place
 \shape default
-) é dado pelo simulador através da visualização do arquivo com extensão EGRID no ResInsight,
- ao clicar na visualização das propriedades estáticas em cada bloco e em PORV,
- conforme 
+),
+ em STB,
+ pode ser visualizado através do arquivo de extensão PRT no tempo t=0,
+ processo ilustrado em 
 \begin_inset CommandInset ref
 LatexCommand ref
-reference "fig:GRID-1"
+reference "fig:GRID-1-1"
 plural "false"
 caps "false"
 noprefix "false"
@@ -3165,7 +3186,7 @@ Visualização do volume poroso de cada bloco no ResInsight.
  
 \begin_inset CommandInset label
 LatexCommand label
-name "fig:GRID-1"
+name "fig:GRID-1-1"
 
 \end_inset
 
@@ -3176,44 +3197,6 @@ name "fig:GRID-1"
 
 
 \end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Este é o parâmetro do volume poroso de cada bloco em unidades de barris de reservatório.
- Como cada camada é composta de 400 blocos e apresenta um valor de PORV por bloco,
- a soma de todos os volumes porosos com a exclusão da água inicial,
-
-\color black
- 
-\begin_inset Formula $s_{w}=0,27$
-\end_inset
-
-,
-
-\color inherit
- representa o OOIP,
- como representado por
-\color black
- 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "eq:PORV"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-.
-\begin_inset Formula 
-\begin{equation}
-{\color{black}{\color{black}{\color{orange}{\color{black}{\color{darkgray}OOIP=[(400\cdot226433)+(400\cdot150955)+(400\cdot100637)]\cdot(1-0,27)=139.583.300rb}}}}}\label{eq:PORV}
-\end{equation}
 
 \end_inset
 
@@ -3547,11 +3530,119 @@ q_{res}=\frac{fHCPV}{t}\label{eq:vazaoSimulacao}
 \end_layout
 
 \begin_layout Standard
+O
+\shape italic
+\color black
+ HCPV
+\shape default
+\color inherit
+ é dado pelo simulador através da visualização do arquivo com extensão EGRID no ResInsight,
+ ao clicar na visualização das propriedades estáticas em cada bloco e em PORV,
+ conforme 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:GRID-1"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Visualização do volume poroso de cada bloco no ResInsight.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:GRID-1"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Este é o parâmetro do volume poroso de cada bloco em unidades de barris de reservatório.
+ Como cada camada é composta de 400 blocos e apresenta um valor de PORV por bloco,
+ a soma de todos os volumes porosos com a exclusão da água inicial,
 
 \color black
-Esta fração pode ser prevista para reservatórios homogêneos através do gráfico
-\color inherit
  
+\begin_inset Formula $s_{w}=0,27$
+\end_inset
+
+,
+
+\color inherit
+ representa o OOIP,
+ como representado por
+\color black
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:PORV"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\begin_inset Formula 
+\begin{equation}
+{\color{black}{\color{black}{\color{orange}{\color{black}{\color{black}{\color{darkgray}OOIP=[(400\cdot226433)+(400\cdot150955)+(400\cdot100637)]\cdot(1-0,27)=139.583.300rb}}}}}}\label{eq:PORV}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\color black
+Já a fração 
+\begin_inset Formula $f$
+\end_inset
+
+ pode ser prevista para reservatórios homogêneos através do gráfico 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:caudle"
@@ -3563,8 +3654,21 @@ nolink "false"
 \end_inset
 
 .
- Ele permite avaliar como a razão de mobilidades influencia a eficiência de varrido,
+ Ele per
+\color inherit
+mite avaliar como a razão de mobilidades influencia a eficiência de varrido,
  indicando o ponto em que o fluido deslocante atinge o poço produtor e ocorre a irrupção de água.
+\color black
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
+
+\end_inset
+
+
+\color inherit
  Para o cálculo da razão de mobilidades (
 \color black
 
@@ -3641,19 +3745,6 @@ nolink "false"
 \end_layout
 
 \begin_layout Standard
-
-\color black
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Rosa_1953"
-literal "false"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
 \begin_inset Float figure
 placement document
 alignment document
@@ -3690,7 +3781,12 @@ name "fig:caudle"
 \end_inset
 
 
-\end_layout
+\color black
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Rosa_1953"
+literal "false"
 
 \end_inset
 
@@ -3702,7 +3798,8 @@ name "fig:caudle"
 
 \end_layout
 
-\begin_layout Standard
+\end_inset
+
 
 \color black
 O controle do poço produtor será por controle por pressão de fundo.
@@ -3798,7 +3895,7 @@ Com o objetivo de encontrar a melhor situação operacional que provoque maior p
  o caso base representou a injeção contínua de água e produção em todas as camadas do reservatório.
  Em seguida,
  os demais casos simularam a injeção contínua de gás carbônico,
- a injeção alternada de água e gás,
+ a injeção alternada de água e gás a partir de ciclos de 3 meses,
  com variação da completação dos poços de injeção e da razão entre os volumes de água e gás injetados,
  e a injeção simultânea.
  Assim,
@@ -4033,7 +4130,7 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Completação dos poços injetores nas três camadas.
+Completação dos poço injetores nas três camadas.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -4078,7 +4175,7 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Completação do poços injetor de água nas duas primeiras camadas e nas duas últimas do injetor de solvente.
+Completação do poço injetor de água nas duas primeiras camadas e nas duas últimas do injetor de solvente.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -4622,7 +4719,7 @@ nolink "false"
 \begin_inset Quotes eld
 \end_inset
 
-Field Oil Production Total
+FOPT - Field Oil Production Total
 \begin_inset Quotes erd
 \end_inset
 
@@ -4704,7 +4801,7 @@ A diferença entre o solvente que foi injetado,
 \begin_inset Quotes eld
 \end_inset
 
-Field Nitrogen Injection Total
+FNIT - Field Nitrogen Injection Total
 \begin_inset Quotes erd
 \end_inset
 
@@ -4714,7 +4811,7 @@ Field Nitrogen Injection Total
 \begin_inset Quotes eld
 \end_inset
 
-Field Nitrogen Production Total
+FNPT - Field Nitrogen Production Total
 \begin_inset Quotes erd
 \end_inset
 
@@ -4748,6 +4845,40 @@ nolink "false"
 \end_inset
 
 .
+ Para representação deste resultado em questão de porcentagem de poro ocupada,
+ a transformação dele de MSCF para rb foi realizada.
+ A pressão média ao final pôde ser vista conforme em 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:GraficoPressao"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ e o valor do fator volume de formação do gás carbônico nesta pressão em 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:PVTs"
+nolink "false"
+
+\end_inset
+
+.
+ Assim,
+ foi realizada a multiplicação desse valor por 
+\color black
+
+\begin_inset Formula $10^{6}$
+\end_inset
+
+
+\color inherit
+,
+ e divisão pelo fator volume de formação.
  Assim,
  em todos os cenários esse cálculo foi conduzido para determinar qual método demonstrou melhor desempenho na retenção geológica de dióxido de carbono.
 \end_layout
@@ -4843,23 +4974,55 @@ name "fig:CO2_armazenado"
 \end_layout
 
 \begin_layout Standard
-.
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/GraficoPressao.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Exemplo de coleta da pressão média do reservatório no tempo final da simulação na janela de visualização de gráficos no ResInsight.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:GraficoPressao"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
-.
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-a fim de avaliar se compensa usar mais gás ou menos para armazenar gás,
- eficiencia de armaz
-\end_layout
-
-\begin_layout Standard
-
+Já a eficiência do CO₂ injetado para cada caso,
+ equação 
 \color black
+
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "eq:EficienciaDeProducao-1"
@@ -4870,9 +5033,11 @@ nolink "false"
 
 \end_inset
 
- Field Oil Production Total 
+,
+ foi calculada pela divisão
 \color inherit
-
+ do volume total de óleo produzido no tempo final da simulação,
+ conforme apontado anteriormente em 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:FOPT"
@@ -4883,11 +5048,9 @@ nolink "false"
 
 \end_inset
 
-
-\color black
- / Field Nitrogen Injection Total 
-\color inherit
-
+,
+ pela quantidade total de solvente injetado no último instante,
+ coletado como no exemplo da figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:FNIT"
@@ -4898,7 +5061,9 @@ nolink "false"
 
 \end_inset
 
-
+.
+ Multiplicando por 100,
+ obtemos um valor em porcentagem do quanto a injeção de CO₂ provocou a produção de óleo em cada caso.
 \end_layout
 
 \begin_layout Standard
@@ -4947,32 +5112,10 @@ name "fig:FNIT"
 \end_layout
 
 \begin_layout Standard
-.
-\end_layout
-
-\begin_layout Standard
-.
-\end_layout
-
-\begin_layout Standard
-ANÁLISE NA TROCA DAS CAMADAS:
-\end_layout
-
-\begin_layout Standard
-A análise envolverá a observação dos efeitos de segregação gravitacional,
- eficiência de varrido e retenção de CO₂ em cada caso,
- varrido os períodos de injeção para analisar,
- também,
- o comportamento do sistema.
- Nestes casos pode criar tres regioes,
- uma por cada camada,
- e analisar o problema camada por camada e como um todo.
-\end_layout
-
-\begin_layout Standard
--Assumindo que não há restrição em relação à disponibilidade de CO₂ ou água para injetar,
- os critérios de comparação entre os casos podem ser o volume poroso total injetado.
- 
+A completação dos poços de injeção foi variada no cenário 3 a fim do estudo dos efeitos de segregação gravitacional e eficiência de varrido,
+ e da procura pela técnica de completação que maximiza a produção de petróleo e armazenamento de gás carbônico.
+ Essa análise será feita pela observação do comportamento do reservatório no modelo 3D gerado,
+ que pode ser feita pela malha completa ou pela visualização das camadas separadamente.
 \end_layout
 
 \begin_layout Standard
@@ -4995,104 +5138,6 @@ thepage}
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
-* Durante o processo deve 
-\color orange
-monitorar a RGO e o corte de água 
-\color inherit
-(VER COMO ISSO FOI FEITO EM ARGAWAL) e estabelecer um limite para parar a simulação.
-\end_layout
-
-\begin_layout Standard
-
-\color blue
--Os aspectos usados para comparar os processos terciários de recuperação de óleo com CO₂ foram:
- 
-\color magenta
-(1) qual dos quatro processos produziu mais óleo;
- (2) qual processo produziu o óleo no menor tempo;
- e (3) qual processo fez o uso mais eficiente do CO₂ injetado
-\color blue
- 
-\color magenta
-(Quantos milhares de pés cúbicos de CO₂ devem ser injetados para cada barril de óleo que é recuperado?
- Quantos milhares de pés cúbicos de CO₂ são produzidos para cada mil pés cúbicos de CO₂ injetados?
- Finalmente,
- para cada barril de CO₂ que permanece no reservatório ao final do processo,
- qual porcentagem desse barril foi destinada a substituir o óleo terciário produzido do reservatório e qual porcentagem foi destinada a substituir a água que foi produzida durante o processo terciário.)
-\color blue
-.
-\color magenta
-(spe 6117)
-\end_layout
-
-\begin_layout Standard
-
-\color blue
-- Vamos usar o que foi feito nesse artigo (secao 3),
- para 
-\series bold
-\color black
-Analisar a injecao continua
-\series default
-\color blue
- de diversas formas.
- 
-\color black
-Mudar as camadas de injeção e completações
-\color blue
- (
-\series bold
-usar o mesmo modelo base e ir alterando o injection rate e ir calculando o FR em cada caso
-\series default
- - conclusão que queremos chegar:
- De acordo com Agarwal et al 2017 em um domínio computacional dividido em três camadas,
- a injeção de CO₂ no reservatório ocorrendo na camada mais baixa e a produção de petróleo acontecendo nos cantos externos em todas as três camadas,
- é gerada uma configuração que reduz a produção de CO₂ ao mesmo tempo em que alcança a máxima produção de petróleo através de todas as camadas.
- 
-\bar under
-É importante,
- já que mostra que não basta aumentar a vazao de CO2 que a recuperação aumenta.
- Mostra que pode existir uma vazão otima
-\bar default
-.
- A otimização não é nosso foco,
- mas este é um resultado bem interessante para comentar);
- 
-\color black
-Em parelelo com a medida da eficiencia de recuperação,
- mediriamos a retenção de CO2.
-
-\color blue
- Muito provavelmente os maximos das curvas não vão coincidir
-\color black
-;
- analisar os injections rates adequados de co2
-\color blue
- (taxa de injecao de co2) a fim de ver os melhores resultados para o fator de recuperacao e eficiencia de producao de oleo (quanto de oleo conseguiu ser gerado com o co2 injetado).
- 
-\color black
-Plotar tambem a eficiencia de oleo pelo tempo para 3 tipos de injections rates
-\color blue
- para demonstrar que o 
-\bar under
-nível mais eficiente de injeção em termos de produção de petróleo por unidade de CO₂ injetado não é necessariamente aquele que resulta na maior quantidade de óleo recuperado ao longo de todo o ciclo de vida do reservatório
-\bar default
-,
- e justificar para o limite de GOR igual a 5.000:
- 
-\bar under
-a partir desse valor,
- a quantidade de óleo produzida deixa de ser suficiente para justificar a continuidade da injeção de CO₂
-\bar default
-.
- 
-\color black
-Manter depois a pressão de fundo de poço (BHP) como o limite para não ultrapassar a pressão de fratura da formação e analisar os dados da tabela 4 para ver se chegamos à conclusao de um injection rate que melhore tanto a eficiência na recuperação de óleo quanto a eficiência no armazenamento de CO₂
-\color blue
- (Agarwal et al 2017)
 \end_layout
 
 \end_body
