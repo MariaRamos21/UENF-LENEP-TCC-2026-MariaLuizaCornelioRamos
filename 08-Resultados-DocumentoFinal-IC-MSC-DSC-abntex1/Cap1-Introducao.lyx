@@ -249,7 +249,47 @@ of greenhouse gases increase due to human activities,
 \end_layout
 
 \begin_layout Plain Layout
-The balance can be restored through an increase in the Earth’s surface temperature.
+The balance 
+\nospellcheck on
+can
+\nospellcheck default
+ 
+\nospellcheck on
+be
+\nospellcheck default
+ 
+\nospellcheck on
+restored
+\nospellcheck default
+ 
+\nospellcheck on
+through
+\nospellcheck default
+ 
+\nospellcheck on
+an
+\nospellcheck default
+ 
+\nospellcheck on
+increase
+\nospellcheck default
+ in 
+\nospellcheck on
+the
+\nospellcheck default
+ 
+\nospellcheck on
+Earth
+\nospellcheck default
+’s 
+\nospellcheck on
+surface
+\nospellcheck default
+ 
+\nospellcheck on
+temperature
+\nospellcheck default
+.
 \begin_inset Quotes erd
 \end_inset
 
@@ -276,7 +316,11 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-O aquecimento global vem sendo amplamente debatido nas pautas ambientais devido ao seu agravamento causado pelo aumento das emissões dos GEE ao longo dos anos,
+O aquecimento global vem sendo amplamente debatido nas pautas ambientais devido ao seu agravamento causado pelo aumento das emissões dos 
+\nospellcheck on
+GEE
+\nospellcheck default
+ ao longo dos anos,
  principalmente do dióxido de carbono (CO₂),
  representando 79% dos gases causadores do efeito estufa.
  Desde 1750,
@@ -288,7 +332,7 @@ O aquecimento global vem sendo amplamente debatido nas pautas ambientais devido 
  Considerando que o gás natural,
  óleo e carvão são as principais fontes de emissão de gás carbônico,
  cuja porcentagem de carbono nessas fontes são de 87%,
- 82–85% e 60–80%,
+ 82-85% e 60-80%,
  respectivamente,
  a busca por soluções para reduzir a pegada de carbono é um desafio global de empresas,
  governos,
@@ -306,7 +350,41 @@ literal "false"
 
 \begin_layout Standard
 Em 2005 entrou em vigor o Protocolo de Kyoto,
- um acordo internacional envolvendo os países signatários da Convenção-Quadro das Nações Unidas sobre Mudança do Clima (UNFCCC) com o objetivo de diminuir as emissões de gases de efeito estufa para limitação da temperatura
+ um acordo internacional envolvendo os países signatários da Convenção-Quadro das Nações Unidas sobre Mudança do Clima (
+\shape italic
+\nospellcheck on
+United
+\nospellcheck default
+ 
+\nospellcheck on
+Nations
+\nospellcheck default
+ 
+\nospellcheck on
+Framework
+\nospellcheck default
+ 
+\nospellcheck on
+Convention
+\nospellcheck default
+ 
+\nospellcheck on
+on
+\nospellcheck default
+ 
+\nospellcheck on
+Climate
+\nospellcheck default
+ 
+\nospellcheck on
+Change
+\shape default
+\nospellcheck default
+ - 
+\nospellcheck on
+UNFCCC
+\nospellcheck default
+) com o objetivo de diminuir as emissões de gases de efeito estufa para limitação da temperatura
 \begin_inset Note Note
 status open
 
@@ -324,16 +402,16 @@ do aumento???
 \end_inset
 
  média global a 1,5°C em relação ao período pré-industrial.
- Conforme relatado no Sexto Relatório de Avaliação do Painel Intergovernamental sobre Mudanças Climáticas (
-\shape italic
-IPCC - Intergovernmental Panel on Climate Change
-\shape default
-),
+ Conforme relatado no Sexto Relatório de Avaliação do Painel Intergovernamental sobre Mudanças Climáticas,
  isto é necessário para que os impactos do aquecimento global não se tornem irreversíveis,
  visto que chegaria a 3,2°C sem o fortalecimento de ações climáticas.
  Já em 2015,
- o Acordo de Paris foi adotado durante a Conferência das Partes da ONU (COP21),
- com a adesão dos países da UNFCCC e da União Europeia
+ o Acordo de Paris foi adotado durante a Conferência das Partes da Organização das Nações Unidas (COP21),
+ com a adesão dos países da 
+\nospellcheck on
+UNFCCC
+\nospellcheck default
+ e da União Europeia
 \begin_inset CommandInset citation
 LatexCommand cite
 key "IPCC_2023"
@@ -350,15 +428,37 @@ A maioria dos países ricos e em desenvolvimento sinalizaram interesse em reduzi
  incluindo o uso de biocombustíveis,
  geração de eletricidade por fontes renováveis,
  utilização de hidrogênio como vetor energético,
- adoção de processos industriais que incorporem a Captura e Armazenamento de Dióxido de Carbono (CCUS
+ adoção de processos industriais que incorporem a Captura e Armazenamento de Dióxido de Carbono (
 \shape italic
- - Carbon Capture,
- Utilization and Storage
+\nospellcheck on
+Carbon
+\nospellcheck default
+ Capture,
+ 
+\nospellcheck on
+Utilization
+\nospellcheck default
+ 
+\nospellcheck on
+and
+\nospellcheck default
+ 
+\nospellcheck on
+Storage
 \shape default
+\nospellcheck default
+ - 
+\nospellcheck on
+CCUS
+\nospellcheck default
 ),
  entre outros.
  Reservatórios de petróleo são estruturas adequadas para aplicação desta última estratégia devido à sua alta capacidade de retenção de fluidos,
- além de a injeção de gás carbônico poder ser utilizada como método de recuperação avançada de petróleo (RAP) para aumento da eficiência de produção (CO₂-RAP)
+ além de a injeção de gás carbônico poder ser utilizada como método de recuperação avançada de petróleo (
+\nospellcheck on
+RAP
+\nospellcheck default
+) para aumento da eficiência de produção
 \begin_inset CommandInset citation
 LatexCommand cite
 key "IPCC_2023"
@@ -391,7 +491,15 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-Quando a CCUS é combinada à RAP e a estratégias adequadas de miscibilidade,
+Quando a 
+\nospellcheck on
+CCUS
+\nospellcheck default
+ é combinada à 
+\nospellcheck on
+RAP
+\nospellcheck default
+ e a estratégias adequadas de miscibilidade,
  a quantidade de petróleo extraído aumenta,
  uma vez que o incremento da pressão interna do reservatório,
  a diminuição da viscosidade do óleo ao se misturar com o dióxido de carbono e a redução ou eliminação da tensão interfacial entre o óleo e o fluido deslocante
@@ -407,8 +515,20 @@ Alterações feitas.
  facilitam o deslocamento do recurso até os poços produtores.
  Devido ao aumento da demanda aliado à baixa produção,
  e dada a alta miscibilidade do CO₂ com o óleo,
- o uso deste gás como agente de injeção da RAP é considerado um método eficaz.
- Foi comprovado um incremento adicional de 4 a 12% da recuperação do óleo originalmente presente no reservatório em projetos de campo em que a CO₂-RAP foi aplicada,
+ o uso deste gás como agente de injeção da 
+\nospellcheck on
+RAP
+\nospellcheck default
+ é considerado um método eficaz (CO₂
+\nospellcheck on
+-RAP
+\nospellcheck default
+).
+ Foi comprovado um incremento adicional de 4 a 12% da recuperação do óleo originalmente presente no reservatório em projetos de campo em que a CO₂
+\nospellcheck on
+-RAP
+\nospellcheck default
+ foi aplicada,
  como no oeste do Texas,
  na Bacia do Permiano,
  em que o acréscimo foi acima de 8%
@@ -473,13 +593,21 @@ literal "false"
 \end_inset
 
 ,
- o que os torna possíveis candidatos para projetos de CCUS.
+ o que os torna possíveis candidatos para projetos de 
+\nospellcheck on
+CCUS
+\nospellcheck default
+.
  Em ambos os cenários,
  é fundamental compreender e quantificar os efeitos da injeção de CO₂ e sua interação com os fluidos e rochas presentes nos reservatórios.
 \end_layout
 
 \begin_layout Standard
-O estudo de métodos que permitam uma CO₂-RAP segura e rentável pode ser feito na escala de campo,
+O estudo de métodos que permitam uma CO₂
+\nospellcheck on
+-RAP
+\nospellcheck default
+ segura e rentável pode ser feito na escala de campo,
  na forma de projetos piloto;
  em laboratório,
  em modelos a escala representativos do problema em escala real;
@@ -491,7 +619,11 @@ O estudo de métodos que permitam uma CO₂-RAP segura e rentável pode ser feit
  consegue-se estudar,
  por exemplo,
  as interações entre o gás carbônico injetado e os fluidos presentes na formação geológica,
- como as alterações das propriedades PVT e a tensão interfacial gerada.
+ como as alterações das propriedades 
+\nospellcheck on
+PVT
+\nospellcheck default
+ e a tensão interfacial gerada.
  Da mesma maneira,
  os riscos de fuga do gás através de fraturas,
  falhas geológicas ou poços com problemas de completação podem ser avaliados através da simulação,
@@ -512,14 +644,24 @@ literal "false"
 Existem dois tipos principais de simuladores de reservatórios,
  os composicionais e os nomeados 
 \shape italic
-black oil
+\nospellcheck on
+black
+\nospellcheck default
+ 
+\nospellcheck on
+oil
 \shape default
+\nospellcheck default
 .
  Eles se diferenciam quanto ao nível de detalhamento na descrição termodinâmica do comportamento dos fluidos.
  A modelagem do primeiro tipo é dada por equações de estado,
  requerendo uma descrição detalhada da composição dos fluidos simulados.
  Já o segundo,
- considera os fluidos do reservatório como sendo apenas três pseudocomponentes com propriedades determinadas experimentalmente como função,
+ considera os fluidos do reservatório como sendo apenas três 
+\nospellcheck on
+pseudocomponentes
+\nospellcheck default
+ com propriedades determinadas experimentalmente como função,
  somente,
  da pressão:
  o gás,
@@ -559,8 +701,14 @@ mais complexos
 
  do que o modelo 
 \shape italic
-black oil
+\nospellcheck on
+black
+\nospellcheck default
+ 
+\nospellcheck on
+oil
 \shape default
+\nospellcheck default
 .
  Trabalhos recentes 
 \begin_inset CommandInset citation
@@ -575,19 +723,43 @@ literal "false"
  de forma simplificada,
  os simuladores 
 \shape italic
+\nospellcheck on
 black-oil
 \shape default
- podem ser empregados para modelar alguns aspectos da CCUS em reservatórios de petróleo,
+\nospellcheck default
+ podem ser empregados para modelar alguns aspectos da 
+\nospellcheck on
+CCUS
+\nospellcheck default
+ em reservatórios de petróleo,
  apresentando uma alternativa à simulação composicional.
  Logo,
  essa mesma abordagem será utilizada ao longo deste trabalho a fim de viabilizar o estudo.
 \end_layout
 
 \begin_layout Standard
-O simulador eleito para utilização foi o OPM Flow (
+O simulador eleito para utilização foi o 
+\nospellcheck on
+OPM
+\nospellcheck default
+ 
+\nospellcheck on
+Flow
+\nospellcheck default
+ (
 \shape italic
-Open Porous Media Flow
+\nospellcheck on
+Open
+\nospellcheck default
+ 
+\nospellcheck on
+Porous
+\nospellcheck default
+ Media 
+\nospellcheck on
+Flow
 \shape default
+\nospellcheck default
 ) 
 \begin_inset CommandInset citation
 LatexCommand cite
@@ -599,11 +771,35 @@ literal "false"
 ,
  software gratuito e de código aberto que possui todas as funcionalidades de um simulador 
 \shape italic
-black oil
+\nospellcheck on
+black-oil
 \shape default
+\nospellcheck default
 .
  Ele é uma plataforma de prototipagem e pesquisa de novos métodos computacionais e de novos modelos,
  integrando cenários realistas e relevantes para a indústria.
+ A ferramenta para a visualização dos casos simulados pelo 
+\nospellcheck on
+OPM
+\nospellcheck default
+ 
+\nospellcheck on
+Flow
+\nospellcheck default
+ foi o 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+,
+ onde os dados processados pelo simulador podem ser acompanhados através de gráficos 2D e 3D
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ResInsight"
+literal "false"
+
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Standard
@@ -681,7 +877,17 @@ a partir do
 
 \end_inset
 
- modelo black oil,
+ modelo 
+\shape italic
+\nospellcheck on
+black
+\nospellcheck default
+ 
+\nospellcheck on
+oil
+\shape default
+\nospellcheck default
+,
  para avaliar o desempenho de diferentes estratégias de injeção de CO₂ na recuperação de óleo e retenção de carbono em reservatórios petrolíferos.
 \end_layout
 
@@ -702,25 +908,32 @@ Estudar o dióxido de carbono como agente deslocante na recuperação avançada.
 
 \begin_layout Itemize
 Identificar os parâmetros com maior influência no processo,
- como a relação de vazões de injeção,
- pressão de injeção,
- tamanho dos bancos de fluidos injetados,
- etc.
+ como a relação ao método de injeção,
+ vazões de injeção,
+ tipo de completação e tamanho dos bancos de fluidos injetados.
 \end_layout
 
 \begin_layout Itemize
-Determinar os critérios para a avaliação do desempenho da RAP e da CCUS,
+Determinar os critérios para a avaliação do desempenho da 
+\nospellcheck on
+RAP
+\nospellcheck default
+ e da 
+\nospellcheck on
+CCUS
+\nospellcheck default
+,
  avaliados separadamente e simultaneamente.
 \end_layout
 
 \begin_layout Itemize
-Análisar as simulações quando realizadas com estratégias de injeção diferentes:
+Analisar as simulações quando realizadas com estratégias de injeção diferentes:
  injeção contínua de gás,
- injeção intermitente e injeção alternada de água e gás.
+ injeção simultânea e injeção alternada de água e gás.
 \end_layout
 
 \begin_layout Itemize
-Comparar várias condições de operação com um caso base de recuperação secundária imiscível por injeção de gás.
+Comparar várias condições de operação com um caso base de recuperação secundária por injeção de água.
 \end_layout
 
 \begin_layout Itemize
@@ -752,281 +965,38 @@ name "sec:Organizacao-do-Documento"
 \end_layout
 
 \begin_layout Standard
-SERÁ FEITO AO FINAL
-\end_layout
-
-\begin_layout Itemize
-Lembre-se,
- cada capítulo deve iniciar com uma descrição do que vai ser visto.
- Você deve copiar para seção 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "sec:Organizacao-do-Documento"
-nolink "false"
-
-\end_inset
-
- exatamente o mesmo texto do início de cada capítulo.
- A ideia é ajudar o leitor:
- lembre-se,
- hoje em dia a maioria das pessoas irá ler seu trabalho aos poucos,
- as vezes um capítulo por dia,
- assim,
- a descrição no início do capítulo ajuda o leitor a se situar.
- 
-\end_layout
-
-\begin_layout Itemize
-A descrição da organização do documento auxilia o leitor,
- além de ajudar o autor a organizar seu trabalho.
-\end_layout
-
-\begin_layout Itemize
-Esta parte deve ser feita logo no início do trabalho e tem como objetivo ajudar a organizar as ideias.
-\end_layout
-
-\begin_layout Itemize
-Veja exemplo a seguir.
-\end_layout
-
-\begin_layout Standard
-Apresenta-se nesta seção a organização do documento.
+A organização do documento é apresentada nesta seção.
 \end_layout
 
 \begin_layout Standard
 No Capítulo 2,
- 
-\begin_inset Quotes eld
-\end_inset
-
-Revisão Bibliográfica
-\begin_inset Quotes erd
-\end_inset
-
-,
- apresenta-se uma revisão bibliográfica detalhada dos trabalhos,
- técnicos e científicos,
- que estão diretamente relacionados ao presente trabalho.
+ abordam-se os conceitos fundamentais para a compreensão do estudo,
+ acompanhados de uma revisão bibliográfica que apresenta os estudos relacionados e ressalta as contribuições mais importantes para o desenvolvimento desta dissertação.
 \end_layout
 
 \begin_layout Standard
 No Capítulo 3,
- 
-\begin_inset Quotes eld
-\end_inset
-
-Metodologia
-\begin_inset Quotes erd
-\end_inset
-
-,
- apresenta-se a metodologia científica a ser utilizada no desenvolvimento deste trabalho.
- Inclui-se informações sobre motivação,
- área da pesquisa,
- intrumentos (materiais,
- equipamentos,
- softwares) utilizados,
- dados e formas de análise e interpretação.
- 
+ expõem-se os procedimentos metodológicos empregados nesta pesquisa,
+ detalhando as estratégias de coleta e análise de dados,
+ bem como os critérios adotados para assegurar a consistência e a validade dos resultados obtidos.
 \end_layout
 
 \begin_layout Standard
 No Capítulo 4,
- 
-\begin_inset Quotes eld
-\end_inset
-
-Revisão dos Conceitos e Modelos a Serem Utilizados
-\begin_inset Quotes erd
-\end_inset
-
-,
- apresenta-se um conjunto de conceitos e modelos desenvolvidos por outros autores mas que estão diretamente relacionados a este trabalho e que serão amplamente utilizados.
- Especialistas da área poderão pular a leitura deste capítulo.
+ analisam-se os resultados obtidos,
+ destacando as principais evidências encontradas e estabelecendo conexões com os estudos já revisados.
 \end_layout
 
 \begin_layout Standard
 No Capítulo 5,
- 
-\begin_inset Quotes eld
-\end_inset
-
-Desenvolvimento
-\begin_inset Quotes erd
-\end_inset
-
-,
- apresenta-se os modelos/métodos/algoritmos/ensaios que foram desenvolvidos.
-\end_layout
-
-\begin_layout Standard
-No Capítulo 6,
- 
-\begin_inset Quotes eld
-\end_inset
-
-Resultados e Análises
-\begin_inset Quotes erd
-\end_inset
-
-,
- apresenta-se os resultados obtidos e análises desenvolvidas.
-\end_layout
-
-\begin_layout Standard
-No Capítulo 7,
- 
-\begin_inset Quotes eld
-\end_inset
-
-Conclusões
-\begin_inset Quotes erd
-\end_inset
-
-,
- apresenta-se neste capítulo as conclusões e sugestões para trabalhos futuros.
-\end_layout
-
-\begin_layout Standard
-Apresenta-se a seguir as 
-\begin_inset Quotes eld
-\end_inset
-
-Referências Bibliográficas
-\begin_inset Quotes erd
-\end_inset
-
- e os 
-\begin_inset Quotes eld
-\end_inset
-
-Apêndices
-\begin_inset Quotes erd
-\end_inset
-
-:
-\end_layout
-
-\begin_layout Standard
-Apêndice_A:
- 
-\begin_inset Quotes eld
-\end_inset
-
-XXX
-\begin_inset Quotes erd
-\end_inset
-
-,
- ...
-\end_layout
-
-\begin_layout Standard
-Apêndice_B:
- 
-\begin_inset Quotes eld
-\end_inset
-
-XXX
-\begin_inset Quotes erd
-\end_inset
-
-,
- ...
-\end_layout
-
-\begin_layout Standard
-Apêndice_C:
- 
-\begin_inset Quotes eld
-\end_inset
-
-XXX
-\begin_inset Quotes erd
-\end_inset
-
-,
- ...
-\end_layout
-
-\begin_layout Itemize
-Nota:
- Todo material auxiliar,
- não diretamente relacionado ao trabalho deve estar nos apêndices!
- 
-\begin_inset Newline newline
-\end_inset
-
-Ou seja,
- nos capítulos COLOCAR SOMENTE MATERIAL DIRETAMENTE RELACIONADO AO SEU TRABALHO!
- 
-\begin_inset Newline newline
-\end_inset
-
-Isto faz com a linha de raciocínio se desenvolva naturalmente,
- fazendo com que a leitura do material fique gostosa.
-\begin_inset Newline newline
-\end_inset
-
-Um documento que tem layout e formatação adequada (como este modelo - não mude!),
- e cuja leitura é fluida (gostosa),
- é meio caminho andado para uma boa defesa.
-\begin_inset Newline newline
-\end_inset
-
-Some aí um bom documento de apresentação,
- com apresentação bem ensaiada e teremos 50% do sucesso garantido.
- Os outros 50% referem-se a importância e qualidade do trabalho desenvolvido!
-\end_layout
-
-\begin_layout Itemize
-Nota:
- 
-\color red
-Lembre-se que se a figura,
- foto,
- esquemas,
- etc,
- for colorido o mesmo deve obrigatoriamente impresso em cores.
+ apresentam-se as considerações finais do estudo,
+ relacionando os objetivos inicialmente propostos com os resultados efetivamente alcançados.
+ Adicionalmente,
+ sugerem-se perspectivas para aprofundamento em investigações futuras.
 \end_layout
 
 \begin_layout Standard
 \begin_inset Separator plain
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\noindent
-\align block
-\begin_inset ERT
-status open
-
-\begin_layout Plain Layout
-
-
-\backslash
-lhead{Referências} 
-\backslash
-chead{} 
-\backslash
-rhead{}
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\noindent
-\begin_inset CommandInset bibtex
-LatexCommand bibtex
-btprint "btPrintCited"
-bibfiles "bibliografia"
-options "abntex2-alf"
-
 \end_inset
 
 

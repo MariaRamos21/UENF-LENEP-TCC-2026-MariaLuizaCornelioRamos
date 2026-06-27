@@ -508,7 +508,7 @@ A visualização das simulações realizadas com o OPM Flow é feita por meio do
  Além disso,
  é possível exportar modelos setoriais a partir de uma malha existente e conectá-los diretamente a um novo job do OPM Flow,
  o que facilita análises mais detalhadas e integradas.
- A visualização do OPM Flow através do ResInsight pode ser visualizada em 
+ A visualização do OPM Flow através do ResInsight é apresentada em 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:OPM_ResInsight"
