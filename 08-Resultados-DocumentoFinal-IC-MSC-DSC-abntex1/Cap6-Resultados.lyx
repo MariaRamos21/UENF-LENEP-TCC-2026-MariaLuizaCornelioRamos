@@ -146,13 +146,15 @@ Neste capítulo,
  os resultados e análises das simulações realizadas com os diferentes cenários de injeção são apresentados,
  incluindo a avaliação do comportamento 3D do modelo de reservatório em função das operações realizadas,
  dos gráficos gerados e cálculos obtidos.
+ Os resultados serão apresentados inicialmente de forma qualitativa por meio da análise espacial da saturação de óleo e gás carbônico,
+ seguidos pela avaliação quantitativa fornecida pelos gráficos.
 \end_layout
 
 \begin_layout Standard
 Na etapa de coleta dos dados,
  os gráficos do corte de água foram gerados para conferência do tempo de irrupção,
  e a vazão de injeção do caso base foi ajustada até que esse tempo deixasse de acontecer antes do fim da simulação.
- O valor ideal da vazão calculada para meios homogêneos a partir do gráfico 
+ O valor ideal da vazão calculada para meios homogêneos a partir da Figura 
 \color black
 
 \begin_inset CommandInset ref
@@ -172,7 +174,7 @@ nolink "false"
 \color black
 ,
  foi inicialmente testado,
- obtendo-se como resposta o gráfico de corte de água da ilustração 
+ obtendo-se como resposta o gráfico de corte de água da Figura 
 \color inherit
 
 \begin_inset CommandInset ref
@@ -189,8 +191,18 @@ nolink "false"
  Como o ano de irrupção,
  representado pelo aumento do valor do corte de água partindo de zero,
  ocorreu 4 anos antes do final da simulação,
- um valor menor de vazão correspondente a 10.000 rb/d foi aplicado,
- tendo como resultado um breakthrough no ano de 2035,
+ um valor menor de vazão correspondente a 10.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d foi aplicado,
+ tendo como resultado um 
+\shape italic
+\nospellcheck on
+breakthrough
+\shape default
+\nospellcheck default
+ no ano de 2035,
  
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -204,7 +216,11 @@ nolink "false"
 
 .
  Por último,
- os valores de 9.000 rb/d,
+ os valores de 9.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d,
  
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -217,7 +233,11 @@ nolink "false"
 \end_inset
 
 ,
- e 8.000 rb/d,
+ e 8.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d,
  
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -258,7 +278,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráfico do corte de água resultante da injeção de água a uma vazão de 18.000 rb/d,
+Gráfico do corte de água resultante da injeção de água a uma vazão de 18.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d,
  resultando na irrupção na metade de 2032.
  
 \begin_inset CommandInset label
@@ -304,7 +328,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráfico do corte de água resultante da injeção de água a uma vazão de 10.000 rb/d,
+Gráfico do corte de água resultante da injeção de água a uma vazão de 10.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d,
  resultando na irrupção no ano de 2035.
  
 \begin_inset CommandInset label
@@ -350,7 +378,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráfico do corte de água resultante da injeção de água a uma vazão de 9.000 rb/d,
+Gráfico do corte de água resultante da injeção de água a uma vazão de 9.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d,
  resultando na irrupção na metade de 2035.
  
 \begin_inset CommandInset label
@@ -396,7 +428,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráfico do corte de água resultante da injeção de água a uma vazão de 8.000 rb/d,
+Gráfico do corte de água resultante da injeção de água a uma vazão de 8.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d,
  não ocorrendo irrupção.
  
 \begin_inset CommandInset label
@@ -422,7 +458,7 @@ name "fig:WCUT_8000"
 A distribuição do óleo e do gás carbônico através do modelo de reservatório simulado em todos os cenários 
 \color black
 no instante inicial,
- após 5 anos de injeção e após 10 anos de injeção foram apresentadas nas figuras 
+ após 5 anos de injeção e após 10 anos de injeção foram apresentadas nas Figuras 
 \color inherit
 
 \begin_inset CommandInset ref
@@ -435,7 +471,11 @@ nolink "false"
 
 \end_inset
 
+
+\nospellcheck on
 -
+\nospellcheck default
+
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:DistribuicaoCO2Case6"
@@ -451,7 +491,7 @@ nolink "false"
 
 \begin_layout Standard
 \begin_inset Float figure
-placement document
+placement H
 alignment document
 wide false
 sideways false
@@ -459,10 +499,113 @@ status open
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção contínua de água no instante inicial
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção contínua de água após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção contínua de água após 10 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -473,13 +616,10 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-
-\color black
-Distribuição do óleo a partir da injeção contínua de água:
- (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
-\color inherit
-.
- 
+Distribuição do óleo durante a injeção contínua de água:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoOleoCase1"
@@ -501,7 +641,7 @@ name "fig:DistribuicaoOleoCase1"
 
 \begin_layout Standard
 \begin_inset Float figure
-placement document
+placement H
 alignment document
 wide false
 sideways false
@@ -509,10 +649,113 @@ status open
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção contínua de CO₂ no instante inicial
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção contínua de CO₂ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção contínua de CO₂ após 10 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -523,13 +766,14 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-
+Distribuição do óleo durante a injeção contínua de 
 \color black
-Distribuição do óleo a partir da injeção contínua de CO₂:
- (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+CO₂
 \color inherit
-.
- 
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoOleoCase2"
@@ -547,9 +791,15 @@ name "fig:DistribuicaoOleoCase2"
 \end_inset
 
 
-\end_layout
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
 
-\begin_layout Standard
+\begin_layout Plain Layout
+\align center
 \begin_inset Float figure
 placement document
 alignment document
@@ -558,11 +808,112 @@ sideways false
 status open
 
 \begin_layout Plain Layout
-\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do gás carbônico a partir da injeção contínua de CO₂ no instante inicial.
+
+\color inherit
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do gás carbônico a partir da injeção contínua de CO₂ após 5 anos de injeção.
+
+\color inherit
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do gás carbônico a partir da injeção contínua de CO₂ após 10 anos de injeção
+\color inherit
+.
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -575,11 +926,12 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do gás carbônico a partir da injeção contínua de CO₂:
- (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do gás carbônico a partir da injeção contínua de CO₂
 \color inherit
-.
- 
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoCO2Case2"
@@ -601,7 +953,7 @@ name "fig:DistribuicaoCO2Case2"
 
 \begin_layout Standard
 \begin_inset Float figure
-placement document
+placement H
 alignment document
 wide false
 sideways false
@@ -609,10 +961,131 @@ status open
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1,
+ no instante inicial
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1,
+ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1,
+ após 10 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -625,11 +1098,17 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo a partir da injeção alternada de água e CO₂ em todas as camadas,
- com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do óleo a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1
 \color inherit
-.
- 
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoOleoCase3_1"
@@ -647,9 +1126,15 @@ name "fig:DistribuicaoOleoCase3_1"
 \end_inset
 
 
-\end_layout
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
 
-\begin_layout Standard
+\begin_layout Plain Layout
+\align center
 \begin_inset Float figure
 placement document
 alignment document
@@ -658,11 +1143,135 @@ sideways false
 status open
 
 \begin_layout Plain Layout
-\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1
+\color inherit
+,
+
+\color black
+ no instante inicial.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1
+\color inherit
+,
+
+\color black
+ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1
+\color inherit
+,
+
+\color black
+ após 10 anos de injeção
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -675,11 +1284,17 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do gás carbônico a partir da injeção alternada de água e CO₂ em todas as camadas,
- com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do CO₂ a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1
 \color inherit
-.
- 
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoCO2Case3_1"
@@ -701,7 +1316,7 @@ name "fig:DistribuicaoCO2Case3_1"
 
 \begin_layout Standard
 \begin_inset Float figure
-placement document
+placement H
 alignment document
 wide false
 sideways false
@@ -709,10 +1324,119 @@ status open
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1,
+ no instante inicial
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1,
+ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1,
+ após 10 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -726,9 +1450,12 @@ status open
 
 \color black
 Distribuição do óleo a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
- com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+ com razão 1:1
 \color inherit
-.
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoOleoCase3_2"
@@ -746,9 +1473,15 @@ name "fig:DistribuicaoOleoCase3_2"
 \end_inset
 
 
-\end_layout
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
 
-\begin_layout Standard
+\begin_layout Plain Layout
+\align center
 \begin_inset Float figure
 placement document
 alignment document
@@ -757,11 +1490,123 @@ sideways false
 status open
 
 \begin_layout Plain Layout
-\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1
+\color inherit
+,
+
+\color black
+ no instante inicial.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1
+\color inherit
+,
+
+\color black
+ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1
+\color inherit
+,
+
+\color black
+ após 10 anos de injeção
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -774,11 +1619,13 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do gás carbônico a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
- com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do CO₂ a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1
 \color inherit
-.
- 
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoCO2Case3_2"
@@ -800,7 +1647,7 @@ name "fig:DistribuicaoCO2Case3_2"
 
 \begin_layout Standard
 \begin_inset Float figure
-placement document
+placement H
 alignment document
 wide false
 sideways false
@@ -808,10 +1655,131 @@ status open
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de 
+\nospellcheck on
+água
+\nospellcheck default
+ nas últimas duas camadas,
+ com razão 1:1,
+ no instante inicial
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de 
+\nospellcheck on
+água
+\nospellcheck default
+ nas últimas duas camadas,
+ com razão 1:1,
+ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de 
+\nospellcheck on
+água
+\nospellcheck default
+ nas últimas duas camadas,
+ com razão 1:1,
+ após 10 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -824,10 +1792,17 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de agua nas últimas duas camadas,
- com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do óleo a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de 
+\nospellcheck on
+água
+\nospellcheck default
+ nas últimas duas camadas,
+ com razão 1:1
 \color inherit
-.
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoOleoCase3_3"
@@ -845,9 +1820,15 @@ name "fig:DistribuicaoOleoCase3_3"
 \end_inset
 
 
-\end_layout
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
 
-\begin_layout Standard
+\begin_layout Plain Layout
+\align center
 \begin_inset Float figure
 placement document
 alignment document
@@ -856,11 +1837,123 @@ sideways false
 status open
 
 \begin_layout Plain Layout
-\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+ com razão 1:1
+\color inherit
+,
+
+\color black
+ no instante inicial.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+ com razão 1:1
+\color inherit
+,
+
+\color black
+ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+ com razão 1:1
+\color inherit
+,
+
+\color black
+ após 10 anos de injeção
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -873,11 +1966,13 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do gás carbônico a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
- com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do CO₂ a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+ com razão 1:1
 \color inherit
-.
- 
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoCO2Case3_3"
@@ -899,7 +1994,7 @@ name "fig:DistribuicaoCO2Case3_3"
 
 \begin_layout Standard
 \begin_inset Float figure
-placement document
+placement H
 alignment document
 wide false
 sideways false
@@ -907,10 +2002,131 @@ status open
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 2:1,
+ no instante inicial
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 2:1,
+ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 2:1,
+ após 10 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -923,11 +2139,17 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo a partir da injeção alternada de água e CO₂ em todas as camadas,
- com razão 2:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do óleo a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 2:1
 \color inherit
-.
- 
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoOleoCase4"
@@ -945,9 +2167,15 @@ name "fig:DistribuicaoOleoCase4"
 \end_inset
 
 
-\end_layout
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
 
-\begin_layout Standard
+\begin_layout Plain Layout
+\align center
 \begin_inset Float figure
 placement document
 alignment document
@@ -956,11 +2184,135 @@ sideways false
 status open
 
 \begin_layout Plain Layout
-\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 2:1
+\color inherit
+,
+
+\color black
+ no instante inicial.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 2:1
+\color inherit
+,
+
+\color black
+ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 2:1
+\color inherit
+,
+
+\color black
+ após 10 anos de injeção
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -973,11 +2325,17 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do gás carbônico a partir da injeção alternada de água e CO₂ em todas as camadas,
- com razão 2:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do CO₂ a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 2:1
 \color inherit
-.
- 
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoCO2Case4"
@@ -999,7 +2357,7 @@ name "fig:DistribuicaoCO2Case4"
 
 \begin_layout Standard
 \begin_inset Float figure
-placement document
+placement H
 alignment document
 wide false
 sideways false
@@ -1007,10 +2365,131 @@ status open
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:2,
+ no instante inicial
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:2,
+ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:2,
+ após 10 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -1023,11 +2502,17 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo a partir da injeção alternada de água e CO₂ em todas as camadas,
- com razão 1:2 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do óleo a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:2
 \color inherit
-.
- 
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoOleoCase5"
@@ -1045,9 +2530,15 @@ name "fig:DistribuicaoOleoCase5"
 \end_inset
 
 
-\end_layout
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
 
-\begin_layout Standard
+\begin_layout Plain Layout
+\align center
 \begin_inset Float figure
 placement document
 alignment document
@@ -1056,11 +2547,135 @@ sideways false
 status open
 
 \begin_layout Plain Layout
-\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:2
+\color inherit
+,
+
+\color black
+ no instante inicial.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:2
+\color inherit
+,
+
+\color black
+ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:2
+\color inherit
+,
+
+\color black
+ após 10 anos de injeção
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -1073,11 +2688,17 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do gás carbônico a partir da injeção alternada de água e CO₂ em todas as camadas,
- com razão 1:2 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do CO₂ a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:2
 \color inherit
-.
- 
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoCO2Case5"
@@ -1099,7 +2720,7 @@ name "fig:DistribuicaoCO2Case5"
 
 \begin_layout Standard
 \begin_inset Float figure
-placement document
+placement H
 alignment document
 wide false
 sideways false
@@ -1107,10 +2728,113 @@ status open
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção simultânea de água e CO₂ em todas as camadas no instante inicial
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção simultânea de água e CO₂ em todas as camadas após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo a partir da injeção simultânea de água e CO₂ em todas as camadas após 10 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -1123,11 +2847,12 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo a partir da injeção simultânea de água e CO₂ em todas as camadas:
- (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do óleo a partir da injeção simultânea de água e CO₂ em todas as camadas
 \color inherit
-.
- 
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoOleoCase6"
@@ -1145,9 +2870,15 @@ name "fig:DistribuicaoOleoCase6"
 \end_inset
 
 
-\end_layout
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
 
-\begin_layout Standard
+\begin_layout Plain Layout
+\align center
 \begin_inset Float figure
 placement document
 alignment document
@@ -1156,11 +2887,105 @@ sideways false
 status open
 
 \begin_layout Plain Layout
-\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da injeção simultânea de água e CO₂ em todas as camadas no instante inicial.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da injeção simultânea de água e CO₂ em todas as camadas após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ a partir da injeção simultânea de água e CO₂ em todas as camadas após 10 anos de injeção
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -1173,11 +2998,12 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do gás carbônico a partir da injeção simultânea de água e CO₂ em todas as camadas:
- (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do CO₂ a partir da injeção simultânea de água e CO₂ em todas as camadas
 \color inherit
-.
- 
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoCO2Case6"
@@ -1194,6 +3020,10 @@ name "fig:DistribuicaoCO2Case6"
 
 \end_inset
 
+
+\end_layout
+
+\begin_layout Standard
 Analisando visualmente os modelos 3D,
  é possível observar que o caso que apresenta deslocamento de óleo de forma mais homogênea entre o poço injetor e o produtor é o caso 
 \color orange
@@ -1207,25 +3037,35 @@ Analisando visualmente os modelos 3D,
  Esse comportamento ocorre devido às propriedades intrínsecas do gás.
  Isso pode ser observado no caso 2 em que apenas gás carbônico foi injetado durante toda a simulação,
  com saturação de óleo inalterada próxima ao poço injetor,
- e nos cenários com WAG,
+ e nos cenários com 
+\nospellcheck on
+WAG
+\nospellcheck default
+,
  marcados pela alternância de sessões com menor e maior saturação de óleo.
  
 \color orange
 Pode-se perceber,
  também,
  que o aumento da razão provocou...
- 
-\color inherit
+\end_layout
+
+\begin_layout Standard
 Conforme exposto por 
+\nospellcheck on
+Afzali
+\nospellcheck default
+,
+ 
+\nospellcheck on
+Rezaei
+\nospellcheck default
+ e 
+\nospellcheck on
+Zendehboudi
+\nospellcheck default
+ (2018)
 \color black
-
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Afzali_2018"
-literal "false"
-
-\end_inset
-
 ,
  a injeção de água juntamente com o gás apresenta maior aplicação na indústria em comparação com a injeção de apenas gás de maneira contínua pela diferença considerável entre a densidade do óleo e do gás e pela baixa viscosidade do gás,
  que ocasiona o fenômeno de avanço precoce do gás na área varrida de um reservatório,
@@ -1235,20 +3075,13 @@ literal "false"
 \begin_layout Standard
 
 \color black
-Com relação à razão WAG,
+Com relação à razão 
+\nospellcheck on
+WAG
+\nospellcheck default
+,
  valores muito altos aumentam o armazenamento e a miscibilidade,
  mas geram menor eficiência de varrido.
-\color inherit
-
-\begin_inset CommandInset citation
-LatexCommand cite
-key "DAI_ET_AL"
-literal "false"
-
-\end_inset
-
-
-\color black
  Isso foi evidenciado no 
 \color orange
 cenário 4
@@ -1261,15 +3094,15 @@ cenário 4
 .
  Já valores muito baixos favorecem o controle de mobilidade,
  mas reduzem o efeito miscível do CO₂,
- conforme o 
+ 
+\nospellcheck on
+conforme o 
 \color orange
 cenário 
 \color black
 5 onde 
 \color orange
 ...
-\color black
-.
 \color inherit
 
 \begin_inset CommandInset citation
@@ -1280,6 +3113,8 @@ literal "false"
 \end_inset
 
 
+\color black
+.
 \end_layout
 
 \begin_layout Standard
@@ -1289,7 +3124,11 @@ literal "false"
 \begin_layout Standard
 
 \color orange
-FALAR DA SATURAÇÃO DE CO2 NAS IMAGENS (AINDA NAO TESTEI PRA TER UMA NOÇÃO) 
+FALAR DA SATURAÇÃO DE CO2 NAS IMAGENS (AINDA 
+\nospellcheck on
+NAO
+\nospellcheck default
+ TESTEI PRA TER UMA NOÇÃO) 
 \end_layout
 
 \begin_layout Standard
@@ -1300,7 +3139,7 @@ FALAR DA SATURAÇÃO DE CO2 NAS IMAGENS (AINDA NAO TESTEI PRA TER UMA NOÇÃO)
 A visualização das mudanças ocasionadas no reservatório em cada camada devido à variação da completação dos poços de injeção 
 \color black
 no instante inicial,
- após 5 anos de injeção e após 10 anos de injeção foram apresentadas nas figuras 
+ após 5 anos de injeção e após 10 anos de injeção foram apresentadas nas Figuras 
 \color inherit
 
 \begin_inset CommandInset ref
@@ -1313,7 +3152,11 @@ nolink "false"
 
 \end_inset
 
+
+\nospellcheck on
 -
+\nospellcheck default
+
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:DistribuicaoCO2Case6"
@@ -1335,10 +3178,131 @@ status open
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo em cada camada a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1,
+ no instante inicial.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+DDistribuição do óleo em cada camada a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1,
+ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo em cada camada a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1,
+ após 10 anos de injeção
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -1351,10 +3315,17 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo em cada camada a partir da injeção alternada de água e CO₂ em todas as camadas,
- com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do óleo em cada camada a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1:
+
 \color inherit
-.
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -1385,10 +3356,131 @@ status open
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ em cada camada a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1,
+ no instante inicial.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ em cada camada a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1,
+ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ em cada camada a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1,
+ após 10 anos de injeção
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -1401,10 +3493,17 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do gás carbônico em cada camada a partir da injeção alternada de água e CO₂ em todas as camadas,
- com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do CO₂ em cada camada a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1
 \color inherit
-.
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -1435,10 +3534,119 @@ status open
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo em cada camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1,
+ no instante inicial.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo em cada camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1,
+ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo em cada camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1,
+ após 10 anos de injeção
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -1452,9 +3660,12 @@ status open
 
 \color black
 Distribuição do óleo em cada camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
- com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+ com razão 1:1
 \color inherit
-.
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos..
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoOleoCase3_2-PORCAMADA"
@@ -1484,47 +3695,6 @@ status open
 
 \begin_layout Plain Layout
 \align center
-\begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-
-\color black
-Distribuição do gás carbônico em cada camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
- com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
-\color inherit
-.
- 
-\begin_inset CommandInset label
-LatexCommand label
-name "fig:DistribuicaoCO2Case3_2-PORCAMADA"
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
 \begin_inset Float figure
 placement document
 alignment document
@@ -1533,11 +3703,123 @@ sideways false
 status open
 
 \begin_layout Plain Layout
-\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de 
+\nospellcheck on
+água
+\nospellcheck default
+ nas últimas duas camadas,
+ com razão 1:1,
+ no instante inicial.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de 
+\nospellcheck on
+água
+\nospellcheck default
+ nas últimas duas camadas,
+ com razão 1:1,
+ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de 
+\nospellcheck on
+água
+\nospellcheck default
+ nas últimas duas camadas,
+ com razão 1:1,
+ após 10 anos de injeção
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -1550,10 +3832,17 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de agua nas últimas duas camadas,
- com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do óleo em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de 
+\nospellcheck on
+água
+\nospellcheck default
+ nas últimas duas camadas,
+ com razão 1:1
 \color inherit
-.
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoOleoCase3_3-PORCAMADA"
@@ -1583,10 +3872,119 @@ status open
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+ com razão 1:1,
+ no instante inicial.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+ com razão 1:1,
+ após 5 anos de injeção.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+ com razão 1:1,
+ após 10 anos de injeção
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -1599,10 +3997,13 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do gás carbônico em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
- com razão 1:1 (a) no instante inicial (b) após 5 anos de injeção (c) após 10 anos de injeção
+Distribuição do CO₂ em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+ com razão 1:1
 \color inherit
-.
+:
+ (a) instante inicial;
+ (b) após 5 anos;
+ (c) após 10 anos.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -1653,7 +4054,7 @@ CO₂
 \color inherit
  injetado,
  parâmetros que servirão para a comparação entre as situações de simulação,
- estão distribuídos na tabela 
+ estão distribuídos na Tabela 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "tab:ResultadosGerais"
@@ -1723,7 +4124,15 @@ Cenário
 \begin_inset Text
 
 \begin_layout Plain Layout
-FOPT (STB)
+
+\nospellcheck on
+FOPT
+\nospellcheck default
+ (
+\nospellcheck on
+STB
+\nospellcheck default
+)
 \end_layout
 
 \end_inset
@@ -1732,7 +4141,15 @@ FOPT (STB)
 \begin_inset Text
 
 \begin_layout Plain Layout
-FNIT (MSCF)
+
+\nospellcheck on
+FNIT
+\nospellcheck default
+ (
+\nospellcheck on
+MSCF
+\nospellcheck default
+)
 \end_layout
 
 \end_inset
@@ -1741,7 +4158,15 @@ FNIT (MSCF)
 \begin_inset Text
 
 \begin_layout Plain Layout
-FNPT (MSCF)
+
+\nospellcheck on
+FNPT
+\nospellcheck default
+ (
+\nospellcheck on
+MSCF
+\nospellcheck default
+)
 \end_layout
 
 \end_inset
@@ -1750,7 +4175,11 @@ FNPT (MSCF)
 \begin_inset Text
 
 \begin_layout Plain Layout
-CO₂ Armazenado (MSCF)
+CO₂ Armazenado (
+\nospellcheck on
+MSCF
+\nospellcheck default
+)
 \end_layout
 
 \end_inset
@@ -1768,7 +4197,11 @@ FR (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-CO₂ Armazenado (Porcentagem de HCPV)
+CO₂ Armazenado (Porcentagem de 
+\nospellcheck on
+HCPV
+\nospellcheck default
+)
 \end_layout
 
 \end_inset
@@ -2410,14 +4843,18 @@ X
 
 \begin_layout Standard
 Em alinhamento com 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Agarwal_et_al_2017"
-literal "false"
+\nospellcheck on
+Agarwal
+\nospellcheck default
+ 
+\shape italic
+\nospellcheck on
+et
+\nospellcheck default
+ al.
 
-\end_inset
-
-
+\shape default
+ (2017)
 \color black
 ,
  a situação 3 (b) com a injeção de CO₂ ocorrendo na camada inferior e a produção de petróleo nos cantos externos de todas as camadas promoveu maior produção de óleo em todas as camadas,
@@ -2451,23 +4888,41 @@ Analisando os casos 3,
 \color inherit
 .
  Com isso,
- comprova-se o que foi estudado por 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "DAI_ET_AL"
-literal "false"
+ comprova-se o que foi estudado por Dai 
+\shape italic
+\nospellcheck on
+et
+\nospellcheck default
+ al.
 
-\end_inset
-
-.
+\shape default
+ (2014).
 \end_layout
 
 \begin_layout Standard
-- Injetamos 2 HCPV e estava injetando muita água.
- No primeiro ano já a água apareceu no povo produtor e isso vimos pelo water cut.
+- Injetamos 2 
+\nospellcheck on
+HCPV
+\nospellcheck default
+ e estava injetando muita água.
+ No primeiro ano já a água apareceu no povo produtor e isso vimos pelo 
+\shape italic
+\nospellcheck on
+water cut
+\shape default
+\nospellcheck default
+.
  
 \color orange
-2 HCPV não funcionou e nem 1 HCPV.
+2 
+\nospellcheck on
+HCPV
+\nospellcheck default
+ não funcionou e nem 1 
+\nospellcheck on
+HCPV
+\nospellcheck default
+.
  Depois,
  ajustaremos a pressão de fundo do produtor para manter uma vazão de produção compatível com esse regime.
 \end_layout
@@ -2476,7 +4931,11 @@ literal "false"
 
 \color magenta
 Esta tabela mostra que a recuperação total obtida a partir das duas etapas não é significativamente afetada pela variação dos parâmetros fornecidos (caso o óleo recuperado seja muito semelhante em todos os cenários).
- (SPE 6117)
+ (
+\nospellcheck on
+SPE
+\nospellcheck default
+ 6117)
 \end_layout
 
 \end_body

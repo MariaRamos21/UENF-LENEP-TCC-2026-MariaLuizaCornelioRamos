@@ -168,13 +168,13 @@ pagenumbering{arabic}
 
 \begin_layout Standard
 Este estudo tem o intuito de avaliar o desempenho do gás carbônico como agente na recuperação de petróleo e,
- concomitante,
+ simultaneamente,
  a eficiência de retenção deste gás em um reservatório petrolífero.
  Com este objetivo,
  os parâmetros com maior influência no processo serão identificados,
  além da determinação dos critérios para a avaliação do desempenho do processo.
  Assim,
- o trabalho visa realizar e avaliar simulações numéricas realizadas sob diferentes estratégias de injeção a fim de otimizar a produção e mitigar as mudanças climáticas,
+ o trabalho visa avaliar simulações numéricas realizadas sob diferentes estratégias de injeção a fim de otimizar a produção e mitigar as mudanças climáticas,
  ao contribuir para a redução da pegada de carbono na Indústria de Óleo e Gás.
 \end_layout
 
@@ -203,7 +203,7 @@ name "sec:Escopo-do-Problema"
 
 \begin_layout Standard
 O efeito estufa é um fenômeno natural responsável pela manutenção da temperatura do planeta,
- onde parte da radiação solar incidente na superfície terrestre é absorvida,
+ no qual parte da radiação solar incidente na superfície terrestre é absorvida,
  e parte retorna ao espaço.
  A presença de determinados gases na atmosfera,
  chamados de gases de efeito estufa (GEE),

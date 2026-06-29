@@ -1,5 +1,5 @@
-#LyX 2.3 created this file. For more info see http://www.lyx.org/
-\lyxformat 544
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
 \begin_document
 \begin_header
 \save_transient_properties true
@@ -25,11 +25,11 @@
 \end_preamble
 \options normaltoc, sumarioincompleto
 \use_default_options false
-\maintain_unincluded_children false
+\maintain_unincluded_children no
 \language brazilian
 \language_package default
 \inputencoding iso8859-1
-\fontencoding global
+\fontencoding auto
 \font_roman "default" "default"
 \font_sans "default" "default"
 \font_typewriter "default" "default"
@@ -37,7 +37,9 @@
 \font_default_family default
 \use_non_tex_fonts false
 \font_sc false
-\font_osf false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
 \font_sf_scale 100 100
 \font_tt_scale 100 100
 \use_microtype false
@@ -63,7 +65,7 @@
 \pdf_colorlinks false
 \pdf_backref page
 \pdf_pdfusetitle true
-\papersize a4paper
+\papersize a4
 \use_geometry true
 \use_package amsmath 1
 \use_package amssymb 1
@@ -84,7 +86,9 @@
 \suppress_date false
 \justification true
 \use_refstyle 0
+\use_formatted_ref 0
 \use_minted 0
+\use_lineno 0
 \index Índice
 \shortcut idx
 \color #008000
@@ -106,11 +110,16 @@
 \papercolumns 1
 \papersides 1
 \paperpagestyle fancy
+\tablestyle default
 \tracking_changes false
 \output_changes false
+\change_bars false
+\postpone_fragile_content false
 \html_math_output 0
 \html_css_as_file 0
 \html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
 \end_header
 
 \begin_body
@@ -150,13 +159,11 @@ yum install lyx abntex
 \end_layout
 
 \begin_layout Standard
-De forma mais detalhada apresenta-se a seguir um conjunto de pacotes a serem
- instalados no GNU/Linux.
+De forma mais detalhada apresenta-se a seguir um conjunto de pacotes a serem instalados no GNU/Linux.
 \end_layout
 
 \begin_layout Itemize
-yum -y install docbook docbook-style-xsl docbook-utils docbook-dtds docbook-dtds
- texinfo aspell-pt_BR 
+yum -y install docbook docbook-style-xsl docbook-utils docbook-dtds docbook-dtds texinfo aspell-pt_BR 
 \end_layout
 
 \begin_layout Itemize
@@ -164,11 +171,7 @@ yum -y install lyx
 \end_layout
 
 \begin_layout Itemize
-yum -y install tex-preview tex-simplecv texinfo texlive texlive-babel-portuges.no
-arch texlive-bezos texlive-dvips texlive-esint.noarch texlive-fragments texlive-g
-reek-fontenc texlive-kpfonts texlive-latex texlive-listings texlive-multirow
- texlive-nomencl.noarch texlive-pretty-ref texlive-rotfloat texlive-texmf-fonts
- texlive-texmf-latex texlive-utils texlive-esint-type1.noarch
+yum -y install tex-preview tex-simplecv texinfo texlive texlive-babel-portuges.noarch texlive-bezos texlive-dvips texlive-esint.noarch texlive-fragments texlive-greek-fontenc texlive-kpfonts texlive-latex texlive-listings texlive-multirow texlive-nomencl.noarch texlive-pretty-ref texlive-rotfloat texlive-texmf-fonts texlive-texmf-latex texlive-utils texlive-esint-type1.noarch
 \end_layout
 
 \begin_layout Itemize
@@ -184,11 +187,13 @@ yum -y install gnuplot
 \end_layout
 
 \begin_layout Description
-Nota: Versões mais recente do Fedora usam o gerenciador de pacotes 
+Nota:
+ Versões mais recente do Fedora usam o gerenciador de pacotes 
 \family typewriter
 dnf
 \family default
-, basta trocar 
+,
+ basta trocar 
 \family typewriter
 yum
 \family default
@@ -200,7 +205,8 @@ dnf
 \end_layout
 
 \begin_layout Description
-Nota: em minha máquina estão instalados os seguintes pacotes abntex:
+Nota:
+ em minha máquina estão instalados os seguintes pacotes abntex:
 \begin_inset Separator latexpar
 \end_inset
 
@@ -247,7 +253,8 @@ Abrir um terminal e rodar o programa
 \color blue
 texconfig
 \series default
-, selecionar
+,
+ selecionar
 \color inherit
  
 \color blue
@@ -264,14 +271,16 @@ o ítem `HYPHEN' e a seguir '\SpecialChar LaTeX
 
 \begin_deeper
 \begin_layout Plain Layout
-%! portuges pt8hyph.tex
+%!
+ portuges pt8hyph.tex
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
 
 \color blue
-e retire o comentário %!, ficando
+e retire o comentário %!,
+ ficando
 \color inherit
 
 \begin_inset Separator latexpar
@@ -282,7 +291,8 @@ e retire o comentário %!, ficando
 
 \begin_deeper
 \begin_layout Plain Layout
-%! portuges pt8hyph.t
+%!
+ portuges pt8hyph.t
 \end_layout
 
 \end_deeper
@@ -331,12 +341,14 @@ Definindo o padrão de tamanho de papel
 \end_layout
 
 \begin_layout Itemize
-Selecione o ítem `XDVI', e a seguir `PAPER'.
+Selecione o ítem `XDVI',
+ e a seguir `PAPER'.
  Selecione `A4'.
 \end_layout
 
 \begin_layout Itemize
-Selecione o ítem `DVIPS', e a seguir `GLOBAL'.
+Selecione o ítem `DVIPS',
+ e a seguir `GLOBAL'.
  Selecione `A4'.
 \end_layout
 
@@ -378,8 +390,8 @@ O uso do pacote
 \emph on
 fanceheading 
 \emph default
-permite a configuração detalhada do cabeçalho e rodapé, isto é feito com
- o uso das seguintes 
+permite a configuração detalhada do cabeçalho e rodapé,
+ isto é feito com o uso das seguintes 
 \emph on
 tags
 \emph default
@@ -423,28 +435,31 @@ lfoot{ Texto a direita do rodapé }
 \end_layout
 
 \begin_layout Standard
-Note que pode ocorrer sobreposição de texto, isto pode requerer ou a redução
- do texto ou o uso de fontes menores.
- Note ainda que é possível incluir alguns outros marcadores, como exemplo
- 
+Note que pode ocorrer sobreposição de texto,
+ isto pode requerer ou a redução do texto ou o uso de fontes menores.
+ Note ainda que é possível incluir alguns outros marcadores,
+ como exemplo 
 \emph on
 
 \backslash
 thepage 
 \emph default
-para incluir o número da página, 
+para incluir o número da página,
+ 
 \emph on
 
 \backslash
 tiny 
 \emph default
-para definir uma fonte menor, 
+para definir uma fonte menor,
+ 
 \emph on
 
 \backslash
 linebreak
 \emph default
- para inserir uma quebra de linha, entre outros marcadores do TeX/LaTeX.
+ para inserir uma quebra de linha,
+ entre outros marcadores do TeX/LaTeX.
 \end_layout
 
 \begin_layout Standard
@@ -473,9 +488,9 @@ thepage}
 lfoot{
 \backslash
 tiny LENEP - Rod.
- Amaral Peixoto, km 163- Av.
- Brennand S/N - Imboacica - CEP 27.925.310- Macaé - RJ - Tel (22) 2773-6565
- - Site http://www.lenep.uenf.br} 
+ Amaral Peixoto,
+ km 163- Av.
+ Brennand S/N - Imboacica - CEP 27.925.310- Macaé - RJ - Tel (22) 2773-6565 - Site http://www.lenep.uenf.br} 
 \end_layout
 
 \begin_layout Itemize
@@ -523,9 +538,9 @@ thepage}
 lfoot{
 \backslash
 tiny LENEP - Rod.
- Amaral Peixoto, km 163- Av.
- Brennand S/N - Imboacica - CEP 27.925.310- Macaé - RJ - Tel (22) 2773-6565
- - Site http://www.lenep.uenf.br} 
+ Amaral Peixoto,
+ km 163- Av.
+ Brennand S/N - Imboacica - CEP 27.925.310- Macaé - RJ - Tel (22) 2773-6565 - Site http://www.lenep.uenf.br} 
 \end_layout
 
 \begin_layout Plain Layout
@@ -555,6 +570,8 @@ rfoot{}
 \begin_layout Section
 Inclusão de Figuras
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -567,27 +584,37 @@ Inclusão de figuras
 \end_layout
 
 \begin_layout Itemize
-Todas as ilustrações, quadros, fotos, esquemas, esboços, desenhos, diagramas,
- gráficos e demais imagens são incluídos como Figuras; já as Tabelas serão
- incluídas como tabelas.
+Todas as ilustrações,
+ quadros,
+ fotos,
+ esquemas,
+ esboços,
+ desenhos,
+ diagramas,
+ gráficos e demais imagens são incluídos como Figuras;
+ já as Tabelas serão incluídas como tabelas.
  
 \end_layout
 
 \begin_layout Itemize
-Impressão colorida é caro, logo, quando fizer gráficos, prefira gráficos
- em preto e branco com uso de marcadores.
+Impressão colorida é caro,
+ logo,
+ quando fizer gráficos,
+ prefira gráficos em preto e branco com uso de marcadores.
 \end_layout
 
 \begin_layout Itemize
 
 \color red
-Lembre-se que se a figura, foto, esquemas, etc, for colorido o mesmo deve
- obrigatoriamente ser impresso em cores.
+Lembre-se que se a figura,
+ foto,
+ esquemas,
+ etc,
+ for colorido o mesmo deve obrigatoriamente ser impresso em cores.
 \end_layout
 
 \begin_layout Itemize
-Veja o que diz o link http://www.cedsmi.ufpr.br/celsoishida/tutorial/artigo/figura.p
-hp
+Veja o que diz o link http://www.cedsmi.ufpr.br/celsoishida/tutorial/artigo/figura.php
 \begin_inset Separator latexpar
 \end_inset
 
@@ -597,7 +624,8 @@ hp
 \begin_deeper
 \begin_layout Itemize
 "Toda figura deve ser explicada antes de aparecer.
- É preciso uma descrição detalhada de toda sigla, variável ou parte da figura.
+ É preciso uma descrição detalhada de toda sigla,
+ variável ou parte da figura.
 \end_layout
 
 \begin_layout Itemize
@@ -610,13 +638,16 @@ Toda figura deve ser referenciada no texto.
 \end_layout
 
 \begin_layout Itemize
-Foi tirado de alguma fonte? Cite a fonte 'Fonte: (Ishida 2013)'.
- Se modificou algo utilize 'Fonte: Adaptado de Ishida (2013)'.
+Foi tirado de alguma fonte?
+ Cite a fonte 'Fonte:
+ (Ishida 2013)'.
+ Se modificou algo utilize 'Fonte:
+ Adaptado de Ishida (2013)'.
 \end_layout
 
 \begin_layout Itemize
-Prefira traduzir do que deixar a figura em inglês [Sugestão Bueno: deixar
- conforme original e caso necessário explicar em portugues]
+Prefira traduzir do que deixar a figura em inglês [Sugestão Bueno:
+ deixar conforme original e caso necessário explicar em portugues]
 \end_layout
 
 \begin_layout Itemize
@@ -624,17 +655,17 @@ Não deixe tabelas como sendo figuras.
 \end_layout
 
 \begin_layout Itemize
-Evitar: figura 'abaixo' e 'acima'.
+Evitar:
+ figura 'abaixo' e 'acima'.
 \end_layout
 
 \begin_layout Itemize
-Figuras devem ser chamadas de 'Figura X', com a primeira letra maiúscula
- e o número da mesma.
+Figuras devem ser chamadas de 'Figura X',
+ com a primeira letra maiúscula e o número da mesma.
 \end_layout
 
 \begin_layout Itemize
-Utilizar 'Inserir Label' no Lyx para incluir a referência abaixo da figura
- e 'Inserir Referência cruzada' para citar a mesma.
+Utilizar 'Inserir Label' no Lyx para incluir a referência abaixo da figura e 'Inserir Referência cruzada' para citar a mesma.
 \end_layout
 
 \end_deeper
@@ -645,18 +676,19 @@ Veja a seguir exemplo de inclusão de Figura.
 
 \begin_layout Itemize
 No \SpecialChar LyX
- 2.00, vá em "Inserir-Flutuante-Figura" (também pode clicar no ícone "Inserir
- Flutuante Figura").
+ 2.00,
+ vá em "Inserir-Flutuante-Figura" (também pode clicar no ícone "Inserir Flutuante Figura").
 \end_layout
 
 \begin_layout Itemize
-Dentro do box "float:figure" ou "flutuante: Figura" você deve incluir o
- título da Figura - gráfico/foto/mapa/etc.
+Dentro do box "float:figure" ou "flutuante:
+ Figura" você deve incluir o título da Figura - gráfico/foto/mapa/etc.
  
 \end_layout
 
 \begin_layout Itemize
-a seguir inclua um "label-rótulo", que será utilizado para referência cruzada.
+a seguir inclua um "label-rótulo",
+ que será utilizado para referência cruzada.
 \begin_inset Separator latexpar
 \end_inset
 
@@ -686,27 +718,30 @@ No \SpecialChar LyX
 \end_layout
 
 \begin_layout Itemize
-Para centralizar a figura, clicar no ícone "Configurações de parágrafo"
- e selecionar "center""centro".
+Para centralizar a figura,
+ clicar no ícone "Configurações de parágrafo" e selecionar "center""centro".
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-outra possibilidade é copiar um box de figura existente, e então modificar
- título, rótulo e figura.
+outra possibilidade é copiar um box de figura existente,
+ e então modificar título,
+ rótulo e figura.
 \end_layout
 
 \begin_layout Itemize
-Dica: no canto superior esquerdo do box que contém a figura, existe um texto
- em vermelho com box cinza.
- Ao clicar com o botão esquerdo do mouse neste box, o mesmo é iconizado.
+Dica:
+ no canto superior esquerdo do box que contém a figura,
+ existe um texto em vermelho com box cinza.
+ Ao clicar com o botão esquerdo do mouse neste box,
+ o mesmo é iconizado.
  Repeta o clic para retornar ao estado anterior.
- Ao clicar com o botão direito, abre-se um diálogo em que é possível selecionar
- a opção [ X ] Aqui definitivamente, se quizer obrigar o \SpecialChar LyX
+ Ao clicar com o botão direito,
+ abre-se um diálogo em que é possível selecionar a opção [ X ] Aqui definitivamente,
+ se quizer obrigar o \SpecialChar LyX
 /\SpecialChar TeX
 -\SpecialChar LaTeX
- a colocar a
- figura aqui.
+ a colocar a figura aqui.
 \end_layout
 
 \begin_layout Standard
@@ -714,20 +749,19 @@ Apresenta-se na Figura
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "Figure: sequencia"
+nolink "false"
 
 \end_inset
 
- as etapas fundamentais no processamento digital de imagens, adaptadas ao
- estudo de lâminas de meios porosos.
- Dentre as vantagens do uso da análise de imagens para a determinação das
- propriedades físicas das rochas destacam-se a possibilidade de análise
- de grande quantidade de amostras a um custo reduzido e o uso de amostras
- de calha e de testemunhos danificados.
+ as etapas fundamentais no processamento digital de imagens,
+ adaptadas ao estudo de lâminas de meios porosos.
+ Dentre as vantagens do uso da análise de imagens para a determinação das propriedades físicas das rochas destacam-se a possibilidade de análise de grande quantidade de amostras a um custo reduzido e o uso de amostras de calha e de testemunhos danificados.
 \end_layout
 
 \begin_layout Standard
 \begin_inset Float figure
 placement H
+alignment document
 wide false
 sideways false
 status open
@@ -748,8 +782,8 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Etapas fundamentais no processamento digital de imagens, aplicadas ao estudo
- de lâminas de meios porosos [adaptado de Gonzales e Woods (1992)]
+Etapas fundamentais no processamento digital de imagens,
+ aplicadas ao estudo de lâminas de meios porosos [adaptado de Gonzales e Woods (1992)]
 \begin_inset CommandInset label
 LatexCommand label
 name "Figure: sequencia"
@@ -778,11 +812,11 @@ A Figura
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "Figure: Imagem colorida após pré-processamento."
+nolink "false"
 
 \end_inset
 
- mostra uma imagem do Berea 200 colorida em (a) e depois da etapa de pré-process
-amento com o filtro passa baixa em (b).
+ mostra uma imagem do Berea 200 colorida em (a) e depois da etapa de pré-processamento com o filtro passa baixa em (b).
  Observe a redução do contraste e um certo embaçamento da imagem.
  
 \end_layout
@@ -790,6 +824,7 @@ amento com o filtro passa baixa em (b).
 \begin_layout Standard
 \begin_inset Float figure
 placement H
+alignment document
 wide false
 sideways false
 status open
@@ -797,6 +832,8 @@ status open
 \begin_layout Plain Layout
 \align center
 \begin_inset Float figure
+placement document
+alignment document
 wide false
 sideways false
 status open
@@ -828,6 +865,8 @@ subtítulo para figura a
 
  
 \begin_inset Float figure
+placement document
+alignment document
 wide false
 sideways false
 status open
@@ -865,7 +904,8 @@ subtítulo para figura b
 
 \begin_layout Plain Layout
 Titulo da figura.
- Em (a) blablabla; em (b) blablabla
+ Em (a) blablabla;
+ em (b) blablabla
 \begin_inset CommandInset label
 LatexCommand label
 name "Figure: Imagem colorida após pré-processamento."
@@ -886,14 +926,17 @@ name "Figure: Imagem colorida após pré-processamento."
 \end_layout
 
 \begin_layout Description
-Dica: digamos que tenha uma figura e não lembre de onde a tirou.
- Vá em http://images.google.com/, cole a figura que o google tenta achar a
- mesma.
+Dica:
+ digamos que tenha uma figura e não lembre de onde a tirou.
+ Vá em http://images.google.com/,
+ cole a figura que o google tenta achar a mesma.
 \end_layout
 
 \begin_layout Section
 Inclusão de Equações
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -908,17 +951,19 @@ Inclusão de equações
 \begin_layout Standard
 Veja a seguir exemplo de equações numeradas.
  No Lyx 2.0 vá em "Inserir Math Fórmula Numerada".
- Se selecionar a equação e pressionar no ícone "Inserir Legenda" ou em "Inserir
- Etiqueta", pode-se dar um nome para a equação, e este nome pode ser referenciad
-o ao longo do texto.
+ Se selecionar a equação e pressionar no ícone "Inserir Legenda" ou em "Inserir Etiqueta",
+ pode-se dar um nome para a equação,
+ e este nome pode ser referenciado ao longo do texto.
 \end_layout
 
 \begin_layout Standard
-A caracterização tem como objetivo identificar parâmetros geométricos do
- material em estudo.
+A caracterização tem como objetivo identificar parâmetros geométricos do material em estudo.
  Em uma imagem bidimensional já segmentada procura-se determinar a porosidade,
- a distribuição de tamanho de poros, a função autocorrelação, a função conectivi
-dade, o número de objetos, a área dos objetos e fatores de forma.
+ a distribuição de tamanho de poros,
+ a função autocorrelação,
+ a função conectividade,
+ o número de objetos,
+ a área dos objetos e fatores de forma.
  Alguns destes parâmetros são descritos a seguir.
 \end_layout
 
@@ -940,17 +985,19 @@ FF
 \series bold
 x
 \series default
-) pela relação: 
+) pela relação:
+ 
 \begin_inset Note Note
 status open
 
 \begin_layout Plain Layout
-sem usar a opção de nomenclatura automática, copiar para nomenclatura as
- definições de 
+sem usar a opção de nomenclatura automática,
+ copiar para nomenclatura as definições de 
 \series bold
 x
 \series default
-, e 
+,
+ e 
 \emph on
 FF
 \emph default
@@ -1004,7 +1051,8 @@ literal "true"
 status open
 
 \begin_layout Plain Layout
-usando a opção de nomenclatura automática, note a caixa ao lado de x
+usando a opção de nomenclatura automática,
+ note a caixa ao lado de x
 \end_layout
 
 \end_inset
@@ -1047,7 +1095,8 @@ caixa a esquerda irá gerar entrada automática na nomenclatura
 
 
 \emph default
- pela relação: 
+ pela relação:
+ 
 \end_layout
 
 \begin_layout Plain Layout
@@ -1073,6 +1122,8 @@ FF(\mathbf{x})=\left\{ \begin{array}{cc}
 \begin_layout Section
 Inclusão de Tabelas
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -1089,6 +1140,7 @@ Apresenta-se na Tabela
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "tab:Exemplo-de-tabela"
+nolink "false"
 
 \end_inset
 
@@ -1096,20 +1148,22 @@ reference "tab:Exemplo-de-tabela"
 \end_layout
 
 \begin_layout Itemize
-Para inserir uma tabela o procedimento é praticamente o mesmo da inserção
- de figuras, a diferença é que você deve selecionar "Inserir Flutuante Tabela".
+Para inserir uma tabela o procedimento é praticamente o mesmo da inserção de figuras,
+ a diferença é que você deve selecionar "Inserir Flutuante Tabela".
 \end_layout
 
 \begin_layout Itemize
-Para alterar manualmente a largura de uma coluna, posiciona o mouse sobre
- a coluna, click com o botão direito, selecione "More" e "Configurações",
+Para alterar manualmente a largura de uma coluna,
+ posiciona o mouse sobre a coluna,
+ click com o botão direito,
+ selecione "More" e "Configurações",
  depois entre com a largura e pressione ok.
 \end_layout
 
 \begin_layout Itemize
-Quando colocamos o mouse dentro da tabela, aparece uma barra de tarefas
- na parte de baixo do Lyx, que nos permite manipular alguns aspectos da
- tabela.
+Quando colocamos o mouse dentro da tabela,
+ aparece uma barra de tarefas na parte de baixo do Lyx,
+ que nos permite manipular alguns aspectos da tabela.
  
 \begin_inset Separator latexpar
 \end_inset
@@ -1120,15 +1174,16 @@ Quando colocamos o mouse dentro da tabela, aparece uma barra de tarefas
 \begin_deeper
 \begin_layout Itemize
 O tamanho das colunas é definido pelo texto colocado dentro da coluna.
- Você pode setar o tamanho da coluna; clicar com botão direito em cima da
- coluna que quer modificar, a seguir vá em more->configurações e então sete
- a largura em cm.
+ Você pode setar o tamanho da coluna;
+ clicar com botão direito em cima da coluna que quer modificar,
+ a seguir vá em more->configurações e então sete a largura em cm.
 \end_layout
 
 \end_deeper
 \begin_layout Standard
 \begin_inset Float table
 placement h
+alignment document
 wide false
 sideways false
 status open
@@ -1445,17 +1500,19 @@ Apresenta-se na Tabela
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "tab:Exemplo-de-tabela-2"
+nolink "false"
 
 \end_inset
 
  blablabla.
- A primeira coluna foi definida com 3cm de largura, e a tabela foi rotacionada
- (configurações - rodar lado).
+ A primeira coluna foi definida com 3cm de largura,
+ e a tabela foi rotacionada (configurações - rodar lado).
 \end_layout
 
 \begin_layout Standard
 \begin_inset Float table
 placement h
+alignment document
 wide false
 sideways true
 status open
@@ -3533,15 +3590,39 @@ Inclusão de Listagens de Código
 \end_layout
 
 \begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lhead{Apêndice 
+\backslash
+thechapter:
+ Titulo do apêndice}
+\backslash
+rhead{
+\backslash
+thepage}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
 Apresenta-se na listagem 
 \begin_inset Note Note
 status open
 
 \begin_layout Plain Layout
-Nota: Comandos de \SpecialChar TeX
+Nota:
+ Comandos de \SpecialChar TeX
 /\SpecialChar LaTeX
- aparecem dentro de um box com linhas vermelhas, como
- o comando a seguir que inclui uma referência.
+ aparecem dentro de um box com linhas vermelhas,
+ como o comando a seguir que inclui uma referência.
 \end_layout
 
 \end_inset
@@ -3580,22 +3661,26 @@ lstset{language=C++} Indica que o arquivo a ser incluído um código em C++
 \begin_layout Plain Layout
 
 \backslash
-lstinputlisting[ caption={Arquivo de cabeçalho da classe.} Aqui temos, dentro
- de {} o título que irá aparecer em cima da listagem
+lstinputlisting[ caption={Arquivo de cabeçalho da classe.} Aqui temos,
+ dentro de {} o título que irá aparecer em cima da listagem
 \end_layout
 
 \begin_layout Plain Layout
-, label={CAplicacao-h}, Aqui estamos dando um apelido(um rótulo, uma legenda)
- para esta listagem
+,
+ label={CAplicacao-h},
+ Aqui estamos dando um apelido(um rótulo,
+ uma legenda) para esta listagem
 \end_layout
 
 \begin_layout Plain Layout
-extendedchars=true, Aqui informamos que o código pode ter caracteres extendidos
+extendedchars=true,
+ Aqui informamos que o código pode ter caracteres extendidos
 \end_layout
 
 \begin_layout Plain Layout
-breaklines=true, Aqui pedimos para cortar automaticamente as linhas muito
- grandes, movendo para linha inferior
+breaklines=true,
+ Aqui pedimos para cortar automaticamente as linhas muito grandes,
+ movendo para linha inferior
 \end_layout
 
 \begin_layout Plain Layout
@@ -3603,8 +3688,7 @@ basicstyle=
 \backslash
 footnotesize
 \backslash
-tt] Aqui estamos definindo o tamanho da letra as opções são (http://faculty.uoit.c
-a/bohun/latex/fonts.html):
+tt] Aqui estamos definindo o tamanho da letra as opções são (http://faculty.uoit.ca/bohun/latex/fonts.html):
 \end_layout
 
 \begin_layout Plain Layout
@@ -3668,10 +3752,10 @@ Huge 24 24.88
 \end_layout
 
 \begin_layout Plain Layout
-{../listagens/CAplicacao.h} Finalmente aqui estamos informando o caminho e
- o nome do arquivo que será incluido.
- Prefira sempre caminhos relativos (ex: ../listagens/CAplicacao.h) no lugar
- de caminhos fixos (ex: C:
+{../listagens/CAplicacao.h} Finalmente aqui estamos informando o caminho e o nome do arquivo que será incluido.
+ Prefira sempre caminhos relativos (ex:
+ ../listagens/CAplicacao.h) no lugar de caminhos fixos (ex:
+ C:
 \backslash
 Aplicacoes
 \backslash
@@ -3700,8 +3784,8 @@ status open
 \backslash
 lstset{language=C++} 
 \backslash
-lstinputlisting[ caption={Arquivo de cabeçalho da classe.}, label={CAplicacao-h},
-extendedchars=true,breaklines=true,basicstyle=
+lstinputlisting[ caption={Arquivo de cabeçalho da classe.},
+ label={CAplicacao-h},extendedchars=true,breaklines=true,basicstyle=
 \backslash
 footnotesize
 \backslash
@@ -3745,8 +3829,8 @@ status open
 \backslash
 lstset{language=C++} 
 \backslash
-lstinputlisting[ caption={Arquivo de implementação da classe.}, label={CAplicacao
--cpp},extendedchars=true,breaklines=true,basicstyle=
+lstinputlisting[ caption={Arquivo de implementação da classe.},
+ label={CAplicacao-cpp},extendedchars=true,breaklines=true,basicstyle=
 \backslash
 footnotesize
 \backslash
@@ -3793,8 +3877,8 @@ lstinputlisting[ caption={
 
 Arquivo de implementação da função 
 \backslash
-texttt{main()}.}, label={List-5-3-programa.cpp},extendedchars=true,breaklines=true
-,basicstyle=
+texttt{main()}.},
+ label={List-5-3-programa.cpp},extendedchars=true,breaklines=true,basicstyle=
 \backslash
 footnotesize
 \backslash
@@ -3835,6 +3919,8 @@ lstset{backgroundcolor=}
 \begin_layout Section
 Roteiro
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -3848,13 +3934,15 @@ Citações
 
 \begin_layout Standard
 O sistema de referências usando bibtex é extremamente simples e muito prático.
- O mesmo é composto de uma base de dados (um arquivo .bib que contém a lista
- de referencias a ser utilizada).
- Por exemplo, o arquivo andre.bib, inclui referencias bibliograficas no formato
- bib (de uma olhada agora no arquivo andre.bib usando um editor de texto
- como o emacs).
- A seguir, você deve incluir no arquivo do lyx, o nome de sua base de dados.
- Finalmente, você precisa incluir as referencias cruzadas.
+ O mesmo é composto de uma base de dados (um arquivo .bib que contém a lista de referencias a ser utilizada).
+ Por exemplo,
+ o arquivo andre.bib,
+ inclui referencias bibliograficas no formato bib (de uma olhada agora no arquivo andre.bib usando um editor de texto como o emacs).
+ A seguir,
+ você deve incluir no arquivo do lyx,
+ o nome de sua base de dados.
+ Finalmente,
+ você precisa incluir as referencias cruzadas.
 \end_layout
 
 \begin_layout Standard
@@ -3862,12 +3950,11 @@ Veja a seguir um roteiro:
 \end_layout
 
 \begin_layout Enumerate
-Você deve fazer uma copia do arquivo andre.bib com seu nome, e a seguir usar
- um editor qualquer (mas preferencialmente o emacs) para incluir suas referência
-s bibliográficas.
- Ou seja, inclua no arquivo seuNome.bib todas as citações e referências bibliográ
-ficas a serem incluídas em sua tese (tudo que você leu, e que pode ser incluído
- na citação da tese e de outros artigos.
+Você deve fazer uma copia do arquivo andre.bib com seu nome,
+ e a seguir usar um editor qualquer (mas preferencialmente o emacs) para incluir suas referências bibliográficas.
+ Ou seja,
+ inclua no arquivo seuNome.bib todas as citações e referências bibliográficas a serem incluídas em sua tese (tudo que você leu,
+ e que pode ser incluído na citação da tese e de outros artigos.
  É sua base de dados de citações).
 \begin_inset Separator latexpar
 \end_inset
@@ -3887,8 +3974,8 @@ Você pode incluir ítens no arquivo .bib que não irão fazer parte da tese,
 
 \begin_deeper
 \begin_layout Enumerate
-ou seja, seu arquivo .bib deve ter todas as referencias que irá citar ao
- longo da vida acadêmica.
+ou seja,
+ seu arquivo .bib deve ter todas as referencias que irá citar ao longo da vida acadêmica.
 \end_layout
 
 \begin_layout Enumerate
@@ -3897,8 +3984,8 @@ se ficar muito grande pode ser dividido por área.
 
 \end_deeper
 \begin_layout Enumerate
-Cada item adicionado ao arquivo .bib tem uma chave, o nome desta chave não
- pode ter espaço nem acentos.
+Cada item adicionado ao arquivo .bib tem uma chave,
+ o nome desta chave não pode ter espaço nem acentos.
 \begin_inset Separator latexpar
 \end_inset
 
@@ -3927,13 +4014,12 @@ author = {André Duarte Bueno},
 \end_layout
 
 \begin_layout Standard
-title = {Transferência de Calor e Umidade em Telhas: Simulação e Análise
- Experimental},
+title = {Transferência de Calor e Umidade em Telhas:
+ Simulação e Análise Experimental},
 \end_layout
 
 \begin_layout Standard
-school = {Programa de Pós-Graduação em Engenharia Civil da Universidade
- Federal de Santa Catarina},
+school = {Programa de Pós-Graduação em Engenharia Civil da Universidade Federal de Santa Catarina},
 \end_layout
 
 \begin_layout Standard
@@ -3953,8 +4039,10 @@ month = {agosto},
 \end_layout
 
 \begin_layout Standard
-key = {Transferência de Calor, Telhas, meios porosos, transport in porous
- media}
+key = {Transferência de Calor,
+ Telhas,
+ meios porosos,
+ transport in porous media}
 \end_layout
 
 \begin_layout Standard
@@ -3963,13 +4051,11 @@ key = {Transferência de Calor, Telhas, meios porosos, transport in porous
 
 \end_deeper
 \begin_layout Enumerate
-A codificação de caracteres definada para o documento deve ser a mesma usada
- pelo arquivo .bib.
+A codificação de caracteres definada para o documento deve ser a mesma usada pelo arquivo .bib.
  Se seu documento do \SpecialChar LyX
- usa ISO-8859-1, o arquivo .bib deve usar a mesma codificaçã
-o.
- No editor Kate vá em "Salvar como com codificação..." e localize a opção ISO-8859-
-1.
+ usa ISO-8859-1,
+ o arquivo .bib deve usar a mesma codificação.
+ No editor Kate vá em "Salvar como com codificação..." e localize a opção ISO-8859-1.
 \end_layout
 
 \end_deeper
@@ -3983,12 +4069,12 @@ Insert-> Lists & Toc->Bibtex reference
 \end_inset
 
 .
- Vai aparecer um diálogo pedindo para você incluir o nome do arquivo com
- a base de dados de citações (digite seuNome.bib).
+ Vai aparecer um diálogo pedindo para você incluir o nome do arquivo com a base de dados de citações (digite seuNome.bib).
 \end_layout
 
 \begin_layout Enumerate
-Finalmente, faça referencias cruzadas usando o ítem de menu 
+Finalmente,
+ faça referencias cruzadas usando o ítem de menu 
 \begin_inset Quotes eld
 \end_inset
 
@@ -4000,7 +4086,8 @@ Insert Cross-Reference
 \end_layout
 
 \begin_layout Enumerate
-Aqui um exemplo, vou citar material sobre \SpecialChar LyX
+Aqui um exemplo,
+ vou citar material sobre \SpecialChar LyX
  e Latex.
  Veja maiores informações sobre latex em 
 \begin_inset CommandInset citation
@@ -4014,7 +4101,9 @@ literal "true"
 \end_layout
 
 \begin_layout Enumerate
-Dica: em alguns sites é possivel encontrar os dados .bib da citação; 
+Dica:
+ em alguns sites é possivel encontrar os dados .bib da citação;
+ 
 \begin_inset Separator latexpar
 \end_inset
 
@@ -4041,14 +4130,14 @@ literal "false"
 \end_inset
 
  e pressione no final da página o botão Bib\SpecialChar TeX
-, ele vai fazer o download da
- referencia completa no formato bib para você.
- Ou seja, é tão bacana que em alguns casos nem precisa digitar a citação!
+,
+ ele vai fazer o download da referencia completa no formato bib para você.
+ Ou seja,
+ é tão bacana que em alguns casos nem precisa digitar a citação!
 \end_layout
 
 \begin_layout Enumerate
-http://books.google.com.br/books/download/LATEX.bibtex?id=khVUAAAAMAAJ&hl=pt-BR&outp
-ut=bibtex
+http://books.google.com.br/books/download/LATEX.bibtex?id=khVUAAAAMAAJ&hl=pt-BR&output=bibtex
 \end_layout
 
 \end_deeper
@@ -4063,6 +4152,8 @@ ut=bibtex
 \begin_layout Subsection
 Citações no meio do texto
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -4109,6 +4200,8 @@ literal "true"
 \begin_layout Subsection
 Citações no início do texto
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -4174,15 +4267,19 @@ No exemplo abaixo garante que Vianna Jr apareçam na citação:
 
 \begin_deeper
 \begin_layout Itemize
-author = {{Vianna Jr}, A.
+author = {{Vianna Jr},
+ A.
  S.
- and Nichele, J.},
+ and Nichele,
+ J.},
 \end_layout
 
 \end_deeper
 \begin_layout Subsection
 Citações tipo apud
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -4240,7 +4337,8 @@ apudonline{SL-latex-companion}{SL-latex-demo}
 \end_layout
 
 \begin_layout Subsection
-Incluir nas referências bibliográficas (fim do documento), mas não citar
+Incluir nas referências bibliográficas (fim do documento),
+ mas não citar
 \end_layout
 
 \begin_layout Standard
@@ -4276,11 +4374,13 @@ Citações usando natbib
 \end_layout
 
 \begin_layout Plain Layout
-Requer comando: 
+Requer comando:
+ 
 \backslash
-usepackage[options]{natbib}, no \SpecialChar LyX
-, Documento->Configurações->->Bibliografia->Esti
-loCitação->Natbib.
+usepackage[options]{natbib},
+ no \SpecialChar LyX
+,
+ Documento->Configurações->->Bibliografia->EstiloCitação->Natbib.
  
 \end_layout
 
@@ -4326,7 +4426,8 @@ citep{goossens93}
 \begin_layout Plain Layout
 
 \backslash
-citep{goossens93} (Goossens et al., 1993) 
+citep{goossens93} (Goossens et al.,
+ 1993) 
 \end_layout
 
 \begin_layout Plain Layout
@@ -4348,7 +4449,9 @@ citet*{goossens93}
 \begin_layout Plain Layout
 
 \backslash
-citet*{goossens93} Goossens, Mittlebach, and Samarin (1993) 
+citet*{goossens93} Goossens,
+ Mittlebach,
+ and Samarin (1993) 
 \end_layout
 
 \begin_layout Plain Layout
@@ -4370,7 +4473,10 @@ citep*{goossens93}
 \begin_layout Plain Layout
 
 \backslash
-citep*{goossens93} (Goossens, Mittlebach, and Samarin, 1993) 
+citep*{goossens93} (Goossens,
+ Mittlebach,
+ and Samarin,
+ 1993) 
 \end_layout
 
 \begin_layout Plain Layout
@@ -4414,7 +4520,9 @@ citeauthor*{goossens93}
 \begin_layout Plain Layout
 
 \backslash
-citeauthor*{goossens93} Goossens, Mittlebach, and Samarin 
+citeauthor*{goossens93} Goossens,
+ Mittlebach,
+ and Samarin 
 \end_layout
 
 \begin_layout Plain Layout
@@ -4503,7 +4611,8 @@ citealp{goossens93}
 \begin_layout Plain Layout
 
 \backslash
-citealp{goossens93} Goossens et al., 1993
+citealp{goossens93} Goossens et al.,
+ 1993
 \end_layout
 
 \end_inset
@@ -4512,16 +4621,17 @@ citealp{goossens93} Goossens et al., 1993
 \end_layout
 
 \begin_layout Standard
-Diversos sites de pesquisa e mesmo sites de pesquisa como o google, costumam
- ter informações sobre artigos e livros no formato .bib.
+Diversos sites de pesquisa e mesmo sites de pesquisa como o google,
+ costumam ter informações sobre artigos e livros no formato .bib.
 \end_layout
 
 \begin_layout Standard
 Veja a seguir Figura do site books.google.com.br.
- O usuário localizou o livro na base de dados do google, rolou a página
- para baixo e encontrou o link para as referencias nos formatos: BIB\SpecialChar TeX
-, EndNote
- e RefMan.
+ O usuário localizou o livro na base de dados do google,
+ rolou a página para baixo e encontrou o link para as referencias nos formatos:
+ BIB\SpecialChar TeX
+,
+ EndNote e RefMan.
  Baixe a versão BIBTex e copie seu conteúdo para o arquivo bibliografia.bib.
 \end_layout
 
@@ -4552,8 +4662,7 @@ Múltiplas Colunas
 \end_layout
 
 \begin_layout Standard
-Em muitas situações uma lista itemizada ou numeração contem um número muito
- extenso de itens e seria melhor apresentado em duas ou mais colunas.
+Em muitas situações uma lista itemizada ou numeração contem um número muito extenso de itens e seria melhor apresentado em duas ou mais colunas.
  Nestes casos podemos usar o pacote/
 \emph on
 package multicol 
@@ -4566,8 +4675,7 @@ Como usar:
 \end_layout
 
 \begin_layout Enumerate
-Primeiro você deve adicionar em "Documento->Configurações-Preâmbulo Latex"
- o pacote multicol
+Primeiro você deve adicionar em "Documento->Configurações-Preâmbulo Latex" o pacote multicol
 \end_layout
 
 \begin_deeper
@@ -4579,8 +4687,8 @@ usepackage{multicol}
 
 \end_deeper
 \begin_layout Enumerate
-A seguir basta iniciar o bloco com multiplas colunas, colocar os itens e
- então finalizar o bloco.
+A seguir basta iniciar o bloco com multiplas colunas,
+ colocar os itens e então finalizar o bloco.
 \end_layout
 
 \begin_deeper

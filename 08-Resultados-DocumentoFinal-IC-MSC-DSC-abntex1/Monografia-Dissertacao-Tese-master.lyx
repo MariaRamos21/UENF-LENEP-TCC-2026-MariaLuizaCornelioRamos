@@ -6,10 +6,15 @@
 \origin unavailable
 \textclass abnt
 \begin_preamble
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+
 \usepackage {graphicx}
 \usepackage {longtable}
 \usepackage {indentfirst}
 \renewenvironment{center}{\par\centering}{\par}
+
 
 %DICA: Para instalar abntex no Fedora
 % yum install texlive-abntex2.noarch texlive-abntex2-doc.noarch
@@ -21,6 +26,17 @@
 \usepackage {helvet}
 \renewcommand {\familydefault}{\sfdefault}
 %\usepackage[abnt-etal-text=emph,......]{abntcite} ou \usepackage[abnt-etal-text=it,......]{abntcite} 
+
+%ADICIONANDO ABAIXO PARA CONSERTAR ABNT
+% Pacote para citações no padrão ABNT (autor-data)
+%\usepackage[alf,abnt-etal-cite=2,abnt-etal-list=0,abnt-year-extra-label=yes]{abntex2cite}
+% Justificação das referências
+%\usepackage{ragged2e}
+%\renewcommand{\bibsection}{\section*{Referências}}
+%\setlength{\bibhang}{0pt}
+%\setlength{\bibitemsep}{\baselineskip}
+%\renewcommand{\bibfont}{\normalfont\justify}
+
 
 \usepackage{color}
 \definecolor{azulclaro}{rgb}{0.6,1,1}%   rgb color model
@@ -54,6 +70,8 @@
 \output_sync 0
 \bibtex_command default
 \index_command default
+\float_placement class
+\float_alignment class
 \paperfontsize 12
 \spacing onehalf
 \use_hyperref true
@@ -532,16 +550,8 @@ Leia aqui no apêndice A como incluir listagens de código (ligação com arquiv
 
 \begin_layout Standard
 \noindent
-\begin_inset CommandInset include
-LatexCommand include
-filename "Cap-Apendice_B.lyx"
-literal "true"
-
-\end_inset
-
-
 \begin_inset Note Note
-status open
+status collapsed
 
 \begin_layout Plain Layout
 Leia aqui no apêndice B como fazer citações!

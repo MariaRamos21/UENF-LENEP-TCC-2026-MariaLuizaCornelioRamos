@@ -182,7 +182,11 @@ Complementarmente,
  como alteração de molhabilidade e uso de polímeros.
  Esses campos,
  em conjunto,
- sustentam a modelagem dos mecanismos de recuperação avançada por injeção de CO₂ e WAG,
+ sustentam a modelagem dos mecanismos de recuperação avançada por injeção de CO₂ e 
+\nospellcheck on
+WAG
+\nospellcheck default
+,
  permitindo avaliar a eficiência de deslocamento,
  varrido volumétrico e armazenamento de carbono.
  O presente estudo está subordinado,
@@ -194,16 +198,39 @@ Complementarmente,
 \end_layout
 
 \begin_layout Standard
-O estudo conduzido é de caráter numérico-computacional,
- pois se fundamenta no uso de modelos de simulação baseados em equações de balanço de massa e fluxo multifásico em meios porosos,
- implementados através do simulador “Open Porous Media Flow”.
+O estudo conduzido é de
+\nospellcheck on
+ caráter numérico-computacional,
+ 
+\nospellcheck default
+pois se fundamenta no uso de modelos de simulação baseados em equações de balanço de massa e fluxo multifásico em meios porosos,
+ implementados através do simulador 
+\nospellcheck on
+OPM
+\nospellcheck default
+ 
+\nospellcheck on
+Flow
+\nospellcheck default
+.
  Embora fundamentos teóricos da modelagem físico-matemática sejam utilizados,
  o ponto central do problema científico é o desenvolvimento,
  configuração e análise de modelos numéricos capazes de reproduzir o comportamento de reservatórios de petróleo sob injeção de fluidos.
- A investigação proposta adota uma análise analítica e dedutiva.
+\end_layout
+
+\begin_layout Standard
+A investigação proposta adota uma análise analítica e dedutiva.
  É analítica na medida em que busca compreender a influência de diferentes parâmetros físicos e métodos envolvidos na operação de injeção no desempenho do reservatório,
  em quesitos da recuperação de óleo concomitante com a retenção de CO₂ na formação.
- É dedutiva pois procura testar conceitos gerais da simulação de reservatórios em cenários específicos na procura do melhor resultado para a RAP e CCUS.
+ É dedutiva pois procura testar conceitos gerais da simulação de reservatórios em cenários específicos na procura do melhor resultado para a 
+\nospellcheck on
+RAP
+\nospellcheck default
+ e 
+\nospellcheck on
+CCUS
+\nospellcheck default
+.
 \end_layout
 
 \begin_layout Standard
@@ -213,7 +240,13 @@ Quanto às limitações do trabalho,
  não representa aplicação em um caso real,
  mas sim em um caso idealizado que permite a avaliação dos efeitos fundamentais dos processos de simulação.
  Em adição,
- os efeitos da mudança de composição nas propriedades dos fluidos durante a simulação serão tratados de maneira simplificada através do modelo black oil,
+ os efeitos da mudança de composição nas propriedades dos fluidos durante a simulação serão tratados de maneira simplificada através do modelo 
+\shape italic
+\nospellcheck on
+black-oil
+\shape default
+\nospellcheck default
+,
  devido à complexidade envolvida no uso do modelo composicional e da falta de recursos computacionais mais complexos,
  sendo eleito,
  então,
@@ -228,6 +261,8 @@ pageformat default
 status open
 
 \begin_layout Plain Layout
+
+\nospellcheck on
 ProcedimentosTecnicos
 \end_layout
 
@@ -249,66 +284,60 @@ Esta monografia foi desenvolvida a partir de uma pesquisa bibliográfica direcio
  foram coletados artigos e publicações que abordam a relevância do tema e os principais mecanismos envolvidos,
  com destaque para estudos de simulação de reservatórios que tratam da injeção de CO₂ por meio de simplificações.
  Entre os trabalhos analisados,
- destacam-se casos da SPE,
- como 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "SPE_6117"
-literal "false"
-
-\end_inset
-
- e 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "ToddLongstaff1971"
-literal "false"
-
-\end_inset
-
+ destacam-se casos da 
+\nospellcheck on
+SPE
+\nospellcheck default
 ,
- além de artigos como 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Agarwal_et_al_2017"
-literal "false"
-
-\end_inset
-
+ como 
+\nospellcheck on
+Warner
+\nospellcheck default
+ H.R.
+ (1977) e 
+\nospellcheck on
+Todd
+\nospellcheck default
  e 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "DAI_ET_AL"
-literal "false"
+\nospellcheck on
+Longstaff
+\nospellcheck default
+ (1971),
+ além de artigos como 
+\nospellcheck on
+Agarwal
+\nospellcheck default
+ 
+\shape italic
+\nospellcheck on
+et
+\nospellcheck default
+ al.
 
-\end_inset
+\shape default
+ (2017) e Dai 
+\shape italic
+\nospellcheck on
+et
+\nospellcheck default
+ al.
 
-.
+\shape default
+ (2014).
 \end_layout
 
 \begin_layout Standard
 Para complementar a bibliografia,
  foram utilizados livros clássicos da engenharia de reservatórios,
- como 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Rosa_1953"
-literal "false"
-
-\end_inset
-
-,
+ como Rosa,
+ Carvalho e Xavier (2006),
  e publicações sobre captura e armazenamento de carbono,
- como 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "srccs_2005"
-literal "false"
-
-\end_inset
-
+ como IPCC (2015),
+ que forneceram a base teórica para compreender os fenômenos físicos e químicos relacionados à 
+\nospellcheck on
+RAP
+\nospellcheck default
 ,
- que forneceram a base teórica para compreender os fenômenos físicos e químicos relacionados à RAP,
  ao armazenamento geológico e à simulação da injeção de CO₂.
 \end_layout
 
@@ -318,7 +347,15 @@ O processo metodológico foi estruturado nas seguintes fases:
 
 \begin_layout Itemize
 Coleta de dados:
- Nesta etapa foi realizada uma busca ampla por artigos científicos e publicações técnicas relacionadas à recuperação avançada de petróleo por CO₂ (RAP-CO₂) e ao armazenamento geológico de carbono (CCS).
+ Nesta etapa foi realizada uma busca ampla por artigos científicos e publicações técnicas relacionadas à recuperação avançada de petróleo por CO₂ (
+\nospellcheck on
+RAP-CO
+\nospellcheck default
+₂) e ao armazenamento geológico de carbono (
+\nospellcheck on
+CCS
+\nospellcheck default
+).
  Foram selecionados trabalhos que tratam de simulações de reservatórios e diferentes padrões de injeção,
  além de livros e relatórios que fornecem os fundamentos da engenharia de reservatórios e dos fenômenos envolvidos.
  As referências foram organizadas de forma a construir o embasamento teórico necessário para o desenvolvimento do estudo.
@@ -333,7 +370,11 @@ Definição do reservatório:
 
 \begin_layout Itemize
 Construção do modelo:
- Busca de dados PVT dos fluidos,
+ Busca de dados 
+\nospellcheck on
+PVT
+\nospellcheck default
+ dos fluidos,
  propriedades físico-químicas do CO₂ e propriedades das rochas,
  seguidos da montagem do modelo computacional e realização de testes para validação do caso base.
 \end_layout
@@ -341,8 +382,16 @@ Construção do modelo:
 \begin_layout Itemize
 Simulações comparativas:
  Execução de simulações do caso base e aplicação de diferentes esquemas de injeção (injeção contínua,
- WAG,
- variações de razão gás-água).
+ 
+\nospellcheck on
+WAG
+\nospellcheck default
+,
+ variações de razão 
+\nospellcheck on
+gás-água
+\nospellcheck default
+).
 \end_layout
 
 \begin_layout Itemize
@@ -381,9 +430,25 @@ name "sec:Hipoteses-1"
 \end_layout
 
 \begin_layout Standard
-Os dados selecionados para as simulações serão sintéticos e as propriedades serão escolhidas levando em consideração parâmetros típicos de reservatórios petrolíferos do Pré-sal,
- como os do campo de Sapinhoá,
- uma vez que de acordo com 
+Os dados selecionados para as simulações serão sintéticos e as propriedades serão escolhidas levando em consideração parâmetros típicos de reservatórios petrolíferos do pré-sal devido 
+\color black
+ao alto potencial de CO₂
+\nospellcheck on
+-EOR
+\nospellcheck default
+ proveniente 
+\color inherit
+da alta porcentagem de 
+\color black
+CO₂ associado à produção desses reservatórios.
+ No campo de 
+\nospellcheck on
+\color inherit
+Sapinhoá
+\nospellcheck default
+,
+ por exemplo,
+ a porcentagem de gás carbônico associado é de cerca de 17,5%
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Fossen_et_al_2020"
@@ -391,15 +456,15 @@ literal "false"
 
 \end_inset
 
- ele apresenta cerca de 17,5% d
-\color black
-e CO₂ associado à produção de reservatórios do pré-sal e por isso,
- possui alto potencial de CO₂-EOR
-\color inherit
 .
- Foram extraídos de bases de dados públicas e referências da literatura técnica.
- Admite-se que estes dados estão corretos e reproduzem de maneira adequada o comportamento das rochas e dos fluidos.
- As curvas de pressão capilar e as propriedades PVT são representativas de um reservatório homogêneo de óleo subsaturado,
+ Estes parâmetros foram extraídos de bases de dados públicas e referências da literatura técnica e,
+ admite-se,
+ que estão corretos e reproduzem de maneira adequada o comportamento das rochas e dos fluidos.
+ As curvas de pressão capilar e as propriedades 
+\nospellcheck on
+PVT
+\nospellcheck default
+ são representativas de um reservatório homogêneo de óleo subsaturado,
  sendo baseadas em informações de trabalhos anteriores.
  Assume-se um modelo geológico hipotético,
  além de condições isotérmicas e comportamento idealizado dos fluidos durante todas as simulações.
@@ -416,7 +481,13 @@ Infere-se que simplificações incorporadas no modelo,
 \end_layout
 
 \begin_layout Itemize
-O uso do modelo black-oil em alternativa ao composicional permite avaliar de forma estimada as principais tendências do processo de injeção de gás carbônico,
+O uso do modelo 
+\shape italic
+\nospellcheck on
+black-oil
+\shape default
+\nospellcheck default
+ em alternativa ao composicional permite avaliar de forma estimada as principais tendências do processo de injeção de gás carbônico,
  estando associada uma margem de erro pequena e aceitável para os objetivos deste trabalho.
 \end_layout
 
@@ -443,11 +514,19 @@ O modelo geológico é horizontalmente homogêneo e composto por três camadas c
 \end_layout
 
 \begin_layout Enumerate
-São desprezados efeitos geomecânicos e deformações da rocha.
+São desprezados efeitos 
+\nospellcheck on
+geomecânicos
+\nospellcheck default
+ e deformações da rocha.
 \end_layout
 
 \begin_layout Enumerate
-As propriedades PVT variam apenas em função da pressão.
+As propriedades 
+\nospellcheck on
+PVT
+\nospellcheck default
+ variam apenas em função da pressão.
 \end_layout
 
 \begin_layout Enumerate
@@ -468,12 +547,28 @@ name "sec:Intrumentos-1"
 \begin_layout Standard
 No desenvolvimento desta pesquisa,
  o instrumento utilizado será um software de simulação de reservatórios,
- nomeado de Open Porous Media Flow (OPM Flow).
+ nomeado de 
+\nospellcheck on
+OPM
+\nospellcheck default
+ 
+\nospellcheck on
+Flow
+\nospellcheck default
+.
  Ele é amplamente usado em pesquisas acadêmicas por ser uma alternativa aos softwares utilizados na indústria para a simulação de reservatórios,
  que devido ao elevado custo de licença e complexidade,
  não são favoráveis.
  O Eclipse é um exemplo de software industrial,
- cujos arquivos de entrada são aceitos no OPM Flow.
+ cujos arquivos de entrada são aceitos no 
+\nospellcheck on
+OPM
+\nospellcheck default
+ 
+\nospellcheck on
+Flow
+\nospellcheck default
+.
  Este,
  em contrapartida,
  é uma ferramenta gratuita,
@@ -481,12 +576,29 @@ No desenvolvimento desta pesquisa,
  Para as simulações,
  foi adquirida a versão mais recente do software no início dos estudos,
  de 2025,
- através do site oficial da OPM:
- https://opm-project.org/.
+ através do site oficial da 
+\nospellcheck on
+OPM
+\nospellcheck default
+:
+ https://
+\nospellcheck on
+opm-project
+\nospellcheck default
+.
+\nospellcheck on
+org
+\nospellcheck default
+/.
  Embora se reconheçam limitações em relação à precisão termodinâmica quando comparado a simuladores composicionais comerciais,
- todas as funcionalidades de um simulador black-oil estão integradas a ele,
- não comprometendo a efetividade do projeto e viabilizando o estudo.
- 
+ todas as funcionalidades de um simulador 
+\shape italic
+\nospellcheck on
+black-oil
+\shape default
+\nospellcheck default
+ estão integradas a ele,
+ não comprometendo a efetividade do projeto e viabilizando o estudo
 \begin_inset CommandInset citation
 LatexCommand cite
 key "OPMflowmanual"
@@ -494,21 +606,67 @@ literal "false"
 
 \end_inset
 
-
+.
 \end_layout
 
 \begin_layout Standard
-A visualização das simulações realizadas com o OPM Flow é feita por meio do ResInsight,
+A visualização das simulações realizadas com o 
+\nospellcheck on
+OPM
+\nospellcheck default
+ 
+\nospellcheck on
+Flow
+\nospellcheck default
+ é feita por meio do 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+,
  um software que oferece suporte à integração direta com esse simulador.
- Com o ResInsight pode-se utilizar dados de entrada de casos de malha existentes ou arquivos em disco,
+ Com o 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+ pode-se utilizar dados de entrada de casos de malha existentes ou arquivos em disco,
  adicionar novos poços de simulação,
  incluir datas adicionais e controlar a abertura de poços durante a execução.
  Após o término da simulação,
- tanto os resultados de malha quanto os resultados de resumo podem ser carregados automaticamente e exibidos na interface do ResInsight.
+ tanto os resultados de malha quanto os resultados de resumo podem ser carregados automaticamente e exibidos na interface do 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  Além disso,
- é possível exportar modelos setoriais a partir de uma malha existente e conectá-los diretamente a um novo job do OPM Flow,
+ é possível exportar modelos setoriais a partir de uma malha existente e conectá-los diretamente a um novo 
+\shape italic
+\nospellcheck on
+job
+\shape default
+\nospellcheck default
+ do 
+\nospellcheck on
+OPM
+\nospellcheck default
+ 
+\nospellcheck on
+Flow
+\nospellcheck default
+,
  o que facilita análises mais detalhadas e integradas.
- A visualização do OPM Flow através do ResInsight é apresentada em 
+ A visualização do 
+\nospellcheck on
+OPM
+\nospellcheck default
+ 
+\nospellcheck on
+Flow
+\nospellcheck default
+ através do 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+ é apresentada em 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:OPM_ResInsight"
@@ -519,7 +677,7 @@ nolink "false"
 
 \end_inset
 
-.
+
 \begin_inset CommandInset citation
 LatexCommand cite
 key "ResInsight"
@@ -527,10 +685,11 @@ literal "false"
 
 \end_inset
 
-
+.
 \end_layout
 
 \begin_layout Standard
+\align center
 \begin_inset Float figure
 placement document
 alignment document
@@ -543,7 +702,7 @@ status open
 \begin_inset Graphics
 	filename Figuras/OPM E RESINSIGHT.png
 	lyxscale 50
-	scale 70
+	scale 55
 
 \end_inset
 
@@ -554,7 +713,20 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Integração do ResInsight com o OPM Flow.
+Integração do 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+ com o 
+\nospellcheck on
+OPM
+\nospellcheck default
+ 
+\nospellcheck on
+Flow
+\nospellcheck default
+.
+ Fonte:
  
 \begin_inset CommandInset citation
 LatexCommand cite
@@ -563,7 +735,7 @@ literal "false"
 
 \end_inset
 
-
+ 
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:OPM_ResInsight"
@@ -609,14 +781,18 @@ name "sec:Dados-1"
 \begin_layout Standard
 O primeiro estágio em uma simulação é o de inicialização.
  Nele,
- o modelo computacional é criado a partir da definição de propriedades do sistema fluido/rocha e PVT dos fluidos,
+ o modelo computacional é criado a partir da definição de propriedades do sistema fluido/rocha e 
+\nospellcheck on
+PVT
+\nospellcheck default
+ dos fluidos,
  da geometria e de diversos outros parâmetros e instruções através de um arquivo de texto,
  o qual é lido e processado.
  Esses dados são processados para calcular o volume poroso dos blocos,
  as suas profundidades,
  as conexões entre eles e as suas transmissibilidades.
  A extensão do arquivo é do tipo .DATA,
- e é divido em sessões de acordo com a sua aplicabilidade.
+ e é dividido em sessões de acordo com a sua aplicabilidade.
  Para este trabalho,
  fora
 \color black
@@ -630,38 +806,52 @@ reservatórios de óleo subsaturado.
  Foi criado um arquivo base representando o reservatório,
  as propriedades do fluido e as condições de operação,
  o qual foi posteriormente modificado para variação das simulações.
+ O caso base encontra-se em 
+\color inherit
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+ref{CasoBaseDATA}
+\end_layout
+
+\end_inset
+
+,
+
+\color black
+ no Apêndice A.
 \end_layout
 
 \begin_layout Standard
 
 \color black
-Os reservatórios hipotéticos analisados neste trabalho foram elaborados de modo a refletir propriedades de rocha e de fluidos características de campos do pré-sal brasileiro,
- devido ao elevado teor de CO₂ associado a esses sistemas,
- conforme exposto por 
+Os reservatórios hipotéticos analisados neste trabalho foram elaborados de modo a refletir propriedades de rocha e de fluidos características de campos do pré-sal brasileiro
 \color inherit
-
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Fossen_et_al_2020"
-literal "false"
-
-\end_inset
-
 .
 
 \color black
- Um modelo miscível de quatro componentes do tipo black oil com parâmetro de mistura no simulador de reservatórios,
+ Um modelo miscível de quatro componentes do tipo 
+\shape italic
+\nospellcheck on
+black-oil
+\shape default
+\nospellcheck default
+ com parâmetro de mistura no simulador de reservatórios,
  similar ao descrito por 
+\nospellcheck on
 \color inherit
-
-\begin_inset CommandInset citation
-LatexCommand cite
-key "ToddLongstaff1971"
-literal "false"
-
-\end_inset
-
-,
+Todd
+\nospellcheck default
+ e 
+\nospellcheck on
+Longstaff
+\nospellcheck default
+ (1971),
 
 \color black
  foi reformulado para representar de forma adequada os fatores que governam a recuperação terciária de óleo por CO₂,
@@ -671,20 +861,32 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-A primeira seção do arquivo de texto é a RUNSPEC,
- onde armazena-se o Título,
+A primeira seção do arquivo de texto é a 
+\nospellcheck on
+RUNSPEC
+\nospellcheck default
+,
+ onde armazena-se o título,
  as dimensões do problema,
  modelos e fases presentes.
  Para a representação da rocha reservatório,
  foi criada uma malha de 20 × 20 × 3,
- definida a partir da palavra chave DIMENS,
+ definida a partir da palavra chave 
+\nospellcheck on
+DIMENS
+\nospellcheck default
+,
  para representar uma formação com 3 camadas geológicas.
  As dimensões de cada uma,
- inseridas na seção GRID,
+ inseridas na seção 
+\nospellcheck on
+GRID
+\nospellcheck default
+,
  foram de 2 km por 2 km por 60 m de comprimento,
  largura e espessura,
  respectivamente,
- conforme figura extraída do simulador 
+ conforme Figura extraída do simulador 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:GRID"
@@ -722,7 +924,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Malha de simulação visualizada através do ResInsight.
+Malha de simulação visualizada através do 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -744,7 +950,13 @@ name "fig:GRID"
 \end_layout
 
 \begin_layout Standard
-Foi adotado o sistema de medidas field,
+Foi adotado o sistema de medidas 
+\shape italic
+\nospellcheck on
+field
+\shape default
+\nospellcheck default
+,
  amplamente utilizado na indústria de petróleo.
  Esse sistema emprega unidades como pés,
  barris e psi,
@@ -753,7 +965,11 @@ Foi adotado o sistema de medidas field,
  aquosa (água),
  gasosa (gás livre),
  gás dissolvido na fase oleica e solvente (CO₂),
- e o comando MISCIBLE foi utilizado para ativar o tratamento miscível dos hidrocarbonetos.
+ e o comando 
+\nospellcheck on
+MISCIBLE
+\nospellcheck default
+ foi utilizado para ativar o tratamento miscível dos hidrocarbonetos.
  Essa configuração assegura que o modelo represente corretamente o deslocamento miscível e a interação entre óleo,
  água,
  gás e solvente.
@@ -761,13 +977,17 @@ Foi adotado o sistema de medidas field,
 \end_layout
 
 \begin_layout Standard
-Em GRID,
+Em 
+\nospellcheck on
+GRID
+\nospellcheck default
+,
  os parâmetros estáticos da formação foram definidos de acordo com 
 \color black
 propriedades médias de reservatórios de óleo subsaturado registrados na literatura,
  apresentados 
 \color inherit
-na tabela 
+na Tabela 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "tab:PropriedadesRocha"
@@ -777,29 +997,25 @@ nolink "false"
 
 .
  De acordo com 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "estrella2011presalt"
-literal "false"
-
-\end_inset
-
-,
- a profundidade de reservatórios do pré-sal varia de 5000 a 6000 metros abaixo do nível do mar.
- A porosidade de 6,8 a 18,7% e a permeabilidade de 30 a 2233 mD.
- 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Mello2015_TESE"
-literal "false"
-
-\end_inset
-
+\nospellcheck on
+Estrella
+\nospellcheck default
+ (2011) e 
+\nospellcheck on
+Mello
+\nospellcheck default
+ (2015),
+ a profundidade de reservatórios do pré-sal varia de 5000 a 6000 metros abaixo do nível do mar.,
+ a porosidade de 6,8 a 18,7% e a permeabilidade de 30 a 2233 
+\nospellcheck on
+mD
+\nospellcheck default
+.
  No modelo,
  a porosidade e a permeabilidade
 \color black
  foram escolhidas de forma decrescente da camada do topo para a da base,
- representados na figuras 
+ representados na Figuras 
 \color inherit
 
 \begin_inset CommandInset ref
@@ -823,6 +1039,18 @@ nolink "false"
 
 \end_inset
 
+
+\color black
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "estrella2011presalt,Mello2015_TESE"
+literal "false"
+
+\end_inset
+
+
+\color inherit
 .
 \end_layout
 
@@ -897,7 +1125,11 @@ Espessura (m)
 \begin_inset Text
 
 \begin_layout Plain Layout
-Permeabilidade horizontal (mD)
+Permeabilidade horizontal (
+\nospellcheck on
+mD
+\nospellcheck default
+)
 \end_layout
 
 \end_inset
@@ -906,7 +1138,11 @@ Permeabilidade horizontal (mD)
 \begin_inset Text
 
 \begin_layout Plain Layout
-Permeabilidade vertical (mD)
+Permeabilidade vertical (
+\nospellcheck on
+mD
+\nospellcheck default
+)
 \end_layout
 
 \end_inset
@@ -1122,7 +1358,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Porosidades das camadas representadas na malha de simulação no ResInsight.
+Porosidades das camadas representadas na malha de simulação no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -1167,7 +1407,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Permeabilidades das camadas representadas na malha de simulação no ResInsight.
+Permeabilidades das camadas representadas na malha de simulação no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -1189,7 +1433,7 @@ name "fig:kMalha"
 \end_layout
 
 \begin_layout Standard
-As curvas de permeabilidade relativa do óleo e da água em função da saturação foram representadas na figura 
+As curvas de permeabilidade relativa do óleo e da água em função da saturação foram representadas na Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:CurvasPermeabilidade"
@@ -1202,8 +1446,10 @@ nolink "false"
 
 .
  As Funções de saturação da água com o óleo 
+\nospellcheck on
 \color orange
 SWFN
+\nospellcheck default
 \color inherit
 ,
  
@@ -1233,22 +1479,73 @@ nolink "false"
 
 ,
  foram replicadas da simulação feita por 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "spe5"
-literal "false"
-
-\end_inset
-
-,
+\nospellcheck on
+Killough
+\nospellcheck default
+ e 
+\nospellcheck on
+Kossack
+\nospellcheck default
+ (1987),
  mas 
 \color black
-com unidades convertidas para o sistema field.
+com unidades convertidas para o sistema 
+\shape italic
+\nospellcheck on
+field
+\shape default
+\nospellcheck default
+.
  Essa escolha teve como base a similaridade entre as simulações contidas nesta pesquisa,
  que consistiu na avaliação da eficiência de diferentes simuladores de injeção miscível (modelos de quatro componentes e modelos composicionais completos) em condições variadas de pressão e miscibilidade,
  aplicados a um reservatório hipotético de óleo volátil com pressão mantida acima da pressão mínima de miscibilidade durante toda a simulação.
 \color inherit
 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Curvas de permeabilidade relativa do óleo e da água em função da saturação.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:CurvasPermeabilidade"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
 \begin_inset Float table
 placement h
 alignment document
@@ -1311,6 +1608,8 @@ k
 \begin_inset script subscript
 
 \begin_layout Plain Layout
+
+\nospellcheck on
 rw
 \end_layout
 
@@ -1329,6 +1628,8 @@ p
 \begin_inset script subscript
 
 \begin_layout Plain Layout
+
+\nospellcheck on
 cow
 \end_layout
 
@@ -1502,6 +1803,8 @@ k
 \begin_inset script subscript
 
 \begin_layout Plain Layout
+
+\nospellcheck on
 rg
 \end_layout
 
@@ -1520,6 +1823,8 @@ p
 \begin_inset script subscript
 
 \begin_layout Plain Layout
+
+\nospellcheck on
 cgo
 \end_layout
 
@@ -1631,61 +1936,16 @@ cgo
 \end_layout
 
 \begin_layout Standard
-\begin_inset Float figure
-placement document
-alignment document
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\align center
-\begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-Curvas de permeabilidade relativa do óleo e da água em função da saturação.
- 
-\begin_inset CommandInset label
-LatexCommand label
-name "fig:CurvasPermeabilidade"
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
 Para os dados relacionados à miscibilidade do solvente,
- os sugeridos no appendix de 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "ToddLongstaff1971"
-literal "false"
-
-\end_inset
-
- foram adicionados ao arquivo de texto,
+ os sugeridos no Apêndice de 
+\nospellcheck on
+Todd
+\nospellcheck default
+ e 
+\nospellcheck on
+Longstaff
+\nospellcheck default
+ (1971) foram adicionados ao arquivo de texto,
  como a tabela de funções de miscibilidade,
  
 \begin_inset CommandInset ref
@@ -1701,7 +1961,15 @@ nolink "false"
 ,
  e o parâmetro de mistura.
  Para este último,
- representado por TLMIXPAR na seção PROPS,
+ representado por 
+\nospellcheck on
+TLMIXPAR
+\nospellcheck default
+ na seção 
+\nospellcheck on
+PROPS
+\nospellcheck default
+,
  o autor sugere o valor de 0.67 para experimentos laboratoriais e 0,33 para estudos de campo.
  O valor escolhido para as simulações desta pesquisa foram de
 \color black
@@ -1844,7 +2112,7 @@ Fração de miscibilidade
 \begin_layout Standard
 
 \color black
-Na tabela 
+Na Tabela 
 \color inherit
 
 \begin_inset CommandInset ref
@@ -1860,14 +2128,21 @@ nolink "false"
 
 \color black
 ,
- determinada através de PMISC no simulador,
+ determinada através de 
+\nospellcheck on
+PMISC
+\nospellcheck default
+ no simulador,
  a miscibilidade é definida em função da pressão.
- O bloco PMISC descreve a evolução da miscibilidade conforme a pressão,
+ O bloco 
+\nospellcheck on
+PMISC
+\nospellcheck default
+ descreve a evolução da miscibilidade conforme a pressão,
  representando a passagem progressiva do regime imiscível para o miscível.
  Abaixo da pressão mínima de miscibilidade o processo é imiscível,
  e acima dela,
- miscível.
- 
+ miscível
 \begin_inset CommandInset citation
 LatexCommand cite
 key "USGS_2015"
@@ -1875,8 +2150,13 @@ literal "false"
 
 \end_inset
 
- Os pontos 1000 e 1500 psi representam uma condição abaixo da miscibilidade e o terceiro ponto representa a MMP,
- o qual foi definido através do gráfico 
+.
+ Os pontos 1000 e 1500 psi representam uma condição abaixo da miscibilidade e o terceiro ponto representa a 
+\nospellcheck on
+PMM
+\nospellcheck default
+,
+ o qual foi definido através da Figura 
 \color inherit
 
 \begin_inset CommandInset ref
@@ -1891,13 +2171,29 @@ nolink "false"
 
 .
  Como o reservatório se encontra a cerca de 200°F,
- a MMP é dada por aproximadamente 2400 psi,
+ a 
+\nospellcheck on
+PMM
+\nospellcheck default
+ é dada por aproximadamente 2400 psi,
  a menos que seja menor que a pressão de bolha.
  Para este caso,
- a pressão de bolha de 5759,1 psia equivale,
+ a pressão de bolha de 5759,1 
+\nospellcheck on
+psia
+\nospellcheck default
+ equivale,
  então,
- à MMP.
- Já o último valor representa o máximo valor listado na tabela PVT.
+ à 
+\nospellcheck on
+PMM
+\nospellcheck default
+.
+ Já o último valor representa o máximo valor listado na tabela 
+\nospellcheck on
+PVT
+\nospellcheck default
+.
 \end_layout
 
 \begin_layout Standard
@@ -2069,6 +2365,18 @@ status open
 
 \begin_layout Plain Layout
 Curvas de permeabilidade relativa do óleo e da água em função da saturação.
+ Fonte:
+\color black
+
+\begin_inset CommandInset citation
+LatexCommand cite
+key "spe7477"
+literal "false"
+
+\end_inset
+
+
+\color inherit
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -2090,7 +2398,7 @@ name "fig:MMP"
 \end_layout
 
 \begin_layout Standard
-A tabela 
+A Tabela 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "tab:PVTs"
@@ -2098,17 +2406,29 @@ nolink "false"
 
 \end_inset
 
- mostra as propriedades PVT definidas para o solvente,
+ mostra as propriedades 
+\nospellcheck on
+PVT
+\nospellcheck default
+ definidas para o solvente,
  CO₂ puro,
- obtidas a partir do miniREFPROP,
+ obtidas a partir do 
+\nospellcheck on
+miniREFPROP
+\nospellcheck default
+,
  uma ferramenta gratuita que permite calcular propriedades termodinâmicas de fluidos puros,
  como densidade,
  entalpia,
  entropia,
  calor específico e equilíbrio de fases,
  em diferentes condições de pressão e temperatura.
- Já as propriedades PVT do óleo e do gás,
- tabelas 
+ Já as propriedades 
+\nospellcheck on
+PVT
+\nospellcheck default
+ do óleo e do gás,
+ Tabelas 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "tab:PVTs"
@@ -2125,16 +2445,24 @@ nolink "false"
 \end_inset
 
 ,
- derivam dos dados de liberação diferencial de óleo de 27,83º API com 23,47% de CO₂ em um reservatório a 204,8 ºF de 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Mello2015_TESE"
-literal "false"
-
-\end_inset
-
-,
- por envolver simulações voltadas a injeções de CO₂ por meio de WAG em reservatórios carbonáticos do pré-sal com óleos leves ricos em CO₂ sob alta pressão.
+ derivam dos dados de liberação diferencial de óleo de 27,83º 
+\nospellcheck on
+API
+\nospellcheck default
+ com 23,47% de CO₂ em um reservatório a 204,8 
+\nospellcheck on
+ºF
+\nospellcheck default
+ de 
+\nospellcheck on
+Mello
+\nospellcheck default
+ (2015),
+ por envolver simulações voltadas a injeções de CO₂ por meio de 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em reservatórios carbonáticos do pré-sal com óleos leves ricos em CO₂ sob alta pressão.
  As densidades do óleo e do gás também foram retiradas desta tese.
 \end_layout
 
@@ -2145,14 +2473,10 @@ Como a viscosidade do gás não foi dada na tese
  ela foi calculada.
  Para isso,
  a massa especifica do gás na condição padrão foi coletada de 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "EliasJunior2015"
-literal "false"
-
-\end_inset
-
-,
+\nospellcheck on
+Junior
+\nospellcheck default
+ (2015),
  
 \begin_inset Formula $𝜌_{STD}=0,0011733 𝑔/𝑐𝑚3$
 \end_inset
@@ -2166,16 +2490,9 @@ literal "false"
 \end_inset
 
 
-\color inherit
-.
- Com esses valores e à temperatura de 96 °C,
- a viscosidade foi calculada utilizando a correlação de Lee,
- Gonzalez e Eakin descrita em 
-\color blue
-
 \begin_inset CommandInset citation
 LatexCommand cite
-key "Rosa_1953"
+key "EliasJunior2015"
 literal "false"
 
 \end_inset
@@ -2183,8 +2500,35 @@ literal "false"
 
 \color inherit
 .
- A nível de compatibilidade com o simulador,
- os dados foram convertidos para a unidade field.
+ Com esses valores e à temperatura de 96 °C,
+ a viscosidade foi calculada utilizando a correlação de 
+\nospellcheck on
+Lee
+\nospellcheck default
+,
+ 
+\nospellcheck on
+Gonzalez
+\nospellcheck default
+ e 
+\nospellcheck on
+Eakin
+\nospellcheck default
+ descrita e
+\color black
+m Rosa,
+ Carvalho e Xavier (2006).
+ A
+\color inherit
+ nível de compatibilidade com o simulador,
+ os dados foram convertidos para a unidade
+\shape italic
+ 
+\nospellcheck on
+field
+\shape default
+\nospellcheck default
+.
 \end_layout
 
 \begin_layout Standard
@@ -2199,7 +2543,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Propriedades PVT do solvente puro.
+Propriedades 
+\nospellcheck on
+PVT
+\nospellcheck default
+ do solvente puro.
 \begin_inset CommandInset label
 LatexCommand label
 name "tab:PVTs"
@@ -2363,7 +2711,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Propriedades PVT do óleo.
+Propriedades 
+\nospellcheck on
+PVT
+\nospellcheck default
+ do óleo.
 \begin_inset CommandInset label
 LatexCommand label
 name "tab:PVTo"
@@ -2564,7 +2916,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Propriedades PVT do gás seco.
+Propriedades 
+\nospellcheck on
+PVT
+\nospellcheck default
+ do gás seco.
 \begin_inset CommandInset label
 LatexCommand label
 name "tab:PVTg"
@@ -2717,7 +3073,7 @@ Viscosidade do gás
 \end_layout
 
 \begin_layout Standard
-As propriedades físicas e parâmetros de modelagem utilizados no simulador estão presentes na tabela 
+As propriedades físicas e parâmetros de modelagem utilizados no simulador estão presentes na Tabela 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "tab:PVTs"
@@ -2749,7 +3105,9 @@ name "tab:PropFisicas-1"
 
 
 \color orange
-EXEMPLO EM ARGAWAL
+EXEMPLO EM 
+\nospellcheck on
+ARGAWAL
 \end_layout
 
 \end_inset
@@ -2801,7 +3159,16 @@ Tipo de modelo
 \begin_layout Plain Layout
 
 \color black
-Modelo miscível de quatro componentes do tipo black oil de Todd-Longstaff
+Modelo miscível de quatro componentes do tipo 
+\shape italic
+\nospellcheck on
+black-oil
+\nospellcheck default
+ 
+\shape default
+de 
+\nospellcheck on
+Todd-Longstaff
 \end_layout
 
 \end_inset
@@ -2812,7 +3179,9 @@ Modelo miscível de quatro componentes do tipo black oil de Todd-Longstaff
 \begin_inset Text
 
 \begin_layout Plain Layout
-Dimensões do domínio em padrão five\SpecialChar nobreakdash
+Dimensões do domínio em padrão 
+\shape italic
+five\SpecialChar nobreakdash
 spot
 \end_layout
 
@@ -2822,7 +3191,13 @@ spot
 \begin_inset Text
 
 \begin_layout Plain Layout
-6561,68 ft ×6561,68 ft
+6561,68 
+\nospellcheck on
+ft
+\nospellcheck default
+ ×6561,68 
+\nospellcheck on
+ft
 \end_layout
 
 \end_inset
@@ -2842,7 +3217,9 @@ Pressão inicial a 16532,80ft
 \begin_inset Text
 
 \begin_layout Plain Layout
-6500 psia
+6500 
+\nospellcheck on
+psia
 \end_layout
 
 \end_inset
@@ -2862,7 +3239,9 @@ Pressão inicial do ponto de bolha
 \begin_inset Text
 
 \begin_layout Plain Layout
-5759,1 psia
+5759,1 
+\nospellcheck on
+psia
 \end_layout
 
 \end_inset
@@ -2902,7 +3281,9 @@ Pressão mínima de miscibilidade
 \begin_inset Text
 
 \begin_layout Plain Layout
-5759,1 psia
+5759,1 
+\nospellcheck on
+psia
 \end_layout
 
 \end_inset
@@ -2913,7 +3294,9 @@ Pressão mínima de miscibilidade
 \begin_inset Text
 
 \begin_layout Plain Layout
-Volume Original de Óleo no Reservatório (OOIP)
+
+\nospellcheck on
+OOIP
 \end_layout
 
 \end_inset
@@ -2933,7 +3316,9 @@ Volume Original de Óleo no Reservatório (OOIP)
 \begin_inset Text
 
 \begin_layout Plain Layout
-Volume de Poros de Hidrocarbonetos (HCPV)
+
+\nospellcheck on
+HCPV
 \end_layout
 
 \end_inset
@@ -2942,7 +3327,9 @@ Volume de Poros de Hidrocarbonetos (HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-139.583.300 rb
+139.583.300 
+\nospellcheck on
+rb
 \end_layout
 
 \end_inset
@@ -3044,7 +3431,15 @@ Massa específica do óleo
 \begin_inset Text
 
 \begin_layout Plain Layout
-55,4 lb/ft³
+55,4 
+\nospellcheck on
+lb
+\nospellcheck default
+/
+\nospellcheck on
+ft
+\nospellcheck default
+³
 \end_layout
 
 \end_inset
@@ -3064,7 +3459,15 @@ Massa específica do gás hidrocarboneto
 \begin_inset Text
 
 \begin_layout Plain Layout
-0.083 lb/ft³
+0.083 
+\nospellcheck on
+lb
+\nospellcheck default
+/
+\nospellcheck on
+ft
+\nospellcheck default
+³
 \end_layout
 
 \end_inset
@@ -3099,31 +3502,41 @@ Pressão de fundo do poço injetor
 
 \end_inset
 
-A seção SOLUTION define as especificações das condições iniciais no reservatório.
+A seção 
+\nospellcheck on
+SOLUTION
+\nospellcheck default
+ define as especificações das condições iniciais no reservatório.
  O reservatório simulado é
 \color black
  de óleo subsaturado,
  então definiu-se uma pressão inicial superior à pressão de bolha,
- coletada na tabela PVT do óleo como a pressão na qual a razão de solubilidade atingiu o valor máximo e iniciou a liberação de gás livre.
+ coletada na tabela 
+\nospellcheck on
+PVT
+\nospellcheck default
+ do óleo como a pressão na qual a razão de solubilidade atingiu o valor máximo e iniciou a liberação de gás livre.
 
 \color inherit
  Como o modelo utilizado para este estudo foi o miscível de 
+\nospellcheck on
 \color black
-Todd-Longstaff,
+Todd-Longstaff
+\nospellcheck default
+,
  a pressão do reservatório foi mantida acima da pressão mínima de miscibilidade a fim de garantir a miscibilidade por múltiplos contatos entre o solvente e o óleo,
  e manter o deslocamento contínuo e quase completo.
+\end_layout
 
-\color inherit
- Conforme discutido na revisão bibliográfica,
+\begin_layout Standard
+Conforme discutido na revisão bibliográfica,
  injetar o gás carbônico em seu estado supercrítico aumenta a recuperação por torná-lo mais denso e mais móvel e,
  como consequência,
  extrair com maior eficiência os constituintes do petróleo e reduzir a viscosidade do óleo.
 
 \color black
  O CO₂ torna-se supercrítico em temperaturas acima de 31,1 °C e pressões de aproximadamente 1069,86 psi nas condições estabelecidas do reservatório,
- então esta condição foi garantida.
-\color blue
-
+ então esta condição foi garantida
 \begin_inset CommandInset citation
 LatexCommand cite
 key "USGS_2015,srccs_2005"
@@ -3131,19 +3544,29 @@ literal "false"
 
 \end_inset
 
-
-\color inherit
- 
+ .
 \end_layout
 
 \begin_layout Standard
-O volume original de óleo no reservatório (OOIP - 
-\shape italic
-Original Oil in Place
-\shape default
-),
- em STB,
- pode ser visualizado através do arquivo de extensão PRT no tempo t=0,
+O volume original de óleo no reservatório,
+ em 
+\nospellcheck on
+STB
+\nospellcheck default
+,
+ pode ser visualizado através do arquivo de extensão .
+\nospellcheck on
+PRT
+\nospellcheck default
+ no tempo
+\color black
+ 
+\begin_inset Formula $t=0$
+\end_inset
+
+
+\color inherit
+,
  processo ilustrado em 
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -3182,7 +3605,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Visualização do volume poroso de cada bloco no ResInsight.
+Visualização do volume poroso de cada bloco no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -3206,7 +3633,11 @@ name "fig:GRID-1-1"
 \begin_layout Standard
 
 \color black
-A seção SCHEDULE concentra as especificações das operações de injeção e produção,
+A seção 
+\nospellcheck on
+SCHEDULE
+\nospellcheck default
+ concentra as especificações das operações de injeção e produção,
  além do cro
 \color inherit
 nograma de execução.
@@ -3216,41 +3647,48 @@ o convencional de cinco pontos
 \color inherit
  pela sua ampla difusão em operações de recuperação secundária pela eficiência e simplicidade de aplicação
 \color black
- 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Rosa_1953"
-literal "false"
-
-\end_inset
-
 ,
  além de sua elevada aplicação em processos de 
 \color inherit
-CO₂-RAP,
+CO₂
+\nospellcheck on
+-RAP
+\nospellcheck default
+,
  como em 
+\nospellcheck on
+\color black
+Todd
+\nospellcheck default
+ e 
+\nospellcheck on
+Longstaff
+\nospellcheck default
+ (1971),
+ 
+\color inherit
+Dai 
+\shape italic
+\nospellcheck on
+et
+\nospellcheck default
+ al.
+
+\shape default
+ (2014)
+\color black
+ e 
+\nospellcheck on
+\color inherit
+Warner
+\nospellcheck default
+ H.R.
+ (1977)
 \color black
 
 \begin_inset CommandInset citation
 LatexCommand cite
-key "ToddLongstaff1971"
-literal "false"
-
-\end_inset
-
-,
- 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "DAI_ET_AL"
-literal "false"
-
-\end_inset
-
- e 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "SPE_6117"
+key "Rosa_1953"
 literal "false"
 
 \end_inset
@@ -3260,9 +3698,14 @@ literal "false"
 
 \color inherit
  Para a simulação,
- a utilização de somente um quarto do padrão five\SpecialChar nobreakdash
-spot é suficiente ao considerar simetria da heterogeneidade em todos os quadrantes do arranjo,
- como pode ser visto na ilustração 
+ a utilização de somente um quarto do padrão 
+\shape italic
+\nospellcheck on
+five-spot
+\shape default
+\nospellcheck default
+ é suficiente ao considerar simetria da heterogeneidade em todos os quadrantes do arranjo,
+ como pode ser visto na Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:5spotPadrao"
@@ -3303,15 +3746,22 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Ilustração simplificada de um padrão five\SpecialChar nobreakdash
-spot
+Ilustração simplificada de um padrão
 \shape italic
- five-spot
+ 
+\nospellcheck on
+five-spot
 \shape default
+\nospellcheck default
 .
+ Fonte:
  
 \shape italic
-Imagem criada por IA (ChatGPT) e adaptada pelo autor.
+Imagem criada por IA (
+\nospellcheck on
+ChatGPT
+\nospellcheck default
+) e adaptada pelo autor.
 
 \shape default
  
@@ -3333,10 +3783,22 @@ name "fig:5spotPadrao"
 
 Uma vez que foi injetado tanto água quanto solvente,
  dois poços injetores foram definidos,
- INJ-W e INJ-S,
+ 
+\nospellcheck on
+INJ-W
+\nospellcheck default
+ e 
+\nospellcheck on
+INJ-S
+\nospellcheck default
+,
  respectivamente,
  colocados na mesma localização da malha.
- A posição dos poços no arquivo de texto é definida por WELSPECS.
+ A posição dos poços no arquivo de texto é definida por 
+\nospellcheck on
+WELSPECS
+\nospellcheck default
+.
 
 \color black
  Logo,
@@ -3381,8 +3843,10 @@ status open
 \begin_layout Plain Layout
 Posicionamento dos poços de produção e injeção através da malha de injeção 
 \shape italic
+\nospellcheck on
 five-spot
 \shape default
+\nospellcheck default
 .
  
 \begin_inset CommandInset label
@@ -3405,11 +3869,31 @@ name "fig:5spotSimulador"
 \end_layout
 
 \begin_layout Standard
-A completação dos poços é definida pela palavra-chave COMPDAT,
+A completação dos poços é definida pela palavra-chave 
+\nospellcheck on
+COMPDAT
+\nospellcheck default
+,
  que especifica as posições dos blocos nos quais os poços estão em conexão com o reservatório.
  Para o caso base,
  as três camadas dos poços foram completadas.
- A abertura do poço produtor é controlada por WCONPROD e a dos poços injetores em WCONINJE através de 'OPEN' para poço aberto e 'SHUT' para poço fechado.
+ A abertura do poço produtor é controlada por 
+\nospellcheck on
+WCONPROD
+\nospellcheck default
+ e a dos poços injetores em 
+\nospellcheck on
+WCONINJE
+\nospellcheck default
+ através de 
+\nospellcheck on
+OPEN
+\nospellcheck default
+ para poço aberto e 
+\nospellcheck on
+SHUT
+\nospellcheck default
+ para poço fechado.
 \end_layout
 
 \begin_layout Standard
@@ -3426,8 +3910,24 @@ A partir destas palavras-chave,
 
 \color black
 Para isso,
- o método de controle dos poços injetores foi por vazão total em barris de reservatório por dia (rb/d),
- representado pelo quarto argumento de WCONINJE (cntl = RESV),
+ o método de controle dos poços injetores foi por vazão total em barris de reservatório por dia (
+\nospellcheck on
+rb
+\nospellcheck default
+/d),
+ representado pelo quarto argumento de 
+\nospellcheck on
+WCONINJE
+\nospellcheck default
+ (
+\nospellcheck on
+cntl
+\nospellcheck default
+ = 
+\nospellcheck on
+RESV
+\nospellcheck default
+),
  durante o mesmo período,
  conforme relação confirmada através da equação 
 \begin_inset CommandInset ref
@@ -3460,14 +3960,17 @@ V_{res}[rb]=q_{res}[\frac{\text{rb}}{\text{d}}]\cdot t[d]\label{eq:Vres}
 Já a restrição dos poços de injeção foi dada pela pressão de fundo (
 \shape italic
 \color black
-BHP 
+Bottom Hole 
+\nospellcheck on
+Pressure
 \shape default
+\nospellcheck default
 \color inherit
--
-\shape italic
+ - 
+\nospellcheck on
 \color black
- bottom hole pressure
-\shape default
+BHP
+\nospellcheck default
 \color inherit
 ),
  definida como
@@ -3491,15 +3994,11 @@ O volume injetado no tempo
 \end_inset
 
  do 
+\nospellcheck on
 \color inherit
-volume inicial de hidrocarbonetos contido nos poros,
- chamado de 
-\shape italic
-\color black
-HCPV (Hidrocarbon Pore Volume
-\shape default
-\color inherit
-),
+HCPV
+\nospellcheck default
+,
  seguindo a fór
 \color black
 mula 
@@ -3530,14 +4029,24 @@ q_{res}=\frac{fHCPV}{t}\label{eq:vazaoSimulacao}
 \end_layout
 
 \begin_layout Standard
-O
-\shape italic
-\color black
- HCPV
-\shape default
-\color inherit
- é dado pelo simulador através da visualização do arquivo com extensão EGRID no ResInsight,
- ao clicar na visualização das propriedades estáticas em cada bloco e em PORV,
+O 
+\nospellcheck on
+HCPV
+\nospellcheck default
+ é dado pelo simulador através da visualização do arquivo com extensão 
+\nospellcheck on
+EGRID
+\nospellcheck default
+ no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+,
+ ao clicar na visualização das propriedades estáticas em cada bloco e em 
+\nospellcheck on
+PORV
+\nospellcheck default
+,
  conforme 
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -3576,7 +4085,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Visualização do volume poroso de cada bloco no ResInsight.
+Visualização do volume poroso de cada bloco no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -3599,7 +4112,11 @@ name "fig:GRID-1"
 
 \begin_layout Standard
 Este é o parâmetro do volume poroso de cada bloco em unidades de barris de reservatório.
- Como cada camada é composta de 400 blocos e apresenta um valor de PORV por bloco,
+ Como cada camada é composta de 400 blocos e apresenta um valor de 
+\nospellcheck on
+PORV
+\nospellcheck default
+ por bloco,
  a soma de todos os volumes porosos com a exclusão da água inicial,
 
 \color black
@@ -3610,7 +4127,11 @@ Este é o parâmetro do volume poroso de cada bloco em unidades de barris de res
 ,
 
 \color inherit
- representa o OOIP,
+ representa o 
+\nospellcheck on
+OOIP
+\nospellcheck default
+,
  como representado por
 \color black
  
@@ -3642,7 +4163,7 @@ Já a fração
 \begin_inset Formula $f$
 \end_inset
 
- pode ser prevista para reservatórios homogêneos através do gráfico 
+ pode ser prevista para reservatórios homogêneos através da Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:caudle"
@@ -3696,8 +4217,16 @@ nolink "false"
 \begin_inset Formula $\mu_{w}=0,39202cp$
 \end_inset
 
- proveniente da tabela PVTW,
- a viscosidade do fluido deslocado na pressão inicial coletada na tabela PVTO,
+ proveniente da tabela 
+\nospellcheck on
+PVTW
+\nospellcheck default
+,
+ a viscosidade do fluido deslocado na pressão inicial coletada na tabela 
+\nospellcheck on
+PVTO
+\nospellcheck default
+,
  
 \begin_inset Formula $\mu_{o}=0,5503cp$
 \end_inset
@@ -3770,23 +4299,28 @@ status open
 \begin_layout Plain Layout
 Eficiência de varrido horizontal para um modelo 
 \shape italic
+\nospellcheck on
 five-spot
 \shape default
-.
- em função da razão de mobilidades 
-\begin_inset CommandInset label
-LatexCommand label
-name "fig:caudle"
-
-\end_inset
-
-
+\nospellcheck default
+ em função da razão de mobilidades
 \color black
-
+.
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Rosa_1953"
 literal "false"
+
+\end_inset
+
+
+\color inherit
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:caudle"
 
 \end_inset
 
@@ -3810,53 +4344,100 @@ O controle do poço produtor será por controle por pressão de fundo.
  sendo uma consequência física do escoamento,
  da mobilidade,
  da pressão e da heterogeneidade,
- o que é especialmente relevante em CO₂ contínuo e WAG,
+ o que é especialmente relevante em CO₂ contínuo e 
+\nospellcheck on
+WAG
+\nospellcheck default
+,
  onde canalização,
- breakthrough de gás,
+
+\shape italic
+ 
+\nospellcheck on
+breakthrough
+\shape default
+\nospellcheck default
+ de gás,
  corte de água e capacidade de armazenamento variam bastante entre os casos.
  Essa leitura é compatível com a literatura de simulação e com a própria lógica de controle de poços em simuladores.
 \end_layout
 
 \begin_layout Standard
 
+\nospellcheck on
 \color black
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Liu_et_al"
-literal "false"
+Liu
+\nospellcheck default
+ 
+\shape italic
+\nospellcheck on
+et
+\nospellcheck default
+ al.
 
-\end_inset
-
-,
+\shape default
+ (2024),
  por exemplo,
  simularam diferentes estratégias de desenvolvimento para reservatórios de óleo ultrabaixa permeabilidade.
  Neles,
  a produção típica por energia natural perde eficiência devido ao gradiente de pressão de limiar e à sensibilidade à tensão da rocha,
  resultando em declínio rápido da vazão produtiva após o fraturamento inicial.
  Assim,
- eles compararam a produção tradicional por depleção natural com novos modelos de produção controlados via BHP,
- e reportaram que reduzir a BHP favoreceu a recuperação e que o modelo com controle por BHP apresentou a maior recuperação,
- superando a depleção em 7,404%.
- 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Deng_et_al_2024"
-literal "false"
-
-\end_inset
-
+ eles compararam a produção tradicional por depleção natural com novos modelos de produção controlados via 
+\nospellcheck on
+BHP
+\nospellcheck default
 ,
+ e reportaram que reduzir a 
+\nospellcheck on
+BHP
+\nospellcheck default
+ favoreceu a recuperação e que o modelo com controle por 
+\nospellcheck on
+BHP
+\nospellcheck default
+ apresentou a maior recuperação,
+ superando a depleção em 7,404%.
+\end_layout
+
+\begin_layout Standard
+
+\nospellcheck on
+\color black
+Deng
+\nospellcheck default
+ 
+\shape italic
+\nospellcheck on
+et
+\nospellcheck default
+ al.
+
+\shape default
+ (2024),
  avaliaram múltiplos cenários de injeção e produção em um reservatório de baixa permeabilidade sensível à água,
  considerando explicitamente a pressão de fundo dos poços produtores como uma das variáveis de controle do sistema.
- Os resultados mostram que o desempenho ótimo está associado a condições específicas de BHP,
+ Os resultados mostram que o desempenho ótimo está associado a condições específicas de 
+\nospellcheck on
+BHP
+\nospellcheck default
+,
  que,
  em conjunto com os demais parâmetros,
  maximizam a recuperação e melhoram o controle da canalização de CO₂.
 \end_layout
 
 \begin_layout Standard
-A fração de gás carbônico contido no solvente injetado foi representada através da palavra-chave WSOLVENT,
- estipulado como um para o poço INJ-S pela injeção ser de 100% de 
+A fração de gás carbônico contido no solvente injetado foi representada através da palavra-chave 
+\nospellcheck on
+WSOLVENT
+\nospellcheck default
+,
+ estipulado como um para o poço 
+\nospellcheck on
+INJ-S
+\nospellcheck default
+ pela injeção ser de 100% de 
 \color black
 CO₂.
  Por último,
@@ -3944,11 +4525,19 @@ Injeção simultânea de água e gás
 Com o arquivo base criado,
  modificações foram feitas para representar cada caso.
  Para o cenário 1,
- o poço INJ-S foi fechado e a vazão de injeção foi calculada a fim de injetar 
+ o poço 
+\nospellcheck on
+INJ-S
+\nospellcheck default
+ foi fechado e a vazão de injeção foi calculada a fim de injetar 
 \color orange
 X
 \color inherit
- HCPV de água em 10 anos,
+ 
+\nospellcheck on
+HCPV
+\nospellcheck default
+ de água em 10 anos,
  conforme 
 \color black
 
@@ -3962,11 +4551,38 @@ nolink "false"
 
 \end_inset
 
+ e arquivo .INC,
+ detalhado no Apêndice A,
+ 
+\color inherit
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+ref{CasoBaseINC}
+\end_layout
+
+\end_inset
+
+
+\color black
 .
 
 \color inherit
  No caso 2,
- INJ-W foi fechado e INJ-W foi aberto,
+ 
+\nospellcheck on
+INJ-W
+\nospellcheck default
+ foi fechado e 
+\nospellcheck on
+INJ-W
+\nospellcheck default
+ foi aberto,
  e a vazão se deu pelo mesmo cálculo anterior a fim de manter o mesmo volume poroso de fluido injetado.
 \end_layout
 
@@ -3987,17 +4603,56 @@ q=\frac{X\cdot HCPV}{t}=\frac{0,2093087\cdot139583300}{3652}=8000[rb/d]\label{eq
 Já no caso 3,
  como 2 fluidos serão injetados alternadamente,
  com tempo de alternância escolhido de 3 meses entre cada fluido,
- a abertura dos poços foi reprogramada no arquivo .INC.
+ a abertura dos poços foi reprogramada no arquivo .INC,
+ também detalhado no Apêndice A,
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+ref{CasoWAGINC}
+\end_layout
+
+\end_inset
+
+.
  No momento inicial,
- INJ-S foi fechado e INJ-W aberto e,
+ 
+\nospellcheck on
+INJ-S
+\nospellcheck default
+ foi fechado e 
+\nospellcheck on
+INJ-W
+\nospellcheck default
+ aberto e,
  após 3 meses,
- INJ-W foi fechado e INJ-S aberto.
+ 
+\nospellcheck on
+INJ-W
+\nospellcheck default
+ foi fechado e 
+\nospellcheck on
+INJ-S
+\nospellcheck default
+ aberto.
  O comportamento foi repetido até que completasse um ano,
- e o .INC foi chamada 10 vezes no arquivo .DATA para que a simulação durasse 10 anos.
+ e o .
+\nospellcheck on
+INC
+\nospellcheck default
+ foi chamada 10 vezes no arquivo .DATA para que a simulação durasse 10 anos.
  Para a vazão,
  a soma do volume de água injetada com o volume de solvente injetado deve ser equivalente ao volume poroso total no 10 anos.
  Assim,
- para o WAG 1:1,
+ para o 
+\nospellcheck on
+WAG
+\nospellcheck default
+ 1:1,
  as vazões de cada fluido são dadas por 
 \color black
 
@@ -4242,7 +4897,11 @@ name "fig:CompletacaoInj3c"
 \end_layout
 
 \begin_layout Standard
-O caso 4 consistiu na WAG,
+O caso 4 consistiu na 
+\nospellcheck on
+WAG
+\nospellcheck default
+,
  mas com variação da razão de injeção entre os fluidos com o intuito de determinar a razão e o efeito de deslocamento de óleo mais eficiente.
  Todas as camadas foram completadas para os poços injetores e o poço produtor.
  O padrão 2:1 corresponde à injeção de duas partes de água para cada parte de gás,
@@ -4434,19 +5093,23 @@ Para a análise do método de injeção será considerada a avaliação da efici
 
 \begin_layout Standard
 Com o arquivo de dados preparado para cada caso,
- o passo inicial consistiu em rodar a simulação e visualizá-la através da leitura do arquivo .EGRID no ResInsight.
+ o passo inicial consistiu em rodar a simulação e visualizá-la através da leitura do arquivo .
+\nospellcheck on
+EGRID
+\nospellcheck default
+ no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  Ao permitir o avanço do modelo ao longo dos intervalos de tempo definidos com visualização da propriedade dinâmica da saturação do óleo 
-\begin_inset Quotes eld
-\end_inset
-
+\nospellcheck on
 SOIL
-\begin_inset Quotes erd
-\end_inset
-
+\nospellcheck default
 ,
  foi possível acompanhar a evolução do comportamento do poço produtor,
  observar a resposta da malha de injeção e analisar a dinâmica do fluido deslocado no reservatório em razão da injeção dos fluidos.
- Um exemplo de visualização é apresentada na figura 
+ Um exemplo de visualização é apresentada na Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:SimulaçãoRodando"
@@ -4484,7 +5147,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Exemplo de simulação avançando ao longo do tempo no ResInsight.
+Exemplo de simulação avançando ao longo do tempo no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -4503,15 +5170,14 @@ name "fig:SimulaçãoRodando"
 \end_inset
 
 A 
-\begin_inset Quotes eld
-\end_inset
-
-Plot Window
-\begin_inset Quotes erd
-\end_inset
-
+\shape italic
+\nospellcheck on
+Plot
+\nospellcheck default
+ Window
+\shape default
  no ResInsight,
- figura 
+ Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:PlotWindow"
@@ -4527,9 +5193,17 @@ nolink "false"
  Nela é possível criar e organizar curvas de produção,
  pressões e saturações,
  comparar variáveis entre diferentes poços ou cenários,
- identificar fenômenos como breakthrough de água e gás,
+ identificar fenômenos como 
+\shape italic
+breakthrough
+\shape default
+ de água e gás,
  além de exportar os gráficos para relatórios.
- A ferramenta também permite criar expressões matemáticas personalizadas,
+ A ferramenta também permite criar expressões matemáticas 
+\nospellcheck on
+personalizadas
+\nospellcheck default
+,
  possibilitando o cálculo de indicadores de desempenho conforme o objetivo do estudo.
 \end_layout
 
@@ -4557,7 +5231,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Janela de visualização de gráficos no ResInsight.
+Janela de visualização de gráficos no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -4577,7 +5255,7 @@ name "fig:PlotWindow"
 
 Para analisar o tempo de irrupção da água foi analisado através do gráfico de corte de água pelo tempo,
  onde o ponto de início do aumento do corte de água representa o período em que a água chegou ao poço produtor.
- No exemplo da imagem 
+ No exemplo da Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:WCUT"
@@ -4593,9 +5271,23 @@ nolink "false"
  Como o objetivo deste trabalho era analisar antes da irrupção,
  a quantidade de água injetada,
  estipulada pela vazão de injeção,
- foi ajustada em todos os casos para que o breakthrough não ocorresse antes do tempo final da simulação.
+ foi ajustada em todos os casos para que o 
+\shape italic
+\nospellcheck on
+breakthrough
+\shape default
+\nospellcheck default
+ não ocorresse antes do tempo final da simulação.
  Já para os casos contendo gás,
- a razão gás-óleo foi acompanhada através do gráfico da RGO pelo tempo,
+ a razão 
+\nospellcheck on
+gás-óleo
+\nospellcheck default
+ foi acompanhada através do gráfico da 
+\nospellcheck on
+RGO
+\nospellcheck default
+ pelo tempo,
  conforme em 
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -4634,7 +5326,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráfico do corte de água pelo tempo na janela de visualização de gráficos no ResInsight.
+Gráfico do corte de água pelo tempo na janela de visualização de gráficos no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -4679,7 +5375,15 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráfico da razão gás-óleo pelo tempo na janela de visualização de gráficos no ResInsight.
+Gráfico da razão 
+\nospellcheck on
+gás-óleo
+\nospellcheck default
+ pelo tempo na janela de visualização de gráficos no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -4716,22 +5420,10 @@ nolink "false"
 ,
  foi realizada a divisão do volume total de óleo produzido no tempo final da simulação,
  dado pela variável 
-\begin_inset Quotes eld
-\end_inset
-
-FOPT - Field Oil Production Total
-\begin_inset Quotes erd
-\end_inset
-
- através da funcionalidade 
-\begin_inset Quotes eld
-\end_inset
-
-show plot data
-\begin_inset Quotes erd
-\end_inset
-
-,
+\shape italic
+Field Oil Production Total
+\shape default
+ (FOPT) através da funcionalidade show plot data,
  
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -4747,7 +5439,11 @@ nolink "false"
  pelo volume original de petróleo no reservatório,
  calculado na etapa de coleta dos dados.
  Comparando os fatores de recuperação,
- pode-se verificar qual cenário alcançou maior volume de petróleo produzido.
+ pode-se 
+\nospellcheck on
+verificar
+\nospellcheck default
+ qual cenário alcançou maior volume de petróleo produzido.
 \end_layout
 
 \begin_layout Standard
@@ -4774,7 +5470,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Exemplo de coleta do volume total de óleo produzido no tempo final da simulação na janela de visualização de gráficos no ResInsight.
+Exemplo de coleta do volume total de óleo produzido no tempo final da simulação na janela de visualização de gráficos no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -4798,24 +5498,22 @@ name "fig:FOPT"
 \begin_layout Standard
 A diferença entre o solvente que foi injetado,
  representado pela variável 
-\begin_inset Quotes eld
-\end_inset
-
-FNIT - Field Nitrogen Injection Total
-\begin_inset Quotes erd
-\end_inset
-
-,
+\shape italic
+Field Nitrogen Injection Total
+\shape default
+ (FNIT),
  e o que foi produzido no instante final,
  
-\begin_inset Quotes eld
-\end_inset
-
-FNPT - Field Nitrogen Production Total
-\begin_inset Quotes erd
-\end_inset
-
-,
+\shape italic
+\nospellcheck on
+Field Nitrogen Production Total
+\shape default
+\nospellcheck default
+ (
+\nospellcheck on
+FNPT
+\nospellcheck default
+),
  equivale à quantidade de CO₂ que foi armazenado.
  Uma expressão matemática,
  
@@ -4846,8 +5544,20 @@ nolink "false"
 
 .
  Para representação deste resultado em questão de porcentagem de poro ocupada,
- a transformação dele de MSCF para rb foi realizada.
- A pressão média ao final pôde ser vista conforme em 
+ a transformação dele de 
+\nospellcheck on
+MSCF
+\nospellcheck default
+ para 
+\nospellcheck on
+rb
+\nospellcheck default
+ foi realizada.
+ 
+\end_layout
+
+\begin_layout Standard
+A pressão média ao final pôde ser vista conforme em 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:GraficoPressao"
@@ -4907,7 +5617,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Criação da expressão matemática para calcular o gás carbônico armazenado ao longo do tempo na janela de visualização de gráficos no ResInsight.
+Criação da expressão matemática para calcular o gás carbônico armazenado ao longo do tempo na janela de visualização de gráficos no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -4952,7 +5666,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Exemplo de coleta da quantidade de gás carbônico que foi armazenada no tempo final da simulação na janela de visualização de gráficos no ResInsight.
+Exemplo de coleta da quantidade de gás carbônico que foi armazenada no tempo final da simulação na janela de visualização de gráficos no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -4997,7 +5715,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Exemplo de coleta da pressão média do reservatório no tempo final da simulação na janela de visualização de gráficos no ResInsight.
+Exemplo de coleta da pressão média do reservatório no tempo final da simulação na janela de visualização de gráficos no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -5050,7 +5772,7 @@ nolink "false"
 
 ,
  pela quantidade total de solvente injetado no último instante,
- coletado como no exemplo da figura 
+ coletado como no exemplo da Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:FNIT"
@@ -5090,7 +5812,11 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Exemplo de coleta da quantidade de gás carbônico que foi injetada no tempo final da simulação na janela de visualização de gráficos no ResInsight.
+Exemplo de coleta da quantidade de gás carbônico que foi injetada no tempo final da simulação na janela de visualização de gráficos no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  
 \begin_inset CommandInset label
 LatexCommand label

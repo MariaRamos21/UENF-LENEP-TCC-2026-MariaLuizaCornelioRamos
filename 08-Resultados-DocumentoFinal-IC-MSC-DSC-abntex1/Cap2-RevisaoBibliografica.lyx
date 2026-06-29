@@ -361,7 +361,7 @@ A análise do comportamento dos fluidos na formação a partir da aplicação do
  mais especificamente da injeção de água,
  é fundamental para entender de que maneira os métodos avançados podem ser empregados para elevar o FR.
  De acordo com Rosa,
- Carvalho e Xavier (1953),
+ Carvalho e Xavier (2006),
  há uma abordagem simplificada que considera que o reservatório é constituído de apenas uma camada com propriedades médias do reservatório real,
  e o FR é função da eficiência de varrido horizontal,
  da eficiência de deslocamento e do fator de contato.
@@ -370,7 +370,7 @@ A análise do comportamento dos fluidos na formação a partir da aplicação do
 \end_layout
 
 \begin_layout Standard
-Na figura 
+Na Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:FatoresEficiência"
@@ -509,7 +509,9 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Fatores de eficiência que determinam a recuperação de óleo no método convencional de injeção de água
+Fatores de eficiência que determinam a recuperação de óleo no método convencional de injeção de água.
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Rosa_1953"
@@ -517,7 +519,6 @@ literal "false"
 
 \end_inset
 
-.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -679,7 +680,7 @@ literal "false"
 
 \begin_layout Standard
 Conforme aponta Rosa,
- Carvalho e Xavier (1953),
+ Carvalho e Xavier (2006),
  em reservatórios de areia limpa e homogênea,
  o fator de contato pode se aproximar a 100%,
  mas em reservatórios típicos,
@@ -788,7 +789,7 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-Na figura 
+Na Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:FatoresEficiência"
@@ -862,7 +863,9 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Modelo esquemático de um poro mostrando o papel das forças capilares no deslocamento do óleo e na retenção do óleo residual
+Modelo esquemático de um poro mostrando o papel das forças capilares no deslocamento do óleo e na retenção do óleo residual.
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Rosa_1953"
@@ -870,7 +873,6 @@ literal "false"
 
 \end_inset
 
-.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -1043,7 +1045,7 @@ Como exemplo,
 biossurfactantes
 \nospellcheck default
  e alterar a molhabilidade da rocha.
- A participação mundial de projetos em cada uma das principais categorias estão apresentadas nas figuras 
+ A participação mundial de projetos em cada uma das principais categorias estão apresentadas nas Figuras 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:Categorias_RAP"
@@ -1116,7 +1118,9 @@ Categorias de projetos de recuperação avançada de
 \nospellcheck on
 petróleo
 \nospellcheck default
- no mundo (1959-2010)
+ no mundo (1959-2010).
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "ALADASANI_2011"
@@ -1124,7 +1128,6 @@ literal "false"
 
 \end_inset
 
-.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -1169,7 +1172,9 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Subcategorias de projetos de recuperação avançada de petróleo no mundo (1959-2010)
+Subcategorias de projetos de recuperação avançada de petróleo no mundo (1959-2010).
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "ALADASANI_2011"
@@ -1177,7 +1182,6 @@ literal "false"
 
 \end_inset
 
-.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -1224,7 +1228,9 @@ status open
 
 \begin_layout Plain Layout
 Produção incremental de petróleo vs.
- métodos de RAP e distribuição por país
+ métodos de RAP e distribuição por país.
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "ALADASANI_2011"
@@ -1232,7 +1238,6 @@ literal "false"
 
 \end_inset
 
-.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -1352,7 +1357,7 @@ literal "false"
 \begin_layout Standard
 
 \color black
-A figura 
+A Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:Mungan"
@@ -1380,7 +1385,7 @@ leva-se em consideração a temperatura do formação e o peso molecular dos com
 Lasater
 \nospellcheck default
  (1958),
- figura 
+ Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:LasaterCorrelation"
@@ -1430,7 +1435,9 @@ Correlação da pressão mínima de miscibilidade (MMP) com a temperatura do res
 \shape italic
 M
 \shape default
-W) dos componentes C₅+
+W) dos componentes C₅+.
+ Fonte:
+ 
 \color black
 
 \begin_inset CommandInset citation
@@ -1442,7 +1449,7 @@ literal "false"
 
 
 \color inherit
-.
+
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:Mungan"
@@ -1490,7 +1497,9 @@ Correlação de
 \nospellcheck on
 Lasater
 \nospellcheck default
- (1958) relacionando a gravidade do óleo com o peso molecular dos componentes C₅+
+ (1958) relacionando a gravidade do óleo com o peso molecular dos componentes C₅+.
+ Fonte:
+ 
 \color black
 
 \begin_inset CommandInset citation
@@ -1502,7 +1511,7 @@ literal "false"
 
 
 \color inherit
-.
+
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:LasaterCorrelation"
@@ -1565,7 +1574,7 @@ breakthrough
 \nospellcheck on
 conforme
 \nospellcheck default
- ilustrado na figura 
+ ilustrado na Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:MMPxR_HCPV"
@@ -1622,7 +1631,9 @@ status open
 
 \begin_layout Plain Layout
 Recuperações de petróleo em função do aumento da pressão de injeção,
- para composição e temperaturas fixas do óleo
+ para composição e temperaturas fixas do óleo.
+ Fonte:
+ 
 \color black
 
 \begin_inset CommandInset citation
@@ -1634,7 +1645,6 @@ literal "false"
 
 
 \color inherit
-.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -1697,7 +1707,7 @@ literal "false"
 
 \begin_layout Standard
 A densidade do dióxido de carbono varia com a profundidade em função do gradiente geotérmico,
- comportamento que pode ser observado na figura 
+ comportamento que pode ser observado na Figura 
 \color black
 
 \begin_inset CommandInset ref
@@ -1761,7 +1771,9 @@ status open
 \begin_layout Plain Layout
 Recuperação de petróleo em função do aumento da pressão de injeção,
  considerando composição e temperatura fixas do óleo,
- sob pressão hidrostática e gradiente geotérmico de 25 °C/km a partir de 15 °C na superfície
+ sob pressão hidrostática e gradiente geotérmico de 25 °C/km a partir de 15 °C na superfície.
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "srccs_2005"
@@ -1769,7 +1781,6 @@ literal "false"
 
 \end_inset
 
-.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -1848,7 +1859,7 @@ ue permite esse processo é a transferência de massa entre as duas fases,
  onde os componentes de peso intermediário e elevado do óleo se vaporizam para o CO₂,
  e no deslocamento por condensação,
  onde parte do gás injetado se dissolve no óleo do reservatório durante o deslocamento.
- A figura 
+ A Figura 
 \color black
 
 \begin_inset CommandInset ref
@@ -1899,7 +1910,9 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Mecanismos do deslocamento miscível de CO₂
+Mecanismos do deslocamento miscível de CO₂.
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "USGS_2015"
@@ -1907,7 +1920,7 @@ literal "false"
 
 \end_inset
 
-.
+
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:ZonaTransmissaoCO2"
@@ -1928,7 +1941,7 @@ name "fig:ZonaTransmissaoCO2"
 \end_layout
 
 \begin_layout Standard
-As figuras
+As Figuras
 \color black
  
 \begin_inset CommandInset ref
@@ -2066,10 +2079,11 @@ Envelope de fases e mudança composicional durante
 \color inherit
 a injeção simultânea de água e gás imiscíve
 \color black
-l.
- 
+l
 \color inherit
-
+.
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Kamali_and_Clinar_2014"
@@ -2125,7 +2139,9 @@ status open
 \color black
 Envelope de fases e mudança composicional durante 
 \color inherit
-a injeção simultânea de água e gás próximo da miscibilidade
+a injeção simultânea de água e gás próximo da miscibilidade.
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Kamali_and_Clinar_2014"
@@ -2133,7 +2149,7 @@ literal "false"
 
 \end_inset
 
-.
+
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:Phase_envelope_NearMiscible"
@@ -2177,7 +2193,9 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Envelope de fases e mudança composicional durante a injeção simultânea de água e gás miscível
+Envelope de fases e mudança composicional durante a injeção simultânea de água e gás miscível.
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Kamali_and_Clinar_2014"
@@ -2185,7 +2203,7 @@ literal "false"
 
 \end_inset
 
-.
+
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:Phase_envelope_miscible"
@@ -2440,7 +2458,9 @@ WAG
 \nospellcheck default
 /Água = WAG seguida de água;
  TWAG/Água = inundação de CO₂ com água alternada afunilada (tapered WAG) seguida de água;
- WAG/Gás = WAG convencional seguido de gás
+ WAG/Gás = WAG convencional seguido de gás.
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "USGS_2015"
@@ -2448,7 +2468,6 @@ literal "false"
 
 \end_inset
 
-.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -2563,7 +2582,7 @@ South Brae,
 \begin_layout Standard
 Um estudo feito em 59 campos com aplicação da injeção alternada revelou um aumento de até 10% do OOIP.
  Ilustrando os mecanismos que intensificam a recuperação de petróleo e os ciclos alternados de água e CO₂,
- a figura 
+ a Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:Processo_CO2-EOR"
@@ -2596,10 +2615,7 @@ literal "false"
 
 \end_inset
 
- .
-\end_layout
-
-\begin_layout Standard
+.
 \begin_inset Float figure
 placement document
 alignment document
@@ -2623,7 +2639,9 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Processo de deslocamento por CO₂ na recuperação avançada de petróleo
+Processo de deslocamento por CO₂ na recuperação avançada de petróleo.
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Moskal_2019"
@@ -2631,7 +2649,6 @@ literal "false"
 
 \end_inset
 
-.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -2680,9 +2697,10 @@ literal "false"
 
 \color black
 .
+\end_layout
 
-\color inherit
- O deslocamento do óleo e da água móvel ao o dióxido de carbono ser injetado no poço ocorre tanto verticalmente quanto lateralmente em torno do poço injetor
+\begin_layout Standard
+O deslocamento do óleo e da água móvel ao o dióxido de carbono ser injetado no poço ocorre tanto verticalmente quanto lateralmente em torno do poço injetor
 \begin_inset CommandInset citation
 LatexCommand cite
 key "srccs_2005"
@@ -2745,9 +2763,10 @@ literal "false"
 
 \color black
 .
+\end_layout
 
-\color inherit
- Com o intuito de se aumentar a eficácia de um sistema 
+\begin_layout Standard
+Com o intuito de se aumentar a eficácia de um sistema 
 \nospellcheck on
 CCUS
 \nospellcheck default
@@ -2909,17 +2928,9 @@ GtCO
 \nospellcheck default
 ₂.
  Já reservatórios de petróleo exauridos,
- conforme destacado por
+ conforme destacado por IPCC (2005) 
 \color inherit
- 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "srccs_2005"
-literal "false"
-
-\end_inset
-
- apresentam capacidade estimada de 675 a 900
+apresentam capacidade estimada de 675 a 900
 \color black
  
 \nospellcheck on
@@ -3158,7 +3169,7 @@ formação
  Quanto aos mecanismos de aprisionamento,
  o CO₂ é retido por quatro processos principais que asseguram sua permanência no reservatório.
  Esses processos combinam mecanismos físicos e geoquímicos,
- conforme ilustrado na figura 
+ conforme ilustrado na Figura 
 \color inherit
 
 \begin_inset CommandInset ref
@@ -3206,7 +3217,9 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Evolução dos mecanismos de aprisionamento de CO₂ e aumento da segurança do armazenamento ao longo do tempo
+Evolução dos mecanismos de aprisionamento de CO₂ e aumento da segurança do armazenamento ao longo do tempo.
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "srccs_2005"
@@ -3214,7 +3227,7 @@ literal "false"
 
 \end_inset
 
-.
+
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:TrappingMecanism."
@@ -3293,9 +3306,9 @@ nolink "false"
 \end_inset
 
 ,
- a figura (a) ilustra um modelo de grade de fácies de um depósito heterogêneo,
+ a Figura (a) ilustra um modelo de grade de fácies de um depósito heterogêneo,
  destacando camadas de baixa permeabilidade e um poço de injeção identificado pela linha vertical na base da grade.
- Na figura (b),
+ Na Figura (b),
  observa-se a distribuição do CO₂ após dois anos de injeção.
  Nota-se que as zonas de baixa permeabilidade restringem e atrasam o movimento ascendente do gás
 \color inherit
@@ -3340,21 +3353,22 @@ status open
 \color black
 Representação da simulação de injeção de CO₂:
  (a) Modelo de grade de fácies com poço de injeção indicado na base pela linha vertical;
- (b) Distribuição do CO₂ após dois anos de injeção.
-
+ (b) Distribuição do CO₂ após dois anos de injeção
 \color inherit
+.
+ Fonte:
  
-\begin_inset CommandInset label
-LatexCommand label
-name "fig:SimulacaoInjecaoCO2"
-
-\end_inset
-
-
 \begin_inset CommandInset citation
 LatexCommand cite
 key "srccs_2005"
 literal "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:SimulacaoInjecaoCO2"
 
 \end_inset
 
@@ -3583,7 +3597,7 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-A figura 
+A Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:CO2Trapping"
@@ -3699,7 +3713,9 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Armazenamento expresso como uma combinação de aprisionamento físico e geoquímicos
+Armazenamento expresso como uma combinação de aprisionamento físico e geoquímicos.
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "srccs_2005"
@@ -3707,7 +3723,7 @@ literal "false"
 
 \end_inset
 
-.
+
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:CO2Trapping"
@@ -3803,7 +3819,7 @@ literal "false"
 Um modelo matemático amplamente utilizado na simulação de reservatórios devido à sua simplicidade e alcance suficientemente preciso de resultados para estudos em escala de campo é o modelo 
 \shape italic
 \nospellcheck on
-black oil
+black-oil
 \shape default
 \nospellcheck default
 .
@@ -3859,7 +3875,7 @@ literal "false"
  gás condensado ou óleo vaporizado no modelo 
 \shape italic
 \nospellcheck on
-black oil
+black-oil
 \shape default
 \nospellcheck default
 
@@ -4148,11 +4164,7 @@ nolink "false"
  chegamos nas equações de conservação de massa para cada fase do modelo 
 \shape italic
 \nospellcheck on
-black
-\nospellcheck default
- 
-\nospellcheck on
-oil
+black-oil
 \shape default
 \nospellcheck default
 .
@@ -4253,7 +4265,7 @@ tonguing
 ),
  evidenciada,
  por exemplo,
- na figura 
+ na Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:InstabilidadeFrenteAvanco"
@@ -4318,7 +4330,9 @@ Avanço da frente miscível em modelo de
 \nospellcheck on
 Hele-Shaw
 \nospellcheck default
- para padrão cinco poços (M ≈ 15)
+ para padrão cinco poços (M ≈ 15).
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "ToddLongstaff1971"
@@ -4326,7 +4340,6 @@ literal "false"
 
 \end_inset
 
-.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -4857,7 +4870,9 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Representação esquemática de um deslocamento miscível de três componentes em um bloco de malha arbitrário
+Representação esquemática de um deslocamento miscível de três componentes em um bloco de malha arbitrário.
+ Fonte:
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "ToddLongstaff1971"
@@ -4865,7 +4880,6 @@ literal "false"
 
 \end_inset
 
-.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -5633,7 +5647,7 @@ Norne
 ,
  no Mar do Norte,
  Noruega,
- foi aplicado usando u m conjunto de 100 cenários do modelo com o fim de representar incertezas geológicas.
+ foi aplicado usando um conjunto de 100 cenários do modelo com o fim de representar incertezas geológicas.
  Foram comparados cenários de injeção de gás de formação versus injeção de CO₂,
  avaliando produção de óleo,
  tempos de simulação e armazenamento de CO₂.
@@ -5654,7 +5668,7 @@ Flow
  demonstrou consistência nos resultados e capacidade de representar adequadamente os mecanismos de miscibilidade por meio do modelo
 \shape italic
 \nospellcheck on
- black oil
+ black-oil
 \shape default
 \nospellcheck default
  estendido
@@ -5720,7 +5734,7 @@ OPM
  baseado no modelo 
 \shape italic
 \nospellcheck on
-black oil
+black-oil
 \shape default
 \nospellcheck default
 ,

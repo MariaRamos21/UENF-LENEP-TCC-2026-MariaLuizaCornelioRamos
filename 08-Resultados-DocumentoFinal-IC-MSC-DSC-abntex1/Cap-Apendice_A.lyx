@@ -1,5 +1,5 @@
-#LyX 2.3 created this file. For more info see http://www.lyx.org/
-\lyxformat 544
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
 \begin_document
 \begin_header
 \save_transient_properties true
@@ -27,11 +27,11 @@
 \end_preamble
 \options normaltoc, sumarioincompleto
 \use_default_options false
-\maintain_unincluded_children false
+\maintain_unincluded_children no
 \language brazilian
 \language_package default
 \inputencoding iso8859-1
-\fontencoding global
+\fontencoding auto
 \font_roman "default" "default"
 \font_sans "default" "default"
 \font_typewriter "default" "default"
@@ -39,7 +39,9 @@
 \font_default_family default
 \use_non_tex_fonts false
 \font_sc false
-\font_osf false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
 \font_sf_scale 100 100
 \font_tt_scale 100 100
 \use_microtype false
@@ -65,7 +67,7 @@
 \pdf_colorlinks false
 \pdf_backref page
 \pdf_pdfusetitle true
-\papersize a4paper
+\papersize a4
 \use_geometry true
 \use_package amsmath 1
 \use_package amssymb 1
@@ -86,7 +88,9 @@
 \suppress_date false
 \justification true
 \use_refstyle 0
+\use_formatted_ref 0
 \use_minted 0
+\use_lineno 0
 \index Índice
 \shortcut idx
 \color #008000
@@ -108,17 +112,22 @@
 \papercolumns 1
 \papersides 1
 \paperpagestyle fancy
+\tablestyle default
 \tracking_changes false
 \output_changes false
+\change_bars false
+\postpone_fragile_content false
 \html_math_output 0
 \html_css_as_file 0
 \html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
 \end_header
 
 \begin_body
 
 \begin_layout Chapter
-Título do Apêndice
+Arquivos de Entrada do Caso Base
 \end_layout
 
 \begin_layout Standard
@@ -131,7 +140,8 @@ status open
 \backslash
 lhead{Apêndice 
 \backslash
-thechapter: Titulo do apêndice}
+thechapter:
+ Arquivos de Entrada do Caso Base}
 \backslash
 rhead{
 \backslash
@@ -140,156 +150,177 @@ thepage}
 
 \end_inset
 
-Descreve-se neste apêndice ...
-\end_layout
-
-\begin_layout Itemize
-Tudo aquilo que for importante para a tese mas não essencial, deve ser colocado
- em apêndices.
-\begin_inset Note Note
-status collapsed
-
-\begin_layout Plain Layout
-Pegue todo aquele material do tipo "encher linguíça" e coloque aqui.
+Neste apêndice apresenta-se o arquivo de entrada do simulador referente ao caso base,
  
-\end_layout
-
-\begin_layout Plain Layout
-Deixar no meio do texto principal da monografia/tese material que não é
- fundamental ao trabalho, seu desenvolvimento científico, só enche o saco
- do orientador e leitores.
- Na prática o aluno perde ponto!
-\end_layout
-
-\end_inset
-
- Como exemplo, revisão de metodologias, técnicas, modelos matemáticos, ítens
- desenvolvidos por terceiros.
- 
-\end_layout
-
-\begin_layout Itemize
-Algoritmos e programas extensos devem ser colocados no apêndice, assim como
- imagens de programas desenvolvidos/utilizados se forem muitas.
- No capítulo de metodologia coloca-se apenas uma imagem ilustrativa do programa,
- se for mostrar várias imagens e sequências, coloque no apêndice.
-\end_layout
-
-\begin_layout Itemize
-Os anexos ou apêndices contém material auxiliar.
- Por exemplo, tabelas, gráficos, resultados de experimentos, algoritmos,
- códigos e simulações.
-\end_layout
-
-\begin_layout Itemize
-Um apêndice pode incluir assuntos mais gerais (geral demais para estar no
- núcleo do trabalho) ou mais específicos (detalhado demais para estar no
- núcleo do trabalho).
-\end_layout
-
-\begin_layout Itemize
-Pode conter um artigo de auxílio fundamental ao trabalho.
-\end_layout
-
-\begin_layout Itemize
-Pode conter artigos publicados.
-\end_layout
-
-\begin_layout Section
-Sub-Titulo do Apêndice
-\end_layout
-
-\begin_layout Standard
-.....conteúdo..asdasdasdasdasd
-\end_layout
-
-\begin_layout Section
-Usando Semantik
-\begin_inset CommandInset label
-LatexCommand label
-name "sec:Usando-semantik"
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-O programa 
-\family typewriter
-kdissert
-\family default
-, desenvolvido para ajudar na elatoração das idéias associadas ao desenvolviment
-o da sua monografia/dissertação/tese evoluiu, e agora chama-se 
-\family typewriter
-semantik.
- O mesmo pode ser baixado em
-\family default
- 
-\begin_inset CommandInset href
-LatexCommand href
-target "https://code.google.com/p/semantik/"
-literal "false"
-
-\end_inset
-
-.
-\begin_inset Note Note
+\begin_inset ERT
 status open
 
 \begin_layout Plain Layout
-se estiver usando GNU/Linux - Fedora use - como root - o comando:
-\end_layout
 
-\begin_layout Plain Layout
-yum install semantik
+
+\backslash
+ref{CasoBaseDATA}
 \end_layout
 
 \end_inset
 
+,
+ a partir do qual foram gerados os demais cenários mediante ajustes específicos.
+ O arquivo .INC responsável pelo controle da completação das injeções dos casos contínuos,
+ contendo apenas um fluido,
+ ao longo de um ano está detalhado em 
+\begin_inset ERT
+status open
 
+\begin_layout Plain Layout
+
+
+\backslash
+ref{CasoBaseINC}
 \end_layout
 
-\begin_layout Standard
-A Figura a seguir ilustra a tela do 
-\family typewriter
-semantik
-\family default
+\end_inset
+
+,
+ e o .INC dos casos de WAG está descrito em 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+ref{CasoWAGINC}
+\end_layout
+
+\end_inset
+
 .
- Seu uso é opcional, mas aconselhável.
 \end_layout
 
 \begin_layout Standard
-\begin_inset Float figure
-placement H
-wide false
-sideways false
+\begin_inset Note Note
 status collapsed
 
 \begin_layout Plain Layout
-\align center
-\begin_inset Graphics
-	filename ../imagens/UsandoProgramaSemantikDoLinux-Monografianumerica-1.jpg
-	lyxscale 75
-	width 100text%
-	height 100theight%
-	keepAspectRatio
-
-\end_inset
-
-
+O comando a seguir inclui uma listagem externa:
 \end_layout
 
 \begin_layout Plain Layout
-\begin_inset Caption Standard
 
-\begin_layout Plain Layout
-O programa semantik ajuda no desenvolvimento das ideias
+\backslash
+lstset{language=C++} Indica que o arquivo a ser incluído um código em C++
 \end_layout
 
-\end_inset
+\begin_layout Plain Layout
 
+\backslash
+lstinputlisting[ caption={Arquivo de cabeçalho da classe.} Aqui temos,
+ dentro de {} o título que irá aparecer em cima da listagem
+\end_layout
 
+\begin_layout Plain Layout
+,
+ label={CAplicacao-h},
+ Aqui estamos dando um apelido(um rótulo,
+ uma legenda) para esta listagem
+\end_layout
+
+\begin_layout Plain Layout
+extendedchars=true,
+ Aqui informamos que o código pode ter caracteres extendidos
+\end_layout
+
+\begin_layout Plain Layout
+breaklines=true,
+ Aqui pedimos para cortar automaticamente as linhas muito grandes,
+ movendo para linha inferior
+\end_layout
+
+\begin_layout Plain Layout
+basicstyle=
+\backslash
+footnotesize
+\backslash
+tt] Aqui estamos definindo o tamanho da letra as opções são (http://faculty.uoit.ca/bohun/latex/fonts.html):
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+tiny 5 5 note que tyne equivale aproximadamente a uma letra com fonte 5
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+scriptsize 7 7
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+footnotesize 8 8
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+small 9 9
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+normalsize 10 10
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+large 12 12
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+Large 14 14.40
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+LARGE 18 17.28
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+huge 20 20.74
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+Huge 24 24.88
+\end_layout
+
+\begin_layout Plain Layout
+{../listagens/CAplicacao.h} Finalmente aqui estamos informando o caminho e o nome do arquivo que será incluido.
+ Prefira sempre caminhos relativos (ex:
+ ../listagens/CAplicacao.h) no lugar de caminhos fixos (ex:
+ C:
+\backslash
+Aplicacoes
+\backslash
+MeusProgramas
+\backslash
+listagens
+\backslash
+CAplicacao.h).
+ Para indicar diretórios use / no GNU/Linux e 
+\backslash
+ no windows.
 \end_layout
 
 \end_inset
@@ -298,35 +329,82 @@ O programa semantik ajuda no desenvolvimento das ideias
 \end_layout
 
 \begin_layout Standard
-\begin_inset Float figure
-placement H
-wide false
-sideways false
-status collapsed
+\begin_inset ERT
+status open
 
 \begin_layout Plain Layout
-\align center
-\begin_inset Graphics
-	filename ../imagens/UsandoProgramaSemantikDoLinux-Monografianumerica-0.jpg
-	width 100text%
-	height 100theight%
-	keepAspectRatio
+
+
+\backslash
+lstset{language=,
+ extendedchars=true,
+ breaklines=true,
+ basicstyle=
+\backslash
+footnotesize
+\backslash
+tt} 
+\backslash
+lstinputlisting[ caption={Arquivo .DATA da Simulação da Injeção Contínua de Água.},
+ label={CasoBaseDATA},extendedchars=true,breaklines=true,basicstyle=
+\backslash
+footnotesize
+\backslash
+tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE0.DATA}
+\end_layout
 
 \end_inset
 
 
-\end_layout
+\begin_inset ERT
+status open
 
 \begin_layout Plain Layout
-\begin_inset Caption Standard
 
-\begin_layout Plain Layout
-O programa semantik ajuda no desenvolvimento das ideias
+
+\backslash
+lstset{language=,
+ extendedchars=true,
+ breaklines=true,
+ basicstyle=
+\backslash
+footnotesize
+\backslash
+tt} 
+\backslash
+lstinputlisting[ caption={Arquivo .INC responsável pelo controle da completação das injeções dos casos contínuos ao longo de um ano.},
+ label={CasoBaseINC},extendedchars=true,breaklines=true,basicstyle=
+\backslash
+footnotesize
+\backslash
+tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE0_ONEYEAR.INC}
 \end_layout
 
 \end_inset
 
 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lstset{language=,
+ extendedchars=true,
+ breaklines=true,
+ basicstyle=
+\backslash
+footnotesize
+\backslash
+tt} 
+\backslash
+lstinputlisting[ caption={Arquivo .INC responsável pelo controle da completação das injeções WAG ao longo de um ano.},
+ label={CasoWAGINC},extendedchars=true,breaklines=true,basicstyle=
+\backslash
+footnotesize
+\backslash
+tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE1_ONEYEAR.INC}
 \end_layout
 
 \end_inset
