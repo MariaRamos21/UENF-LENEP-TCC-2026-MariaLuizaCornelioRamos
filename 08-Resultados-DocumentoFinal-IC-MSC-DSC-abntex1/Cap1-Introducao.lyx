@@ -621,7 +621,7 @@ O estudo de métodos que permitam uma CO₂
  as interações entre o gás carbônico injetado e os fluidos presentes na formação geológica,
  como as alterações das propriedades 
 \nospellcheck on
-PVT
+pressão-volume-temperatura (PVT)
 \nospellcheck default
  e a tensão interfacial gerada.
  Da mesma maneira,
@@ -746,21 +746,7 @@ OPM
 \nospellcheck on
 Flow
 \nospellcheck default
- (
-\shape italic
-\nospellcheck on
-Open
-\nospellcheck default
- 
-\nospellcheck on
-Porous
-\nospellcheck default
- Media 
-\nospellcheck on
-Flow
-\shape default
-\nospellcheck default
-) 
+
 \begin_inset CommandInset citation
 LatexCommand cite
 key "OPMFlow2025"

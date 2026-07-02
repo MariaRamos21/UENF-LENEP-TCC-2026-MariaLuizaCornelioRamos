@@ -2533,8 +2533,10 @@ Problemas que afetam o fluxo de fluidos em reservatórios já depletados,
  como a 
 \color black
 incrustação (
+\emph on
 \nospellcheck on
 scale
+\emph default
 \nospellcheck default
 ) e obstrução (
 \shape italic
@@ -2576,7 +2578,11 @@ South Brae,
 \shape default
 ,
  etc,
- principalmente por injeção dip-down.
+ principalmente por injeção 
+\emph on
+dip-down
+\emph default
+.
 \end_layout
 
 \begin_layout Standard
@@ -2722,7 +2728,7 @@ Gravity Stabilized Gas Injection
 \shape italic
  
 \shape default
-OOIP em comparação com injeção ascentende de água.
+OOIP em comparação com injeção ascendente de água.
  Na injeção miscível horizontal,
  a técnica de 
 \color black
@@ -2838,7 +2844,7 @@ helhos ricos em matéria orgânica,
 
 \color black
  Embora a primeira injeção planejada de CO₂ tenha sido implementada no Texas,
- EUA,
+ nos Estados Unidos da América (EUA),
  em projetos de 
 \nospellcheck on
 RAP
@@ -5212,7 +5218,7 @@ CO₂ no reservatório com o objetivo de determinar o mais eficiente,
 \color black
 ar que a pressão média do reservatório permanecesse estável em torno de 1.900 psi durante todo o processo,
  o reservatório foi operado de forma a garantir a reposição integral do volume produzido em todas as simulações,
- mantendo um balanço de 300 barris de reservatório por dia (RB/D).
+ mantendo um balanço de 300 barris de reservatório por dia (rb/d).
 \end_layout
 
 \begin_layout Standard
