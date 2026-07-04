@@ -295,7 +295,7 @@ Alfabeto Latino
 \begin_layout Standard
 \align left
 \begin_inset Tabular
-<lyxtabular version="3" rows="48" columns="2">
+<lyxtabular version="3" rows="54" columns="2">
 <features tabularvalignment="middle">
 <column alignment="left" valignment="top" width="2cm">
 <column alignment="left" valignment="top" width="14cm">
@@ -534,6 +534,29 @@ D
 \noun off
 \color none
 Profundidade
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $d$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Dia
 \end_layout
 
 \end_inset
@@ -813,7 +836,10 @@ Eficiência de varrido vertical
 \uwave off
 \noun off
 \color none
-f
+\begin_inset Formula $f$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -933,6 +959,29 @@ k
 \noun off
 \color none
 Permeabilidade absoluta
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $k_{h}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Permeabilidade horizontal
 \end_layout
 
 \end_inset
@@ -1222,6 +1271,29 @@ Permeabilidade relativa da água
 
 \begin_layout Plain Layout
 Permeabilidade relativa do solvente normalizada em função da fração de fase miscível
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $k_{v}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Permeabilidade vertical
 \end_layout
 
 \end_inset
@@ -1525,6 +1597,31 @@ q
 \noun off
 \color none
 Vazão
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $q_{res}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\color black
+Vazão total em barris de reservatório por dia
 \end_layout
 
 \end_inset
@@ -2034,6 +2131,57 @@ Saturação da água
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+\begin_inset Formula $S_{wi}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+Saturação de água inicial
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
 \begin_inset Formula $𝑆_{𝑤𝑎𝑡}$
 \end_inset
 
@@ -2071,7 +2219,10 @@ Saturação de água
 \uwave off
 \noun off
 \color none
-t
+\begin_inset Formula $t$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -2335,6 +2486,29 @@ V_CO2,prod
 \noun off
 \color none
 Volume de CO₂ produzido
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $V_{res}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Volume de fluido injetado no reservatório
 \end_layout
 
 \end_inset
@@ -2686,7 +2860,10 @@ Massa específica
 \uwave off
 \noun off
 \color none
-φ
+\begin_inset Formula $\phi$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -4703,7 +4880,10 @@ Libra-força por polegada quadrada
 \uwave off
 \noun off
 \color none
-psia
+\begin_inset Formula $psia$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -4751,7 +4931,10 @@ Libra-força por polegada quadrada absoluta
 \uwave off
 \noun off
 \color none
-rb
+\begin_inset Formula $rb$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -4799,7 +4982,10 @@ Barril de reservatório
 \uwave off
 \noun off
 \color none
-rb/d
+\begin_inset Formula $rb/d$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -4847,7 +5033,10 @@ Barris de reservatório por dia
 \uwave off
 \noun off
 \color none
-STB
+\begin_inset Formula $STB$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -4895,7 +5084,10 @@ Stock Tank Barrel
 \uwave off
 \noun off
 \color none
-°API
+\begin_inset Formula $°API$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -4994,7 +5186,10 @@ Grau Celsius
 \uwave off
 \noun off
 \color none
-°F
+\begin_inset Formula $°F$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -5118,7 +5313,10 @@ Três dimensões
 \uwave off
 \noun off
 \color none
-BHP
+\begin_inset Formula $BHP$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -5626,7 +5824,10 @@ Gases de Efeito Estufa
 \uwave off
 \noun off
 \color none
-GOR
+\begin_inset Formula $GOR$
+\end_inset
+
+
 \end_layout
 
 \end_inset

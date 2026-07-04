@@ -152,31 +152,13 @@ Neste capítulo,
 
 \begin_layout Standard
 Na etapa de coleta dos dados,
- os gráficos do corte de água foram gerados para conferência do tempo de irrupção,
- e a vazão de injeção do caso base foi ajustada até que esse tempo deixasse de acontecer antes do fim da simulação.
- O valor ideal da vazão calculada para meios homogêneos a partir da Figura 
-\color black
+ os gráficos do corte de água e GOR foram gerados para conferência do tempo de irrupção,
+ e a vazão de injeção do caso base foi ajustada até que esse tempo ocorresse após a metade da simulação e antes da finalização da injeção.
+\end_layout
 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "fig:caudle"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-,
+\begin_layout Standard
+Foram testados os valores de vazão de 18.000 rb/d,
  
-\color inherit
-18.000 rb/d
-\color black
-,
- foi inicialmente testado,
- obtendo-se como resposta o gráfico de corte de água da Figura 
-\color inherit
-
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:WCUT_18000"
@@ -187,22 +169,20 @@ nolink "false"
 
 \end_inset
 
-.
- Como o ano de irrupção,
- representado pelo aumento do valor do corte de água partindo de zero,
- ocorreu 4 anos antes do final da simulação,
- um valor menor de vazão correspondente a 10.000 
-\nospellcheck on
-rb
-\nospellcheck default
-/d foi aplicado,
- tendo como resultado um 
-\shape italic
-\nospellcheck on
-breakthrough
-\shape default
-\nospellcheck default
- no ano de 2035,
+,
+ 15.000 rb/d,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:WCUT_15000"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e 10.000 rb/d,
  
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -215,43 +195,23 @@ nolink "false"
 \end_inset
 
 .
- Por último,
- os valores de 9.000 
-\nospellcheck on
-rb
-\nospellcheck default
-/d,
  
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "fig:WCUT_9000"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-,
- e 8.000 
+\color orange
+Observou-se que com a aplicação da maior vazão,
+ a irrupção ocorreu na metade da simulação,
+ em ANO,
+ enquanto que a menor vazão provocou um 
+\shape italic
 \nospellcheck on
-rb
+breakthrough
+\shape default
 \nospellcheck default
-/d,
- 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "fig:WCUT_8000"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-,
- foram testados,
- e o último valor foi escolhido por não apresentar chegada de água no poço produtor antes de 2036.
+ no final da simulação,
+ em 2035.
+ O valor intermediário de 15.000 rb/d atendeu ao objetivo inicialmente estipulado,
+ com o corte de água acontecendo em ANO e a chegada do gás no poço produtor em ANO.
+ Desta maneira,
+ tanto o efeito de armazenamento poderá ser observado quanto o de arraste do óleo.
 \end_layout
 
 \begin_layout Standard
@@ -260,14 +220,27 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
-\begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 18.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 1.
+\end_layout
 
 \end_inset
 
@@ -275,15 +248,317 @@ status open
 \end_layout
 
 \begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráfico do corte de água resultante da injeção de água a uma vazão de 18.000 
+Gráficos do corte de água e GOR a uma vazão de 18.000 
 \nospellcheck on
 rb
 \nospellcheck default
-/d,
- resultando na irrupção na metade de 2032.
+/d para o caso 2.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 18.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 3a.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 18.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 3b.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 18.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 3c.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 18.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 4.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 18.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 5.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 18.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 6.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 18.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para os casos a) 1 b) 2 c) 3a d) 3b e 3c f) 4 g) 5 h) 6.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -310,14 +585,330 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 15.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 1.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 15.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 2.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 15.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 3a.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 15.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 3b.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 15.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 3c.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 15.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 4.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 15.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 5.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 15.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 6.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -328,116 +919,380 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráfico do corte de água resultante da injeção de água a uma vazão de 10.000 
+Gráficos do corte de água e GOR a uma vazão de 15.000 
 \nospellcheck on
 rb
 \nospellcheck default
-/d,
- resultando na irrupção no ano de 2035.
+/d para os casos a) 1 b) 2 c) 3a d) 3b e 3c f) 4 g) 5 h) 6.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:WCUT_15000"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status collapsed
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 10.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 1.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 10.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 2.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 10.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 3a.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 10.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 3b.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 10.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 3c.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 10.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 4.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 10.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 5.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 10.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para o caso 6.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos do corte de água e GOR a uma vazão de 10.000 
+\nospellcheck on
+rb
+\nospellcheck default
+/d para os casos a) 1 b) 2 c) 3a d) 3b e 3c f) 4 g) 5 h) 6.
  
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:WCUT_10000"
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset Float figure
-placement document
-alignment document
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\align center
-\begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-Gráfico do corte de água resultante da injeção de água a uma vazão de 9.000 
-\nospellcheck on
-rb
-\nospellcheck default
-/d,
- resultando na irrupção na metade de 2035.
- 
-\begin_inset CommandInset label
-LatexCommand label
-name "fig:WCUT_9000"
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset Float figure
-placement document
-alignment document
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\align center
-\begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-Gráfico do corte de água resultante da injeção de água a uma vazão de 8.000 
-\nospellcheck on
-rb
-\nospellcheck default
-/d,
- não ocorrendo irrupção.
- 
-\begin_inset CommandInset label
-LatexCommand label
-name "fig:WCUT_8000"
 
 \end_inset
 
@@ -495,7 +1350,7 @@ placement H
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -504,7 +1359,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -524,7 +1379,7 @@ Distribuição do óleo a partir da injeção contínua de água no instante ini
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_1/DistribuicaoOleoCase1_a.png
 	width 40text%
 	rotateOrigin center
 
@@ -559,7 +1414,7 @@ Distribuição do óleo a partir da injeção contínua de água após 5 anos de
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_1/DistribuicaoOleoCase1_b.png
 	width 40text%
 	rotateOrigin center
 
@@ -598,7 +1453,7 @@ Distribuição do óleo a partir da injeção contínua de água após 10 anos d
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_1/DistribuicaoOleoCase1_c.png
 	width 40text%
 	rotateOrigin center
 
@@ -645,7 +1500,7 @@ placement H
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -674,7 +1529,7 @@ Distribuição do óleo a partir da injeção contínua de CO₂ no instante ini
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_2/DistribuicaoOleoCase2_a.png
 	width 40text%
 	rotateOrigin center
 
@@ -709,7 +1564,7 @@ Distribuição do óleo a partir da injeção contínua de CO₂ após 5 anos de
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_2/DistribuicaoOleoCase2_b.png
 	width 40text%
 	rotateOrigin center
 
@@ -748,7 +1603,7 @@ Distribuição do óleo a partir da injeção contínua de CO₂ após 10 anos d
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_2/DistribuicaoOleoCase2_c.png
 	width 40text%
 	rotateOrigin center
 
@@ -805,7 +1660,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -826,7 +1681,7 @@ Distribuição do gás carbônico a partir da injeção contínua de CO₂ no in
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_2/DistribuicaoCO2Case2_a.png
 	width 40text%
 	rotateOrigin center
 
@@ -843,7 +1698,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -864,7 +1719,7 @@ Distribuição do gás carbônico a partir da injeção contínua de CO₂ após
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_2/DistribuicaoCO2Case2_b.png
 	width 40text%
 	rotateOrigin center
 
@@ -906,7 +1761,7 @@ Distribuição do gás carbônico a partir da injeção contínua de CO₂ após
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_2/DistribuicaoCO2Case2_c.png
 	width 40text%
 	rotateOrigin center
 
@@ -957,7 +1812,7 @@ placement H
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -966,7 +1821,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -992,7 +1847,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_1/DistribuicaoOleoCase3_1a.png
 	width 40text%
 	rotateOrigin center
 
@@ -1009,7 +1864,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1033,7 +1888,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_1/DistribuicaoOleoCase3_1b.png
 	width 40text%
 	rotateOrigin center
 
@@ -1078,7 +1933,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_1/DistribuicaoOleoCase3_1c.png
 	width 40text%
 	rotateOrigin center
 
@@ -1140,7 +1995,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1168,7 +2023,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_1/DistribuicaoCO2Case3_1a.png
 	width 40text%
 	rotateOrigin center
 
@@ -1185,7 +2040,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1213,7 +2068,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_1/DistribuicaoCO2Case3_1b.png
 	width 40text%
 	rotateOrigin center
 
@@ -1264,7 +2119,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_1/DistribuicaoCO2Case3_1c.png
 	width 40text%
 	rotateOrigin center
 
@@ -1320,7 +2175,7 @@ placement H
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -1329,7 +2184,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1351,7 +2206,7 @@ Distribuição do óleo a partir da injeção de água nas duas primeiras camada
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/DistribuicaoOleoCase3_2a.png
 	width 40text%
 	rotateOrigin center
 
@@ -1368,7 +2223,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1388,7 +2243,7 @@ Distribuição do óleo a partir da injeção de água nas duas primeiras camada
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/DistribuicaoOleoCase3_2b.png
 	width 40text%
 	rotateOrigin center
 
@@ -1409,7 +2264,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1429,7 +2284,7 @@ Distribuição do óleo a partir da injeção de água nas duas primeiras camada
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/DistribuicaoOleoCase3_2c.png
 	width 40text%
 	rotateOrigin center
 
@@ -1487,7 +2342,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1511,7 +2366,7 @@ Distribuição do CO₂ a partir da injeção de água nas duas primeiras camada
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/DistribuicaoCO2Case3_2a.png
 	width 40text%
 	rotateOrigin center
 
@@ -1528,7 +2383,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1552,7 +2407,7 @@ Distribuição do CO₂ a partir da injeção de água nas duas primeiras camada
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/DistribuicaoCO2Case3_2b.png
 	width 40text%
 	rotateOrigin center
 
@@ -1599,7 +2454,7 @@ Distribuição do CO₂ a partir da injeção de água nas duas primeiras camada
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/DistribuicaoCO2Case3_2c.png
 	width 40text%
 	rotateOrigin center
 
@@ -1651,7 +2506,7 @@ placement H
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -1686,7 +2541,7 @@ Distribuição do óleo a partir da injeção de CO₂ nas duas primeiras camada
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_3/DistribuicaoOleoCase3_3a.png
 	width 40text%
 	rotateOrigin center
 
@@ -1727,7 +2582,7 @@ Distribuição do óleo a partir da injeção de CO₂ nas duas primeiras camada
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_3/DistribuicaoOleoCase3_3b.png
 	width 40text%
 	rotateOrigin center
 
@@ -1772,7 +2627,7 @@ Distribuição do óleo a partir da injeção de CO₂ nas duas primeiras camada
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_3/DistribuicaoOleoCase3_3c.png
 	width 40text%
 	rotateOrigin center
 
@@ -1834,7 +2689,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1858,7 +2713,7 @@ Distribuição do CO₂ a partir da injeção de CO₂ nas duas primeiras camada
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_3/DistribuicaoCO2Case3_3a.png
 	width 40text%
 	rotateOrigin center
 
@@ -1875,7 +2730,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1899,7 +2754,7 @@ Distribuição do CO₂ a partir da injeção de CO₂ nas duas primeiras camada
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_3/DistribuicaoCO2Case3_3b.png
 	width 40text%
 	rotateOrigin center
 
@@ -1946,7 +2801,7 @@ Distribuição do CO₂ a partir da injeção de CO₂ nas duas primeiras camada
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_3/DistribuicaoCO2Case3_3c.png
 	width 40text%
 	rotateOrigin center
 
@@ -1998,7 +2853,7 @@ placement H
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -2007,7 +2862,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -2033,7 +2888,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_4/DistribuicaoOleoCase4a.png
 	width 40text%
 	rotateOrigin center
 
@@ -2050,7 +2905,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -2074,7 +2929,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_4/DistribuicaoOleoCase4b.png
 	width 40text%
 	rotateOrigin center
 
@@ -2095,7 +2950,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -2119,7 +2974,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_4/DistribuicaoOleoCase4c.png
 	width 40text%
 	rotateOrigin center
 
@@ -2181,7 +3036,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -2209,7 +3064,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_4/DistribuicaoCO2Case4a.png
 	width 40text%
 	rotateOrigin center
 
@@ -2226,7 +3081,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -2254,7 +3109,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_4/DistribuicaoCO2Case4b.png
 	width 40text%
 	rotateOrigin center
 
@@ -2305,7 +3160,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_4/DistribuicaoCO2Case4c.png
 	width 40text%
 	rotateOrigin center
 
@@ -2361,7 +3216,7 @@ placement H
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -2370,7 +3225,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -2396,7 +3251,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_5/DistribuicaoOleoCase5a.png
 	width 40text%
 	rotateOrigin center
 
@@ -2413,7 +3268,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -2437,7 +3292,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_5/DistribuicaoOleoCase5b.png
 	width 40text%
 	rotateOrigin center
 
@@ -2482,7 +3337,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_5/DistribuicaoOleoCase5c.png
 	width 40text%
 	rotateOrigin center
 
@@ -2544,7 +3399,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -2572,7 +3427,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_5/DistribuicaoCO2Case5a.png
 	width 40text%
 	rotateOrigin center
 
@@ -2589,7 +3444,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -2617,7 +3472,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_5/DistribuicaoCO2Case5b.png
 	width 40text%
 	rotateOrigin center
 
@@ -2668,7 +3523,7 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_5/DistribuicaoCO2Case5c.png
 	width 40text%
 	rotateOrigin center
 
@@ -2724,7 +3579,7 @@ placement H
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -2753,7 +3608,7 @@ Distribuição do óleo a partir da injeção simultânea de água e CO₂ em to
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_6/DistribuicaoOleoCase6a.png
 	width 40text%
 	rotateOrigin center
 
@@ -2788,7 +3643,7 @@ Distribuição do óleo a partir da injeção simultânea de água e CO₂ em to
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_6/DistribuicaoOleoCase6b.png
 	width 40text%
 	rotateOrigin center
 
@@ -2827,7 +3682,7 @@ Distribuição do óleo a partir da injeção simultânea de água e CO₂ em to
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_6/DistribuicaoOleoCase6c.png
 	width 40text%
 	rotateOrigin center
 
@@ -2884,7 +3739,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -2902,7 +3757,7 @@ Distribuição do CO₂ a partir da injeção simultânea de água e CO₂ em to
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_6/DistribuicaoCO2Case6a.png
 	width 40text%
 	rotateOrigin center
 
@@ -2919,7 +3774,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -2937,7 +3792,7 @@ Distribuição do CO₂ a partir da injeção simultânea de água e CO₂ em to
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_6/DistribuicaoCO2Case6b.png
 	width 40text%
 	rotateOrigin center
 
@@ -2978,7 +3833,7 @@ Distribuição do CO₂ a partir da injeção simultânea de água e CO₂ em to
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_6/DistribuicaoOleoCase6c.png
 	width 40text%
 	rotateOrigin center
 
@@ -3026,11 +3881,11 @@ name "fig:DistribuicaoCO2Case6"
 \begin_layout Standard
 Analisando visualmente os modelos 3D,
  é possível observar que o caso que apresenta deslocamento de óleo de forma mais homogênea entre o poço injetor e o produtor é o caso 
-\color orange
+\color black
 1,
- da injeção contínua de água
+ da injeção contínua de água e
 \color inherit
- e,
+,
  em contrapartida,
  a presença do gás nos demais casos restringiu o arraste do óleo nas regiões iniciais de passagem do fluido de injeção gasoso,
  além de tornar o arraste mais heterogêneo.
@@ -3043,11 +3898,6 @@ WAG
 \nospellcheck default
 ,
  marcados pela alternância de sessões com menor e maior saturação de óleo.
- 
-\color orange
-Pode-se perceber,
- também,
- que o aumento da razão provocou...
 \end_layout
 
 \begin_layout Standard
@@ -3081,28 +3931,16 @@ WAG
 \nospellcheck default
 ,
  valores muito altos aumentam o armazenamento e a miscibilidade,
- mas geram menor eficiência de varrido.
- Isso foi evidenciado no 
-\color orange
-cenário 4
-\color black
-,
- onde e o gás carbônico apresentou
-\color orange
- maior saturação
-\color black
-.
- Já valores muito baixos favorecem o controle de mobilidade,
- mas reduzem o efeito miscível do CO₂,
- 
+ mas geram menor eficiência de varrido
 \nospellcheck on
-conforme o 
-\color orange
-cenário 
+\color inherit
+,
+ e 
+\nospellcheck default
 \color black
-5 onde 
-\color orange
-...
+valores muito baixos de razão favorecem o controle de mobilidade,
+ mas reduzem o efeito miscível do CO₂
+\nospellcheck on
 \color inherit
 
 \begin_inset CommandInset citation
@@ -3113,8 +3951,19 @@ literal "false"
 \end_inset
 
 
+\nospellcheck default
 \color black
 .
+ De fato,
+ a saturação de óleo próxima ao produtor no caso 5 é menor que no caso 4,
+ mas a saturação de gás em 5 aparenta ser maior que em 5.
+ Esta última discordância com a literatura pode ter vindo da maior quantidade de gás que é injetada com relação à água ao utilizar a razão 1:2,
+ mas melhores conclusões poderão ser tomadas com os dados quantitativos.
+\end_layout
+
+\begin_layout Standard
+Realizando a análise da saturação de solvente ao longo do reservatório,
+ a situação em que houve maior ocupação da área do reservatório pelo CO₂ foi a de injeção contínua
 \end_layout
 
 \begin_layout Standard
@@ -3136,10 +3985,9 @@ NAO
 \end_layout
 
 \begin_layout Standard
-A visualização das mudanças ocasionadas no reservatório em cada camada devido à variação da completação dos poços de injeção 
+A visualização das mudanças ocasionadas no reservatório em cada camada do caso 3 devido à variação da completação dos poços de injeção
 \color black
-no instante inicial,
- após 5 anos de injeção e após 10 anos de injeção foram apresentadas nas Figuras 
+ após 10 anos foram apresentadas nas Figuras 
 \color inherit
 
 \begin_inset CommandInset ref
@@ -3169,12 +4017,15 @@ nolink "false"
 
 ,
  a fim de melhor evidenciação dos efeitos da segregação gravitacional.
+\end_layout
+
+\begin_layout Standard
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -3183,7 +4034,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -3191,93 +4042,7 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo em cada camada a partir da 
-\nospellcheck on
-WAG
-\nospellcheck default
- em todas as camadas,
- com razão 1:1,
- no instante inicial.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
-	width 40text%
-	rotateOrigin center
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
- 
-\begin_inset Float figure
-placement document
-alignment document
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-
-\color black
-DDistribuição do óleo em cada camada a partir da 
-\nospellcheck on
-WAG
-\nospellcheck default
- em todas as camadas,
- com razão 1:1,
- após 5 anos de injeção.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
-	width 40text%
-	rotateOrigin center
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
-\begin_inset Float figure
-placement document
-alignment document
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-
-\color black
-Distribuição do óleo em cada camada a partir da 
+Distribuição do óleo na primeira camada a partir da 
 \nospellcheck on
 WAG
 \nospellcheck default
@@ -3295,7 +4060,97 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_1/SimulaçãoRodandoPorCamada_1Z.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo na segunda camada a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1,
+ após 10 anos de injeção
+\color inherit
+.s
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Resultados_3_1/SimulaçãoRodandoPorCamada_2Z.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo na terceira camada a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1,
+ após 10 anos de injeção
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Resultados_3_1/SimulaçãoRodandoPorCamada_3Z.png
 	width 40text%
 	rotateOrigin center
 
@@ -3323,9 +4178,9 @@ WAG
  com razão 1:1:
 
 \color inherit
- (a) instante inicial;
- (b) após 5 anos;
- (c) após 10 anos.
+ (a) 1ª camada;
+ (b) 2ª camada;
+ (c) 3ª camada.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -3352,7 +4207,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -3361,7 +4216,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -3369,93 +4224,7 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do CO₂ em cada camada a partir da 
-\nospellcheck on
-WAG
-\nospellcheck default
- em todas as camadas,
- com razão 1:1,
- no instante inicial.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
-	width 40text%
-	rotateOrigin center
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
- 
-\begin_inset Float figure
-placement document
-alignment document
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-
-\color black
-Distribuição do CO₂ em cada camada a partir da 
-\nospellcheck on
-WAG
-\nospellcheck default
- em todas as camadas,
- com razão 1:1,
- após 5 anos de injeção.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
-	width 40text%
-	rotateOrigin center
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
-\begin_inset Float figure
-placement document
-alignment document
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-
-\color black
-Distribuição do CO₂ em cada camada a partir da 
+Distribuição do CO₂ na primeira camada a partir da 
 \nospellcheck on
 WAG
 \nospellcheck default
@@ -3473,7 +4242,97 @@ WAG
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_1/SimulaçãoRodandoPorCamada_1Z_CO2.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ na segunda camada a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1,
+ após 10 anos de injeção
+\color inherit
+.s
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Resultados_3_1/SimulaçãoRodandoPorCamada_2Z_CO2.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do CO₂ na terceira camada a partir da 
+\nospellcheck on
+WAG
+\nospellcheck default
+ em todas as camadas,
+ com razão 1:1,
+ após 10 anos de injeção
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Resultados_3_1/SimulaçãoRodandoPorCamada_3Z_CO2.png
 	width 40text%
 	rotateOrigin center
 
@@ -3498,12 +4357,12 @@ Distribuição do CO₂ em cada camada a partir da
 WAG
 \nospellcheck default
  em todas as camadas,
- com razão 1:1
+ com razão 1:1:
+
 \color inherit
-:
- (a) instante inicial;
- (b) após 5 anos;
- (c) após 10 anos.
+ (a) 1ª camada;
+ (b) 2ª camada;
+ (c) 3ª camada.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -3530,7 +4389,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -3539,7 +4398,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -3547,9 +4406,9 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo em cada camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+Distribuição do óleo na primeira camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
  com razão 1:1,
- no instante inicial.
+ após 10 anos.
 \end_layout
 
 \end_inset
@@ -3559,7 +4418,7 @@ Distribuição do óleo em cada camada a partir da injeção de água nas duas p
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/SimulaçãoRodandoPorCamada3_2_1Z.png
 	width 40text%
 	rotateOrigin center
 
@@ -3576,7 +4435,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -3584,9 +4443,9 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo em cada camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+Distribuição do óleo na segunda camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
  com razão 1:1,
- após 5 anos de injeção.
+ após 10 anos.
 \end_layout
 
 \end_inset
@@ -3596,7 +4455,7 @@ Distribuição do óleo em cada camada a partir da injeção de água nas duas p
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/SimulaçãoRodandoPorCamada3_2_2Z.png
 	width 40text%
 	rotateOrigin center
 
@@ -3625,11 +4484,9 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo em cada camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+Distribuição do óleo na terceira camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
  com razão 1:1,
- após 10 anos de injeção
-\color inherit
-.
+ após 10 anos.
 \end_layout
 
 \end_inset
@@ -3639,7 +4496,7 @@ Distribuição do óleo em cada camada a partir da injeção de água nas duas p
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/SimulaçãoRodandoPorCamada3_2_3Z.png
 	width 40text%
 	rotateOrigin center
 
@@ -3659,13 +4516,14 @@ Distribuição do óleo em cada camada a partir da injeção de água nas duas p
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo em cada camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
- com razão 1:1
+Distribuição do óleo nas camadas a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1,
+ após 10 anos
 \color inherit
 :
- (a) instante inicial;
- (b) após 5 anos;
- (c) após 10 anos..
+ (a) 1ª camada;
+ (b) 2ª camada;
+ (c) 3ª camada.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoOleoCase3_2-PORCAMADA"
@@ -3691,7 +4549,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -3700,7 +4558,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -3708,13 +4566,9 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de 
-\nospellcheck on
-água
-\nospellcheck default
- nas últimas duas camadas,
+Distribuição do CO₂ na primeira camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
  com razão 1:1,
- no instante inicial.
+ após 10 anos.
 \end_layout
 
 \end_inset
@@ -3724,7 +4578,7 @@ Distribuição do óleo em cada camada a partir da injeção de CO₂ nas duas p
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/SimulaçãoRodandoPorCamada3_2_1Z_co2.png
 	width 40text%
 	rotateOrigin center
 
@@ -3741,7 +4595,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -3749,13 +4603,9 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de 
-\nospellcheck on
-água
-\nospellcheck default
- nas últimas duas camadas,
+Distribuição do CO₂ na segunda camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
  com razão 1:1,
- após 5 anos de injeção.
+ após 10 anos.
 \end_layout
 
 \end_inset
@@ -3765,7 +4615,165 @@ Distribuição do óleo em cada camada a partir da injeção de CO₂ nas duas p
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/SimulaçãoRodandoPorCamada3_2_2Z_co2.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Distribuição do CO₂ na terceira camada a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1,
+ após 10 anos.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Resultados_3_2/SimulaçãoRodandoPorCamada3_2_3Z_co2.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo nas camadas a partir da injeção de água nas duas primeiras camadas alternada com a injeção de CO₂ nas últimas duas camadas,
+ com razão 1:1,
+ após 10 anos
+\color inherit
+:
+ (a) 1ª camada;
+ (b) 2ª camada;
+ (c) 3ª camada.
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:DistribuicaoCO2Case3_2-PORCAMADA"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status collapsed
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo na primeira camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+ com razão 1:1,
+ após 10 anos.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Resultados_3_3/SimulaçãoRodandoPorCamada3_3_1Z.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\color black
+Distribuição do óleo na segunda camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+ com razão 1:1,
+ após 10 anos.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Resultados_3_3/SimulaçãoRodandoPorCamada3_3_2Z.png
 	width 40text%
 	rotateOrigin center
 
@@ -3794,15 +4802,9 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de 
-\nospellcheck on
-água
-\nospellcheck default
- nas últimas duas camadas,
+Distribuição do óleo na terceira camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
  com razão 1:1,
- após 10 anos de injeção
-\color inherit
-.
+ após 10 anos.
 \end_layout
 
 \end_inset
@@ -3812,7 +4814,7 @@ Distribuição do óleo em cada camada a partir da injeção de CO₂ nas duas p
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_3/SimulaçãoRodandoPorCamada3_3_3Z.png
 	width 40text%
 	rotateOrigin center
 
@@ -3832,17 +4834,14 @@ Distribuição do óleo em cada camada a partir da injeção de CO₂ nas duas p
 \begin_layout Plain Layout
 
 \color black
-Distribuição do óleo em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de 
-\nospellcheck on
-água
-\nospellcheck default
- nas últimas duas camadas,
- com razão 1:1
+Distribuição do óleo nas camadas a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+ com razão 1:1,
+ após 10 anos
 \color inherit
 :
- (a) instante inicial;
- (b) após 5 anos;
- (c) após 10 anos.
+ (a) 1ª camada;
+ (b) 2ª camada;
+ (c) 3ª camada.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoOleoCase3_3-PORCAMADA"
@@ -3868,7 +4867,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -3877,7 +4876,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -3885,9 +4884,9 @@ status open
 \begin_layout Plain Layout
 
 \color black
-Distribuição do CO₂ em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+Distribuição do CO₂ nas camadas a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
  com razão 1:1,
- no instante inicial.
+ após 10 anos
 \end_layout
 
 \end_inset
@@ -3897,7 +4896,7 @@ Distribuição do CO₂ em cada camada a partir da injeção de CO₂ nas duas p
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_3/SimulaçãoRodandoPorCamada3_3_1Z_co2.png
 	width 40text%
 	rotateOrigin center
 
@@ -3914,17 +4913,15 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-
-\color black
-Distribuição do CO₂ em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+Distribuição do CO₂ nas camadas a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
  com razão 1:1,
- após 5 anos de injeção.
+ após 10 anos
 \end_layout
 
 \end_inset
@@ -3934,7 +4931,7 @@ Distribuição do CO₂ em cada camada a partir da injeção de CO₂ nas duas p
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_3/SimulaçãoRodandoPorCamada3_3_2Z_co2.png
 	width 40text%
 	rotateOrigin center
 
@@ -3955,19 +4952,15 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-
-\color black
-Distribuição do CO₂ em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+Distribuição do CO₂ nas camadas a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
  com razão 1:1,
- após 10 anos de injeção
-\color inherit
-.
+ após 10 anos
 \end_layout
 
 \end_inset
@@ -3977,7 +4970,7 @@ Distribuição do CO₂ em cada camada a partir da injeção de CO₂ nas duas p
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_3/SimulaçãoRodandoPorCamada3_3_3Z_co2.png
 	width 40text%
 	rotateOrigin center
 
@@ -3995,16 +4988,12 @@ Distribuição do CO₂ em cada camada a partir da injeção de CO₂ nas duas p
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-
-\color black
-Distribuição do CO₂ em cada camada a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
- com razão 1:1
-\color inherit
-:
- (a) instante inicial;
- (b) após 5 anos;
- (c) após 10 anos.
- 
+Distribuição do CO₂ nas camadas a partir da injeção de CO₂ nas duas primeiras camadas alternada com a injeção de água nas últimas duas camadas,
+ com razão 1:1,
+ após 10 anos:
+ (a) 1ª camada;
+ (b) 2ª camada;
+ (c) 3ª camada.
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:DistribuicaoCO2Case3_3-PORCAMADA"
@@ -4025,21 +5014,63 @@ name "fig:DistribuicaoCO2Case3_3-PORCAMADA"
 \end_layout
 
 \begin_layout Standard
+Analisando o cenário 3(a),
+ por mais que a água e o 
+\color black
+CO₂ estejam sendo injetados em todas as camadas,
+ a densidade mais alta da água e a densidade do gás mais baixa com relação ao óleo provoca o movimento descendente da água para as camadas mais baixas,
+ promovendo maior varredura do óleo nas camadas 2 e 3 do que em 1,
+ e movimento ascendente do gás para as camadas superiores,
+ gerando maior acumulação de gás carbônico nas duas primeiras camadas.
+ No caso do gás,
+ ao ascender encontra a água que descende,
+ causando maior acúmulo na camada intermediária.
+\end_layout
+
+\begin_layout Standard
+O caso 3 (b) apresentou o mesmo comportamento esperado pelos fluidos:
+ a água varreu mais o óleo nas camadas mais baixas e o gás ocupou maior área nas camadas superiores.
+ A injeção de gás nas últimas duas camadas e água nas duas primeiras,
+ caso mais eficiente 
+\color black
+para reduzir a produção de CO₂ e ao mesmo tempo alcançar a máxima produção de petróleo de acordo com 
+\color inherit
+Agarwal 
+\shape italic
+et al.
+
+\shape default
+ (2017),
+ não apresentou grande diferença visualmente em comparação com o 3 (a),
+ então essa afirmação apenas será avaliada na análise dos dados gerados pelos gráficos.
+\end_layout
+
+\begin_layout Standard
+Comparando o cenário 3 (c) com os anteriores,
+ as diferentes completações também não provocaram alterações significativas com relação à distribuição da saturação de óleo nas camadas,
+ e quanto ao 
+\color black
+CO₂,
+ observou-se apenas uma ocupação um pouco maior de gás 
+\color inherit
+na segunda e terceira camadas do que nos casos anteriores.
+\end_layout
+
+\begin_layout Standard
+
+\color orange
 Notou-se que a varredura do óleo foi mais eficiente com a injeção do gás nas camadas inferiores e da água nas superiores,
  cenário 3 (b).
  Isso ocorre pois o gás,
  por ser menos denso,
  tende a ocupar as regiões superiores,
  enquanto a água se concentra nas zonas inferiores e o óleo permanece em posição intermediária.
- A eficiência desta configuração foi comprovada por 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Agarwal_et_al_2017"
-literal "false"
+ A eficiência desta configuração foi comprovada por Agarwal 
+\shape italic
+et al.
 
-\end_inset
-
-.
+\shape default
+ (2017).
 \end_layout
 
 \begin_layout Standard

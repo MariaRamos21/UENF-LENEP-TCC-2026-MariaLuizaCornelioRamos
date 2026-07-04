@@ -166,9 +166,7 @@ ref{CasoBaseDATA}
 
 ,
  a partir do qual foram gerados os demais cenários mediante ajustes específicos.
- O arquivo .INC responsável pelo controle da completação das injeções dos casos contínuos,
- contendo apenas um fluido,
- ao longo de um ano está detalhado em 
+ O arquivo .INC responsável pelo controle da completação das injeções dos casos contínuos e do caso simultâneo ao longo de um ano está detalhado em 
 \begin_inset ERT
 status open
 
@@ -181,8 +179,11 @@ ref{CasoBaseINC}
 
 \end_inset
 
-,
- e o .INC dos casos de WAG está descrito em 
+.
+ Os documentos .INC referente aos casos de WAG 1:1,
+ 2:1 e 1:2,
+ respectivamente,
+ estão descritos em 
 \begin_inset ERT
 status open
 
@@ -190,7 +191,34 @@ status open
 
 
 \backslash
-ref{CasoWAGINC}
+ref{CasoWAG11INC}
+\end_layout
+
+\end_inset
+
+,
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+ref{CasoWAG21INC}
+\end_layout
+
+\end_inset
+
+ e 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+ref{CasoWAG12INC}
 \end_layout
 
 \end_inset
@@ -372,12 +400,12 @@ footnotesize
 \backslash
 tt} 
 \backslash
-lstinputlisting[ caption={Arquivo .INC responsável pelo controle da completação das injeções dos casos contínuos ao longo de um ano.},
+lstinputlisting[ caption={Arquivo .INC responsável pelo controle do tempo das injeções dos casos contínuos e simultâneo ao longo de um ano.},
  label={CasoBaseINC},extendedchars=true,breaklines=true,basicstyle=
 \backslash
 footnotesize
 \backslash
-tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE0_ONEYEAR.INC}
+tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASES_1_2_6_ONEYEAR.INC}
 \end_layout
 
 \end_inset
@@ -399,8 +427,62 @@ footnotesize
 \backslash
 tt} 
 \backslash
-lstinputlisting[ caption={Arquivo .INC responsável pelo controle da completação das injeções WAG ao longo de um ano.},
- label={CasoWAGINC},extendedchars=true,breaklines=true,basicstyle=
+lstinputlisting[ caption={Arquivo .INC responsável pelo controle do tempo das injeções WAG 1:1 ao longo de um ano.},
+ label={CasoWAG11INC},extendedchars=true,breaklines=true,basicstyle=
+\backslash
+footnotesize
+\backslash
+tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE1_ONEYEAR.INC}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lstset{language=,
+ extendedchars=true,
+ breaklines=true,
+ basicstyle=
+\backslash
+footnotesize
+\backslash
+tt} 
+\backslash
+lstinputlisting[ caption={Arquivo .INC responsável pelo controle do tempo das injeções WAG 2:1 ao longo de um ano.},
+ label={CasoWAG21INC},extendedchars=true,breaklines=true,basicstyle=
+\backslash
+footnotesize
+\backslash
+tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE1_ONEYEAR.INC}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lstset{language=,
+ extendedchars=true,
+ breaklines=true,
+ basicstyle=
+\backslash
+footnotesize
+\backslash
+tt} 
+\backslash
+lstinputlisting[ caption={Arquivo .INC responsável pelo controle do tempo das injeções WAG 1:2 ao longo de um ano.},
+ label={CasoWAG12INC},extendedchars=true,breaklines=true,basicstyle=
 \backslash
 footnotesize
 \backslash

@@ -5430,7 +5430,7 @@ nolink "false"
 \color black
 \begin_inset Formula 
 \begin{equation}
-\text{Eficiência da produção de óleo}=\frac{\text{Volume total de petróleo recuperado}}{\text{\ensuremath{\text{Volume total de CO₂ injetado}}}}\label{eq:EficienciaDeProducao-1}
+\text{Eficiência da produção de óleo}=\frac{\text{Volume total de petróleo recuperado}}{\text{\ensuremath{\text{Volume total de fluido injetado}}}}\label{eq:EficienciaDeProducao-1}
 \end{equation}
 
 \end_inset

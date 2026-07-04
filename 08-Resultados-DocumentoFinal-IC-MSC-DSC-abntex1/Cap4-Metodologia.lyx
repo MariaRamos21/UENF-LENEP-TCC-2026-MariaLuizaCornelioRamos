@@ -913,7 +913,7 @@ status open
 \begin_inset Graphics
 	filename Figuras/Metodologia/GRID.png
 	lyxscale 50
-	scale 70
+	scale 95
 
 \end_inset
 
@@ -1012,7 +1012,47 @@ mD
 \nospellcheck default
 .
  No modelo,
- a porosidade e a permeabilidade
+ a porosidade (
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+
+\begin_inset Formula $\phi$
+\end_inset
+
+)
+\family default
+\series default
+\shape default
+\size default
+\emph default
+\nospellcheck default
+\bar default
+\strikeout default
+\xout default
+\uuline default
+\uwave default
+\noun default
+\color inherit
+ e a permeabilidade (permeabilidade horizontal 
+\begin_inset Formula $k_{h}$
+\end_inset
+
+ e permeabilidade vertical 
+\begin_inset Formula $k_{v}$
+\end_inset
+
+)
 \color black
  foram escolhidas de forma decrescente da camada do topo para a da base,
  representados na Figuras 
@@ -1049,8 +1089,6 @@ literal "false"
 
 \end_inset
 
-
-\color inherit
 .
 \end_layout
 
@@ -1125,11 +1163,10 @@ Espessura (ft)
 \begin_inset Text
 
 \begin_layout Plain Layout
-Permeabilidade
-\end_layout
+\begin_inset Formula $k_{h}$
+\end_inset
 
-\begin_layout Plain Layout
-horizontal (
+ (
 \nospellcheck on
 mD
 \nospellcheck default
@@ -1142,11 +1179,10 @@ mD
 \begin_inset Text
 
 \begin_layout Plain Layout
-Permeabilidade
-\end_layout
+\begin_inset Formula $k_{v}$
+\end_inset
 
-\begin_layout Plain Layout
-vertical (
+ (
 \nospellcheck on
 mD
 \nospellcheck default
@@ -1159,7 +1195,24 @@ mD
 \begin_inset Text
 
 \begin_layout Plain Layout
-Porosidade
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+\begin_inset Formula $\phi$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -1404,7 +1457,7 @@ status open
 \begin_inset Graphics
 	filename Figuras/Metodologia/kMalha.png
 	lyxscale 50
-	scale 70
+	scale 60
 
 \end_inset
 
@@ -1493,7 +1546,7 @@ Curvas de permeabilidade relativa entre gás e óleo (KRG e KROG) em função da
 \begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/Metodologia/KRG_KROG.png
-	width 40text%
+	width 55text%
 	rotateOrigin center
 
 \end_inset
@@ -1528,7 +1581,7 @@ Curvas de permeabilidade relativa entre água e óleo (KRW e KROW) em função d
 \begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/Metodologia/KRW_KROW.png
-	width 40text%
+	width 55text%
 	rotateOrigin center
 
 \end_inset
@@ -8225,7 +8278,11 @@ Pressão
 \begin_inset Text
 
 \begin_layout Plain Layout
-Fator volume de formação do óleo
+Fator volume
+\end_layout
+
+\begin_layout Plain Layout
+de formação do óleo
 \end_layout
 
 \end_inset
@@ -10113,7 +10170,11 @@ Pressão
 \begin_inset Text
 
 \begin_layout Plain Layout
-Fator volume de formação do solvente
+Fator volume
+\end_layout
+
+\begin_layout Plain Layout
+de formação do solvente
 \end_layout
 
 \end_inset
@@ -11592,10 +11653,6 @@ name "tab:PropFisicas-1"
 \end_inset
 
 
-\color orange
-EXEMPLO EM 
-\nospellcheck on
-ARGAWAL
 \end_layout
 
 \end_inset
@@ -11616,7 +11673,7 @@ ARGAWAL
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+Propriedade
 \end_layout
 
 \end_inset
@@ -11732,6 +11789,8 @@ Pressão inicial a 16532,80ft
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 6500 
 \nospellcheck on
 psia
@@ -11821,6 +11880,10 @@ OOIP
 
 \begin_layout Plain Layout
 
+\color black
+82878434
+\color inherit
+ STB
 \end_layout
 
 \end_inset
@@ -12034,7 +12097,7 @@ SOLUTION
 Todd-Longstaff
 \nospellcheck default
 ,
- a pressão do reservatório foi mantida acima da pressão mínima de miscibilidade a fim de garantir a miscibilidade por múltiplos contatos entre o solvente e o óleo,
+ a pressão do reservatório foi mantida inicialmente acima da pressão mínima de miscibilidade a fim de garantir a miscibilidade por múltiplos contatos entre o solvente e o óleo,
  e manter o deslocamento contínuo e quase completo.
 \end_layout
 
@@ -12045,7 +12108,7 @@ Conforme discutido na revisão bibliográfica,
  extrair com maior eficiência os constituintes do petróleo e reduzir a viscosidade do óleo.
 
 \color black
- O CO₂ torna-se supercrítico em temperaturas acima de 31,1 °C e pressões de aproximadamente 1069,86 psi nas condições estabelecidas do reservatório,
+ O CO₂ torna-se supercrítico em temperaturas acima de 87,98 °F e pressões de aproximadamente 1069,86 psi nas condições estabelecidas do reservatório,
  então esta condição foi garantida
 \begin_inset CommandInset citation
 LatexCommand cite
@@ -12080,7 +12143,87 @@ PRT
  processo ilustrado em 
 \begin_inset CommandInset ref
 LatexCommand ref
-reference "fig:GRID-1-1"
+reference "fig:PRT"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Metodologia/PRT.png
+	lyxscale 50
+	scale 60
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Visualização do OOIP no arquivo .PRT.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:PRT"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+O 
+\nospellcheck on
+HCPV
+\nospellcheck default
+ é dado pelo simulador através da visualização do arquivo com extensão 
+\nospellcheck on
+EGRID
+\nospellcheck default
+ no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+,
+ ao clicar na visualização das propriedades estáticas em cada bloco e em 
+\nospellcheck on
+PORV
+\nospellcheck default
+,
+ conforme 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:PORV"
 plural "false"
 caps "false"
 noprefix "false"
@@ -12102,9 +12245,9 @@ status open
 \begin_layout Plain Layout
 \align center
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Metodologia/PORV.png
 	lyxscale 50
-	scale 70
+	scale 60
 
 \end_inset
 
@@ -12123,7 +12266,7 @@ ResInsight
  
 \begin_inset CommandInset label
 LatexCommand label
-name "fig:GRID-1-1"
+name "fig:PORV"
 
 \end_inset
 
@@ -12134,6 +12277,48 @@ name "fig:GRID-1-1"
 
 
 \end_layout
+
+\end_inset
+
+Este é o parâmetro do volume poroso de cada bloco em unidades de barris de reservatório.
+ Como cada camada é composta de 400 blocos e apresenta um valor de 
+\nospellcheck on
+PORV
+\nospellcheck default
+ diferente em cada camada,
+ a soma de todos os volumes porosos com a exclusão da água inicial,
+
+\color black
+ 
+\begin_inset Formula $S_{wi}=0,27$
+\end_inset
+
+,
+
+\color inherit
+ representa o 
+\nospellcheck on
+OOIP
+\nospellcheck default
+,
+ como representado por
+\color black
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:PORV"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\begin_inset Formula 
+\begin{equation}
+{\color{black}{\color{black}{\color{orange}{\color{black}{\color{black}{\color{orange}{\color{black}{\color{black}{\color{darkgray}{\color{orange}{\color{black}OOIP=[(400\cdot226433)+(400\cdot150955)+(400\cdot100637)]\cdot(1-0,27)=139.583.300rb}}}}}}}}}}}\label{eq:PORV}
+\end{equation}
 
 \end_inset
 
@@ -12141,6 +12326,118 @@ name "fig:GRID-1-1"
 \end_layout
 
 \begin_layout Standard
+
+\color black
+A 
+\begin_inset Formula $S_{wi}$
+\end_inset
+
+ foi consultada no ResInsight,
+ conforme Figura 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Swi"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ através de SWAT das propriedades dinâmicas.
+ Já a 
+\color black
+saturação de óleo inicial,
+ 
+\begin_inset Formula $S_{oi}$
+\end_inset
+
+,
+ foi calculada por 
+\begin_inset Formula $S_{oi}=(1-S_{wi})=0,73$
+\end_inset
+
+,
+ por no instante inicial haver apenas óleo e água irredutível.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Metodologia/Swi.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Visualização d
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+a saturação de água inicial
+\family default
+\series default
+\shape default
+\size default
+\emph default
+\nospellcheck default
+\bar default
+\strikeout default
+\xout default
+\uuline default
+\uwave default
+\noun default
+\color inherit
+ no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Swi"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
 
 \color black
 A seção 
@@ -12155,9 +12452,9 @@ nograma de execução.
 \color black
 o convencional de cinco pontos
 \color inherit
- pela sua ampla difusão em operações de recuperação secundária pela eficiência e simplicidade de aplicação
+ pela sua ampla difusão em operações de recuperação secundária pela eficiência e simplicidade de 
 \color black
-,
+utilização,
  além de sua elevada aplicação em processos de 
 \color inherit
 CO₂
@@ -12245,7 +12542,7 @@ status open
 \begin_inset Graphics
 	filename Figuras/5spotpadrao.png
 	lyxscale 50
-	scale 70
+	scale 50
 
 \end_inset
 
@@ -12338,7 +12635,7 @@ status open
 \begin_layout Plain Layout
 \align center
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Metodologia/5spotSimulador.png
 	lyxscale 50
 	scale 70
 
@@ -12451,11 +12748,6 @@ nolink "false"
 \end_inset
 
 .
-\end_layout
-
-\begin_layout Standard
-
-\color black
 \begin_inset Formula 
 \begin{equation}
 V_{res}[rb]=q_{res}[\frac{\text{rb}}{\text{d}}]\cdot t[d]\label{eq:Vres}
@@ -12485,352 +12777,111 @@ BHP
 ),
  definida como
 \color black
- 150% da pressão inicial.
+ cerca de 140% da pressão inicial.
  Dessa forma,
  o simulador busca manter a vazão-alvo de injeção,
  mas limita a operação caso a pressão de fundo ultrapasse o valor estipulado,
- evitando cenários não realistas de sobrepressão e assegurando que o critério de injeção.
+ evitando cenários não realistas de sobrepressão e assegurando o critério de injeção.
+
+\color inherit
+ Assim,
+ uma mesma vazão de fluidos foi mantida pelo mesmo período em todos os casos,
+ e para diferenciá-los,
+ o arquivo .INC foi modificado a fim de controlar o tempo injeção de cada fluido.
 \end_layout
 
 \begin_layout Standard
-O volume injetado no tempo
+A vazão de injeção aplicada no tempo
 \color black
  
 \begin_inset Formula $t$
 \end_inset
 
- foi definido a partir de uma fração 
-\begin_inset Formula $f$
-\end_inset
-
- do 
-\nospellcheck on
+ 
 \color inherit
-HCPV
-\nospellcheck default
-,
- seguindo a fór
-\color black
-mula 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "eq:vazaoSimulacao"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-
-\color black
-\begin_inset Formula 
-\begin{equation}
-q_{res}=\frac{fHCPV}{t}\label{eq:vazaoSimulacao}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-O 
-\nospellcheck on
-HCPV
-\nospellcheck default
- é dado pelo simulador através da visualização do arquivo com extensão 
-\nospellcheck on
-EGRID
-\nospellcheck default
- no 
-\nospellcheck on
-ResInsight
-\nospellcheck default
-,
- ao clicar na visualização das propriedades estáticas em cada bloco e em 
-\nospellcheck on
-PORV
-\nospellcheck default
-,
- conforme 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "fig:GRID-1"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-\begin_inset Float figure
-placement document
-alignment document
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\align center
-\begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-Visualização do volume poroso de cada bloco no 
-\nospellcheck on
-ResInsight
-\nospellcheck default
-.
- 
-\begin_inset CommandInset label
-LatexCommand label
-name "fig:GRID-1"
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Este é o parâmetro do volume poroso de cada bloco em unidades de barris de reservatório.
- Como cada camada é composta de 400 blocos e apresenta um valor de 
-\nospellcheck on
-PORV
-\nospellcheck default
- por bloco,
- a soma de todos os volumes porosos com a exclusão da água inicial,
-
-\color black
- 
-\begin_inset Formula $S_{w}=0,27$
-\end_inset
-
-,
-
-\color inherit
- representa o 
-\nospellcheck on
-OOIP
-\nospellcheck default
-,
- como representado por
-\color black
- 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "eq:PORV"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-.
-\begin_inset Formula 
-\begin{equation}
-{\color{black}{\color{black}{\color{orange}{\color{black}{\color{black}{\color{darkgray}OOIP=[(400\cdot226433)+(400\cdot150955)+(400\cdot100637)]\cdot(1-0,27)=139.583.300rb}}}}}}\label{eq:PORV}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color black
-Já a fração 
-\begin_inset Formula $f$
-\end_inset
-
- pode ser prevista para reservatórios homogêneos através da Figura 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "fig:caudle"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-.
- Ele per
-\color inherit
-mite avaliar como a razão de mobilidades influencia a eficiência de varrido,
- indicando o ponto em que o fluido deslocante atinge o poço produtor e ocorre a irrupção de água.
-\color black
-
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Rosa_1953"
-literal "false"
-
-\end_inset
-
-
-\color inherit
- Para o cálculo da razão de mobilidades (
-\color black
-
-\begin_inset Formula $M$
-\end_inset
-
-
-\color inherit
-),
- equação 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "eq:RazãoMobilidade"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-,
- foram utilizadas a viscosidade do fluido deslocante de 
-\color black
-
-\begin_inset Formula $\mu_{w}=0,39202cp$
-\end_inset
-
- proveniente da tabela 
-\nospellcheck on
-PVTW
-\nospellcheck default
-,
- a viscosidade do fluido deslocado na pressão inicial coletada na tabela 
-\nospellcheck on
-PVTO
-\nospellcheck default
-,
- 
-\begin_inset Formula $\mu_{o}=0,5503cp$
-\end_inset
-
-,
- e as maiores permeabilidades relativas da tabela do óleo e da água,
- 
-\begin_inset Formula $k_{ro}=0,377md$
-\end_inset
-
- e 
-\begin_inset Formula $k_{rw}=0,37md$
-\end_inset
-
-.
-
-\color inherit
- Dessa forma,
- 
-\color black
-
-\begin_inset Formula $M=1,43$
-\end_inset
-
-
-\color inherit
-,
- chegando então a um valor aproximado de
-\color black
- 
-\begin_inset Formula $𝑉_{i}/𝑉_{DL}=0,475$
-\end_inset
-
-.
- Isso significa que,
- quando a água injetada atinge cerca de 47,5% do volume deslocável,
- começa a ser produzida no poço produtor.
- Para evitar que a irrupção aconteça durante os 10 anos de simulação,
- foi injetada uma fração ligeiramente menor,
- de 0,4.
- Como nosso reservatório não é homogêneo,
- para que a irrupção não aconteça antes do tempo estipulado,
- o valor utilizado para esta fração foi de 0,2093087.
- 
-\end_layout
-
-\begin_layout Standard
-\begin_inset Float figure
-placement document
-alignment document
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\align center
-\begin_inset Graphics
-	filename Figuras/caudle.jpg
-	lyxscale 50
-	scale 70
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-Eficiência de varrido horizontal para um modelo 
+foi definida através de diversas simulações do caso base e do caso 1 com variação da vazão,
+ a fim de acompanhar a chegada da água e do solvente no poço produtor através dos gráficos do corte de água e do GOR gerados pelo simulador.
+ Como após a irrupção dos fluidos o que foi injetado pode ser produzido,
+ para melhor acompanhamento do armazenamento este fator foi considerado.
+ Assim,
+ buscou-se uma vazão de injeção que promovesse a irrupção durante o período simulado mas após,
+ pelo menos,
+ metade do tempo de simulação,
+ evitando 
 \shape italic
 \nospellcheck on
-five-spot
+breakthrough
 \shape default
 \nospellcheck default
- em função da razão de mobilidades
-\color black
-.
- Fonte:
- 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Rosa_1953"
-literal "false"
+ precoce.
+\end_layout
+
+\begin_layout Standard
+Para analisar o tempo de irrupção da água foi analisado o gráfico de corte de água pelo tempo,
+ onde o ponto de início do aumento do corte de água representa o período em que a água chegou ao poço produtor.
+ No exemplo da Figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:WCUT"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ a irrupção ocorreu no final de 2028.
+ O mesmo ocorre nos casos contendo gás,
+ conforme exemplo contido na Figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:RGO"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ em que o gás chegou ao poço produtor em 2034.
+ Após os testes,
+ a vazão de injeção escolhida foi de 15.000 rb/d.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/WCUT.jpeg
+	lyxscale 50
+	scale 70
 
 \end_inset
 
 
-\color inherit
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráfico do corte de água pelo tempo na janela de visualização de gráficos no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
  
 \begin_inset CommandInset label
 LatexCommand label
-name "fig:caudle"
+name "fig:WCUT"
 
 \end_inset
 
@@ -12844,14 +12895,73 @@ name "fig:caudle"
 
 \end_inset
 
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Metodologia/RGO.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráfico da razão 
+\nospellcheck on
+gás-óleo
+\nospellcheck default
+ pelo tempo na janela de visualização de gráficos no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:RGO"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
 
 \color black
-O controle do poço produtor será por controle por pressão de fundo.
- Como iremos comparar cenários mantendo a injeção constante,
+Com relação ao controle do poço produtor,
+ foi o definido o parâmetro de pressão de fundo.
+ Como serão comparados cenários mantendo a injeção constante,
  controlar o poço desta forma,
  em vez de impor uma vazão fixa no produtor,
- permite que a produção responda às condições do reservatório,
- sendo uma consequência física do escoamento,
+ permite que a produção responda às condições do reservatório.
+ Assim,
+ a produção é uma consequência física do escoamento,
  da mobilidade,
  da pressão e da heterogeneidade,
  o que é especialmente relevante em CO₂ contínuo e 
@@ -12869,6 +12979,13 @@ breakthrough
 \nospellcheck default
  de gás,
  corte de água e capacidade de armazenamento variam bastante entre os casos.
+ O valor escolhido foi um valor abaixo da pressão inicial
+\color inherit
+,
+ de modo a garantir diferencial suficiente para a produção,
+ mas sem comprometer a integridade do sistema ou induzir fraturamento prematuro.
+
+\color black
  Essa leitura é compatível com a literatura de simulação e com a própria lógica de controle de poços em simuladores.
 \end_layout
 
@@ -12943,7 +13060,7 @@ A fração de gás carbônico contido no solvente injetado foi representada atra
 WSOLVENT
 \nospellcheck default
 ,
- estipulado como um para o poço 
+ estipulado como 1 para o poço 
 \nospellcheck on
 INJ-S
 \nospellcheck default
@@ -13034,36 +13151,11 @@ Injeção simultânea de água e gás
 \begin_layout Standard
 Com o arquivo base criado,
  modificações foram feitas para representar cada caso.
- Para o cenário 1,
- o poço 
-\nospellcheck on
-INJ-S
-\nospellcheck default
- foi fechado e a vazão de injeção foi calculada a fim de injetar 
-\color orange
-X
-\color inherit
+ As simulações dos cenários 1,
+ 2 e 6 apresentaram o mesmo arquivo .INC para controle do tempo de injeção durante cada ano,
  
-\nospellcheck on
-HCPV
-\nospellcheck default
- de água em 10 anos,
- conforme 
 \color black
-
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "eq:vazaoSimulacao-1"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
- e arquivo .INC,
- detalhado no Apêndice A,
- 
+detalhado no Apêndice 
 \color inherit
 
 \begin_inset ERT
@@ -13078,43 +13170,20 @@ ref{CasoBaseINC}
 
 \end_inset
 
-
-\color black
 .
-
-\color inherit
- No caso 2,
- 
+ Na injeção contínua de água o poço 
 \nospellcheck on
-INJ-W
+INJ-S
 \nospellcheck default
- foi fechado e 
-\nospellcheck on
-INJ-W
-\nospellcheck default
- foi aberto,
- e a vazão se deu pelo mesmo cálculo anterior a fim de manter o mesmo volume poroso de fluido injetado.
-\end_layout
-
-\begin_layout Standard
-
-\color black
-\begin_inset Formula 
-\begin{equation}
-q=\frac{X\cdot HCPV}{t}=\frac{0,2093087\cdot139583300}{3652}=8000[rb/d]\label{eq:vazaoSimulacao-1}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Já no caso 3,
- como 2 fluidos serão injetados alternadamente,
- com tempo de alternância escolhido de 3 meses entre cada fluido,
- a abertura dos poços foi reprogramada no arquivo .INC,
- também detalhado no Apêndice A,
+ permaneceu fechado e o INJ-W aberto,
+ e na injeção contínua de solvente o contrário foi estipulado,
+ ambos os casos com vazão de injeção de 15.000 rb/d.
+ Já no caso contínuo,
+ os dois poços foram abertos,
+ mas com vazão de injeção de 7.500 rb/d cada fluido com o objetivo de manter a vazão total de fluidos de 15.000 rb/d.
+ A representação alternada das frações de água e CO₂ nos casos 3,
+ 4 e 5 foi representada através de diferentes tempos de injeção intercalados a uma mesma vazão de 15.000 rb/d cada fluido,
+ a partir dos arquivos .INC,
  
 \begin_inset ERT
 status open
@@ -13123,14 +13192,45 @@ status open
 
 
 \backslash
-ref{CasoWAGINC}
+ref{CasoWAG11INC}
 \end_layout
 
 \end_inset
 
-.
- No momento inicial,
+,
  
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+ref{CasoWAG21INC}
+\end_layout
+
+\end_inset
+
+ e 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+ref{CasoWAG12INC}
+\end_layout
+
+\end_inset
+
+,
+ na ordem citada.
+\end_layout
+
+\begin_layout Standard
+No cenário de razão 1:1,
+ no momento inicial 
 \nospellcheck on
 INJ-S
 \nospellcheck default
@@ -13154,75 +13254,17 @@ INJ-S
 \nospellcheck on
 INC
 \nospellcheck default
- foi chamada 10 vezes no arquivo .DATA para que a simulação durasse 10 anos.
- Para a vazão,
- a soma do volume de água injetada com o volume de solvente injetado deve ser equivalente ao volume poroso total no 10 anos.
- Assim,
- para o 
-\nospellcheck on
-WAG
-\nospellcheck default
- 1:1,
- as vazões de cada fluido são dadas por 
-\color black
-
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "eq:vazaoSimulacao-2"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
- e 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "eq:vazaoSimulacao-3"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-.
+ foi chamado 10 vezes no arquivo .DATA para que a simulação durasse 10 anos.
 \end_layout
 
 \begin_layout Standard
+Agarwal 
+\shape italic
+et al.
 
+\shape default
+ (2017)
 \color black
-\begin_inset Formula 
-\begin{equation}
-q_{W}=\frac{X}{2}\frac{HCPV}{t}=\frac{0,104654\cdot139583300}{3652}=4000[rb/d]\label{eq:vazaoSimulacao-2}
-\end{equation}
-
-\end_inset
-
-
-\color orange
-
-\begin_inset Formula 
-\begin{equation}
-{\color{black}q_{W}=\frac{X}{2}\frac{HCPV}{t}=\frac{0,104654\cdot139583300}{3652}=4000[rb/d]}\label{eq:vazaoSimulacao-3}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\color black
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Agarwal_et_al_2017"
-literal "false"
-
-\end_inset
-
  comprovaram que para reduzir a produção de CO₂ e ao mesmo tempo alcançar a máxima produção de petróleo,
  a injeção de CO₂ no reservatório deve ocorrer na camada mais baixa e a produção de petróleo acontecendo nos cantos externos em todas as três camadas.
  A completação dos poços foi variada para confirmar este estudo e estudar os efeitos da gravidade.
@@ -13277,14 +13319,72 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Completação do poço injetor de água nas três camadas.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	filename Figuras/Metodologia/CompletacaoInj3a.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Completação do poço injetor de solvente nas três camadas.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Metodologia/CompletacaoInj3aS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -13295,7 +13395,7 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Completação dos poço injetores nas três camadas.
+Completação do poço injetor de a) água e b) solvente nas três camadas.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -13322,14 +13422,74 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Completação do poço injetor de água nas duas primeiras camadas.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	filename Figuras/Metodologia/CompletacaoInj3bAGUA.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Completação do poço injetor de solvente nas duas últimas camadas
+\color black
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Metodologia/CompletacaoInj3bS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -13340,7 +13500,7 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Completação do poço injetor de água nas duas primeiras camadas e nas duas últimas do injetor de solvente.
+Completação do poço injetor de a) água nas duas primeiras camadas e b) solvente nas duas últimas camadas.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -13367,14 +13527,74 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Completação do poço injetor de água nas duas últimas camadas.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
-	lyxscale 50
-	scale 70
+	filename Figuras/Metodologia/CompletacaoInj3cAGUA.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Completação do poço injetor de solvente nas duas primeiras camadas
+\color black
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Metodologia/CompletacaoInj3cS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -13385,7 +13605,7 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Completação do poços injetor de solvente nas duas primeiras camadas e nas duas últimas do injetor de água.
+Completação do poço injetor de a) água nas duas últimas camadas e b) solvente nas duas primeiras camadas.
  
 \begin_inset CommandInset label
 LatexCommand label
@@ -13407,165 +13627,10 @@ name "fig:CompletacaoInj3c"
 \end_layout
 
 \begin_layout Standard
-O caso 4 consistiu na 
-\nospellcheck on
-WAG
-\nospellcheck default
-,
- mas com variação da razão de injeção entre os fluidos com o intuito de determinar a razão e o efeito de deslocamento de óleo mais eficiente.
- Todas as camadas foram completadas para os poços injetores e o poço produtor.
- O padrão 2:1 corresponde à injeção de duas partes de água para cada parte de gás,
- intensificando o varrido por água e reduzindo o efeito miscível do gás.
- Então,
- mantendo o mesmo volume injetado ao final dos 10 anos,
- as vazões são dadas por 
-\color black
-
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "eq:vazaoSimulacao-4"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
- e 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "eq:vazaoSimulacao-5"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-\begin_inset Formula 
-\begin{equation}
-q_{W}=\frac{2X}{3}\frac{HCPV}{t}\label{eq:vazaoSimulacao-4}
-\end{equation}
-
-\end_inset
-
-
-\begin_inset Formula 
-\begin{equation}
-q_{S}=\frac{X}{3}\frac{HCPV}{t}\label{eq:vazaoSimulacao-5}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-O caso 5 foi equivalente ao caso 4,
- porém com vazões alternadas por o padrão 1:2 representar a injeção de duas partes de gás para cada parte de água,
- obtendo-se 
-\color black
-
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "eq:vazaoSimulacao-6"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
- e 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "eq:vazaoSimulacao-7"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-.
-\color orange
-
-\begin_inset Formula 
-\begin{equation}
-q_{W}=\frac{X}{3}\frac{HCPV}{t}\label{eq:vazaoSimulacao-6}
-\end{equation}
-
-\end_inset
-
-
-\begin_inset Formula 
-\begin{equation}
-q_{S}=\frac{2X}{3}\frac{HCPV}{t}\label{eq:vazaoSimulacao-7}
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Por último,
- o cenário 6 realizou a simulação da injeção simultânea de água e solvente,
- onde os poços injetores foram colocados um sob o outro com operação contínua durante os 10 anos.
- Logo,
- as vazões fora,
- de 
-\color black
-
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "eq:vazaoSimulacao-8"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
- e 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "eq:vazaoSimulacao-9"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-\begin_inset Formula 
-\begin{equation}
-q_{W}=\frac{X}{2}\frac{HCPV}{t}\label{eq:vazaoSimulacao-8}
-\end{equation}
-
-\end_inset
-
-
-\begin_inset Formula 
-\begin{equation}
-q_{S}=\frac{X}{2}\frac{HCPV}{t}\label{eq:vazaoSimulacao-9}
-\end{equation}
-
-\end_inset
-
-
+Para a razão 2:1,
+ a alternância ocorreu em ciclos de dois meses de injeção de água para um mês de injeção de solvente,
+ e na razão 1:2,
+ em ciclos de um mês de água para dois meses de solvente.
 \end_layout
 
 \begin_layout Section
@@ -13597,8 +13662,8 @@ Para a análise do método de injeção será considerada a avaliação da efici
  que indica a fração de óleo efetivamente produzida em relação ao volume originalmente presente no reservatório através do método utilizado;
  a quantidade de CO₂ armazenado,
  representando o potencial de sequestro de carbono associado ao processo de injeção;
- e a eficiência do CO₂ injetado,
- que avalia o aproveitamento do gás introduzido no sistema em termos de contribuição para a recuperação de óleo.
+ e a eficiência do fluido injetado,
+ que avalia o aproveitamento do fluido introduzido no sistema em termos de contribuição para a recuperação de óleo.
 \end_layout
 
 \begin_layout Standard
@@ -13612,13 +13677,13 @@ EGRID
 ResInsight
 \nospellcheck default
 .
- Ao permitir o avanço do modelo ao longo dos intervalos de tempo definidos com visualização da propriedade dinâmica da saturação do óleo 
+ Ao permitir o avanço do modelo ao longo dos intervalos de tempo definidos com visualização das propriedades dinâmicas da saturação do óleo 
 \nospellcheck on
 SOIL
 \nospellcheck default
-,
+ e saturação de solvente SSOLVENT,
  foi possível acompanhar a evolução do comportamento do poço produtor,
- observar a resposta da malha de injeção e analisar a dinâmica do fluido deslocado no reservatório em razão da injeção dos fluidos.
+ observar a resposta da malha de injeção e analisar a dinâmica dos fluidos deslocante e deslocado no reservatório em razão da injeção dos fluidos.
  Um exemplo de visualização é apresentada na Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -13679,6 +13744,77 @@ name "fig:SimulaçãoRodando"
 
 \end_inset
 
+
+\end_layout
+
+\begin_layout Standard
+Para análise dos casos 3 (a),
+ 3 (b) e 3 (c),
+ a visualização das camadas de forma separada foi projetada ao final de cada simulação para melhor análise do fenômeno de segregação gravitacional,
+ conforme exemplo na Figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:SimulaçãoRodandoPorCamada"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Metodologia/SimulaçãoRodandoPorCamada.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Exemplo de visualização por camada ao final da simulação no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:SimulaçãoRodandoPorCamada"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
 A 
 \shape italic
 \nospellcheck on
@@ -13723,14 +13859,158 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Tela inicial da 
+\emph on
+Plot Window
+\emph default
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/PlotWindow.png
-	lyxscale 50
-	scale 70
+	filename Figuras/Metodologia/PlotWindowA.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Editor de gráfico na 
+\emph on
+Plot Window
+\emph default
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Metodologia/PlotWindowB.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Visualização dos dados dos gráficos na 
+\emph on
+Plot Window
+\emph default
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Metodologia/PlotWindowC.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Criação de expressões matemáticas 
+\nospellcheck on
+personalizadas
+\nospellcheck default
+ na 
+\emph on
+Plot Window
+\emph default
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Metodologia/PlotWindowD.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
 
 \end_inset
 
@@ -13745,159 +14025,12 @@ Janela de visualização de gráficos no
 \nospellcheck on
 ResInsight
 \nospellcheck default
-.
+:
+ a) Tela inicial b) Edição de gráfico c) Visualização dos dados d) Criação de expressões matemáticas.
  
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:PlotWindow"
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-Para analisar o tempo de irrupção da água foi analisado através do gráfico de corte de água pelo tempo,
- onde o ponto de início do aumento do corte de água representa o período em que a água chegou ao poço produtor.
- No exemplo da Figura 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "fig:WCUT"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-,
- a irrupção ocorreu no final de 2028.
- Como o objetivo deste trabalho era analisar antes da irrupção,
- a quantidade de água injetada,
- estipulada pela vazão de injeção,
- foi ajustada em todos os casos para que o 
-\shape italic
-\nospellcheck on
-breakthrough
-\shape default
-\nospellcheck default
- não ocorresse antes do tempo final da simulação.
- Já para os casos contendo gás,
- a razão 
-\nospellcheck on
-gás-óleo
-\nospellcheck default
- foi acompanhada através do gráfico da 
-\nospellcheck on
-GOR
-\nospellcheck default
- pelo tempo,
- conforme em 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "fig:RGO"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-\begin_inset Float figure
-placement document
-alignment document
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\align center
-\begin_inset Graphics
-	filename Figuras/WCUT.jpeg
-	lyxscale 50
-	scale 70
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-Gráfico do corte de água pelo tempo na janela de visualização de gráficos no 
-\nospellcheck on
-ResInsight
-\nospellcheck default
-.
- 
-\begin_inset CommandInset label
-LatexCommand label
-name "fig:WCUT"
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset Float figure
-placement document
-alignment document
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\align center
-\begin_inset Graphics
-	filename Figuras/RGO.png
-	lyxscale 50
-	scale 70
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-Gráfico da razão 
-\nospellcheck on
-gás-óleo
-\nospellcheck default
- pelo tempo na janela de visualização de gráficos no 
-\nospellcheck on
-ResInsight
-\nospellcheck default
-.
- 
-\begin_inset CommandInset label
-LatexCommand label
-name "fig:RGO"
 
 \end_inset
 
@@ -13933,7 +14066,11 @@ nolink "false"
 \shape italic
 Field Oil Production Total
 \shape default
- (FOPT) através da funcionalidade show plot data,
+ (FOPT) através da funcionalidade 
+\emph on
+show plot data
+\emph default
+,
  
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -13946,8 +14083,27 @@ nolink "false"
 \end_inset
 
 ,
- pelo volume original de petróleo no reservatório,
- calculado na etapa de coleta dos dados.
+ pelo 
+\nospellcheck on
+OOIP
+\nospellcheck default
+,
+ coletado do simulador na etapa de coleta dos dados.
+ Este valor foi multiplicado por 100 para garantir que o resultado estivesse em porcentagem.
+ Para melhor comparação entre os casos,
+ uma fórmula matemática foi criada para geração do gráfico do avanço do FR durante a simulação,
+ Figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:FatorRecuperacao"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
  Comparando os fatores de recuperação,
  pode-se 
 \nospellcheck on
@@ -13962,7 +14118,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -14006,6 +14162,113 @@ name "fig:FOPT"
 \end_layout
 
 \begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Expressão matemática para o FR criada na 
+\emph on
+Plot Window
+\emph default
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Metodologia/FRxTEMPOa.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Visualização do gráfico utilizando a expressão matemática criada.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Metodologia/FRxTEMPOb.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Criação de a) expressão matemática para visualização do b) gráfico do fator de recuperação pelo tempo no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:FRxTEMPO"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
 A diferença entre o solvente que foi injetado,
  representado pela variável 
 \shape italic
@@ -14251,7 +14514,7 @@ name "fig:GraficoPressao"
 \end_layout
 
 \begin_layout Standard
-Já a eficiência do CO₂ injetado para cada caso,
+Já a eficiência do produção de petróleo para cada caso,
  equação 
 \color black
 
@@ -14281,7 +14544,7 @@ nolink "false"
 \end_inset
 
 ,
- pela quantidade total de solvente injetado no último instante,
+ pela quantidade total de fluido injetado no último instante,
  coletado como no exemplo da Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -14295,7 +14558,7 @@ nolink "false"
 
 .
  Multiplicando por 100,
- obtemos um valor em porcentagem do quanto a injeção de CO₂ provocou a produção de óleo em cada caso.
+ foi obtido um valor em porcentagem do quanto de óleo foi produzido pela injeção de fluidos em cada caso.
 \end_layout
 
 \begin_layout Standard
