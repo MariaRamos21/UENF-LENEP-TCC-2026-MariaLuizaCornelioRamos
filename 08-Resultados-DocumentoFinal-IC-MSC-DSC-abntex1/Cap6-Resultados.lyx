@@ -157,7 +157,7 @@ Na etapa de coleta dos dados,
 \end_layout
 
 \begin_layout Standard
-Foram testados os valores de vazão de 18.000 rb/d,
+Foram testados os valores de vazão de 20.000 rb/d,
  
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -169,8 +169,7 @@ nolink "false"
 
 \end_inset
 
-,
- 15.000 rb/d,
+ e 15.000 rb/d,
  
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -194,24 +193,21 @@ nolink "false"
 
 \end_inset
 
+
+\color black
 .
- 
-\color orange
-Observou-se que com a aplicação da maior vazão,
- a irrupção ocorreu na metade da simulação,
- em ANO,
- enquanto que a menor vazão provocou um 
+ Observou-se que com a aplicação da maior vazão,
+ por mais que a irrupção do gás ocorresse durante a simulação em todos os casos,
+ a irrupção da água ocorreu na metade da simulação.
+ Já a menor vazão provocou um 
 \shape italic
 \nospellcheck on
 breakthrough
 \shape default
 \nospellcheck default
- no final da simulação,
- em 2035.
+ no final da simulação e não houve de chegada de gás no poço produtor.
  O valor intermediário de 15.000 rb/d atendeu ao objetivo inicialmente estipulado,
- com o corte de água acontecendo em ANO e a chegada do gás no poço produtor em ANO.
- Desta maneira,
- tanto o efeito de armazenamento poderá ser observado quanto o de arraste do óleo.
+ com o corte de água acontecendo mais para o final da simulação em todos os casos e a chegada do gás no poço produtor antes do fim da produção na maioria dos casos.
 \end_layout
 
 \begin_layout Standard
@@ -220,7 +216,7 @@ placement document
 alignment document
 wide false
 sideways false
-status collapsed
+status open
 
 \begin_layout Plain Layout
 \align center
@@ -229,13 +225,13 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráficos do corte de água e GOR a uma vazão de 18.000 
+Gráficos do corte de água e GOR a uma vazão de 20.000 
 \nospellcheck on
 rb
 \nospellcheck default
@@ -249,7 +245,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_1/WCUT_GOR_20000.png
 	width 40text%
 	rotateOrigin center
 
@@ -261,22 +257,18 @@ rb
 \end_inset
 
  
-\end_layout
-
-\begin_layout Plain Layout
-\align center
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráficos do corte de água e GOR a uma vazão de 18.000 
+Gráficos do corte de água e GOR a uma vazão de 20.000 
 \nospellcheck on
 rb
 \nospellcheck default
@@ -290,7 +282,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_2/WCUT_GOR_20000.png
 	width 40text%
 	rotateOrigin center
 
@@ -311,13 +303,13 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráficos do corte de água e GOR a uma vazão de 18.000 
+Gráficos do corte de água e GOR a uma vazão de 20.000 
 \nospellcheck on
 rb
 \nospellcheck default
@@ -331,7 +323,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_1/WCUT_GOR_3a_20000.png
 	width 40text%
 	rotateOrigin center
 
@@ -343,22 +335,18 @@ rb
 \end_inset
 
  
-\end_layout
-
-\begin_layout Plain Layout
-\align center
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráficos do corte de água e GOR a uma vazão de 18.000 
+Gráficos do corte de água e GOR a uma vazão de 20.000 
 \nospellcheck on
 rb
 \nospellcheck default
@@ -372,7 +360,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/WCUT_GOR_3b_20000.png
 	width 40text%
 	rotateOrigin center
 
@@ -393,13 +381,13 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráficos do corte de água e GOR a uma vazão de 18.000 
+Gráficos do corte de água e GOR a uma vazão de 20.000 
 \nospellcheck on
 rb
 \nospellcheck default
@@ -413,7 +401,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_3/WCUT_GOR_3c_20000.png
 	width 40text%
 	rotateOrigin center
 
@@ -425,22 +413,18 @@ rb
 \end_inset
 
  
-\end_layout
-
-\begin_layout Plain Layout
-\align center
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráficos do corte de água e GOR a uma vazão de 18.000 
+Gráficos do corte de água e GOR a uma vazão de 28.000 
 \nospellcheck on
 rb
 \nospellcheck default
@@ -454,7 +438,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_4/WCUT_GOR_20000.png
 	width 40text%
 	rotateOrigin center
 
@@ -475,13 +459,13 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráficos do corte de água e GOR a uma vazão de 18.000 
+Gráficos do corte de água e GOR a uma vazão de 20.000 
 \nospellcheck on
 rb
 \nospellcheck default
@@ -495,7 +479,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_5/WCUT_GOR_5_20000.png
 	width 40text%
 	rotateOrigin center
 
@@ -507,22 +491,18 @@ rb
 \end_inset
 
  
-\end_layout
-
-\begin_layout Plain Layout
-\align center
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráficos do corte de água e GOR a uma vazão de 18.000 
+Gráficos do corte de água e GOR a uma vazão de 20.000 
 \nospellcheck on
 rb
 \nospellcheck default
@@ -536,7 +516,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_6/WCUT_GOR_6_20000.png
 	width 40text%
 	rotateOrigin center
 
@@ -554,7 +534,7 @@ rb
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Gráficos do corte de água e GOR a uma vazão de 18.000 
+Gráficos do corte de água e GOR a uma vazão de 20.000 
 \nospellcheck on
 rb
 \nospellcheck default
@@ -585,7 +565,7 @@ placement document
 alignment document
 wide false
 sideways false
-status collapsed
+status open
 
 \begin_layout Plain Layout
 \align center
@@ -594,7 +574,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -614,7 +594,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_1/WCUT_GOR_1.png
 	width 40text%
 	rotateOrigin center
 
@@ -626,16 +606,12 @@ rb
 \end_inset
 
 
-\end_layout
-
-\begin_layout Plain Layout
-\align center
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -655,7 +631,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_2/WCUT_GOR_2.png
 	width 40text%
 	rotateOrigin center
 
@@ -676,7 +652,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -686,7 +662,7 @@ Gráficos do corte de água e GOR a uma vazão de 15.000
 \nospellcheck on
 rb
 \nospellcheck default
-/d para o caso 3a.
+/d para o caso 3 (a).
 \end_layout
 
 \end_inset
@@ -696,7 +672,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_1/WCUT_GOR_3a.png
 	width 40text%
 	rotateOrigin center
 
@@ -708,16 +684,12 @@ rb
 \end_inset
 
 
-\end_layout
-
-\begin_layout Plain Layout
-\align center
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -727,7 +699,7 @@ Gráficos do corte de água e GOR a uma vazão de 15.000
 \nospellcheck on
 rb
 \nospellcheck default
-/d para o caso 3b.
+/d para o caso 3 (b).
 \end_layout
 
 \end_inset
@@ -737,7 +709,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/WCUT_GOR_3b.png
 	width 40text%
 	rotateOrigin center
 
@@ -758,7 +730,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -768,7 +740,7 @@ Gráficos do corte de água e GOR a uma vazão de 15.000
 \nospellcheck on
 rb
 \nospellcheck default
-/d para o caso 3c.
+/d para o caso 3 (c).
 \end_layout
 
 \end_inset
@@ -778,7 +750,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_3/WCUT_GOR_3c.png
 	width 40text%
 	rotateOrigin center
 
@@ -790,16 +762,12 @@ rb
 \end_inset
 
 
-\end_layout
-
-\begin_layout Plain Layout
-\align center
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -819,7 +787,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_4/WCUT_GOR_4.png
 	width 40text%
 	rotateOrigin center
 
@@ -840,7 +808,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -860,7 +828,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_5/WCUT_GOR_5.png
 	width 40text%
 	rotateOrigin center
 
@@ -872,16 +840,12 @@ rb
 \end_inset
 
 
-\end_layout
-
-\begin_layout Plain Layout
-\align center
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -901,7 +865,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_6/WCUT_GOR_6.png
 	width 40text%
 	rotateOrigin center
 
@@ -950,7 +914,7 @@ placement document
 alignment document
 wide false
 sideways false
-status collapsed
+status open
 
 \begin_layout Plain Layout
 \align center
@@ -959,7 +923,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -979,7 +943,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_1/WCUT_GOR_10000.png
 	width 40text%
 	rotateOrigin center
 
@@ -1020,7 +984,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_2/WCUT_GOR_10000.png
 	width 40text%
 	rotateOrigin center
 
@@ -1061,7 +1025,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_1/WCUT_GOR_3a_10000.png
 	width 40text%
 	rotateOrigin center
 
@@ -1509,7 +1473,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1546,7 +1510,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1651,7 +1615,7 @@ placement H
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -1986,7 +1950,7 @@ placement H
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -2264,7 +2228,7 @@ placement document
 alignment document
 wide false
 sideways false
-status collapsed
+status open
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -2333,7 +2297,7 @@ placement H
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -2515,7 +2479,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -2558,7 +2522,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -2680,7 +2644,7 @@ placement H
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -2950,7 +2914,7 @@ placement document
 alignment document
 wide false
 sideways false
-status collapsed
+status open
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -3027,7 +2991,7 @@ placement H
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -3390,7 +3354,7 @@ placement H
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -3588,7 +3552,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -3625,7 +3589,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -3730,7 +3694,7 @@ placement H
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \align center
@@ -3920,6 +3884,12 @@ Zendehboudi
  a injeção de água juntamente com o gás apresenta maior aplicação na indústria em comparação com a injeção de apenas gás de maneira contínua pela diferença considerável entre a densidade do óleo e do gás e pela baixa viscosidade do gás,
  que ocasiona o fenômeno de avanço precoce do gás na área varrida de um reservatório,
  a baixa eficiência de varrido microscópico e a instabilidade da frente de fluidos.
+ O cenário de injeção contínua de solvente,
+ em paralelo com os de WAG,
+ confirmou este fato ao apresentar menor área ocupada pelo CO₂,
+ apenas uma pequena porção ao redor do poço de injeção,
+ e menor arraste do óleo,
+ já que metade do reservatório no caso 2 permaneceu inalterado quanto à saturação de óleo.
 \end_layout
 
 \begin_layout Standard
@@ -3935,7 +3905,7 @@ WAG
 \nospellcheck on
 \color inherit
 ,
- e 
+ enquanto 
 \nospellcheck default
 \color black
 valores muito baixos de razão favorecem o controle de mobilidade,
@@ -3963,25 +3933,11 @@ literal "false"
 
 \begin_layout Standard
 Realizando a análise da saturação de solvente ao longo do reservatório,
- a situação em que houve maior ocupação da área do reservatório pelo CO₂ foi a de injeção contínua
-\end_layout
-
-\begin_layout Standard
-.
-\end_layout
-
-\begin_layout Standard
-
-\color orange
-FALAR DA SATURAÇÃO DE CO2 NAS IMAGENS (AINDA 
-\nospellcheck on
-NAO
-\nospellcheck default
- TESTEI PRA TER UMA NOÇÃO) 
-\end_layout
-
-\begin_layout Standard
-.
+ a situação em que houve maior ocupação da área do reservatório pelo CO₂ foi a de injeção contínua,
+ enquanto que nos demais cenários a área ocupada pelo dióxido de carbono quase não ultrapassou metade do reservatório.
+ Em contrapartida,
+ o gradiente de saturação de CO₂ foi mais homogêneo que no caso 6.
+ 
 \end_layout
 
 \begin_layout Standard
@@ -5057,20 +5013,1868 @@ na segunda e terceira camadas do que nos casos anteriores.
 \end_layout
 
 \begin_layout Standard
+Nas análises quantitativas,
+ o primeiro parâmetro analisado foi o fator de recuperação,
+ e,
+ para isso,
+ a quantidade total de óleo produzido no instante final da simulação foi coletado em todas as situações e inserido na Tabela 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:ResultadosGerais-FR"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
 
-\color orange
-Notou-se que a varredura do óleo foi mais eficiente com a injeção do gás nas camadas inferiores e da água nas superiores,
- cenário 3 (b).
- Isso ocorre pois o gás,
- por ser menos denso,
- tende a ocupar as regiões superiores,
- enquanto a água se concentra nas zonas inferiores e o óleo permanece em posição intermediária.
- A eficiência desta configuração foi comprovada por Agarwal 
-\shape italic
-et al.
+\end_inset
 
-\shape default
- (2017).
+,
+ assim como os fatores de recuperação calculados.
+ Os gráficos gerados pelo simulador para os cenários se encontram nas Figuras 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:FR"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement h
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Resultados dos fatores de recuperação calculados em cada cenário.
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:ResultadosGerais-FR"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\noindent
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="9" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Cenário
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\nospellcheck on
+Quantidade Total de Óleo Produzido
+\nospellcheck default
+ (
+\nospellcheck on
+STB
+\nospellcheck default
+ x 
+\begin_inset Formula ${\color{black}10^{6}}$
+\end_inset
+
+)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+FR (%)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+33702068
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+40,66446
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+25022484
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+30,191792
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3 (a)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+29982168
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+36,176079
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3 (b)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3 (c)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status collapsed
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráfico do FOPT e do FR para o caso 1.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Resultados_1/FR_1.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráfico do FOPT e do FR para o caso 2.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Resultados_2/FR_2.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráfico do FOPT e do FR para o caso 3 (a).
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/Resultados_3_1/FR_3a.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráfico do FOPT e do FR para o caso 3 (b).
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráfico do FOPT e do FR para o caso 3 (c).
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráfico do FOPT e do FR para o caso 4.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráfico do FOPT e do FR para o caso 5.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráfico do FOPT e do FR para o caso 6.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos dos fatores de recuperação e dos FOPT para os casos (a) 1 (b) 2 (c) 3a d) 3b e) 3c f) 4 g) 5 h) 6.
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:FR"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+.
+\end_layout
+
+\begin_layout Standard
+.
+\end_layout
+
+\begin_layout Standard
+Em seguida,
+ o parâmetro analisado foi a quantidade de CO₂ que foi armazenado nos 10 anos de simulação.
+ Todos os dados necessários para o cálculo e o valor encontrado foram armazenados na Tabela 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:ResultadosGerais-CO2"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ e Figuras 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:FR"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement h
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Resultados dos principais parâmetros analisados em cada cenário.
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:ResultadosGerais-CO2"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\noindent
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="9" columns="8">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="middle">
+<column alignment="center" valignment="middle">
+<column alignment="center" valignment="middle">
+<column alignment="center" valignment="middle">
+<column alignment="center" valignment="middle">
+<column alignment="center" valignment="middle">
+<column alignment="center" valignment="middle">
+<column alignment="center" valignment="middle">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Cenário
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\nospellcheck on
+FNIT
+\nospellcheck default
+ (
+\nospellcheck on
+MSCF
+\nospellcheck default
+)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\nospellcheck on
+FNPT
+\nospellcheck default
+ (
+\nospellcheck on
+MSCF
+\nospellcheck default
+)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+CO₂ Armazenado (
+\nospellcheck on
+MSCF
+\nospellcheck default
+)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Pressão Média
+\end_layout
+
+\begin_layout Plain Layout
+no reservatório (psia)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\color black
+\begin_inset Formula $B_{g_{CO₂}}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+CO₂ Armazenado
+\end_layout
+
+\begin_layout Plain Layout
+(rb)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+CO₂ Armazenado
+\end_layout
+
+\begin_layout Plain Layout
+(Porcentagem de 
+\nospellcheck on
+HCPV)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3(a)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3(b)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3(c)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos 
+\nospellcheck on
+FNIT,
+ FNPT,
+
+\nospellcheck default
+ CO₂ Armazenado e Pressão Média para o caso 1.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos 
+\nospellcheck on
+FNIT,
+ FNPT,
+
+\nospellcheck default
+ CO₂ Armazenado e Pressão Média para o caso 2.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos 
+\nospellcheck on
+FNIT,
+ FNPT,
+
+\nospellcheck default
+ CO₂ Armazenado e Pressão Média para o caso 3 (a).
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos 
+\nospellcheck on
+FNIT,
+ FNPT,
+
+\nospellcheck default
+ CO₂ Armazenado e Pressão Média para o caso 3 (b).
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos 
+\nospellcheck on
+FNIT,
+ FNPT,
+
+\nospellcheck default
+ CO₂ Armazenado e Pressão Média para o caso 3 (c).
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos 
+\nospellcheck on
+FNIT,
+ FNPT,
+
+\nospellcheck default
+ CO₂ Armazenado e Pressão Média para o caso 4.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos 
+\nospellcheck on
+FNIT,
+ FNPT,
+
+\nospellcheck default
+ CO₂ Armazenado e Pressão Média para o caso 5.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos 
+\nospellcheck on
+FNIT,
+ FNPT,
+
+\nospellcheck default
+ CO₂ Armazenado e Pressão Média para o caso 6.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Figuras/SUBSTITUIRDEPOIS.png
+	width 40text%
+	rotateOrigin center
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Gráficos 
+\nospellcheck on
+FNIT,
+ FNPT,
+
+\nospellcheck default
+ CO₂ Armazenado e Pressão Média para os casos (a) 1 (b) 2 (c) 3a d) 3b e) 3c f) 4 g) 5 h) 6.
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:CO2"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+.
+\end_layout
+
+\begin_layout Standard
+.
 \end_layout
 
 \begin_layout Standard
@@ -5414,7 +7218,7 @@ Eficiência da produção de óleo (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-3.1
+3(a)
 \end_layout
 
 \end_inset
@@ -5488,7 +7292,7 @@ Eficiência da produção de óleo (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-3.2
+3(b)
 \end_layout
 
 \end_inset
@@ -5562,7 +7366,7 @@ Eficiência da produção de óleo (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-3.3
+3(c)
 \end_layout
 
 \end_inset

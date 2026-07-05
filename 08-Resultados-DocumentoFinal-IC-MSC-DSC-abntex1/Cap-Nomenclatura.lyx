@@ -318,7 +318,10 @@ Alfabeto Latino
 \uwave off
 \noun off
 \color none
-B_g
+\begin_inset Formula $B_{g_{CO₂}}$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -341,7 +344,7 @@ B_g
 \uwave off
 \noun off
 \color none
-Fator volume de formação do gás
+Fator volume de formação do gás carbônico
 \end_layout
 
 \end_inset
