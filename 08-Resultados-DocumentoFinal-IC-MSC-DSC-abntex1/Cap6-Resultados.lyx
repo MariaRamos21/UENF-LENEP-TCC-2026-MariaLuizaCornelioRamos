@@ -205,7 +205,9 @@ nolink "false"
 breakthrough
 \shape default
 \nospellcheck default
- no final da simulação e não houve de chegada de gás no poço produtor.
+ no final da simulação,
+ por volta de 2035,
+ e não houve de chegada de gás no poço produtor.
  O valor intermediário de 15.000 rb/d atendeu ao objetivo inicialmente estipulado,
  com o corte de água acontecendo mais para o final da simulação em todos os casos e a chegada do gás no poço produtor antes do fim da produção na maioria dos casos.
 \end_layout
@@ -955,16 +957,12 @@ rb
 \end_inset
 
 
-\end_layout
-
-\begin_layout Plain Layout
-\align center
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1005,7 +1003,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1037,16 +1035,12 @@ rb
 \end_inset
 
 
-\end_layout
-
-\begin_layout Plain Layout
-\align center
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1066,7 +1060,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/WCUT_GOR_3b_10000.png
 	width 40text%
 	rotateOrigin center
 
@@ -1087,7 +1081,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1107,7 +1101,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_3/WCUT_GOR_3c_10000.png
 	width 40text%
 	rotateOrigin center
 
@@ -1119,16 +1113,12 @@ rb
 \end_inset
 
 
-\end_layout
-
-\begin_layout Plain Layout
-\align center
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1148,7 +1138,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_4/WCUT_GOR_10000.png
 	width 40text%
 	rotateOrigin center
 
@@ -1169,7 +1159,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1189,7 +1179,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_5/WCUT_GOR_5_10000.png
 	width 40text%
 	rotateOrigin center
 
@@ -1201,16 +1191,12 @@ rb
 \end_inset
 
 
-\end_layout
-
-\begin_layout Plain Layout
-\align center
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -1230,7 +1216,7 @@ rb
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_6/WCUT_GOR_6_10000.png
 	width 40text%
 	rotateOrigin center
 
@@ -4070,17 +4056,13 @@ WAG
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
+ 
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -4252,11 +4234,7 @@ WAG
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
+ 
 \begin_inset Float figure
 placement document
 alignment document
@@ -4422,17 +4400,13 @@ Distribuição do óleo na segunda camada a partir da injeção de água nas dua
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
+ 
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -4582,11 +4556,7 @@ Distribuição do CO₂ na segunda camada a partir da injeção de água nas dua
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
+ 
 \begin_inset Float figure
 placement document
 alignment document
@@ -4740,17 +4710,13 @@ Distribuição do óleo na segunda camada a partir da injeção de CO₂ nas dua
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
+ 
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -4898,11 +4864,7 @@ Distribuição do CO₂ nas camadas a partir da injeção de CO₂ nas duas prim
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
+ 
 \begin_inset Float figure
 placement document
 alignment document
@@ -5102,10 +5064,6 @@ Quantidade Total de Óleo Produzido
 \nospellcheck on
 STB
 \nospellcheck default
- x 
-\begin_inset Formula ${\color{black}10^{6}}$
-\end_inset
-
 )
 \end_layout
 
@@ -5135,7 +5093,7 @@ FR (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-33702068
+33.702.068
 \end_layout
 
 \end_inset
@@ -5164,7 +5122,7 @@ FR (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-25022484
+25.022.484
 \end_layout
 
 \end_inset
@@ -5193,7 +5151,7 @@ FR (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-29982168
+29.982.168
 \end_layout
 
 \end_inset
@@ -5222,7 +5180,7 @@ FR (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+29.992.704
 \end_layout
 
 \end_inset
@@ -5231,7 +5189,7 @@ FR (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+36,188792
 \end_layout
 
 \end_inset
@@ -5251,7 +5209,7 @@ FR (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+29.966.298
 \end_layout
 
 \end_inset
@@ -5260,7 +5218,7 @@ FR (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+36,156931
 \end_layout
 
 \end_inset
@@ -5280,7 +5238,7 @@ FR (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+31.480.194
 \end_layout
 
 \end_inset
@@ -5289,7 +5247,7 @@ FR (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+37,983577
 \end_layout
 
 \end_inset
@@ -5309,7 +5267,7 @@ FR (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+28.917.656
 \end_layout
 
 \end_inset
@@ -5318,7 +5276,7 @@ FR (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+34,891653
 \end_layout
 
 \end_inset
@@ -5338,7 +5296,7 @@ FR (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+29.905.578
 \end_layout
 
 \end_inset
@@ -5347,7 +5305,7 @@ FR (%)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+36,083667
 \end_layout
 
 \end_inset
@@ -5371,7 +5329,7 @@ placement document
 alignment document
 wide false
 sideways false
-status collapsed
+status open
 
 \begin_layout Plain Layout
 \align center
@@ -5380,7 +5338,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -5407,17 +5365,13 @@ Gráfico do FOPT e do FR para o caso 1.
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
+ 
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -5454,7 +5408,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -5481,17 +5435,13 @@ Gráfico do FOPT e do FR para o caso 3 (a).
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
+ 
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -5507,7 +5457,7 @@ Gráfico do FOPT e do FR para o caso 3 (b).
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/FR_3b.png
 	width 40text%
 	rotateOrigin center
 
@@ -5528,7 +5478,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -5544,7 +5494,7 @@ Gráfico do FOPT e do FR para o caso 3 (c).
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_3/FR_3c.png
 	width 40text%
 	rotateOrigin center
 
@@ -5555,17 +5505,13 @@ Gráfico do FOPT e do FR para o caso 3 (c).
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
+ 
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -5581,7 +5527,7 @@ Gráfico do FOPT e do FR para o caso 4.
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_4/FR_5.png
 	width 40text%
 	rotateOrigin center
 
@@ -5602,7 +5548,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -5618,7 +5564,7 @@ Gráfico do FOPT e do FR para o caso 5.
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_5/FR_5.png
 	width 40text%
 	rotateOrigin center
 
@@ -5629,17 +5575,13 @@ Gráfico do FOPT e do FR para o caso 5.
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
+ 
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -5655,7 +5597,7 @@ Gráfico do FOPT e do FR para o caso 6.
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_6/FR_6.png
 	width 40text%
 	rotateOrigin center
 
@@ -5741,7 +5683,7 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Resultados dos principais parâmetros analisados em cada cenário.
+Resultados do CO₂ Armazenado calculado em cada cenário.
 \begin_inset CommandInset label
 LatexCommand label
 name "tab:ResultadosGerais-CO2"
@@ -5897,7 +5839,34 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
+0
+\end_layout
 
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5.633,1729
 \end_layout
 
 \end_inset
@@ -5915,34 +5884,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
+0
 \end_layout
 
 \end_inset
@@ -5951,7 +5893,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+0
 \end_layout
 
 \end_inset
@@ -5971,7 +5913,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+90.834.784
 \end_layout
 
 \end_inset
@@ -5980,7 +5922,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+379.717,34
 \end_layout
 
 \end_inset
@@ -5989,7 +5931,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+90.455.067
 \end_layout
 
 \end_inset
@@ -5998,7 +5940,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+5.310,4331
 \end_layout
 
 \end_inset
@@ -6045,7 +5987,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+45.696.316
 \end_layout
 
 \end_inset
@@ -6054,7 +5996,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+0
 \end_layout
 
 \end_inset
@@ -6063,7 +6005,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+45.696.316
 \end_layout
 
 \end_inset
@@ -6072,7 +6014,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+5.444,8896
 \end_layout
 
 \end_inset
@@ -6119,7 +6061,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+45.696.112
 \end_layout
 
 \end_inset
@@ -6128,7 +6070,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+0
 \end_layout
 
 \end_inset
@@ -6137,7 +6079,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+45.696.112
 \end_layout
 
 \end_inset
@@ -6146,7 +6088,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+5.442,7285
 \end_layout
 
 \end_inset
@@ -6193,6 +6135,19 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
+45.697.644
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4,5708379 x 
+\begin_inset Formula $10^{-7}$
+\end_inset
+
 
 \end_layout
 
@@ -6202,7 +6157,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+45.697.644
 \end_layout
 
 \end_inset
@@ -6211,16 +6166,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
+5.447,5576
 \end_layout
 
 \end_inset
@@ -6267,7 +6213,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+31.361.554
 \end_layout
 
 \end_inset
@@ -6276,7 +6222,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+0
 \end_layout
 
 \end_inset
@@ -6285,7 +6231,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+31.361.554
 \end_layout
 
 \end_inset
@@ -6294,7 +6240,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+5.528,4907
 \end_layout
 
 \end_inset
@@ -6341,6 +6287,19 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
+61.242.204
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4.4951294 x 
+\begin_inset Formula $10^{-6}$
+\end_inset
+
 
 \end_layout
 
@@ -6350,7 +6309,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+61.242.204
 \end_layout
 
 \end_inset
@@ -6359,16 +6318,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
+5.391,667
 \end_layout
 
 \end_inset
@@ -6415,6 +6365,19 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
+45.722.632
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3.099269 x 
+\begin_inset Formula $10^{-6}$
+\end_inset
+
 
 \end_layout
 
@@ -6424,7 +6387,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
+45.722.632
 \end_layout
 
 \end_inset
@@ -6433,16 +6396,7 @@ HCPV)
 \begin_inset Text
 
 \begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
+5.466,6641
 \end_layout
 
 \end_inset
@@ -6502,7 +6456,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -6524,7 +6478,7 @@ FNIT,
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_1/CO2armazenado1.png
 	width 40text%
 	rotateOrigin center
 
@@ -6535,17 +6489,13 @@ FNIT,
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
+ 
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -6567,7 +6517,7 @@ FNIT,
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_2/CO2armazenado2.png
 	width 40text%
 	rotateOrigin center
 
@@ -6588,7 +6538,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -6610,7 +6560,7 @@ FNIT,
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_1/CO2armazenado3_1.png
 	width 40text%
 	rotateOrigin center
 
@@ -6621,17 +6571,13 @@ FNIT,
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
+ 
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -6653,7 +6599,7 @@ FNIT,
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_2/CO2armazenado3_2.png
 	width 40text%
 	rotateOrigin center
 
@@ -6674,7 +6620,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -6696,7 +6642,7 @@ FNIT,
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_3_3/CO2armazenado3_3.png
 	width 40text%
 	rotateOrigin center
 
@@ -6707,17 +6653,13 @@ FNIT,
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
+ 
 \begin_inset Float figure
 placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -6739,7 +6681,7 @@ FNIT,
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_4/CO2armazenado4.png
 	width 40text%
 	rotateOrigin center
 
@@ -6760,7 +6702,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -6782,7 +6724,7 @@ FNIT,
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_5/CO2armazenado5.png
 	width 40text%
 	rotateOrigin center
 
@@ -6793,11 +6735,7 @@ FNIT,
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Plain Layout
-\align center
+ 
 \begin_inset Float figure
 placement document
 alignment document
@@ -6825,7 +6763,7 @@ FNIT,
 
 \begin_layout Plain Layout
 \begin_inset Graphics
-	filename Figuras/SUBSTITUIRDEPOIS.png
+	filename Figuras/Resultados_6/CO2armazenado6.png
 	width 40text%
 	rotateOrigin center
 
@@ -6878,21 +6816,11 @@ name "fig:CO2"
 \end_layout
 
 \begin_layout Standard
-O fator de recuperação,
- a quantidade de 
-\color black
-CO₂
-\color inherit
- armazenado e a eficiência do 
-\color black
-CO₂
-\color inherit
- injetado,
- parâmetros que servirão para a comparação entre as situações de simulação,
- estão distribuídos na Tabela 
+Por último,
+ os dados referentes ao cálculo da eficiência de produção de petróleo foram inseridos na Tabela 
 \begin_inset CommandInset ref
 LatexCommand ref
-reference "tab:ResultadosGerais"
+reference "tab:ResultadosGerais_EfProd"
 plural "false"
 caps "false"
 noprefix "false"
@@ -6902,6 +6830,24 @@ nolink "false"
 
 ,
  assim como os resultados necessários para estes cálculos.
+ Como a vazão de injeção foi 15.000 rb/d,
+ substituindo na Equação 
+\color black
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "eq:Vres"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color inherit
+,
+ a quantidade total de fluido injetado em todos os casos foi de 54.780.000 rb.
 \end_layout
 
 \begin_layout Standard
@@ -6919,7 +6865,7 @@ status open
 Resultados dos principais parâmetros analisados em cada cenário.
 \begin_inset CommandInset label
 LatexCommand label
-name "tab:ResultadosGerais"
+name "tab:ResultadosGerais_EfProd"
 
 \end_inset
 
@@ -6935,16 +6881,13 @@ name "tab:ResultadosGerais"
 \noindent
 \align center
 \begin_inset Tabular
-<lyxtabular version="3" rows="9" columns="8">
+<lyxtabular version="3" rows="9" columns="5">
 <features tabularvalignment="middle">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
+<column alignment="center" valignment="middle">
+<column alignment="center" valignment="middle">
+<column alignment="center" valignment="middle">
+<column alignment="center" valignment="middle">
+<column alignment="center" valignment="middle">
 <row>
 <cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
 \begin_inset Text
@@ -6961,12 +6904,22 @@ Cenário
 \begin_layout Plain Layout
 
 \nospellcheck on
-FOPT
+Quantidade Total de Óleo
+\end_layout
+
+\begin_layout Plain Layout
+
+\nospellcheck on
+Produzido
 \nospellcheck default
  (
 \nospellcheck on
 STB
 \nospellcheck default
+ x 
+\begin_inset Formula ${\color{black}10^{6}}$
+\end_inset
+
 )
 \end_layout
 
@@ -6976,15 +6929,11 @@ STB
 \begin_inset Text
 
 \begin_layout Plain Layout
+Pressão Média
+\end_layout
 
-\nospellcheck on
-FNIT
-\nospellcheck default
- (
-\nospellcheck on
-MSCF
-\nospellcheck default
-)
+\begin_layout Plain Layout
+no reservatório (psia)
 \end_layout
 
 \end_inset
@@ -6994,49 +6943,11 @@ MSCF
 
 \begin_layout Plain Layout
 
-\nospellcheck on
-FNPT
-\nospellcheck default
- (
-\nospellcheck on
-MSCF
-\nospellcheck default
-)
-\end_layout
-
+\color black
+\begin_inset Formula $B_{o}$
 \end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
 
-\begin_layout Plain Layout
-CO₂ Armazenado (
-\nospellcheck on
-MSCF
-\nospellcheck default
-)
-\end_layout
 
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-FR (%)
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-CO₂ Armazenado (Porcentagem de 
-\nospellcheck on
-HCPV
-\nospellcheck default
-)
 \end_layout
 
 \end_inset
@@ -7045,21 +6956,11 @@ HCPV
 \begin_inset Text
 
 \begin_layout Plain Layout
+Eficiência de produção
+\end_layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Eficiência da produção de óleo (%)
+\begin_layout Plain Layout
+de petróleo (%)
 \end_layout
 
 \end_inset
@@ -7071,33 +6972,6 @@ Eficiência da produção de óleo (%)
 
 \begin_layout Plain Layout
 1
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
 \end_layout
 
 \end_inset
@@ -7176,33 +7050,6 @@ Eficiência da produção de óleo (%)
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
 <cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
 \begin_inset Text
 
@@ -7219,33 +7066,6 @@ Eficiência da produção de óleo (%)
 
 \begin_layout Plain Layout
 3(a)
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
 \end_layout
 
 \end_inset
@@ -7324,33 +7144,6 @@ Eficiência da produção de óleo (%)
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
 <cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
 \begin_inset Text
 
@@ -7367,33 +7160,6 @@ Eficiência da produção de óleo (%)
 
 \begin_layout Plain Layout
 3(c)
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
 \end_layout
 
 \end_inset
@@ -7472,33 +7238,6 @@ Eficiência da produção de óleo (%)
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
 <cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
 \begin_inset Text
 
@@ -7546,33 +7285,6 @@ Eficiência da produção de óleo (%)
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
 <cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
 \begin_inset Text
 
@@ -7589,33 +7301,6 @@ Eficiência da produção de óleo (%)
 
 \begin_layout Plain Layout
 6
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
 \end_layout
 
 \end_inset

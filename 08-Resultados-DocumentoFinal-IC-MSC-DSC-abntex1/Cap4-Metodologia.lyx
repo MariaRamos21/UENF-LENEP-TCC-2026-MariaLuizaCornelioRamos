@@ -11568,9 +11568,10 @@ name "fig:SimulaçãoRodando"
 \end_layout
 
 \begin_layout Standard
-Para análise dos casos 3 (a),
- 3 (b) e 3 (c),
- a visualização das camadas de forma separada foi projetada ao final de cada simulação para melhor análise do fenômeno de segregação gravitacional,
+A completação dos poços de injeção foi variada no cenário 3 a fim do estudo dos efeitos de segregação gravitacional e eficiência de varrido,
+ e da procura pela técnica de completação que maximiza a produção de petróleo e armazenamento de gás carbônico.
+ Essa análise será feita pela observação do comportamento do reservatório dos casos 3 (a),
+ 3 (b) e 3 (c) no modelo 3D gerado pela visualização das camadas de forma separada,
  conforme exemplo na Figura 
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -11583,6 +11584,7 @@ nolink "false"
 \end_inset
 
 .
+ 
 \end_layout
 
 \begin_layout Standard
@@ -11934,7 +11936,7 @@ placement document
 alignment document
 wide false
 sideways false
-status collapsed
+status open
 
 \begin_layout Plain Layout
 \align center
@@ -11983,7 +11985,7 @@ placement document
 alignment document
 wide false
 sideways false
-status collapsed
+status open
 
 \begin_layout Plain Layout
 \align center
@@ -11992,7 +11994,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -12029,7 +12031,7 @@ placement document
 alignment document
 wide false
 sideways false
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -12108,7 +12110,71 @@ FNPT
 \nospellcheck default
 ),
  equivale à quantidade de CO₂ que foi armazenado.
- Uma expressão matemática,
+ Um exemplo de visualização destes gráficos no ResInsight está na Figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:fnitEfnpt"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename Figuras/Metodologia/FNIT_FNPT.png
+	lyxscale 50
+	scale 70
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Exemplos de gráficos do FNIT e FNPT na janela de visualização de gráficos no 
+\nospellcheck on
+ResInsight
+\nospellcheck default
+.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:fnitEfnpt"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Uma expressão matemática,
  
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -12145,24 +12211,7 @@ MSCF
 \nospellcheck on
 rb
 \nospellcheck default
- foi realizada.
- 
-\end_layout
-
-\begin_layout Standard
-A pressão média ao final pôde ser vista conforme em 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "fig:GraficoPressao"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-,
- e o valor do fator volume de formação do gás carbônico (
+ foi realizada através de sua multiplicação pelo fator volume de formação do gás carbônico (
 \color black
 
 \begin_inset Formula $B_{g_{CO₂}}$
@@ -12182,7 +12231,8 @@ nolink "false"
 \uwave off
 \noun off
 \color none
-)
+).
+ O 
 \family default
 \series default
 \shape default
@@ -12195,27 +12245,27 @@ nolink "false"
 \uuline default
 \uwave default
 \noun default
+\color black
+
+\begin_inset Formula $B_{g_{CO₂}}$
+\end_inset
+
+a ser utilizado em cada caso correspondeu ao fator volume de formação do solvente na pressão média ao final da simulação,
+ disponível no gráfico da pressão média do reservatório no ResInsight,
+ Figura
 \color inherit
- nesta pressão em 
+ 
 \begin_inset CommandInset ref
 LatexCommand ref
-reference "tab:PVTs"
+reference "fig:GraficoPressao"
+plural "false"
+caps "false"
+noprefix "false"
 nolink "false"
 
 \end_inset
 
 .
- Assim,
- foi realizada a multiplicação desse valor por 
-\color black
-
-\begin_inset Formula $10^{6}$
-\end_inset
-
-
-\color inherit
-,
- e a divisão pelo fator volume de formação.
  Por último,
  este valor foi multiplicado por 100 e dividido pelo HCPV.
  Assim,
@@ -12246,7 +12296,7 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
-Criação da expressão matemática para calcular o gás carbônico armazenado ao longo do tempo na janela de visualização de gráficos no 
+Criação da expressão matemática para calcular o gás carbônico armazenado ao longo do tempo em MSCF na janela de visualização de gráficos no 
 \nospellcheck on
 ResInsight
 \nospellcheck default
@@ -12370,7 +12420,7 @@ name "fig:GraficoPressao"
 \end_layout
 
 \begin_layout Standard
-Já a eficiência do produção de petróleo para cada caso,
+Já a eficiência de produção de petróleo para cada caso,
  equação 
 \color black
 
@@ -12400,11 +12450,19 @@ nolink "false"
 \end_inset
 
 ,
- pela quantidade total de fluido injetado no último instante,
- coletado como no exemplo da Figura 
+ pela quantidade total de fluido injetado no último instante.
+ Como um mesmo volume de fluido está sendo injetado no total em todos os casos,
+
+\color black
+ equivale a 
+\begin_inset Formula $V_{res}$
+\end_inset
+
+,
+ calculado por 
 \begin_inset CommandInset ref
 LatexCommand ref
-reference "fig:FNIT"
+reference "eq:Vres"
 plural "false"
 caps "false"
 noprefix "false"
@@ -12412,7 +12470,18 @@ nolink "false"
 
 \end_inset
 
-.
+ após definição da vazão de injeção.
+ O 
+\color inherit
+volume total de óleo produzido foi transformado de STB para rb a partir de sua multiplicação pelo fator volume de formação do óleo (
+\color black
+
+\begin_inset Formula $B_{o}$
+\end_inset
+
+) na pressão média final da simulação.
+
+\color inherit
  Multiplicando por 100,
  foi obtido um valor em porcentagem do quanto de óleo foi produzido pela injeção de fluidos em cada caso.
 \end_layout
@@ -12464,13 +12533,6 @@ name "fig:FNIT"
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
-A completação dos poços de injeção foi variada no cenário 3 a fim do estudo dos efeitos de segregação gravitacional e eficiência de varrido,
- e da procura pela técnica de completação que maximiza a produção de petróleo e armazenamento de gás carbônico.
- Essa análise será feita pela observação do comportamento do reservatório no modelo 3D gerado,
- que pode ser feita pela malha completa ou pela visualização das camadas separadamente.
 \end_layout
 
 \begin_layout Standard
