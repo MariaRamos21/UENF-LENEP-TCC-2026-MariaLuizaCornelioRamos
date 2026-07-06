@@ -9443,7 +9443,10 @@ Viscosidade do solvente
 As propriedades físicas e parâmetros de modelagem utilizados no simulador estão presentes na Tabela 
 \begin_inset CommandInset ref
 LatexCommand ref
-reference "tab:PVTs"
+reference "tab:PropFisicas-1"
+plural "false"
+caps "false"
+noprefix "false"
 nolink "false"
 
 \end_inset
@@ -12250,7 +12253,21 @@ rb
 \begin_inset Formula $B_{g_{CO₂}}$
 \end_inset
 
-a ser utilizado em cada caso correspondeu ao fator volume de formação do solvente na pressão média ao final da simulação,
+a ser utilizado em cada caso correspondeu ao fator volume de formação do solvente,
+ através de interpolação ou extrapolação na Tabela 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:PVTs"
+nolink "false"
+
+\end_inset
+
+
+\color black
+,
+ na pressão média ao final da simulação,
  disponível no gráfico da pressão média do reservatório no ResInsight,
  Figura
 \color inherit
@@ -12267,7 +12284,7 @@ nolink "false"
 
 .
  Por último,
- este valor foi multiplicado por 100 e dividido pelo HCPV.
+ este valor foi dividido pelo HCPV e multiplicado por 100.
  Assim,
  em todos os cenários esse cálculo foi conduzido para determinar qual método demonstrou melhor desempenho na retenção geológica de dióxido de carbono.
 \end_layout
@@ -12479,7 +12496,23 @@ volume total de óleo produzido foi transformado de STB para rb a partir de sua 
 \begin_inset Formula $B_{o}$
 \end_inset
 
-) na pressão média final da simulação.
+) na pressão média final da simulação,
+ encontrada a partir de interpolação na Tabela 
+\color inherit
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:PVTo"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\color black
+.
 
 \color inherit
  Multiplicando por 100,
