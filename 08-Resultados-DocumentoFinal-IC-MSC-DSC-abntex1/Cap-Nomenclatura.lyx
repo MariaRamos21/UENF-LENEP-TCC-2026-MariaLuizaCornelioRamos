@@ -153,18 +153,6 @@ Nomenclatura
 \end_layout
 
 \begin_layout Standard
-\align center
-
-\series bold
-\shape italic
-\size huge
-\begin_inset VSpace 6mm*
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
 \begin_inset ERT
 status open
 
@@ -185,11 +173,10 @@ addcontentsline{toc}{chapter}{Nomenclatura}
 \end_layout
 
 \begin_layout Standard
-A nomenclatura está dividida em:
+A divisão da nomenclatura foi dada por:
  alfabeto latino,
  alfabeto grego,
  sub-índices,
- super-índices,
  símbolos e acrônimos,
  sendo apresentada em ordem alfabética.
 \begin_inset Note Note
@@ -249,13 +236,10 @@ Dica:
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
-
 \emph on
+
 \begin_inset Note Note
-status open
+status collapsed
 
 \begin_layout Plain Layout
 
@@ -294,9 +278,11 @@ Alfabeto Latino
 
 \begin_layout Standard
 \align left
+
+\color black
 \begin_inset Tabular
-<lyxtabular version="3" rows="54" columns="2">
-<features tabularvalignment="middle">
+<lyxtabular version="3" rows="37" columns="2">
+<features islongtable="true" longtabularalignment="center">
 <column alignment="left" valignment="top" width="2cm">
 <column alignment="left" valignment="top" width="14cm">
 <row>
@@ -305,19 +291,7 @@ Alfabeto Latino
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $B_{g_{CO₂}}$
 \end_inset
 
@@ -331,19 +305,7 @@ Alfabeto Latino
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Fator volume de formação do gás carbônico
 \end_layout
 
@@ -356,19 +318,7 @@ Fator volume de formação do gás carbônico
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $B_{o}$
 \end_inset
 
@@ -382,19 +332,7 @@ Fator volume de formação do gás carbônico
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Fator volume de formação do óleo
 \end_layout
 
@@ -407,20 +345,11 @@ Fator volume de formação do óleo
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-B_w
+\color black
+\begin_inset Formula $C_{ij}$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -430,116 +359,8 @@ B_w
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Fator volume de formação da água
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-C_{ij}
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Fração mássica do componente i na fase j
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-D
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Profundidade
 \end_layout
 
 \end_inset
@@ -550,6 +371,8 @@ Profundidade
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $d$
 \end_inset
 
@@ -562,6 +385,8 @@ Profundidade
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Dia
 \end_layout
 
@@ -574,19 +399,7 @@ Dia
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $E_{A}$
 \end_inset
 
@@ -600,19 +413,7 @@ Dia
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Eficiência de varrido areal
 \end_layout
 
@@ -625,19 +426,7 @@ Eficiência de varrido areal
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $E_{D}$
 \end_inset
 
@@ -651,19 +440,7 @@ Eficiência de varrido areal
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Eficiência de deslocamento
 \end_layout
 
@@ -676,19 +453,7 @@ Eficiência de deslocamento
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $E_{R}$
 \end_inset
 
@@ -702,19 +467,7 @@ Eficiência de deslocamento
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Eficiência de recuperação
 \end_layout
 
@@ -727,19 +480,7 @@ Eficiência de recuperação
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $E_{V}$
 \end_inset
 
@@ -753,19 +494,7 @@ Eficiência de recuperação
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Eficiência de varrido volumétrica
 \end_layout
 
@@ -778,19 +507,7 @@ Eficiência de varrido volumétrica
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $E_{v}$
 \end_inset
 
@@ -804,19 +521,7 @@ Eficiência de varrido volumétrica
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Eficiência de varrido vertical
 \end_layout
 
@@ -829,19 +534,7 @@ Eficiência de varrido vertical
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $f$
 \end_inset
 
@@ -855,19 +548,7 @@ Eficiência de varrido vertical
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Fração do HCPV injetada
 \end_layout
 
@@ -880,101 +561,7 @@ Fração do HCPV injetada
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-g
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Aceleração da gravidade
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-k
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Permeabilidade absoluta
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
+\color black
 \begin_inset Formula $k_{h}$
 \end_inset
 
@@ -987,6 +574,8 @@ Permeabilidade absoluta
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Permeabilidade horizontal
 \end_layout
 
@@ -998,6 +587,8 @@ Permeabilidade horizontal
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $k_{o}$
 \end_inset
 
@@ -1011,19 +602,7 @@ Permeabilidade horizontal
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Permeabilidade relativa do óleo
 \end_layout
 
@@ -1035,40 +614,8 @@ Permeabilidade relativa do óleo
 \begin_inset Text
 
 \begin_layout Plain Layout
-k_r
-\end_layout
 
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Permeabilidade relativa
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
+\color black
 \begin_inset Formula $k_{rg}$
 \end_inset
 
@@ -1082,19 +629,7 @@ Permeabilidade relativa
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Permeabilidade relativa do gás
 \end_layout
 
@@ -1106,6 +641,8 @@ Permeabilidade relativa do gás
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $k_{rg}^{*}$
 \end_inset
 
@@ -1118,6 +655,8 @@ Permeabilidade relativa do gás
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Permeabilidade relativa do gás normalizada em função da fração de fase miscível
 \end_layout
 
@@ -1129,6 +668,8 @@ Permeabilidade relativa do gás normalizada em função da fração de fase misc
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $k_{ro}$
 \end_inset
 
@@ -1142,19 +683,7 @@ Permeabilidade relativa do gás normalizada em função da fração de fase misc
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Permeabilidade relativa do óleo
 \end_layout
 
@@ -1166,6 +695,8 @@ Permeabilidade relativa do óleo
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $k_{rog}$
 \end_inset
 
@@ -1178,6 +709,8 @@ Permeabilidade relativa do óleo
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Permeabilidade relativa do óleo em regiões onde óleo,
  gás e água conata estão presentes
 \end_layout
@@ -1191,19 +724,7 @@ Permeabilidade relativa do óleo em regiões onde óleo,
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $k_{row}$
 \end_inset
 
@@ -1216,6 +737,8 @@ Permeabilidade relativa do óleo em regiões onde óleo,
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Permeabilidade relativa do óleo em regiões onde apenas óleo e água estão presentes
 \end_layout
 
@@ -1227,6 +750,8 @@ Permeabilidade relativa do óleo em regiões onde apenas óleo e água estão pr
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $k_{rw}$
 \end_inset
 
@@ -1240,19 +765,7 @@ Permeabilidade relativa do óleo em regiões onde apenas óleo e água estão pr
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Permeabilidade relativa da água
 \end_layout
 
@@ -1264,6 +777,8 @@ Permeabilidade relativa da água
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $k_{rs}^{*}$
 \end_inset
 
@@ -1276,6 +791,8 @@ Permeabilidade relativa da água
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Permeabilidade relativa do solvente normalizada em função da fração de fase miscível
 \end_layout
 
@@ -1287,6 +804,8 @@ Permeabilidade relativa do solvente normalizada em função da fração de fase 
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $k_{v}$
 \end_inset
 
@@ -1299,6 +818,8 @@ Permeabilidade relativa do solvente normalizada em função da fração de fase 
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Permeabilidade vertical
 \end_layout
 
@@ -1310,6 +831,8 @@ Permeabilidade vertical
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $k_{w}$
 \end_inset
 
@@ -1323,19 +846,7 @@ Permeabilidade vertical
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Permeabilidade relativa da água
 \end_layout
 
@@ -1348,19 +859,7 @@ Permeabilidade relativa da água
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $M$
 \end_inset
 
@@ -1374,19 +873,7 @@ Permeabilidade relativa da água
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Razão de mobilidade
 \end_layout
 
@@ -1399,101 +886,7 @@ Razão de mobilidade
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-M_a
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Massa molecular aparente
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-p
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Pressão
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
+\color black
 \begin_inset Formula $p_{cow}$
 \end_inset
 
@@ -1506,6 +899,8 @@ Pressão
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Pressão capilar entre óleo e água
 \end_layout
 
@@ -1518,101 +913,7 @@ Pressão capilar entre óleo e água
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Q
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Vazão de fonte/sumidouro
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-q
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Vazão
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
+\color black
 \begin_inset Formula $q_{res}$
 \end_inset
 
@@ -1639,115 +940,7 @@ Vazão total em barris de reservatório por dia
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-R_s
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Razão de solubilidade gás-óleo
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-R_WAG
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Razão WAG
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $S$
 \end_inset
 
@@ -1761,19 +954,7 @@ Razão WAG
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Saturação
 \end_layout
 
@@ -1786,19 +967,7 @@ Saturação
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $S_{f}$
 \end_inset
 
@@ -1812,19 +981,7 @@ Saturação
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Saturação de fase gás/solvente
 \end_layout
 
@@ -1837,19 +994,7 @@ Saturação de fase gás/solvente
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $S_{g}$
 \end_inset
 
@@ -1863,19 +1008,7 @@ Saturação de fase gás/solvente
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Saturação de gás
 \end_layout
 
@@ -1887,6 +1020,8 @@ Saturação de gás
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $𝑆_{𝑔𝑐𝑤𝑚𝑖𝑠}$
 \end_inset
 
@@ -1899,6 +1034,8 @@ Saturação de gás
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Saturação crítica de gás em processos miscíveis
 \end_layout
 
@@ -1911,19 +1048,7 @@ Saturação crítica de gás em processos miscíveis
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $S_{o}$
 \end_inset
 
@@ -1937,19 +1062,7 @@ Saturação crítica de gás em processos miscíveis
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Saturação de óleo
 \end_layout
 
@@ -1962,19 +1075,7 @@ Saturação de óleo
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $S_{oi}$
 \end_inset
 
@@ -1988,19 +1089,7 @@ Saturação de óleo
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Saturação de óleo inicial
 \end_layout
 
@@ -2013,19 +1102,7 @@ Saturação de óleo inicial
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $S_{or}$
 \end_inset
 
@@ -2039,19 +1116,7 @@ Saturação de óleo inicial
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Saturação de óleo residual
 \end_layout
 
@@ -2063,6 +1128,8 @@ Saturação de óleo residual
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $𝑆_{𝑜𝑟𝑤𝑚𝑖𝑠}$
 \end_inset
 
@@ -2075,6 +1142,8 @@ Saturação de óleo residual
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Saturação residual de óleo em processos miscíveis
 \end_layout
 
@@ -2087,19 +1156,7 @@ Saturação residual de óleo em processos miscíveis
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $S_{w}$
 \end_inset
 
@@ -2113,19 +1170,7 @@ Saturação residual de óleo em processos miscíveis
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Saturação da água
 \end_layout
 
@@ -2138,19 +1183,7 @@ Saturação da água
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $S_{wi}$
 \end_inset
 
@@ -2164,19 +1197,7 @@ Saturação da água
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Saturação de água inicial
 \end_layout
 
@@ -2188,6 +1209,8 @@ Saturação de água inicial
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $𝑆_{𝑤𝑎𝑡}$
 \end_inset
 
@@ -2200,6 +1223,8 @@ Saturação de água inicial
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Saturação de água
 \end_layout
 
@@ -2212,19 +1237,7 @@ Saturação de água
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $t$
 \end_inset
 
@@ -2238,19 +1251,7 @@ Saturação de água
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Tempo
 \end_layout
 
@@ -2263,245 +1264,7 @@ Tempo
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-u
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Velocidade superficial
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-V
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Volume
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-V_CO2,arm
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Volume de CO₂ armazenado
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-V_CO2,inj
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Volume de CO₂ injetado
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-V_CO2,prod
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Volume de CO₂ produzido
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
+\color black
 \begin_inset Formula $V_{res}$
 \end_inset
 
@@ -2514,55 +1277,9 @@ Volume de CO₂ produzido
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Volume de fluido injetado no reservatório
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-X
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Fração total do HCPV utilizada
 \end_layout
 
 \end_inset
@@ -2576,6 +1293,8 @@ Fração total do HCPV utilizada
 \end_layout
 
 \begin_layout Section*
+
+\color black
 Alfabeto Grego
 \begin_inset Index idx
 range none
@@ -2593,9 +1312,11 @@ Alfabeto Grego
 
 \begin_layout Standard
 \align left
+
+\color black
 \begin_inset Tabular
-<lyxtabular version="3" rows="13" columns="2">
-<features tabularvalignment="middle">
+<lyxtabular version="3" rows="7" columns="2">
+<features islongtable="true" longtabularalignment="center">
 <column alignment="left" valignment="top" width="2cm">
 <column alignment="left" valignment="top" width="14cm">
 <row>
@@ -2604,20 +1325,11 @@ Alfabeto Grego
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-γ
+\color black
+\begin_inset Formula $γ$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -2627,19 +1339,7 @@ Alfabeto Grego
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Termo gravitacional/peso específico
 \end_layout
 
@@ -2652,19 +1352,7 @@ Termo gravitacional/peso específico
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $μ$
 \end_inset
 
@@ -2678,19 +1366,7 @@ Termo gravitacional/peso específico
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Viscosidade
 \end_layout
 
@@ -2703,19 +1379,7 @@ Viscosidade
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $μ_{o}$
 \end_inset
 
@@ -2729,19 +1393,7 @@ Viscosidade
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Viscosidade do óleo
 \end_layout
 
@@ -2754,19 +1406,7 @@ Viscosidade do óleo
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $μ_{w}$
 \end_inset
 
@@ -2780,19 +1420,7 @@ Viscosidade do óleo
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Viscosidade da água
 \end_layout
 
@@ -2805,20 +1433,11 @@ Viscosidade da água
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-ρ
+\color black
+\begin_inset Formula $ρ$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -2828,19 +1447,7 @@ Viscosidade da água
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Massa específica
 \end_layout
 
@@ -2853,19 +1460,7 @@ Massa específica
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $\phi$
 \end_inset
 
@@ -2879,19 +1474,7 @@ Massa específica
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Porosidade
 \end_layout
 
@@ -2904,20 +1487,11 @@ Porosidade
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-ω
+\color black
+\begin_inset Formula $ω$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -2927,140 +1501,8 @@ Porosidade
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Parâmetro de mistura do modelo Todd-Longstaff
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
 \end_layout
 
 \end_inset
@@ -3074,6 +1516,8 @@ Parâmetro de mistura do modelo Todd-Longstaff
 \end_layout
 
 \begin_layout Section*
+
+\color black
 \begin_inset Index idx
 range none
 pageformat default
@@ -3090,9 +1534,11 @@ Sub-índices
 
 \begin_layout Standard
 \align left
+
+\color black
 \begin_inset Tabular
-<lyxtabular version="3" rows="20" columns="2">
-<features tabularvalignment="middle">
+<lyxtabular version="3" rows="16" columns="2">
+<features islongtable="true" longtabularalignment="center">
 <column alignment="left" valignment="top" width="2cm">
 <column alignment="left" valignment="top" width="14cm">
 <row>
@@ -3100,6 +1546,8 @@ Sub-índices
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $_{A}$
 \end_inset
 
@@ -3112,6 +1560,8 @@ Sub-índices
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Areal
 \end_layout
 
@@ -3124,67 +1574,7 @@ Areal
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-arm
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Armazenado
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $_{D}$
 \end_inset
 
@@ -3198,19 +1588,7 @@ Armazenado
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Deslocamento
 \end_layout
 
@@ -3223,20 +1601,11 @@ Deslocamento
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-e
+\color black
+\begin_inset Formula $e$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -3246,19 +1615,7 @@ e
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Efetivo
 \end_layout
 
@@ -3271,20 +1628,11 @@ Efetivo
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-g
+\color black
+\begin_inset Formula $g$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -3294,19 +1642,7 @@ g
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Gás
 \end_layout
 
@@ -3319,20 +1655,11 @@ Gás
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-i
+\color black
+\begin_inset Formula $i$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -3342,20 +1669,8 @@ i
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Componente i ou injetado
+\color black
+Componente i
 \end_layout
 
 \end_inset
@@ -3367,20 +1682,11 @@ Componente i ou injetado
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-inj
+\color black
+\begin_inset Formula $j$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -3390,67 +1696,7 @@ inj
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Injetado
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-j
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Fase j
 \end_layout
 
@@ -3463,20 +1709,11 @@ Fase j
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-m
+\color black
+\begin_inset Formula $m$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -3486,19 +1723,7 @@ m
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Mistura
 \end_layout
 
@@ -3511,20 +1736,11 @@ Mistura
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-n
+\color black
+\begin_inset Formula $n$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -3534,19 +1750,7 @@ n
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Fase não molhante
 \end_layout
 
@@ -3559,19 +1763,7 @@ Fase não molhante
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $_{o}$
 \end_inset
 
@@ -3585,19 +1777,7 @@ Fase não molhante
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Óleo
 \end_layout
 
@@ -3610,19 +1790,7 @@ Fase não molhante
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $_{oi}$
 \end_inset
 
@@ -3636,19 +1804,7 @@ Fase não molhante
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Óleo inicial
 \end_layout
 
@@ -3661,19 +1817,7 @@ Fase não molhante
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $_{or}$
 \end_inset
 
@@ -3687,19 +1831,7 @@ Fase não molhante
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Óleo residual
 \end_layout
 
@@ -3712,53 +1844,7 @@ Fase não molhante
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-prod
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Produzido
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
+\color black
 \begin_inset Formula $_{R}$
 \end_inset
 
@@ -3771,6 +1857,8 @@ Produzido
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Recuperação
 \end_layout
 
@@ -3783,20 +1871,11 @@ Recuperação
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-s
+\color black
+\begin_inset Formula $s$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -3806,19 +1885,7 @@ s
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Solvente
 \end_layout
 
@@ -3831,67 +1898,7 @@ Solvente
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-STD
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Condição padrão
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $_{v}$
 \end_inset
 
@@ -3905,19 +1912,7 @@ Condição padrão
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Vertical
 \end_layout
 
@@ -3930,19 +1925,7 @@ Vertical
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $_{V}$
 \end_inset
 
@@ -3956,19 +1939,7 @@ Vertical
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Volumétrico
 \end_layout
 
@@ -3980,6 +1951,8 @@ Volumétrico
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $_{w}$
 \end_inset
 
@@ -3993,19 +1966,7 @@ Volumétrico
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Água
 \end_layout
 
@@ -4020,200 +1981,8 @@ Volumétrico
 \end_layout
 
 \begin_layout Section*
-Super-índices
-\begin_inset Index idx
-range none
-pageformat default
-status open
 
-\begin_layout Plain Layout
-Super-índices
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\align left
-\begin_inset Tabular
-<lyxtabular version="3" rows="4" columns="2">
-<features tabularvalignment="middle">
-<column alignment="left" valignment="top" width="2cm">
-<column alignment="left" valignment="top" width="14cm">
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph on
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-1-ω
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Contribuição do componente puro nas regras de mistura
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-1/4
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Expoente da regra de mistura de Todd-Longstaff
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-ω
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Contribuição do fluido misturado
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-</lyxtabular>
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Section*
+\color black
 Símbolos
 \begin_inset Index idx
 range none
@@ -4231,9 +2000,11 @@ Símbolos
 
 \begin_layout Standard
 \align left
+
+\color black
 \begin_inset Tabular
 <lyxtabular version="3" rows="21" columns="2">
-<features tabularvalignment="middle">
+<features islongtable="true" longtabularalignment="center">
 <column alignment="left" valignment="top" width="2cm">
 <column alignment="left" valignment="top" width="14cm">
 <row>
@@ -4242,19 +2013,7 @@ Símbolos
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 %
 \end_layout
 
@@ -4265,19 +2024,7 @@ Símbolos
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Porcentagem
 \end_layout
 
@@ -4290,19 +2037,7 @@ Porcentagem
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $atm$
 \end_inset
 
@@ -4316,19 +2051,7 @@ Porcentagem
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Atmosfera
 \end_layout
 
@@ -4341,19 +2064,7 @@ Atmosfera
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $CO₂$
 \end_inset
 
@@ -4367,19 +2078,7 @@ Atmosfera
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Dióxido de carbono
 \end_layout
 
@@ -4392,20 +2091,11 @@ Dióxido de carbono
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-CO₃²⁻
+\color black
+\begin_inset Formula $CO₃²⁻$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -4415,19 +2105,7 @@ CO₃²⁻
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Íon carbonato
 \end_layout
 
@@ -4440,19 +2118,7 @@ CO₃²⁻
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $cP$
 \end_inset
 
@@ -4466,19 +2132,7 @@ CO₃²⁻
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Centipoise
 \end_layout
 
@@ -4491,20 +2145,11 @@ Centipoise
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-GtCO₂
+\color black
+\begin_inset Formula $GtCO₂$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -4514,19 +2159,7 @@ GtCO₂
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Gigatonelada de CO₂
 \end_layout
 
@@ -4539,20 +2172,11 @@ Gigatonelada de CO₂
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-HCO₃⁻
+\color black
+\begin_inset Formula $HCO₃⁻$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -4562,19 +2186,7 @@ HCO₃⁻
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Íon bicarbonato
 \end_layout
 
@@ -4587,20 +2199,11 @@ HCO₃⁻
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-H₂CO₃
+\color black
+\begin_inset Formula $H₂CO₃$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -4610,19 +2213,7 @@ H₂CO₃
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Ácido carbônico
 \end_layout
 
@@ -4634,6 +2225,8 @@ H₂CO₃
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $km$
 \end_inset
 
@@ -4646,6 +2239,8 @@ H₂CO₃
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Quilômetro
 \end_layout
 
@@ -4657,6 +2252,8 @@ Quilômetro
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $m$
 \end_inset
 
@@ -4669,6 +2266,8 @@ Quilômetro
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Metro
 \end_layout
 
@@ -4681,20 +2280,11 @@ Metro
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-mD
+\color black
+\begin_inset Formula $mD$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -4704,19 +2294,7 @@ mD
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Milidarcy
 \end_layout
 
@@ -4729,20 +2307,11 @@ Milidarcy
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-MSCF
+\color black
+\begin_inset Formula $MSCF$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -4752,19 +2321,7 @@ MSCF
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Mil pés cúbicos padrão
 \end_layout
 
@@ -4777,20 +2334,11 @@ Mil pés cúbicos padrão
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-MtCO₂
+\color black
+\begin_inset Formula $MtCO₂$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -4800,19 +2348,7 @@ MtCO₂
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Milhão de toneladas de CO₂
 \end_layout
 
@@ -4825,20 +2361,11 @@ Milhão de toneladas de CO₂
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-psi
+\color black
+\begin_inset Formula $psi$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -4848,19 +2375,7 @@ psi
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Libra-força por polegada quadrada
 \end_layout
 
@@ -4873,19 +2388,7 @@ Libra-força por polegada quadrada
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $psia$
 \end_inset
 
@@ -4899,19 +2402,7 @@ Libra-força por polegada quadrada
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Libra-força por polegada quadrada absoluta
 \end_layout
 
@@ -4924,19 +2415,7 @@ Libra-força por polegada quadrada absoluta
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $rb$
 \end_inset
 
@@ -4950,19 +2429,7 @@ Libra-força por polegada quadrada absoluta
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Barril de reservatório
 \end_layout
 
@@ -4975,19 +2442,7 @@ Barril de reservatório
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $rb/d$
 \end_inset
 
@@ -5001,19 +2456,7 @@ Barril de reservatório
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Barris de reservatório por dia
 \end_layout
 
@@ -5026,19 +2469,7 @@ Barris de reservatório por dia
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $STB$
 \end_inset
 
@@ -5052,19 +2483,7 @@ Barris de reservatório por dia
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Stock Tank Barrel
 \end_layout
 
@@ -5077,19 +2496,7 @@ Stock Tank Barrel
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $°API$
 \end_inset
 
@@ -5103,19 +2510,7 @@ Stock Tank Barrel
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Grau API
 \end_layout
 
@@ -5128,19 +2523,7 @@ Grau API
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $°C$
 \end_inset
 
@@ -5154,19 +2537,7 @@ Grau API
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Grau Celsius
 \end_layout
 
@@ -5179,19 +2550,7 @@ Grau Celsius
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $°F$
 \end_inset
 
@@ -5205,19 +2564,7 @@ Grau Celsius
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Grau Fahrenheit
 \end_layout
 
@@ -5232,6 +2579,8 @@ Grau Fahrenheit
 \end_layout
 
 \begin_layout Section*
+
+\color black
 Acrônimos
 \begin_inset Index idx
 range none
@@ -5249,9 +2598,11 @@ Acrônimos
 
 \begin_layout Standard
 \align left
+
+\color black
 \begin_inset Tabular
-<lyxtabular version="3" rows="40" columns="2">
-<features tabularvalignment="middle">
+<lyxtabular version="3" rows="28" columns="2">
+<features islongtable="true" longtabularalignment="center">
 <column alignment="left" valignment="top" width="2cm">
 <column alignment="left" valignment="middle" width="14cm">
 <row>
@@ -5259,6 +2610,8 @@ Acrônimos
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $2D$
 \end_inset
 
@@ -5271,6 +2624,8 @@ Acrônimos
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Duas dimensões
 \end_layout
 
@@ -5282,6 +2637,8 @@ Duas dimensões
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $3D$
 \end_inset
 
@@ -5294,6 +2651,8 @@ Duas dimensões
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Três dimensões
 \end_layout
 
@@ -5306,19 +2665,7 @@ Três dimensões
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $BHP$
 \end_inset
 
@@ -5332,19 +2679,7 @@ Três dimensões
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Bottom Hole Pressure
 \end_layout
 
@@ -5357,20 +2692,11 @@ Bottom Hole Pressure
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-CCS
+\color black
+\begin_inset Formula $CCS$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -5380,19 +2706,7 @@ CCS
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Carbon Capture and Storage
 \end_layout
 
@@ -5405,19 +2719,7 @@ Carbon Capture and Storage
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $CCUS$
 \end_inset
 
@@ -5430,6 +2732,8 @@ Carbon Capture and Storage
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Carbon Capture,
  Utilization and Storage
 \end_layout
@@ -5443,19 +2747,8 @@ Carbon Capture,
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
 \shape italic
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $COP21$
 \end_inset
 
@@ -5471,6 +2764,7 @@ Carbon Capture,
 
 \shape italic
 \emph on
+\color black
 Conferência das Partes da ONU sobre Mudanças Climáticas
 \end_layout
 
@@ -5496,7 +2790,7 @@ Conferência das Partes da ONU sobre Mudanças Climáticas
 \uwave off
 \noun off
 \color none
-CO₂-EOR
+CO₂-RAP
 \end_layout
 
 \end_inset
@@ -5506,70 +2800,7 @@ CO₂-EOR
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Carbon Dioxide Enhanced Oil Recovery
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="left" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-\begin_inset Formula $CO₂-RAP$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Recuperação Avançada de Petróleo por Injeção de CO₂
 \end_layout
 
@@ -5581,6 +2812,8 @@ Recuperação Avançada de Petróleo por Injeção de CO₂
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 \begin_inset Formula $EUA$
 \end_inset
 
@@ -5607,20 +2840,11 @@ Estados Unidos da América
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-FNIT
+\color black
+\begin_inset Formula $FNIT$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -5632,6 +2856,7 @@ FNIT
 
 \shape italic
 \emph on
+\color black
 Field Nitrogen Injection Total
 \end_layout
 
@@ -5644,20 +2869,11 @@ Field Nitrogen Injection Total
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-FNPT
+\color black
+\begin_inset Formula $FNPT$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -5666,6 +2882,8 @@ FNPT
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 Field Nitrogen Production Total
 \end_layout
 
@@ -5678,20 +2896,11 @@ Field Nitrogen Production Total
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-FOPT
+\color black
+\begin_inset Formula $FOPT$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -5703,6 +2912,7 @@ FOPT
 
 \shape italic
 \emph on
+\color black
 Field Oil Production Total
 \end_layout
 
@@ -5715,19 +2925,7 @@ Field Oil Production Total
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $FR$
 \end_inset
 
@@ -5741,19 +2939,7 @@ Field Oil Production Total
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Fator de Recuperação
 \end_layout
 
@@ -5766,19 +2952,7 @@ Fator de Recuperação
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $GEE$
 \end_inset
 
@@ -5792,19 +2966,7 @@ Fator de Recuperação
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Gases de Efeito Estufa
 \end_layout
 
@@ -5817,19 +2979,7 @@ Gases de Efeito Estufa
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $GOR$
 \end_inset
 
@@ -5843,19 +2993,7 @@ Gases de Efeito Estufa
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Gas-Oil Ratio
 \end_layout
 
@@ -5868,19 +3006,7 @@ Gas-Oil Ratio
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $GSGI$
 \end_inset
 
@@ -5894,19 +3020,7 @@ Gas-Oil Ratio
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Gravity Stabilized Gas Injection
 \end_layout
 
@@ -5919,19 +3033,7 @@ Gravity Stabilized Gas Injection
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $GWR$
 \end_inset
 
@@ -5945,19 +3047,7 @@ Gravity Stabilized Gas Injection
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Gas Water Ratio
 \end_layout
 
@@ -5970,20 +3060,11 @@ Gas Water Ratio
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-HCPV
+\color black
+\begin_inset Formula $HCPV$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -5993,19 +3074,7 @@ HCPV
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Hydrocarbon Pore Volume
 \end_layout
 
@@ -6018,20 +3087,11 @@ Hydrocarbon Pore Volume
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-IPCC
+\color black
+\begin_inset Formula $IPCC$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -6041,19 +3101,7 @@ IPCC
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Intergovernmental Panel on Climate Change
 \end_layout
 
@@ -6066,19 +3114,7 @@ Intergovernmental Panel on Climate Change
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $MCM$
 \end_inset
 
@@ -6092,19 +3128,7 @@ Intergovernmental Panel on Climate Change
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Multiple Contact Miscibility
 \end_layout
 
@@ -6117,19 +3141,7 @@ Multiple Contact Miscibility
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $OGF$
 \end_inset
 
@@ -6143,19 +3155,7 @@ Multiple Contact Miscibility
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Optimal Gas Fraction
 \end_layout
 
@@ -6168,19 +3168,7 @@ Optimal Gas Fraction
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $OOIP$
 \end_inset
 
@@ -6194,19 +3182,7 @@ Optimal Gas Fraction
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Original Oil in Place
 \end_layout
 
@@ -6219,67 +3195,7 @@ Original Oil in Place
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-OPM
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Open Porous Media
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $PMM$
 \end_inset
 
@@ -6293,19 +3209,7 @@ Open Porous Media
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Pressão Mínima de Miscibilidade
 \end_layout
 
@@ -6318,67 +3222,7 @@ Pressão Mínima de Miscibilidade
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-PORV
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Pore Volume
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $PVT$
 \end_inset
 
@@ -6392,19 +3236,7 @@ Pore Volume
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Pressão-Volume-Temperatura 
 \end_layout
 
@@ -6417,19 +3249,7 @@ Pressão-Volume-Temperatura
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $RAP$
 \end_inset
 
@@ -6443,19 +3263,7 @@ Pressão-Volume-Temperatura
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Recuperação Avançada de Petróleo
 \end_layout
 
@@ -6468,19 +3276,7 @@ Recuperação Avançada de Petróleo
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $SWAG$
 \end_inset
 
@@ -6494,19 +3290,7 @@ Recuperação Avançada de Petróleo
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Simultaneous Water and Gas Injection
 \end_layout
 
@@ -6519,19 +3303,7 @@ Simultaneous Water and Gas Injection
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $UNFCCC$
 \end_inset
 
@@ -6544,6 +3316,8 @@ Simultaneous Water and Gas Injection
 \begin_inset Text
 
 \begin_layout Plain Layout
+
+\color black
 United Nations Framework Convention on Climate Change
 \end_layout
 
@@ -6556,19 +3330,7 @@ United Nations Framework Convention on Climate Change
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 \begin_inset Formula $WAG$
 \end_inset
 
@@ -6597,20 +3359,11 @@ Water-Alternating-with-Gas
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-WCUT
+\color black
+\begin_inset Formula $WOR$
+\end_inset
+
+
 \end_layout
 
 \end_inset
@@ -6620,228 +3373,8 @@ WCUT
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Water Cut
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-WOR
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
+\color black
 Water-Oil Ratio
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
 \end_layout
 
 \end_inset

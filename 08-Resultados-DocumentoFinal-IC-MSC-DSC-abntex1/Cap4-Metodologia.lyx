@@ -457,7 +457,10 @@ literal "false"
 \end_inset
 
 .
- Estes parâmetros foram extraídos de bases de dados públicas e referências da literatura técnica e,
+\end_layout
+
+\begin_layout Standard
+Estes parâmetros foram extraídos de bases de dados públicas e referências da literatura técnica e,
  admite-se,
  que estão corretos e reproduzem de maneira adequada o comportamento das rochas e dos fluidos.
  As curvas de pressão capilar e as propriedades 
@@ -573,7 +576,10 @@ Flow
  em contrapartida,
  é uma ferramenta gratuita,
  de código aberto e de fácil entendimento.
- Para as simulações,
+\end_layout
+
+\begin_layout Standard
+Para as simulações,
  foi adquirida a versão mais recente do software no início dos estudos,
  de 2025,
  através do site oficial da 
@@ -793,7 +799,10 @@ PVT
  as conexões entre eles e as suas transmissibilidades.
  A extensão do arquivo é do tipo .DATA,
  e é dividido em sessões de acordo com a sua aplicabilidade.
- Para este trabalho,
+\end_layout
+
+\begin_layout Standard
+Para este trabalho,
  fora
 \color black
 m utilizados dados sintéticos,
@@ -6071,8 +6080,8 @@ name "tab:PVTo"
 <features tabularvalignment="middle">
 <column alignment="center" valignment="top">
 <column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
+<column alignment="center" valignment="middle">
+<column alignment="center" valignment="middle">
 <row>
 <cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
 \begin_inset Text
@@ -7972,8 +7981,8 @@ name "tab:PVTs"
 <lyxtabular version="3" rows="21" columns="3">
 <features tabularvalignment="middle">
 <column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
-<column alignment="center" valignment="top">
+<column alignment="center" valignment="middle">
+<column alignment="center" valignment="middle">
 <row>
 <cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
 \begin_inset Text
@@ -9459,7 +9468,7 @@ nolink "false"
 placement h
 alignment document
 wide false
-sideways true
+sideways false
 status open
 
 \begin_layout Plain Layout
@@ -9487,10 +9496,10 @@ name "tab:PropFisicas-1"
 \begin_inset Tabular
 <lyxtabular version="3" rows="17" columns="2">
 <features tabularvalignment="middle">
-<column alignment="center" valignment="top" width="3cm">
-<column alignment="center" valignment="top">
+<column alignment="center" valignment="middle">
+<column alignment="center" valignment="middle">
 <row>
-<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -9499,7 +9508,7 @@ Propriedade
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -9525,7 +9534,13 @@ Tipo de modelo
 \begin_layout Plain Layout
 
 \color black
-Modelo miscível de quatro componentes do tipo 
+Modelo miscível de quatro componentes
+\end_layout
+
+\begin_layout Plain Layout
+
+\color black
+do tipo 
 \shape italic
 \nospellcheck on
 black-oil
@@ -9572,7 +9587,11 @@ Todd-Longstaff
 \begin_inset Text
 
 \begin_layout Plain Layout
-Dimensões do domínio em padrão 
+Dimensões do domínio
+\end_layout
+
+\begin_layout Plain Layout
+em padrão 
 \shape italic
 five\SpecialChar nobreakdash
 spot
@@ -9702,7 +9721,7 @@ OOIP
 \begin_layout Plain Layout
 
 \color black
-82878434
+82.878.434
 \color inherit
  STB
 \end_layout
@@ -10022,7 +10041,6 @@ name "fig:PRT"
 \end_layout
 
 \begin_layout Standard
-\align center
 O 
 \nospellcheck on
 HCPV
@@ -10068,7 +10086,7 @@ status open
 \begin_inset Graphics
 	filename Figuras/Metodologia/PORV.png
 	lyxscale 50
-	scale 60
+	scale 45
 
 \end_inset
 
@@ -10143,12 +10161,6 @@ nolink "false"
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Standard
-
-\color black
 A 
 \begin_inset Formula $S_{wi}$
 \end_inset
@@ -10198,7 +10210,7 @@ status open
 \begin_inset Graphics
 	filename Figuras/Metodologia/Swi.png
 	lyxscale 50
-	scale 70
+	scale 45
 
 \end_inset
 
@@ -10363,7 +10375,7 @@ status open
 \begin_inset Graphics
 	filename Figuras/5spotpadrao.png
 	lyxscale 50
-	scale 50
+	scale 25
 
 \end_inset
 
@@ -10458,7 +10470,7 @@ status open
 \begin_inset Graphics
 	filename Figuras/Metodologia/5spotSimulador.png
 	lyxscale 50
-	scale 70
+	scale 80
 
 \end_inset
 
@@ -10577,9 +10589,7 @@ V_{res}[rb]=q_{res}[\frac{\text{rb}}{\text{d}}]\cdot t[d]\label{eq:Vres}
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
+\color inherit
 Já a restrição dos poços de injeção foi dada pela pressão de fundo (
 \shape italic
 \color black
@@ -10685,7 +10695,7 @@ status open
 \begin_inset Graphics
 	filename Figuras/WCUT.jpeg
 	lyxscale 50
-	scale 70
+	scale 50
 
 \end_inset
 
@@ -10719,9 +10729,6 @@ name "fig:WCUT"
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
 \begin_inset Float figure
 placement document
 alignment document
@@ -10734,7 +10741,7 @@ status open
 \begin_inset Graphics
 	filename Figuras/Metodologia/RGO.png
 	lyxscale 50
-	scale 70
+	scale 90
 
 \end_inset
 
@@ -11001,7 +11008,10 @@ INJ-S
  permaneceu fechado e o INJ-W aberto,
  e na injeção contínua de solvente o contrário foi estipulado,
  ambos os casos com vazão de injeção de 15.000 rb/d.
- Já no caso contínuo,
+\end_layout
+
+\begin_layout Standard
+Já no caso contínuo,
  os dois poços foram abertos,
  mas com vazão de injeção de 7.500 rb/d cada fluido com o objetivo de manter a vazão total de fluidos de 15.000 rb/d.
  A representação alternada das frações de água e CO₂ nos casos 3,
@@ -11142,7 +11152,7 @@ placement document
 alignment document
 wide false
 sideways false
-status collapsed
+status open
 
 \begin_layout Plain Layout
 \align center
@@ -11245,7 +11255,7 @@ placement document
 alignment document
 wide false
 sideways false
-status collapsed
+status open
 
 \begin_layout Plain Layout
 \align center
@@ -11350,7 +11360,7 @@ placement document
 alignment document
 wide false
 sideways false
-status collapsed
+status open
 
 \begin_layout Plain Layout
 \align center
@@ -11534,7 +11544,7 @@ status open
 \begin_inset Graphics
 	filename Figuras/SimulaçãoRodando.png
 	lyxscale 50
-	scale 70
+	scale 35
 
 \end_inset
 
@@ -11587,7 +11597,6 @@ nolink "false"
 \end_inset
 
 .
- 
 \end_layout
 
 \begin_layout Standard
@@ -11714,7 +11723,7 @@ Plot Window
 \begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/Metodologia/PlotWindowA.png
-	width 40text%
+	width 80text%
 	rotateOrigin center
 
 \end_inset
@@ -11725,6 +11734,10 @@ Plot Window
 \end_inset
 
 
+\end_layout
+
+\begin_layout Plain Layout
+\align center
 \begin_inset Float figure
 placement document
 alignment document
@@ -11751,7 +11764,7 @@ Plot Window
 \begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/Metodologia/PlotWindowB.png
-	width 40text%
+	width 80text%
 	rotateOrigin center
 
 \end_inset
@@ -11762,6 +11775,10 @@ Plot Window
 \end_inset
 
 
+\end_layout
+
+\begin_layout Plain Layout
+\align center
 \begin_inset Float figure
 placement document
 alignment document
@@ -11788,48 +11805,7 @@ Plot Window
 \begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/Metodologia/PlotWindowC.png
-	width 40text%
-	rotateOrigin center
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\begin_inset Float figure
-placement document
-alignment document
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-Criação de expressões matemáticas 
-\nospellcheck on
-personalizadas
-\nospellcheck default
- na 
-\emph on
-Plot Window
-\emph default
-.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Graphics
-	filename Figuras/Metodologia/PlotWindowD.png
-	width 40text%
+	scale 30
 	rotateOrigin center
 
 \end_inset
@@ -11851,8 +11827,7 @@ Janela de visualização de gráficos no
 ResInsight
 \nospellcheck default
 :
- a) Tela inicial b) Edição de gráfico c) Visualização dos dados d) Criação de expressões matemáticas.
- 
+ a) Tela inicial b) Edição de gráfico c) Visualização dos dados 
 \begin_inset CommandInset label
 LatexCommand label
 name "fig:PlotWindow"
@@ -11997,7 +11972,7 @@ placement document
 alignment document
 wide false
 sideways false
-status collapsed
+status open
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -12018,7 +11993,7 @@ Plot Window
 \begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/Metodologia/FRxTEMPOa.png
-	width 40text%
+	width 50text%
 	rotateOrigin center
 
 \end_inset
@@ -12034,7 +12009,7 @@ placement document
 alignment document
 wide false
 sideways false
-status collapsed
+status open
 
 \begin_layout Plain Layout
 \begin_inset Caption Standard
@@ -12051,7 +12026,7 @@ Visualização do gráfico utilizando a expressão matemática criada.
 \begin_layout Plain Layout
 \begin_inset Graphics
 	filename Figuras/Metodologia/FRxTEMPOb.png
-	width 40text%
+	width 50text%
 	rotateOrigin center
 
 \end_inset
@@ -12140,7 +12115,7 @@ status open
 \begin_inset Graphics
 	filename Figuras/Metodologia/FNIT_FNPT.png
 	lyxscale 50
-	scale 70
+	scale 55
 
 \end_inset
 
@@ -12235,7 +12210,24 @@ rb
 \noun off
 \color none
 ).
- O 
+\end_layout
+
+\begin_layout Standard
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+O 
 \family default
 \series default
 \shape default
@@ -12488,7 +12480,12 @@ nolink "false"
 \end_inset
 
  após definição da vazão de injeção.
- O 
+\end_layout
+
+\begin_layout Standard
+
+\color black
+O 
 \color inherit
 volume total de óleo produzido foi transformado de STB para rb a partir de sua multiplicação pelo fator volume de formação do óleo (
 \color black

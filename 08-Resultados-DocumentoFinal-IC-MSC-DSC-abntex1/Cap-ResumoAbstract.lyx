@@ -1,7 +1,9 @@
-#LyX 2.0 created this file. For more info see http://www.lyx.org/
-\lyxformat 413
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
 \begin_document
 \begin_header
+\save_transient_properties true
+\origin unavailable
 \textclass abnt
 \begin_preamble
 \usepackage {graphicx}
@@ -18,21 +20,25 @@
 \end_preamble
 \options normaltoc, sumarioincompleto
 \use_default_options false
-\maintain_unincluded_children false
+\maintain_unincluded_children no
 \language brazilian
 \language_package default
-\inputencoding latin1
-\fontencoding global
-\font_roman default
-\font_sans default
-\font_typewriter default
+\inputencoding iso8859-1
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
 \font_default_family default
 \use_non_tex_fonts false
 \font_sc false
-\font_osf false
-\font_sf_scale 100
-\font_tt_scale 100
-
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
 \graphics default
 \default_output_format default
 \output_sync 0
@@ -54,18 +60,30 @@
 \pdf_colorlinks false
 \pdf_backref page
 \pdf_pdfusetitle true
-\papersize a4paper
+\papersize a4
 \use_geometry true
-\use_amsmath 1
-\use_esint 0
-\use_mhchem 1
-\use_mathdots 1
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 0
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
 \cite_engine basic
+\cite_engine_type default
+\biblio_style plain
 \use_bibtopic false
 \use_indices false
 \paperorientation portrait
 \suppress_date false
+\justification true
 \use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
 \index Índice
 \shortcut idx
 \color #008000
@@ -80,15 +98,23 @@
 \tocdepth 1
 \paragraph_separation indent
 \paragraph_indentation default
-\quotes_language english
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
 \papercolumns 1
 \papersides 1
 \paperpagestyle fancy
+\tablestyle default
 \tracking_changes false
 \output_changes false
+\change_bars false
+\postpone_fragile_content false
 \html_math_output 0
 \html_css_as_file 0
 \html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
 \end_header
 
 \begin_body
@@ -96,7 +122,20 @@
 \begin_layout Standard
 
 \emph on
-Titulo do Trabalho...Titulo do Trabalho...Titulo do Trabalho...
+Simulação Numérica de Processos de Recuperação Avançada e Armazenamento de Geológico de
+\shape italic
+ 
+\emph default
+CO₂
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -119,6 +158,8 @@ Titulo do Trabalho...Titulo do Trabalho...Titulo do Trabalho...
 \size huge
 Resumo
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -164,12 +205,12 @@ addcontentsline{toc}{chapter}{Resumo}
 status collapsed
 
 \begin_layout Plain Layout
-Este trabalho objetiva, através da análise de imagens de rochas reservatório
- de petróleo, estudar, simular e determinar as propriedades petrofísicas
- que descrevem o escoamento multifásico no meio poroso.
- Tais informações descrevem a interação dinâmica entre os fluidos e o meio
- poroso, sendo então imprescindíveis para a compreensão do comportamento
- de produção dos reservatórios.
+Este trabalho objetiva,
+ através da análise de imagens de rochas reservatório de petróleo,
+ estudar,
+ simular e determinar as propriedades petrofísicas que descrevem o escoamento multifásico no meio poroso.
+ Tais informações descrevem a interação dinâmica entre os fluidos e o meio poroso,
+ sendo então imprescindíveis para a compreensão do comportamento de produção dos reservatórios.
 \end_layout
 
 \end_inset
@@ -178,120 +219,77 @@ Este trabalho objetiva, através da análise de imagens de rochas reservatório
 \end_layout
 
 \begin_layout Standard
-Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...
-\end_layout
-
-\begin_layout Itemize
-O resumo deve ser feito no início do trabalho, na etapa de especificação
- do trabalho (ajuda a esclarecer as ideias).
+A presente pesquisa analisa,
+ por meio de simulação numérica,
+ a injeção de dióxido de carbônico em reservatórios de petróleo,
+ com o objetivo duplo de aumento da recuperação de petróleo e armazenamento do CO₂ para contribuição da redução da pegada de carbono na Indústria de Óleo e Gás.
+ Essa necessidade se estabelece diante da intensificação do aquecimento global causado pelas emissões de gases de efeito estufa,
+ em especial o dióxido de carbono,
+ aliado ao aumento da demanda por petróleo e à queda na produção característica de reservatórios depletados.
+ Tendo em vista a alta miscibilidade do CO₂ com o óleo,
+ a combinação da CCUS e da RAP apresenta-se como estratégia relevante.
+ Para este estudo,
+ foram conduzidas simulações numéricas com o software gratuito e de código aberto OPM Flow,
+ utilizando o modelo 
+\shape italic
+\nospellcheck on
+\color black
+black-oil.
  
-\end_layout
-
-\begin_layout Itemize
-Deve ter aproximadamente 200-500 palavras.
+\shape default
+\nospellcheck default
+\color inherit
+O modelo de simulação foi construído a partir de dados encontrados na literatura a fim de representar um reservatório de óleo subsaturado hipotético com características típicas de reservatórios petrolíferos do pré-sal com elevado teor de 
+\color black
+gás carbônico.
  
-\end_layout
+\nospellcheck on
+A representação dos efeitos de miscibilidade foi realizada pela injeção de CO₂ supercrítico e pelo uso do modelo de Todd-Longstaff.
 
-\begin_layout Itemize
-A versão final deve ser feita depois das correções sugeridas pela banca.
-\end_layout
+\nospellcheck default
+\color inherit
+ Foram avaliados nove cenários de injeção,
+ incluindo a comparação entre a recuperação secundária por injeção de água e diferentes estratégias de injeção de CO₂ (contínua,
+ simultânea e alternada) com variação das razões WAG e das completações dos poços.
+ Os parâmetros analisados foram o fator de recuperação,
+ o armazenamento de CO₂ e a eficiência de produção.
 
-\begin_layout Itemize
-O resumo deve ser completo, simples e direto, pois é um elemento externo
- a Tese/Dissertação/Monografia, disponibilizado em bibliotecas eletrônicas.
- Um bom resumo irá convencer o leitor a baixar o arquivo, se for ruim, com
- certeza seu trabalho não será lido - por melhor que seja a parte técnica!
-\end_layout
+\color black
+ Nove cenários de injeção foram avaliados,
+ incluindo a comparação entre a recuperação secundária por injeção de água e diferentes estratégias de injeção de CO₂,
+ contínua,
+ simultânea e alternada,
+ com variação das razões WAG e das completações dos poços.
+ Os indicadores analisados foram o fator de recuperação,
+ o armazenamento de CO₂ e a eficiência produtiva.
 
-\begin_layout Itemize
-Um bom resumo é completo e tem a mesma ordem do documento final:
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Colocação do problema, 
-\series bold
-objetivos e metodologia
-\series default
-, seguido de desenvolvimento, simulações/experimentos, 
-\series bold
-resultados
-\series default
-, análises e 
-\series bold
-conclusões
-\series default
-.
- 
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-Evite colocar citações no resumo; se o fizer, incluir a referência completa.
- Veja o exemplo a seguir:
-\end_layout
-
-\begin_deeper
-\begin_layout Standard
-\paragraph_spacing double
-Embora obtendo resultados muito expressivos, métodos de predição da permeabilida
-de intrínseca baseados no campo local de velocidades, como em Santos 
-\emph on
-et al.
-\emph default
-(2001) (Santos, L.O.E; Philippi, P.C; Damiani, M.C; Fernandes, C.P; 2001, 
-\emph on
-Using three-dimensional reconstructed microstructures for predicting intrinsic
- permeability of reservoir- rocks based on a boolean lattice gas method
-\emph default
-, Submitted to Journal of Petroleum Science and Engineering), são computacionalm
-ente caros e não se espera que sejam usados na rotina diária da engenharia
- de petróleo.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-Segundo 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "metcient-LaudemiraSilvaRabelo"
-
-\end_inset
-
-, "A NBR 6028 (1990) esclarece que um resumo deve passar informações suficientes
- sobre todo o conteúdo do texto, possibilitando ao leitor a decisão de lê
- em sua totalidade.
- É solicitado que o resumo contenha objetivo, método, resultados e as conclusões
- do trabalho.
- ...
- O resumo deve ser escrito em parágrafo único, numa seqüência corrente de
- frases lógicas sem nenhuma enumeração de tópicos.
- A norma 6028 (1990) explicita também que a primeira frase deve explicar
- o tema do artigo, dando-se preferência ao uso da terceira pessoa do singular
- e do verbo na voz ativa.
- Embora o artigo possa ter sido escrito por vários autores, a primeira pessoa
- do plural (nós) não deve ser utilizado.
- Deve-se, ainda, evitar o uso de frases negativas, símbolos, equações, tabelas,
- quadros etc no resumo ".
+\color inherit
+ As simulações indicaram que o cenário de injeção alternada água-gás na razão 1:2 apresentou fator de recuperação e eficiência de produção intermediários entre os cenários avaliados,
+ bem como maior armazenamento de CO₂.
+ Observou-se que o aumento da fração de água entre as simulações resultou em elevação do fator de recuperação,
+ enquanto o aumento da fração de gás resultou em maior armazenamento de CO₂.
+ A análise da completação dos poços indicou que a injeção de gás nas camadas inferiores e de água nas superiores esteve associada ao aumento da produção de óleo e à redução da produção de gás,
+ em concordância com Agarwal et al.
+ (2017).
+ O estudo mostrou que o simulador e as metodologias adotadas representaram de forma adequada os processos de injeção de CO₂ em reservatórios de petróleo,
+ permitindo a comparação entre diferentes estratégias de injeção e completação.
+ Os resultados obtidos indicam que técnicas de recuperação avançada podem ser aplicadas em conjunto ao armazenamento de carbono,
+ contribuindo para a mitigação das emissões de gases de efeito estufa.
 \end_layout
 
 \begin_layout Standard
 
 \series bold
 \size large
-Palavras chave: 
+Palavras chave:
+ 
 \series default
 \size default
-[até 5 palavras chaves].
+[recuperação avançada de petróleo,
+ armazenamento geológico de carbono,
+ simulação numérica,
+ OPM Flow,
+ modelo miscível de Todd-Longstaff].
 \end_layout
 
 \begin_layout Standard
@@ -304,8 +302,11 @@ Palavras chave:
 \begin_layout Standard
 
 \emph on
-Titulo do Trabalho em ingles...Titulo do Trabalho em ingles...Titulo do Trabalho
- em ingles...
+Numerical Simulation of Enhanced Oil Recovery and Carbon Storage Processes and Geological Storage of CO₂
+\begin_inset Separator latexpar
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -328,6 +329,8 @@ Titulo do Trabalho em ingles...Titulo do Trabalho em ingles...Titulo do Trabalho
 \size huge
 Abstract
 \begin_inset Index idx
+range none
+pageformat default
 status open
 
 \begin_layout Plain Layout
@@ -373,12 +376,12 @@ addcontentsline{toc}{chapter}{Abstract}
 status collapsed
 
 \begin_layout Plain Layout
-This work aims, through image analysis of oil reservoir rocks, study, simulate
- and determine the petrophysical properties that describe the multiphase
- flow in porous medium.
- Such information describes the dynamic interaction between the fluid and
- the porous media, is essential to understanding the behavior of reservoirs
- producing.
+This work aims,
+ through image analysis of oil reservoir rocks,
+ study,
+ simulate and determine the petrophysical properties that describe the multiphase flow in porous medium.
+ Such information describes the dynamic interaction between the fluid and the porous media,
+ is essential to understanding the behavior of reservoirs producing.
 \end_layout
 
 \end_inset
@@ -387,42 +390,37 @@ This work aims, through image analysis of oil reservoir rocks, study, simulate
 \end_layout
 
 \begin_layout Standard
-[coloque aqui o resumo em inglês].
-\lang english
-
-\begin_inset Note Note
-status collapsed
-
-\begin_layout Plain Layout
-
-\lang english
-Note que o documento tem uma língua, que pode ser setada utilizando-se Document-
-Settings->Language.
-\end_layout
-
-\begin_layout Plain Layout
-
-\lang english
-Note que partes do texto podem ser definidos como tendo outra linguagem.
- Selecione o texto, vá em Edit->TextStyle->Customized, ou Edit->Language.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo
- aqui...Resumo aqui...Resumo aqui...Resumo aqui...
+This study investigates the injection of carbon dioxide into oil reservoirs through numerical simulation,
+ with the dual objective of enhancing oil recovery and storing CO₂ to contribute to reducing the carbon footprint of the Oil and Gas industry.
+ This need arises from the intensification of global warming caused by greenhouse gas emissions,
+ particularly carbon dioxide,
+ combined with the increasing demand for oil and the production decline characteristic of depleted reservoirs.
+ Given the miscibility of CO₂ with crude oil,
+ the integration of Carbon Capture,
+ Utilization,
+ and Storage (CCUS) with Enhanced Oil Recovery (EOR) is considered a potential approach.
+ Numerical simulations were performed using the open-source reservoir simulator OPM Flow based on the black-oil model.
+ The simulation model was developed from data available in the literature to represent a hypothetical undersaturated oil reservoir with typical characteristics of Brazilian pre-salt reservoirs containing high carbon dioxide concentrations.
+ Miscibility effects were represented through the injection of supercritical CO₂ and the application of the Todd–Longstaff model.
+ Nine injection scenarios were evaluated,
+ including a comparison between secondary recovery by water injection and different CO₂ injection strategies (continuous,
+ simultaneous,
+ and alternating),
+ with variations in WAG ratios and well completion configurations.
+ The performance indicators analyzed were recovery factor,
+ CO₂ storage,
+ and production efficiency.
+ The simulations indicated that the water-alternating-gas (WAG) injection scenario with a 1:2 ratio resulted in intermediate recovery factor and production efficiency among the evaluated cases,
+ while providing the highest CO₂ storage capacity.
+ An increase in the water fraction was associated with higher recovery factors,
+ whereas increasing the gas fraction was associated with greater CO₂ storage.
+ The analysis of well completion configurations showed that injecting gas into the lower layers and water into the upper layers was associated with increased oil production and reduced gas production,
+ consistent with Agarwal et al.
+ (2017).
+ The study demonstrated that the simulator and the adopted methodology adequately represented CO₂ injection processes in oil reservoirs,
+ enabling comparisons among different injection strategies and well completion configurations.
+ The results indicate that enhanced oil recovery techniques can be successfully integrated with geological carbon storage,
+ contributing to the mitigation of greenhouse gas emissions.
 \begin_inset space ~
 \end_inset
 
@@ -433,10 +431,15 @@ Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqui...Resumo aqu
 
 \series bold
 \size large
-Keywords: 
+Keywords:
+ 
 \series default
 \size default
-[até 5 palavras chaves em inglês].
+[enhanced oil recovery,
+ geological carbon storage,
+ numerical simulation,
+ OPM Flow,
+ Todd-Longstaff miscible model].
 \end_layout
 
 \end_body

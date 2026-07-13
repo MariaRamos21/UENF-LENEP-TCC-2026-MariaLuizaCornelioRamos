@@ -1,13 +1,13 @@
---
+
 ---------------------------------------------------------------------
------------------------  CASE 0 ------------------------------
+----------------- CASE 2 - Injecao Continua de CO2 ------------------
 ---------------------------------------------------------------------
---
+
 
 RUNSPEC ====================================================================
 
 TITLE
-    TCC - CASE 0 (4 CP: Oil, Water, Gas, CO2 (Solvent))
+    TCC - CASE 2 (4 CP: Oil, Water, Gas, CO2 (Solvent))
 
 DIMENS
 --  Nx  Ny  Nz
@@ -21,31 +21,19 @@ WATER
 GAS
 DISGAS
 
--- Enables the four-component solvent model
 SOLVENT
 
 MISCIBLE
--- Miscible treatment of hydrocarbons
--- NTMISC: the number miscible residual oil saturations versus water 
--- saturations tables and the number Todd-Longstaff  mixing parameters.
--- NSMISC: The maximum number of saturation nodes in any table of 
--- miscible residual oil saturation versus water saturation.
--- MISOPT: Option for upstreaming hydrocarbon relative permeabilities.
---
 -- NTMISC   NSMISC      MISOPT
     1          20       'NONE' 
 /
 
--- Dimensions of equilibration tables
 EQLDIMS
 /
 
--- Table dimensions
 TABDIMS 
 /
 
--- Well dimension data
--- numero max de pocos, numero max de conexoes por poco, ...
 WELLDIMS
     3 3 1 3 
 /
@@ -54,9 +42,6 @@ START
     1 'JAN' 2026 
 /
 
--- -- Constrained Pressure Residual linear solver
--- CPR 
--- /
 
 FMTIN
 UNIFOUT
@@ -69,7 +54,7 @@ GRID    ====================================================================
 INIT
 
 DX
-    1200*328.0839895  --PORQUE QUEREMOS 2KM (2KM = 6561,67979ft / 20 blocos no comprimento entao 6561,67979ft / 20 blocos = 328,0839895ft por bloco)
+    1200*328.0839895  --(2KM = 6561,67979ft / 20 blocos no comprimento entao 6561,67979ft / 20 blocos = 328,0839895ft por bloco)
 /
 
 DY
@@ -101,24 +86,8 @@ TOPS
      --aproximadamente 5000m = 16500ft
 /
 
--- -- not supported by OPM Flow
--- RPTGRID
---     'PORV' 'DEPTH' 'TRANX' 'TRANY' 'TRANZ' 
--- /
-
-
-
 PROPS   ====================================================================
 
--- The relative permeability data needs to be specified as follows:
--- SWFN For any case containing water
--- SGFN For krg in immiscible regions
--- SOF2 For kr of the miscible hydrocarbon phase to water (four-component)
--- SOF3 For kro on immiscible displacement regions (four-component)
--- SSFN For Gas/solvent saturation functions
-
--- Water saturation functions --k relativa da agua com o oleo
--- coletados na literatura (dados da tabela do ceia) + codigo matlab para correlacao
 SWFN
 --  Sw      krw        pcow
     0.2700    0.000    65.1543
@@ -143,11 +112,7 @@ SWFN
     0.7200    0.3770    0.0643
 /
 
-    
--- Gas saturation functions
--- total relative permeability is a function of the total gas saturation when two gas components are present
--- SPE5 CASE 2 (retirado pelo visto do exemplo do ECLIPSE, pagina 829)
--- Na hora de rodar o arquivo esta reclamando que o ultimo valor nao pode ultrapassar 1 - swir (0,27)
+
 SGFN
 --  Sg      krg     pcgo
     0.0000  0.0     0.0
@@ -160,21 +125,10 @@ SGFN
     0.5333  0.2     0.8
     0.6222  0.35    3.0
     0.6500  0.39    4.0
-    0.7111  0.56    8.0
-  --  0.8000  1.0     30.0 
-
-
-    
+    0.7111  0.56    8.0  
 /
 
--- Oil saturation functions (two-phase)
--- in two-phase models, column 1 is the saturation of the oil phase 
--- Sp = So and column 2 is the relative permeability of the oil phase 
--- krp = kro.
--- in solvent models, column 1 is the total hydrocarbon saturation 
--- (including solvent) Sp = Sn = So + Sg + Ss and column 2 is the relative
--- permeability of the miscible hydrocarbon with respect to water krp = krn.
--- retirado da mesma tabela do ceia que SWFN
+
 SOF2
 --  Sp        krp
     0.2800         0
@@ -199,12 +153,7 @@ SOF2
     0.7300    0.3700
 /
 
--- Oil saturation functions (three-phase)
--- krow: The corresponding oil relative permeability for regions where only
--- oil and water are present.
--- krog: The corresponding oil relative permeability for regions where only 
--- oil, gas and connate water are present.
--- Veio de CASE 2 CO2 (pelo visto retirado do exemplo do ECLIPSE, pagina 830)
+
 SOF3
 --  So      krow    krog
     0.0     0.0     0.0
@@ -222,69 +171,55 @@ SOF3
     0.8000  1.0000  1.0000 
 /
 
--- Gas/solvent saturation functions
--- In immiscible or miscible four-component cases
--- Sf: the phase fraction of either the gas or the solvent 
--- (Sgas / (Sgas + Ssolvent ) or Ssolvent / (Sgas + Ssolvent )).
+
 SSFN
 --  Sf   krg* krs*
     0.0  0.0  0.0
     1.0  1.0  1.0
 /
 
--- Miscible residual oil saturation tables
--- Nao estava no exemplo do ECLIPSE, mas esta na pagina 820 do eclipse
+
 SORWMIS
 --  SWAT    SORWMIS
     0.000   0.000
     1.000   0.000
 /
 
--- Miscible critical gas saturation tables
--- Nao estava no exemplo do ECLIPSE, mas esta na pagina 820 do eclipse
+
 SGCWMIS
 --  SWAT    SGCRMIS
     0.0000  0.000
     1.0000  0.000
 /
 
--- Miscibility function tables
---The transition is handled by a user specified Miscibility function
--- Ss: The local solvent fraction (Ssolvent / (Ssolvent + Sgas))
--- Misc: Miscibility fraction
+
 MISC
     0.00     0.0
-    0.01     1.0 -- suggested in the appendix of Todd & Longstaff (1972)
+    0.01     1.0 
     1.00     1.0 
 /
 
--- Pressure-dependent miscibility tables
--- misciblity pressure linear "ramp" from 1500 to 2000 psia
---  This is used to interpolate between the immiscible and miscible values of the PVT, relative permeability and capillary pressure data
+
 PMISC
-    1000.0  0.0    -- minimum pressure (producer well constraint of cases 1 and 3)
-    1500.0  0.0
-    5759.1  1.0    -- MMP -> sera a pressao de bolha (SPE-7477-PA)
-    9243.0  1.0    -- maximum value listed in the PVTO table 
+    1000.0  0.0  
+    4000.0  0.0
+    5759.1  1.0    
+    9243.0  1.0    
 /
 
--- Water PVT functions
+
 PVTW
 --  p_ref   Bw          c_w         mu_w        c_muw 
     6000.0  0.98702     2.8461D-6   0.39202     0.0
 /
 
--- Rock compressibility
+
 ROCK
 --  p_ref   cf
     6000.0  5.0D-6 
 /
 
--- Fluid densities at surface conditions
---
---  oil     water       gas     solvent
---  rho_o   rho_w       rho_g   rho_s
--- Ajustados conforme Mello e Elias (oleo de 27,83 grau API e massa especifica de 1.3322kg/m3)
+
 DENSITY
     55.40   62.30983    0.083           /
 
@@ -292,13 +227,11 @@ SDENSITY
                                 0.116642 
 /
 
--- Todd-Longstaff mixing parameter
 TLMIXPAR
     0.6 
 /
 
--- PVT properties of dry gas (no vaporized oil)
--- Mello + correlacao para encontrar mu_g
+
 PVDG
 --  p           Bg          mu_g
     711.0       4.140825    0.0142
@@ -315,9 +248,6 @@ PVDG
 /
 
 
-
--- PVT properties of the solvent
--- Pure CO2 - properties from miniREFPROP
 PVDS
 --  p           Bs          mu_s
     14.7      212.920     0.017133
@@ -342,11 +272,9 @@ PVDS
     5500      0.39584     0.079203
 /
 
--- PVT properties of live oil (with dissolved gas)
--- Mello
+
 PVTO
 --  Rs          p       Bo      mu_o
---  0.0         1.013                 /
     0.0         14.7    1.06    0.542 /
     0.210737    711     1.176   0.542 /
     0.356513    1422    1.236   0.542 /
@@ -369,19 +297,10 @@ PVTO
 
 /
 
--- -- not supported by OPM Flow
--- RPTPROPS
---     'SOF2' 'SWFN' 'SGFN' 'PVTW' 'PVTG' 'DENSITY' 'ROCK' 
--- /
-
-
-
 
 SOLUTION ===================================================================
 
--- Equilibration data specification
--- Datum press: define a condicao inicial de pressao. Precisamos que seja oleo subsaturado, entao vendo em PVTO, p > 5759.1 pois abaixo disso Rs deixa de ser cte e Bg deixa de ser zero
--- Como esta subsaturado e inicialmente tem apenas Swi, nao temos OWC e GOC
+
 EQUIL
 -- datum             datum   OWC     pcow    GOC     pcgo    Rs  
 -- depth             press   depth           depth           opt 
@@ -389,22 +308,21 @@ EQUIL
    
 /
 
--- Rs versus depth tables for equilibration
+
 RSVD
     15000    1.46726
     18000    1.46726 
 /
 
+
 RPTSOL
--- na hora de rodar-> Warning: Unsupported keywords or keyword items
     'FIP'
 /
 
--- Controls on output to the RESTART file
+
 RPTRST
   'BASIC=2' 'FIP' 
 /
-
 
 
 SUMMARY ====================================================================
@@ -496,7 +414,7 @@ BNSAT -- Block Nitrogen Saturation
 
 PERFORMA 
 
--- A RSM file is generated containing the tabulated output of SUMMARY data
+
 RUNSUM
 SEPARATE
 
@@ -504,17 +422,17 @@ SEPARATE
 
 SCHEDULE ===================================================================
 
--- Controls on output from SCHEDULE section
+
 RPTSCHED
     'FIP'
 /
 
--- Controls on output to the RESTART file
+
 RPTRST
   'BASIC=2' 'FIP'
 /
 
--- General specification data for wells
+
 WELSPECS
 --  well        group   location    BHP     phase       crossflow
 --  name        name    i   j       depth   fluid
@@ -523,7 +441,7 @@ WELSPECS
     'INJ-W'     'G'     1   1       16500    'WAT'   3*      NO /
 / 
 
--- Well completion specification data
+
 COMPDAT
 --  well        -- location --  open    sat     conn    well
 --  name        ii  jj  k1  k2  shut    tab     fact    dia 
@@ -532,39 +450,23 @@ COMPDAT
     'INJ-W'     1   1   1   3   'OPEN'   0       1*      0.5 /
 /
 
--- Control data for production wells
---  vazao de oleo ORAT, vazao de agua, WRAT, vazao de gas GRAT, vazao de liquido LRAT, combinacao linear de vazoes CRAT
--- vazao total em condicao de reservatorio RESV, pressao de fundo BHP, pressao na cabeca do poco THP e
---controle definido pelo grupo ao qual pertence o poco GRUP
+
 WCONPROD
 --  well        open/   ctrl    oil         BHP 
---  name        shut    mode    rate        PRES 75% da pressao inicial
+--  name        shut    mode    rate        PRES
     'PRODUCER'  'OPEN'  'BHP'    1*   4*    5000 /
 /
 
--- Economic limit data for production wells.
--- OPM Flow does not support all actions to be taken when economic
--- limits are violated, nor does it support terminating the 
--- simulation when a well is shut in or stopped.
---WECON
---  well                max     max             ctrl    end
---  name                WCUT    GOR (Mscf/stb)  MODE    RUN
---    'PRODUCER'  1*  1*  5.0     10.0       1*  'NONE'  'NO' /
--- only NONE and NO are supported by OPM Flow. NONE means that
--- no action is taken when the economic limit is violated,
--- and NO means that the simulation is not terminated when the economic limit is violated.
---/
 
--- Control data for injection wells, controlaremos por resv
 WCONINJE
 --  well        fluid   open/   cntl    surf    resv       BHP    THP   VFPn
 --  name        type    shut    mode    rate    [rb/d]     pres
-    'INJ-W'     'WAT'   'OPEN'  'RESV'    1*     4500      9000   1*     1*/
-    'INJ-S'     'GAS'   'OPEN'  'RESV'    1*     4500      9000   1*     1*/
-                                            -- de acordo com o grafico de Caulde, M=1,43 => fracao = 0.475 que seria 0.475 * 139.583.300rb/3652 dias) = 18.155,00 rb
+    'INJ-W'     'WAT'   'OPEN'  'RESV'    1*     7500      9000   1*     1*/
+    'INJ-S'     'GAS'   'OPEN'  'RESV'    1*     7500    9000   1*     1*/
+                                            
 /
 
--- Sets solvent fraction for gas injection wells       
+  
 WSOLVENT
 --  well        solvent
 --  name        fraction
@@ -573,52 +475,52 @@ WSOLVENT
 
 -- YEAR 1 ------------------------------------------------------
 INCLUDE
-    'TCC_CASE0_ONEYEAR.INC' 
+    'TCC_CASES_1_2_6_ONEYEAR.INC' 
 /
 
 -- YEAR 2 ------------------------------------------------------
 INCLUDE
-    'TCC_CASE0_ONEYEAR.INC'
+    'TCC_CASES_1_2_6_ONEYEAR.INC'
 /
 
 -- YEAR 3 ------------------------------------------------------
 INCLUDE
-    'TCC_CASE0_ONEYEAR.INC'
+    'TCC_CASES_1_2_6_ONEYEAR.INC'
 /
 
 -- YEAR 4 ------------------------------------------------------
 INCLUDE
-    'TCC_CASE0_ONEYEAR.INC'
+    'TCC_CASES_1_2_6_ONEYEAR.INC'
 /
 
 -- YEAR 5 ------------------------------------------------------
 INCLUDE
-    'TCC_CASE0_ONEYEAR.INC'
+    'TCC_CASES_1_2_6_ONEYEAR.INC'
 /
 
 -- YEAR 6 ------------------------------------------------------
 INCLUDE
-    'TCC_CASE0_ONEYEAR.INC'
+    'TCC_CASES_1_2_6_ONEYEAR.INC'
 /
 
 -- YEAR 7 ------------------------------------------------------
 INCLUDE
-    'TCC_CASE0_ONEYEAR.INC'
+    'TCC_CASES_1_2_6_ONEYEAR.INC'
 /
 
 -- YEAR 8 ------------------------------------------------------
 INCLUDE
-    'TCC_CASE0_ONEYEAR.INC'
+    'TCC_CASES_1_2_6_ONEYEAR.INC'
 /
 
 -- YEAR 9 ------------------------------------------------------
 INCLUDE
-    'TCC_CASE0_ONEYEAR.INC'
+    'TCC_CASES_1_2_6_ONEYEAR.INC'
 /
 
 -- YEAR 10 ------------------------------------------------------
 INCLUDE
-    'TCC_CASE0_ONEYEAR.INC'
+    'TCC_CASES_1_2_6_ONEYEAR.INC'
 /
 
 END

@@ -165,7 +165,7 @@ ref{CasoBaseDATA}
 \end_inset
 
 ,
- a partir do qual foram gerados os demais cenários mediante ajustes específicos.
+ a partir do qual foram gerados os demais cenários mediante ajustes específicos e detalhados na metodologia.
  O arquivo .INC responsável pelo controle da completação das injeções dos casos contínuos e do caso simultâneo ao longo de um ano está detalhado em 
 \begin_inset ERT
 status open
@@ -378,7 +378,7 @@ lstinputlisting[ caption={Arquivo .DATA da Simulação da Injeção Contínua de
 \backslash
 footnotesize
 \backslash
-tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE0.DATA}
+tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE1.DATA}
 \end_layout
 
 \end_inset
@@ -432,7 +432,7 @@ lstinputlisting[ caption={Arquivo .INC responsável pelo controle do tempo das i
 \backslash
 footnotesize
 \backslash
-tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE1_ONEYEAR.INC}
+tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE3_3x3meses_ONEYEAR.INC}
 \end_layout
 
 \end_inset
@@ -459,7 +459,7 @@ lstinputlisting[ caption={Arquivo .INC responsável pelo controle do tempo das i
 \backslash
 footnotesize
 \backslash
-tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE1_ONEYEAR.INC}
+tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE4_2x1meses_ONEYEAR.INC}
 \end_layout
 
 \end_inset
@@ -486,7 +486,7 @@ lstinputlisting[ caption={Arquivo .INC responsável pelo controle do tempo das i
 \backslash
 footnotesize
 \backslash
-tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE1_ONEYEAR.INC}
+tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE5_1x2meses_ONEYEAR.INC}
 \end_layout
 
 \end_inset

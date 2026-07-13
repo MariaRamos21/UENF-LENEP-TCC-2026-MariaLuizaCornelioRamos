@@ -1,0 +1,1992 @@
+
+<MultiSummaryPlot>
+    <WindowController>
+        <MdiWindowController>
+            <MainWindowID>1</MainWindowID>
+            <xPos>0</xPos>
+            <yPos>0</yPos>
+            <Width>-1</Width>
+            <Height>-1</Height>
+            <IsMaximized>False </IsMaximized>
+        </MdiWindowController>
+    </WindowController>
+    <ShowWindow>True </ShowWindow>
+    <Id>3</Id>
+    <ShowPlotTitle>True </ShowPlotTitle>
+    <ShowTrackLegends>True </ShowTrackLegends>
+    <TrackLegendsHorizontal>True </TrackLegendsHorizontal>
+    <LegendItemsClickable>True </LegendItemsClickable>
+    <TitleFontSize>XX_Large</TitleFontSize>
+    <LegendDeltaFontSize>Large</LegendDeltaFontSize>
+    <LegendPosition>ABOVE</LegendPosition>
+    <ProjectFileVersionString></ProjectFileVersionString>
+    <ShowTitleInPlot>True </ShowTitleInPlot>
+    <PlotDescription>TCC_CASE1</PlotDescription>
+    <Plots>
+        <SummaryPlot>
+            <WindowController/>
+            <ShowWindow>True </ShowWindow>
+            <Id>3</Id>
+            <ShowPlotTitle>True </ShowPlotTitle>
+            <ShowTrackLegends>True </ShowTrackLegends>
+            <TrackLegendsHorizontal>True </TrackLegendsHorizontal>
+            <LegendItemsClickable>True </LegendItemsClickable>
+            <TitleFontSize>XX_Large</TitleFontSize>
+            <LegendDeltaFontSize>Large</LegendDeltaFontSize>
+            <LegendPosition>ABOVE</LegendPosition>
+            <RowSpan>ONE</RowSpan>
+            <ColSpan>ONE</ColSpan>
+            <IsUsingAutoName>False </IsUsingAutoName>
+            <PlotDescription>Corte de água ao longo dos anos</PlotDescription>
+            <normalizeCurveYValues>False </normalizeCurveYValues>
+            <useQtChartsPlot>False </useQtChartsPlot>
+            <SummaryCurveCollection>
+                <RimSummaryCurveCollection>
+                    <CollectionCurves>
+                        <SummaryCurve>
+                            <Show>True </Show>
+                            <AutoCheckStateBasedOnCurveData>False </AutoCheckStateBasedOnCurveData>
+                            <CurveName>FWCT</CurveName>
+                            <TemplateText>$CASE, $RESULT_NAME</TemplateText>
+                            <CurveNamingMethod>AUTO</CurveNamingMethod>
+                            <LegendDescription></LegendDescription>
+                            <ShowLegend>True </ShowLegend>
+                            <ShowErrorBars>True </ShowErrorBars>
+                            <PlotCurveAppearance>
+                                <PlotCurveAppearance>
+                                    <Color>0.219607844948769 0.219607844948769 1</Color>
+                                    <FillColor>0.219607844948769 0.219607844948769 1</FillColor>
+                                    <Thickness>2</Thickness>
+                                    <CurveInterpolation>INTERPOLATION_STEP_LEFT</CurveInterpolation>
+                                    <LineStyle>STYLE_SOLID</LineStyle>
+                                    <FillStyle>NO_FILL</FillStyle>
+                                    <PointSymbol>SYMBOL_NONE</PointSymbol>
+                                    <SymbolEdgeColor>0.0784313753247261 0.0901960805058479 0.0980392172932625</SymbolEdgeColor>
+                                    <SymbolSkipPxDist>10</SymbolSkipPxDist>
+                                    <CurveFittingTolerance>1</CurveFittingTolerance>
+                                    <SymbolLabel></SymbolLabel>
+                                    <SymbolSize>6</SymbolSize>
+                                    <SymbolLabelPosition>LABEL_ABOVE_SYMBOL</SymbolLabelPosition>
+                                </PlotCurveAppearance>
+                            </PlotCurveAppearance>
+                            <AdditionalDataSources></AdditionalDataSources>
+                            <RectAnnotation/>
+                            <StackCurve>False </StackCurve>
+                            <StackPhaseColors>False </StackPhaseColors>
+                            <SummaryCase>__CASE_NAME__ 0</SummaryCase>
+                            <SummaryAddress>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName>FWCT</SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddress>
+                            <Resampling>NONE</Resampling>
+                            <CurveTypeMode>AUTO</CurveTypeMode>
+                            <CurveType>RATE</CurveType>
+                            <HorizontalAxisType>TIME</HorizontalAxisType>
+                            <SummaryCaseX></SummaryCaseX>
+                            <SummaryAddressX>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName></SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddressX>
+                            <Axis>.. .. AxisProperties 0</Axis>
+                            <XAxis>.. .. AxisProperties 2</XAxis>
+                            <SummaryCurveNameConfig>
+                                <SummaryCurveAutoName>
+                                    <LongVectorName>True </LongVectorName>
+                                    <VectorName>False </VectorName>
+                                    <Unit>False </Unit>
+                                    <RegionNumber>True </RegionNumber>
+                                    <WellGroupName>True </WellGroupName>
+                                    <WellName>True </WellName>
+                                    <WellSegmentNumber>True </WellSegmentNumber>
+                                    <WellCompletionNumber>True </WellCompletionNumber>
+                                    <LgrName>True </LgrName>
+                                    <Completion>True </Completion>
+                                    <Aquifer>True </Aquifer>
+                                    <CaseName>True </CaseName>
+                                </SummaryCurveAutoName>
+                            </SummaryCurveNameConfig>
+                            <isTopZWithinCategory>False </isTopZWithinCategory>
+                        </SummaryCurve>
+                    </CollectionCurves>
+                    <IsActive>True </IsActive>
+                </RimSummaryCurveCollection>
+            </SummaryCurveCollection>
+            <EnsembleCurveSetCollection>
+                <RimEnsembleCurveSetCollection>
+                    <EnsembleCurveSets/>
+                    <IsActive>True </IsActive>
+                </RimEnsembleCurveSetCollection>
+            </EnsembleCurveSetCollection>
+            <GridTimeHistoryCurves/>
+            <AsciiDataCurves/>
+            <AxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>FWCT </Name>
+                    <AxisTitle>Corte de água</AxisTitle>
+                    <AutoTitle>False </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle>Corte de água</CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">1</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">0</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_LEFT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>Unused PLOT_AXIS_RIGHT</Name>
+                    <AxisTitle>Right</AxisTitle>
+                    <AutoTitle>True </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle></CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">1000</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">0</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_RIGHT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryTimeAxisProperties>
+                    <Active>True </Active>
+                    <ShowTitle>True </ShowTitle>
+                    <Title>Ano</Title>
+                    <ShowLabels>True </ShowLabels>
+                    <AutoZoom>False </AutoZoom>
+                    <TimeMode>DATE</TimeMode>
+                    <TimeUnit>YEARS</TimeUnit>
+                    <VisibleDateRangeMax>2036_01_01</VisibleDateRangeMax>
+                    <VisibleDateRangeMin>2026_01_01</VisibleDateRangeMin>
+                    <VisibleTimeRangeMax>00:00:00</VisibleTimeRangeMax>
+                    <VisibleTimeRangeMin>00:00:00</VisibleTimeRangeMin>
+                    <VisibleTimeModeRangeMax>9.99793288020972</VisibleTimeModeRangeMax>
+                    <VisibleTimeModeRangeMin>-0.000903509312306208</VisibleTimeModeRangeMin>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <FontSize>Medium</FontSize>
+                    <ValuesFontSize>Medium</ValuesFontSize>
+                    <AutoDate>True </AutoDate>
+                    <DateComponents>YEAR_MONTH_DAY</DateComponents>
+                    <TimeComponents>NO_TIME</TimeComponents>
+                    <DateFormat>yyyy;yyyy-MM;yyyy-MM-dd</DateFormat>
+                    <TimeFormat>HH;HH:mm;HH:mm:ss;HH:mm:ss.zzz</TimeFormat>
+                    <TickmarkType autoValueSupported="true">COUNT</TickmarkType>
+                    <TickmarkInterval autoValueSupported="true">YEARS</TickmarkInterval>
+                    <TickmarkIntervalStep>1</TickmarkIntervalStep>
+                    <MajorTickmarkCount autoValueEnabled="true" autoValueSupported="true">Default</MajorTickmarkCount>
+                    <Annotations/>
+                </SummaryTimeAxisProperties>
+            </AxisProperties>
+        </SummaryPlot>
+        <SummaryPlot>
+            <WindowController/>
+            <ShowWindow>True </ShowWindow>
+            <Id>-1</Id>
+            <ShowPlotTitle>True </ShowPlotTitle>
+            <ShowTrackLegends>True </ShowTrackLegends>
+            <TrackLegendsHorizontal>True </TrackLegendsHorizontal>
+            <LegendItemsClickable>True </LegendItemsClickable>
+            <TitleFontSize>XX_Large</TitleFontSize>
+            <LegendDeltaFontSize>Large</LegendDeltaFontSize>
+            <LegendPosition>ABOVE</LegendPosition>
+            <RowSpan>ONE</RowSpan>
+            <ColSpan>ONE</ColSpan>
+            <IsUsingAutoName>False </IsUsingAutoName>
+            <PlotDescription>Razão Gás-Óleo ao longo dos anos</PlotDescription>
+            <normalizeCurveYValues>False </normalizeCurveYValues>
+            <useQtChartsPlot>False </useQtChartsPlot>
+            <SummaryCurveCollection>
+                <RimSummaryCurveCollection>
+                    <CollectionCurves>
+                        <SummaryCurve>
+                            <Show>True </Show>
+                            <AutoCheckStateBasedOnCurveData>False </AutoCheckStateBasedOnCurveData>
+                            <CurveName>FGOR</CurveName>
+                            <TemplateText>$CASE, $RESULT_NAME</TemplateText>
+                            <CurveNamingMethod>AUTO</CurveNamingMethod>
+                            <LegendDescription></LegendDescription>
+                            <ShowLegend>True </ShowLegend>
+                            <ShowErrorBars>True </ShowErrorBars>
+                            <PlotCurveAppearance>
+                                <PlotCurveAppearance>
+                                    <Color>0.792156875133514 0 0</Color>
+                                    <FillColor>0.792156875133514 0 0</FillColor>
+                                    <Thickness>2</Thickness>
+                                    <CurveInterpolation>INTERPOLATION_STEP_LEFT</CurveInterpolation>
+                                    <LineStyle>STYLE_SOLID</LineStyle>
+                                    <FillStyle>NO_FILL</FillStyle>
+                                    <PointSymbol>SYMBOL_NONE</PointSymbol>
+                                    <SymbolEdgeColor>0.0784313753247261 0.0901960805058479 0.0980392172932625</SymbolEdgeColor>
+                                    <SymbolSkipPxDist>10</SymbolSkipPxDist>
+                                    <CurveFittingTolerance>1</CurveFittingTolerance>
+                                    <SymbolLabel></SymbolLabel>
+                                    <SymbolSize>6</SymbolSize>
+                                    <SymbolLabelPosition>LABEL_ABOVE_SYMBOL</SymbolLabelPosition>
+                                </PlotCurveAppearance>
+                            </PlotCurveAppearance>
+                            <AdditionalDataSources></AdditionalDataSources>
+                            <RectAnnotation/>
+                            <StackCurve>False </StackCurve>
+                            <StackPhaseColors>False </StackPhaseColors>
+                            <SummaryCase>__CASE_NAME__ 0</SummaryCase>
+                            <SummaryAddress>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName>FGOR</SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddress>
+                            <Resampling>NONE</Resampling>
+                            <CurveTypeMode>AUTO</CurveTypeMode>
+                            <CurveType>RATE</CurveType>
+                            <HorizontalAxisType>TIME</HorizontalAxisType>
+                            <SummaryCaseX></SummaryCaseX>
+                            <SummaryAddressX>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName></SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddressX>
+                            <Axis>.. .. AxisProperties 0</Axis>
+                            <XAxis>.. .. AxisProperties 2</XAxis>
+                            <SummaryCurveNameConfig>
+                                <SummaryCurveAutoName>
+                                    <LongVectorName>True </LongVectorName>
+                                    <VectorName>False </VectorName>
+                                    <Unit>False </Unit>
+                                    <RegionNumber>True </RegionNumber>
+                                    <WellGroupName>True </WellGroupName>
+                                    <WellName>True </WellName>
+                                    <WellSegmentNumber>True </WellSegmentNumber>
+                                    <WellCompletionNumber>True </WellCompletionNumber>
+                                    <LgrName>True </LgrName>
+                                    <Completion>True </Completion>
+                                    <Aquifer>True </Aquifer>
+                                    <CaseName>True </CaseName>
+                                </SummaryCurveAutoName>
+                            </SummaryCurveNameConfig>
+                            <isTopZWithinCategory>False </isTopZWithinCategory>
+                        </SummaryCurve>
+                    </CollectionCurves>
+                    <IsActive>True </IsActive>
+                </RimSummaryCurveCollection>
+            </SummaryCurveCollection>
+            <EnsembleCurveSetCollection>
+                <RimEnsembleCurveSetCollection>
+                    <EnsembleCurveSets/>
+                    <IsActive>True </IsActive>
+                </RimEnsembleCurveSetCollection>
+            </EnsembleCurveSetCollection>
+            <GridTimeHistoryCurves/>
+            <AsciiDataCurves/>
+            <AxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>FGOR </Name>
+                    <AxisTitle>Razão gás‑óleo [MSCF/STB]</AxisTitle>
+                    <AutoTitle>False </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle>Razão gás‑óleo [MSCF/STB]</CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">1.5</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">1.3</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_LEFT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>Unused PLOT_AXIS_RIGHT</Name>
+                    <AxisTitle>Right</AxisTitle>
+                    <AutoTitle>True </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle></CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">1000</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">0</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_RIGHT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryTimeAxisProperties>
+                    <Active>True </Active>
+                    <ShowTitle>True </ShowTitle>
+                    <Title>Ano</Title>
+                    <ShowLabels>True </ShowLabels>
+                    <AutoZoom>False </AutoZoom>
+                    <TimeMode>DATE</TimeMode>
+                    <TimeUnit>YEARS</TimeUnit>
+                    <VisibleDateRangeMax>2036_01_01</VisibleDateRangeMax>
+                    <VisibleDateRangeMin>2026_01_01</VisibleDateRangeMin>
+                    <VisibleTimeRangeMax>00:00:00</VisibleTimeRangeMax>
+                    <VisibleTimeRangeMin>00:00:00</VisibleTimeRangeMin>
+                    <VisibleTimeModeRangeMax>9.99793288020972</VisibleTimeModeRangeMax>
+                    <VisibleTimeModeRangeMin>-0.000903509312306208</VisibleTimeModeRangeMin>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <FontSize>Medium</FontSize>
+                    <ValuesFontSize>Medium</ValuesFontSize>
+                    <AutoDate>True </AutoDate>
+                    <DateComponents>YEAR_MONTH_DAY</DateComponents>
+                    <TimeComponents>NO_TIME</TimeComponents>
+                    <DateFormat>yyyy;yyyy-MM;yyyy-MM-dd</DateFormat>
+                    <TimeFormat>HH;HH:mm;HH:mm:ss;HH:mm:ss.zzz</TimeFormat>
+                    <TickmarkType autoValueSupported="true">COUNT</TickmarkType>
+                    <TickmarkInterval autoValueSupported="true">YEARS</TickmarkInterval>
+                    <TickmarkIntervalStep>1</TickmarkIntervalStep>
+                    <MajorTickmarkCount autoValueEnabled="true" autoValueSupported="true">Default</MajorTickmarkCount>
+                    <Annotations/>
+                </SummaryTimeAxisProperties>
+            </AxisProperties>
+        </SummaryPlot>
+        <SummaryPlot>
+            <WindowController/>
+            <ShowWindow>True </ShowWindow>
+            <Id>-1</Id>
+            <ShowPlotTitle>True </ShowPlotTitle>
+            <ShowTrackLegends>True </ShowTrackLegends>
+            <TrackLegendsHorizontal>True </TrackLegendsHorizontal>
+            <LegendItemsClickable>True </LegendItemsClickable>
+            <TitleFontSize>XX_Large</TitleFontSize>
+            <LegendDeltaFontSize>Large</LegendDeltaFontSize>
+            <LegendPosition>ABOVE</LegendPosition>
+            <RowSpan>ONE</RowSpan>
+            <ColSpan>ONE</ColSpan>
+            <IsUsingAutoName>False </IsUsingAutoName>
+            <PlotDescription>Quantidade Total de Óleo Produzido ao longo dos anos</PlotDescription>
+            <normalizeCurveYValues>False </normalizeCurveYValues>
+            <useQtChartsPlot>False </useQtChartsPlot>
+            <SummaryCurveCollection>
+                <RimSummaryCurveCollection>
+                    <CollectionCurves>
+                        <SummaryCurve>
+                            <Show>True </Show>
+                            <AutoCheckStateBasedOnCurveData>False </AutoCheckStateBasedOnCurveData>
+                            <CurveName>FOPT</CurveName>
+                            <TemplateText>$CASE, $RESULT_NAME</TemplateText>
+                            <CurveNamingMethod>AUTO</CurveNamingMethod>
+                            <LegendDescription></LegendDescription>
+                            <ShowLegend>True </ShowLegend>
+                            <ShowErrorBars>True </ShowErrorBars>
+                            <PlotCurveAppearance>
+                                <PlotCurveAppearance>
+                                    <Color>0.30588236451149 0.800000011920929 0</Color>
+                                    <FillColor>0.30588236451149 0.800000011920929 0</FillColor>
+                                    <Thickness>2</Thickness>
+                                    <CurveInterpolation>INTERPOLATION_POINT_TO_POINT</CurveInterpolation>
+                                    <LineStyle>STYLE_SOLID</LineStyle>
+                                    <FillStyle>NO_FILL</FillStyle>
+                                    <PointSymbol>SYMBOL_NONE</PointSymbol>
+                                    <SymbolEdgeColor>0.0784313753247261 0.0901960805058479 0.0980392172932625</SymbolEdgeColor>
+                                    <SymbolSkipPxDist>10</SymbolSkipPxDist>
+                                    <CurveFittingTolerance>1</CurveFittingTolerance>
+                                    <SymbolLabel></SymbolLabel>
+                                    <SymbolSize>6</SymbolSize>
+                                    <SymbolLabelPosition>LABEL_ABOVE_SYMBOL</SymbolLabelPosition>
+                                </PlotCurveAppearance>
+                            </PlotCurveAppearance>
+                            <AdditionalDataSources></AdditionalDataSources>
+                            <RectAnnotation/>
+                            <StackCurve>False </StackCurve>
+                            <StackPhaseColors>False </StackPhaseColors>
+                            <SummaryCase>__CASE_NAME__ 0</SummaryCase>
+                            <SummaryAddress>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName>FOPT</SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddress>
+                            <Resampling>NONE</Resampling>
+                            <CurveTypeMode>AUTO</CurveTypeMode>
+                            <CurveType>ACCUMULATED</CurveType>
+                            <HorizontalAxisType>TIME</HorizontalAxisType>
+                            <SummaryCaseX></SummaryCaseX>
+                            <SummaryAddressX>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName></SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddressX>
+                            <Axis>.. .. AxisProperties 0</Axis>
+                            <XAxis>.. .. AxisProperties 2</XAxis>
+                            <SummaryCurveNameConfig>
+                                <SummaryCurveAutoName>
+                                    <LongVectorName>True </LongVectorName>
+                                    <VectorName>False </VectorName>
+                                    <Unit>False </Unit>
+                                    <RegionNumber>True </RegionNumber>
+                                    <WellGroupName>True </WellGroupName>
+                                    <WellName>True </WellName>
+                                    <WellSegmentNumber>True </WellSegmentNumber>
+                                    <WellCompletionNumber>True </WellCompletionNumber>
+                                    <LgrName>True </LgrName>
+                                    <Completion>True </Completion>
+                                    <Aquifer>True </Aquifer>
+                                    <CaseName>True </CaseName>
+                                </SummaryCurveAutoName>
+                            </SummaryCurveNameConfig>
+                            <isTopZWithinCategory>False </isTopZWithinCategory>
+                        </SummaryCurve>
+                    </CollectionCurves>
+                    <IsActive>True </IsActive>
+                </RimSummaryCurveCollection>
+            </SummaryCurveCollection>
+            <EnsembleCurveSetCollection>
+                <RimEnsembleCurveSetCollection>
+                    <EnsembleCurveSets/>
+                    <IsActive>True </IsActive>
+                </RimEnsembleCurveSetCollection>
+            </EnsembleCurveSetCollection>
+            <GridTimeHistoryCurves/>
+            <AsciiDataCurves/>
+            <AxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>FOPT </Name>
+                    <AxisTitle>Produção acumulada de petróleo [STB × 10⁶]</AxisTitle>
+                    <AutoTitle>False </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle>Produção acumulada de petróleo [STB × 10⁶]</CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">40000000</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">0</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1000000</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_LEFT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>Unused PLOT_AXIS_RIGHT</Name>
+                    <AxisTitle>Right</AxisTitle>
+                    <AutoTitle>True </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle></CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">1000</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">0</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_RIGHT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryTimeAxisProperties>
+                    <Active>True </Active>
+                    <ShowTitle>True </ShowTitle>
+                    <Title>Ano</Title>
+                    <ShowLabels>True </ShowLabels>
+                    <AutoZoom>False </AutoZoom>
+                    <TimeMode>DATE</TimeMode>
+                    <TimeUnit>YEARS</TimeUnit>
+                    <VisibleDateRangeMax>2036_01_01</VisibleDateRangeMax>
+                    <VisibleDateRangeMin>2026_01_01</VisibleDateRangeMin>
+                    <VisibleTimeRangeMax>00:00:00</VisibleTimeRangeMax>
+                    <VisibleTimeRangeMin>00:00:00</VisibleTimeRangeMin>
+                    <VisibleTimeModeRangeMax>9.99793288020972</VisibleTimeModeRangeMax>
+                    <VisibleTimeModeRangeMin>-0.000903509312306208</VisibleTimeModeRangeMin>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <FontSize>Medium</FontSize>
+                    <ValuesFontSize>Medium</ValuesFontSize>
+                    <AutoDate>True </AutoDate>
+                    <DateComponents>YEAR_MONTH_DAY</DateComponents>
+                    <TimeComponents>NO_TIME</TimeComponents>
+                    <DateFormat>yyyy;yyyy-MM;yyyy-MM-dd</DateFormat>
+                    <TimeFormat>HH;HH:mm;HH:mm:ss;HH:mm:ss.zzz</TimeFormat>
+                    <TickmarkType autoValueSupported="true">COUNT</TickmarkType>
+                    <TickmarkInterval autoValueSupported="true">YEARS</TickmarkInterval>
+                    <TickmarkIntervalStep>1</TickmarkIntervalStep>
+                    <MajorTickmarkCount autoValueEnabled="true" autoValueSupported="true">Default</MajorTickmarkCount>
+                    <Annotations/>
+                </SummaryTimeAxisProperties>
+            </AxisProperties>
+        </SummaryPlot>
+        <SummaryPlot>
+            <WindowController/>
+            <ShowWindow>True </ShowWindow>
+            <Id>-1</Id>
+            <ShowPlotTitle>True </ShowPlotTitle>
+            <ShowTrackLegends>True </ShowTrackLegends>
+            <TrackLegendsHorizontal>True </TrackLegendsHorizontal>
+            <LegendItemsClickable>True </LegendItemsClickable>
+            <TitleFontSize>XX_Large</TitleFontSize>
+            <LegendDeltaFontSize>Large</LegendDeltaFontSize>
+            <LegendPosition>ABOVE</LegendPosition>
+            <RowSpan>ONE</RowSpan>
+            <ColSpan>ONE</ColSpan>
+            <IsUsingAutoName>False </IsUsingAutoName>
+            <PlotDescription>Fator de Recuperação ao longo dos anos</PlotDescription>
+            <normalizeCurveYValues>False </normalizeCurveYValues>
+            <useQtChartsPlot>False </useQtChartsPlot>
+            <SummaryCurveCollection>
+                <RimSummaryCurveCollection>
+                    <CollectionCurves>
+                        <SummaryCurve>
+                            <Show>True </Show>
+                            <AutoCheckStateBasedOnCurveData>False </AutoCheckStateBasedOnCurveData>
+                            <CurveName>FR</CurveName>
+                            <TemplateText>$CASE, $RESULT_NAME</TemplateText>
+                            <CurveNamingMethod>AUTO</CurveNamingMethod>
+                            <LegendDescription></LegendDescription>
+                            <ShowLegend>True </ShowLegend>
+                            <ShowErrorBars>True </ShowErrorBars>
+                            <PlotCurveAppearance>
+                                <PlotCurveAppearance>
+                                    <Color>0.666666686534882 0.333333343267441 1</Color>
+                                    <FillColor>0.925490200519562 0.462745100259781 0</FillColor>
+                                    <Thickness>2</Thickness>
+                                    <CurveInterpolation>INTERPOLATION_POINT_TO_POINT</CurveInterpolation>
+                                    <LineStyle>STYLE_SOLID</LineStyle>
+                                    <FillStyle>NO_FILL</FillStyle>
+                                    <PointSymbol>SYMBOL_NONE</PointSymbol>
+                                    <SymbolEdgeColor>0.0784313753247261 0.0901960805058479 0.0980392172932625</SymbolEdgeColor>
+                                    <SymbolSkipPxDist>10</SymbolSkipPxDist>
+                                    <CurveFittingTolerance>1</CurveFittingTolerance>
+                                    <SymbolLabel></SymbolLabel>
+                                    <SymbolSize>6</SymbolSize>
+                                    <SymbolLabelPosition>LABEL_ABOVE_SYMBOL</SymbolLabelPosition>
+                                </PlotCurveAppearance>
+                            </PlotCurveAppearance>
+                            <AdditionalDataSources></AdditionalDataSources>
+                            <RectAnnotation/>
+                            <StackCurve>False </StackCurve>
+                            <StackPhaseColors>False </StackPhaseColors>
+                            <SummaryCase>__CASE_NAME__ 0</SummaryCase>
+                            <SummaryAddress>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName>FR</SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>2</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddress>
+                            <Resampling>NONE</Resampling>
+                            <CurveTypeMode>AUTO</CurveTypeMode>
+                            <CurveType>ACCUMULATED</CurveType>
+                            <HorizontalAxisType>TIME</HorizontalAxisType>
+                            <SummaryCaseX></SummaryCaseX>
+                            <SummaryAddressX>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName></SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddressX>
+                            <Axis>.. .. AxisProperties 0</Axis>
+                            <XAxis>.. .. AxisProperties 2</XAxis>
+                            <SummaryCurveNameConfig>
+                                <SummaryCurveAutoName>
+                                    <LongVectorName>True </LongVectorName>
+                                    <VectorName>False </VectorName>
+                                    <Unit>False </Unit>
+                                    <RegionNumber>True </RegionNumber>
+                                    <WellGroupName>True </WellGroupName>
+                                    <WellName>True </WellName>
+                                    <WellSegmentNumber>True </WellSegmentNumber>
+                                    <WellCompletionNumber>True </WellCompletionNumber>
+                                    <LgrName>True </LgrName>
+                                    <Completion>True </Completion>
+                                    <Aquifer>True </Aquifer>
+                                    <CaseName>True </CaseName>
+                                </SummaryCurveAutoName>
+                            </SummaryCurveNameConfig>
+                            <isTopZWithinCategory>False </isTopZWithinCategory>
+                        </SummaryCurve>
+                    </CollectionCurves>
+                    <IsActive>True </IsActive>
+                </RimSummaryCurveCollection>
+            </SummaryCurveCollection>
+            <EnsembleCurveSetCollection>
+                <RimEnsembleCurveSetCollection>
+                    <EnsembleCurveSets/>
+                    <IsActive>True </IsActive>
+                </RimEnsembleCurveSetCollection>
+            </EnsembleCurveSetCollection>
+            <GridTimeHistoryCurves/>
+            <AsciiDataCurves/>
+            <AxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>FR </Name>
+                    <AxisTitle>FR [%]</AxisTitle>
+                    <AutoTitle>False </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle>FR [%]</CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">60</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">0</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_LEFT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>Unused PLOT_AXIS_RIGHT</Name>
+                    <AxisTitle>Right</AxisTitle>
+                    <AutoTitle>True </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle></CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">1000</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">0</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_RIGHT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryTimeAxisProperties>
+                    <Active>True </Active>
+                    <ShowTitle>True </ShowTitle>
+                    <Title>Ano</Title>
+                    <ShowLabels>True </ShowLabels>
+                    <AutoZoom>False </AutoZoom>
+                    <TimeMode>DATE</TimeMode>
+                    <TimeUnit>YEARS</TimeUnit>
+                    <VisibleDateRangeMax>2036_01_01</VisibleDateRangeMax>
+                    <VisibleDateRangeMin>2026_01_01</VisibleDateRangeMin>
+                    <VisibleTimeRangeMax>00:00:00</VisibleTimeRangeMax>
+                    <VisibleTimeRangeMin>00:00:00</VisibleTimeRangeMin>
+                    <VisibleTimeModeRangeMax>9.99793288020972</VisibleTimeModeRangeMax>
+                    <VisibleTimeModeRangeMin>-0.000903509312306208</VisibleTimeModeRangeMin>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <FontSize>Medium</FontSize>
+                    <ValuesFontSize>Medium</ValuesFontSize>
+                    <AutoDate>True </AutoDate>
+                    <DateComponents>YEAR_MONTH_DAY</DateComponents>
+                    <TimeComponents>NO_TIME</TimeComponents>
+                    <DateFormat>yyyy;yyyy-MM;yyyy-MM-dd</DateFormat>
+                    <TimeFormat>HH;HH:mm;HH:mm:ss;HH:mm:ss.zzz</TimeFormat>
+                    <TickmarkType autoValueSupported="true">COUNT</TickmarkType>
+                    <TickmarkInterval autoValueSupported="true">YEARS</TickmarkInterval>
+                    <TickmarkIntervalStep>1</TickmarkIntervalStep>
+                    <MajorTickmarkCount autoValueEnabled="true" autoValueSupported="true">Default</MajorTickmarkCount>
+                    <Annotations/>
+                </SummaryTimeAxisProperties>
+            </AxisProperties>
+        </SummaryPlot>
+        <SummaryPlot>
+            <WindowController/>
+            <ShowWindow>True </ShowWindow>
+            <Id>-1</Id>
+            <ShowPlotTitle>True </ShowPlotTitle>
+            <ShowTrackLegends>True </ShowTrackLegends>
+            <TrackLegendsHorizontal>True </TrackLegendsHorizontal>
+            <LegendItemsClickable>True </LegendItemsClickable>
+            <TitleFontSize>XX_Large</TitleFontSize>
+            <LegendDeltaFontSize>Large</LegendDeltaFontSize>
+            <LegendPosition>ABOVE</LegendPosition>
+            <RowSpan>ONE</RowSpan>
+            <ColSpan>ONE</ColSpan>
+            <IsUsingAutoName>False </IsUsingAutoName>
+            <PlotDescription>Quantidade Total de Solvente Injetado ao longo dos anos</PlotDescription>
+            <normalizeCurveYValues>False </normalizeCurveYValues>
+            <useQtChartsPlot>False </useQtChartsPlot>
+            <SummaryCurveCollection>
+                <RimSummaryCurveCollection>
+                    <CollectionCurves>
+                        <SummaryCurve>
+                            <Show>True </Show>
+                            <AutoCheckStateBasedOnCurveData>False </AutoCheckStateBasedOnCurveData>
+                            <CurveName>FNIT</CurveName>
+                            <TemplateText>$CASE, $RESULT_NAME</TemplateText>
+                            <CurveNamingMethod>AUTO</CurveNamingMethod>
+                            <LegendDescription></LegendDescription>
+                            <ShowLegend>True </ShowLegend>
+                            <ShowErrorBars>True </ShowErrorBars>
+                            <PlotCurveAppearance>
+                                <PlotCurveAppearance>
+                                    <Color>1 0 0.498039215803146</Color>
+                                    <FillColor>1 0 0.498039215803146</FillColor>
+                                    <Thickness>2</Thickness>
+                                    <CurveInterpolation>INTERPOLATION_POINT_TO_POINT</CurveInterpolation>
+                                    <LineStyle>STYLE_SOLID</LineStyle>
+                                    <FillStyle>NO_FILL</FillStyle>
+                                    <PointSymbol>SYMBOL_NONE</PointSymbol>
+                                    <SymbolEdgeColor>0.0784313753247261 0.0901960805058479 0.0980392172932625</SymbolEdgeColor>
+                                    <SymbolSkipPxDist>10</SymbolSkipPxDist>
+                                    <CurveFittingTolerance>1</CurveFittingTolerance>
+                                    <SymbolLabel></SymbolLabel>
+                                    <SymbolSize>6</SymbolSize>
+                                    <SymbolLabelPosition>LABEL_ABOVE_SYMBOL</SymbolLabelPosition>
+                                </PlotCurveAppearance>
+                            </PlotCurveAppearance>
+                            <AdditionalDataSources></AdditionalDataSources>
+                            <RectAnnotation/>
+                            <StackCurve>False </StackCurve>
+                            <StackPhaseColors>False </StackPhaseColors>
+                            <SummaryCase>__CASE_NAME__ 0</SummaryCase>
+                            <SummaryAddress>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName>FNIT</SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddress>
+                            <Resampling>NONE</Resampling>
+                            <CurveTypeMode>AUTO</CurveTypeMode>
+                            <CurveType>ACCUMULATED</CurveType>
+                            <HorizontalAxisType>TIME</HorizontalAxisType>
+                            <SummaryCaseX></SummaryCaseX>
+                            <SummaryAddressX>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName></SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddressX>
+                            <Axis>.. .. AxisProperties 0</Axis>
+                            <XAxis>.. .. AxisProperties 2</XAxis>
+                            <SummaryCurveNameConfig>
+                                <SummaryCurveAutoName>
+                                    <LongVectorName>True </LongVectorName>
+                                    <VectorName>False </VectorName>
+                                    <Unit>False </Unit>
+                                    <RegionNumber>True </RegionNumber>
+                                    <WellGroupName>True </WellGroupName>
+                                    <WellName>True </WellName>
+                                    <WellSegmentNumber>True </WellSegmentNumber>
+                                    <WellCompletionNumber>True </WellCompletionNumber>
+                                    <LgrName>True </LgrName>
+                                    <Completion>True </Completion>
+                                    <Aquifer>True </Aquifer>
+                                    <CaseName>True </CaseName>
+                                </SummaryCurveAutoName>
+                            </SummaryCurveNameConfig>
+                            <isTopZWithinCategory>False </isTopZWithinCategory>
+                        </SummaryCurve>
+                    </CollectionCurves>
+                    <IsActive>True </IsActive>
+                </RimSummaryCurveCollection>
+            </SummaryCurveCollection>
+            <EnsembleCurveSetCollection>
+                <RimEnsembleCurveSetCollection>
+                    <EnsembleCurveSets/>
+                    <IsActive>True </IsActive>
+                </RimEnsembleCurveSetCollection>
+            </EnsembleCurveSetCollection>
+            <GridTimeHistoryCurves/>
+            <AsciiDataCurves/>
+            <AxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>FNIT </Name>
+                    <AxisTitle>Injeção total de solvente [MSCF × 10⁶]</AxisTitle>
+                    <AutoTitle>False </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle>Injeção total de solvente [MSCF × 10⁶]</CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">0.5</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">-0.5</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_LEFT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>Unused PLOT_AXIS_RIGHT</Name>
+                    <AxisTitle>Right</AxisTitle>
+                    <AutoTitle>True </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle></CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">1000</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">0</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_RIGHT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryTimeAxisProperties>
+                    <Active>True </Active>
+                    <ShowTitle>True </ShowTitle>
+                    <Title>Ano</Title>
+                    <ShowLabels>True </ShowLabels>
+                    <AutoZoom>False </AutoZoom>
+                    <TimeMode>DATE</TimeMode>
+                    <TimeUnit>YEARS</TimeUnit>
+                    <VisibleDateRangeMax>2036_01_01</VisibleDateRangeMax>
+                    <VisibleDateRangeMin>2026_01_01</VisibleDateRangeMin>
+                    <VisibleTimeRangeMax>00:00:00</VisibleTimeRangeMax>
+                    <VisibleTimeRangeMin>00:00:00</VisibleTimeRangeMin>
+                    <VisibleTimeModeRangeMax>9.99793288020972</VisibleTimeModeRangeMax>
+                    <VisibleTimeModeRangeMin>-0.000903509312306208</VisibleTimeModeRangeMin>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <FontSize>Medium</FontSize>
+                    <ValuesFontSize>Medium</ValuesFontSize>
+                    <AutoDate>True </AutoDate>
+                    <DateComponents>YEAR_MONTH_DAY</DateComponents>
+                    <TimeComponents>NO_TIME</TimeComponents>
+                    <DateFormat>yyyy;yyyy-MM;yyyy-MM-dd</DateFormat>
+                    <TimeFormat>HH;HH:mm;HH:mm:ss;HH:mm:ss.zzz</TimeFormat>
+                    <TickmarkType autoValueSupported="true">COUNT</TickmarkType>
+                    <TickmarkInterval autoValueSupported="true">YEARS</TickmarkInterval>
+                    <TickmarkIntervalStep>1</TickmarkIntervalStep>
+                    <MajorTickmarkCount autoValueEnabled="true" autoValueSupported="true">Default</MajorTickmarkCount>
+                    <Annotations/>
+                </SummaryTimeAxisProperties>
+            </AxisProperties>
+        </SummaryPlot>
+        <SummaryPlot>
+            <WindowController/>
+            <ShowWindow>True </ShowWindow>
+            <Id>-1</Id>
+            <ShowPlotTitle>True </ShowPlotTitle>
+            <ShowTrackLegends>True </ShowTrackLegends>
+            <TrackLegendsHorizontal>True </TrackLegendsHorizontal>
+            <LegendItemsClickable>True </LegendItemsClickable>
+            <TitleFontSize>XX_Large</TitleFontSize>
+            <LegendDeltaFontSize>Large</LegendDeltaFontSize>
+            <LegendPosition>ABOVE</LegendPosition>
+            <RowSpan>ONE</RowSpan>
+            <ColSpan>ONE</ColSpan>
+            <IsUsingAutoName>False </IsUsingAutoName>
+            <PlotDescription>Quantidade Total de Solvente Produzido ao longo dos anos</PlotDescription>
+            <normalizeCurveYValues>False </normalizeCurveYValues>
+            <useQtChartsPlot>False </useQtChartsPlot>
+            <SummaryCurveCollection>
+                <RimSummaryCurveCollection>
+                    <CollectionCurves>
+                        <SummaryCurve>
+                            <Show>True </Show>
+                            <AutoCheckStateBasedOnCurveData>False </AutoCheckStateBasedOnCurveData>
+                            <CurveName>FNPT</CurveName>
+                            <TemplateText>$CASE, $RESULT_NAME</TemplateText>
+                            <CurveNamingMethod>AUTO</CurveNamingMethod>
+                            <LegendDescription></LegendDescription>
+                            <ShowLegend>True </ShowLegend>
+                            <ShowErrorBars>True </ShowErrorBars>
+                            <PlotCurveAppearance>
+                                <PlotCurveAppearance>
+                                    <Color>0.333333343267441 0.666666686534882 1</Color>
+                                    <FillColor>0.333333343267441 0.666666686534882 1</FillColor>
+                                    <Thickness>2</Thickness>
+                                    <CurveInterpolation>INTERPOLATION_POINT_TO_POINT</CurveInterpolation>
+                                    <LineStyle>STYLE_SOLID</LineStyle>
+                                    <FillStyle>NO_FILL</FillStyle>
+                                    <PointSymbol>SYMBOL_NONE</PointSymbol>
+                                    <SymbolEdgeColor>0.0784313753247261 0.0901960805058479 0.0980392172932625</SymbolEdgeColor>
+                                    <SymbolSkipPxDist>10</SymbolSkipPxDist>
+                                    <CurveFittingTolerance>1</CurveFittingTolerance>
+                                    <SymbolLabel></SymbolLabel>
+                                    <SymbolSize>6</SymbolSize>
+                                    <SymbolLabelPosition>LABEL_ABOVE_SYMBOL</SymbolLabelPosition>
+                                </PlotCurveAppearance>
+                            </PlotCurveAppearance>
+                            <AdditionalDataSources></AdditionalDataSources>
+                            <RectAnnotation/>
+                            <StackCurve>False </StackCurve>
+                            <StackPhaseColors>False </StackPhaseColors>
+                            <SummaryCase>__CASE_NAME__ 0</SummaryCase>
+                            <SummaryAddress>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName>FNPT</SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddress>
+                            <Resampling>NONE</Resampling>
+                            <CurveTypeMode>AUTO</CurveTypeMode>
+                            <CurveType>ACCUMULATED</CurveType>
+                            <HorizontalAxisType>TIME</HorizontalAxisType>
+                            <SummaryCaseX></SummaryCaseX>
+                            <SummaryAddressX>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName></SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddressX>
+                            <Axis>.. .. AxisProperties 0</Axis>
+                            <XAxis>.. .. AxisProperties 2</XAxis>
+                            <SummaryCurveNameConfig>
+                                <SummaryCurveAutoName>
+                                    <LongVectorName>True </LongVectorName>
+                                    <VectorName>False </VectorName>
+                                    <Unit>False </Unit>
+                                    <RegionNumber>True </RegionNumber>
+                                    <WellGroupName>True </WellGroupName>
+                                    <WellName>True </WellName>
+                                    <WellSegmentNumber>True </WellSegmentNumber>
+                                    <WellCompletionNumber>True </WellCompletionNumber>
+                                    <LgrName>True </LgrName>
+                                    <Completion>True </Completion>
+                                    <Aquifer>True </Aquifer>
+                                    <CaseName>True </CaseName>
+                                </SummaryCurveAutoName>
+                            </SummaryCurveNameConfig>
+                            <isTopZWithinCategory>False </isTopZWithinCategory>
+                        </SummaryCurve>
+                    </CollectionCurves>
+                    <IsActive>True </IsActive>
+                </RimSummaryCurveCollection>
+            </SummaryCurveCollection>
+            <EnsembleCurveSetCollection>
+                <RimEnsembleCurveSetCollection>
+                    <EnsembleCurveSets/>
+                    <IsActive>True </IsActive>
+                </RimEnsembleCurveSetCollection>
+            </EnsembleCurveSetCollection>
+            <GridTimeHistoryCurves/>
+            <AsciiDataCurves/>
+            <AxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>FNPT </Name>
+                    <AxisTitle>Produção total de solvente [MSCF]</AxisTitle>
+                    <AutoTitle>False </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle>Produção total de solvente [MSCF]</CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">0.5</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">-0.5</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_LEFT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>Unused PLOT_AXIS_RIGHT</Name>
+                    <AxisTitle>Right</AxisTitle>
+                    <AutoTitle>True </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle></CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">1000</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">0</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_RIGHT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryTimeAxisProperties>
+                    <Active>True </Active>
+                    <ShowTitle>True </ShowTitle>
+                    <Title>Ano</Title>
+                    <ShowLabels>True </ShowLabels>
+                    <AutoZoom>False </AutoZoom>
+                    <TimeMode>DATE</TimeMode>
+                    <TimeUnit>YEARS</TimeUnit>
+                    <VisibleDateRangeMax>2036_01_01</VisibleDateRangeMax>
+                    <VisibleDateRangeMin>2026_01_01</VisibleDateRangeMin>
+                    <VisibleTimeRangeMax>00:00:00</VisibleTimeRangeMax>
+                    <VisibleTimeRangeMin>00:00:00</VisibleTimeRangeMin>
+                    <VisibleTimeModeRangeMax>9.99793288020972</VisibleTimeModeRangeMax>
+                    <VisibleTimeModeRangeMin>-0.000903509312306208</VisibleTimeModeRangeMin>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <FontSize>Medium</FontSize>
+                    <ValuesFontSize>Medium</ValuesFontSize>
+                    <AutoDate>True </AutoDate>
+                    <DateComponents>YEAR_MONTH_DAY</DateComponents>
+                    <TimeComponents>NO_TIME</TimeComponents>
+                    <DateFormat>yyyy;yyyy-MM;yyyy-MM-dd</DateFormat>
+                    <TimeFormat>HH;HH:mm;HH:mm:ss;HH:mm:ss.zzz</TimeFormat>
+                    <TickmarkType autoValueSupported="true">COUNT</TickmarkType>
+                    <TickmarkInterval autoValueSupported="true">YEARS</TickmarkInterval>
+                    <TickmarkIntervalStep>1</TickmarkIntervalStep>
+                    <MajorTickmarkCount autoValueEnabled="true" autoValueSupported="true">Default</MajorTickmarkCount>
+                    <Annotations/>
+                </SummaryTimeAxisProperties>
+            </AxisProperties>
+        </SummaryPlot>
+        <SummaryPlot>
+            <WindowController/>
+            <ShowWindow>True </ShowWindow>
+            <Id>-1</Id>
+            <ShowPlotTitle>True </ShowPlotTitle>
+            <ShowTrackLegends>True </ShowTrackLegends>
+            <TrackLegendsHorizontal>True </TrackLegendsHorizontal>
+            <LegendItemsClickable>True </LegendItemsClickable>
+            <TitleFontSize>XX_Large</TitleFontSize>
+            <LegendDeltaFontSize>Large</LegendDeltaFontSize>
+            <LegendPosition>ABOVE</LegendPosition>
+            <RowSpan>ONE</RowSpan>
+            <ColSpan>ONE</ColSpan>
+            <IsUsingAutoName>False </IsUsingAutoName>
+            <PlotDescription>Armazenamento de CO₂ ao longo dos anos</PlotDescription>
+            <normalizeCurveYValues>False </normalizeCurveYValues>
+            <useQtChartsPlot>False </useQtChartsPlot>
+            <SummaryCurveCollection>
+                <RimSummaryCurveCollection>
+                    <CollectionCurves>
+                        <SummaryCurve>
+                            <Show>True </Show>
+                            <AutoCheckStateBasedOnCurveData>False </AutoCheckStateBasedOnCurveData>
+                            <CurveName>CO2_ARMAZENADO</CurveName>
+                            <TemplateText>$CASE, $RESULT_NAME</TemplateText>
+                            <CurveNamingMethod>AUTO</CurveNamingMethod>
+                            <LegendDescription></LegendDescription>
+                            <ShowLegend>True </ShowLegend>
+                            <ShowErrorBars>True </ShowErrorBars>
+                            <PlotCurveAppearance>
+                                <PlotCurveAppearance>
+                                    <Color>0 0.400000005960464 0</Color>
+                                    <FillColor>0 0.400000005960464 0</FillColor>
+                                    <Thickness>2</Thickness>
+                                    <CurveInterpolation>INTERPOLATION_POINT_TO_POINT</CurveInterpolation>
+                                    <LineStyle>STYLE_SOLID</LineStyle>
+                                    <FillStyle>NO_FILL</FillStyle>
+                                    <PointSymbol>SYMBOL_NONE</PointSymbol>
+                                    <SymbolEdgeColor>0.0784313753247261 0.0901960805058479 0.0980392172932625</SymbolEdgeColor>
+                                    <SymbolSkipPxDist>10</SymbolSkipPxDist>
+                                    <CurveFittingTolerance>1</CurveFittingTolerance>
+                                    <SymbolLabel></SymbolLabel>
+                                    <SymbolSize>6</SymbolSize>
+                                    <SymbolLabelPosition>LABEL_ABOVE_SYMBOL</SymbolLabelPosition>
+                                </PlotCurveAppearance>
+                            </PlotCurveAppearance>
+                            <AdditionalDataSources></AdditionalDataSources>
+                            <RectAnnotation/>
+                            <StackCurve>False </StackCurve>
+                            <StackPhaseColors>False </StackPhaseColors>
+                            <SummaryCase>__CASE_NAME__ 0</SummaryCase>
+                            <SummaryAddress>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName>CO2_ARMAZENADO</SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddress>
+                            <Resampling>NONE</Resampling>
+                            <CurveTypeMode>AUTO</CurveTypeMode>
+                            <CurveType>ACCUMULATED</CurveType>
+                            <HorizontalAxisType>TIME</HorizontalAxisType>
+                            <SummaryCaseX></SummaryCaseX>
+                            <SummaryAddressX>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName></SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddressX>
+                            <Axis>.. .. AxisProperties 0</Axis>
+                            <XAxis>.. .. AxisProperties 2</XAxis>
+                            <SummaryCurveNameConfig>
+                                <SummaryCurveAutoName>
+                                    <LongVectorName>True </LongVectorName>
+                                    <VectorName>True </VectorName>
+                                    <Unit>False </Unit>
+                                    <RegionNumber>True </RegionNumber>
+                                    <WellGroupName>True </WellGroupName>
+                                    <WellName>True </WellName>
+                                    <WellSegmentNumber>True </WellSegmentNumber>
+                                    <WellCompletionNumber>True </WellCompletionNumber>
+                                    <LgrName>True </LgrName>
+                                    <Completion>True </Completion>
+                                    <Aquifer>True </Aquifer>
+                                    <CaseName>True </CaseName>
+                                </SummaryCurveAutoName>
+                            </SummaryCurveNameConfig>
+                            <isTopZWithinCategory>False </isTopZWithinCategory>
+                        </SummaryCurve>
+                    </CollectionCurves>
+                    <IsActive>True </IsActive>
+                </RimSummaryCurveCollection>
+            </SummaryCurveCollection>
+            <EnsembleCurveSetCollection>
+                <RimEnsembleCurveSetCollection>
+                    <EnsembleCurveSets/>
+                    <IsActive>True </IsActive>
+                </RimEnsembleCurveSetCollection>
+            </EnsembleCurveSetCollection>
+            <GridTimeHistoryCurves/>
+            <AsciiDataCurves/>
+            <AxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>CO2_ARMAZEN…</Name>
+                    <AxisTitle>CO₂ armazenado [MSCF]</AxisTitle>
+                    <AutoTitle>False </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle>CO₂ armazenado [MSCF]</CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">0.5</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">-0.5</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_LEFT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>Unused PLOT_AXIS_RIGHT</Name>
+                    <AxisTitle>Right</AxisTitle>
+                    <AutoTitle>True </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle></CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">1000</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">0</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_RIGHT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryTimeAxisProperties>
+                    <Active>True </Active>
+                    <ShowTitle>True </ShowTitle>
+                    <Title>Ano</Title>
+                    <ShowLabels>True </ShowLabels>
+                    <AutoZoom>False </AutoZoom>
+                    <TimeMode>DATE</TimeMode>
+                    <TimeUnit>YEARS</TimeUnit>
+                    <VisibleDateRangeMax>2036_01_01</VisibleDateRangeMax>
+                    <VisibleDateRangeMin>2026_01_01</VisibleDateRangeMin>
+                    <VisibleTimeRangeMax>00:00:00</VisibleTimeRangeMax>
+                    <VisibleTimeRangeMin>00:00:00</VisibleTimeRangeMin>
+                    <VisibleTimeModeRangeMax>9.99793288020972</VisibleTimeModeRangeMax>
+                    <VisibleTimeModeRangeMin>-0.000903509312306208</VisibleTimeModeRangeMin>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <FontSize>Medium</FontSize>
+                    <ValuesFontSize>Medium</ValuesFontSize>
+                    <AutoDate>True </AutoDate>
+                    <DateComponents>YEAR_MONTH_DAY</DateComponents>
+                    <TimeComponents>NO_TIME</TimeComponents>
+                    <DateFormat>yyyy;yyyy-MM;yyyy-MM-dd</DateFormat>
+                    <TimeFormat>HH;HH:mm;HH:mm:ss;HH:mm:ss.zzz</TimeFormat>
+                    <TickmarkType autoValueSupported="true">COUNT</TickmarkType>
+                    <TickmarkInterval autoValueSupported="true">YEARS</TickmarkInterval>
+                    <TickmarkIntervalStep>1</TickmarkIntervalStep>
+                    <MajorTickmarkCount autoValueEnabled="true" autoValueSupported="true">Default</MajorTickmarkCount>
+                    <Annotations/>
+                </SummaryTimeAxisProperties>
+            </AxisProperties>
+        </SummaryPlot>
+        <SummaryPlot>
+            <WindowController/>
+            <ShowWindow>True </ShowWindow>
+            <Id>-1</Id>
+            <ShowPlotTitle>True </ShowPlotTitle>
+            <ShowTrackLegends>True </ShowTrackLegends>
+            <TrackLegendsHorizontal>True </TrackLegendsHorizontal>
+            <LegendItemsClickable>True </LegendItemsClickable>
+            <TitleFontSize>XX_Large</TitleFontSize>
+            <LegendDeltaFontSize>Large</LegendDeltaFontSize>
+            <LegendPosition>ABOVE</LegendPosition>
+            <RowSpan>ONE</RowSpan>
+            <ColSpan>ONE</ColSpan>
+            <IsUsingAutoName>False </IsUsingAutoName>
+            <PlotDescription>Pressão Média ao longo dos anos</PlotDescription>
+            <normalizeCurveYValues>False </normalizeCurveYValues>
+            <useQtChartsPlot>False </useQtChartsPlot>
+            <SummaryCurveCollection>
+                <RimSummaryCurveCollection>
+                    <CollectionCurves>
+                        <SummaryCurve>
+                            <Show>True </Show>
+                            <AutoCheckStateBasedOnCurveData>False </AutoCheckStateBasedOnCurveData>
+                            <CurveName>FPR</CurveName>
+                            <TemplateText>$CASE, $RESULT_NAME</TemplateText>
+                            <CurveNamingMethod>AUTO</CurveNamingMethod>
+                            <LegendDescription></LegendDescription>
+                            <ShowLegend>True </ShowLegend>
+                            <ShowErrorBars>True </ShowErrorBars>
+                            <PlotCurveAppearance>
+                                <PlotCurveAppearance>
+                                    <Color>0.925490200519562 0.462745100259781 0</Color>
+                                    <FillColor>0.925490200519562 0.462745100259781 0</FillColor>
+                                    <Thickness>2</Thickness>
+                                    <CurveInterpolation>INTERPOLATION_STEP_LEFT</CurveInterpolation>
+                                    <LineStyle>STYLE_SOLID</LineStyle>
+                                    <FillStyle>NO_FILL</FillStyle>
+                                    <PointSymbol>SYMBOL_NONE</PointSymbol>
+                                    <SymbolEdgeColor>0.0784313753247261 0.0901960805058479 0.0980392172932625</SymbolEdgeColor>
+                                    <SymbolSkipPxDist>10</SymbolSkipPxDist>
+                                    <CurveFittingTolerance>1</CurveFittingTolerance>
+                                    <SymbolLabel></SymbolLabel>
+                                    <SymbolSize>6</SymbolSize>
+                                    <SymbolLabelPosition>LABEL_ABOVE_SYMBOL</SymbolLabelPosition>
+                                </PlotCurveAppearance>
+                            </PlotCurveAppearance>
+                            <AdditionalDataSources></AdditionalDataSources>
+                            <RectAnnotation/>
+                            <StackCurve>False </StackCurve>
+                            <StackPhaseColors>False </StackPhaseColors>
+                            <SummaryCase>__CASE_NAME__ 0</SummaryCase>
+                            <SummaryAddress>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName>FPR</SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddress>
+                            <Resampling>NONE</Resampling>
+                            <CurveTypeMode>AUTO</CurveTypeMode>
+                            <CurveType>RATE</CurveType>
+                            <HorizontalAxisType>TIME</HorizontalAxisType>
+                            <SummaryCaseX></SummaryCaseX>
+                            <SummaryAddressX>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName></SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddressX>
+                            <Axis>.. .. AxisProperties 0</Axis>
+                            <XAxis>.. .. AxisProperties 2</XAxis>
+                            <SummaryCurveNameConfig>
+                                <SummaryCurveAutoName>
+                                    <LongVectorName>True </LongVectorName>
+                                    <VectorName>False </VectorName>
+                                    <Unit>False </Unit>
+                                    <RegionNumber>True </RegionNumber>
+                                    <WellGroupName>True </WellGroupName>
+                                    <WellName>True </WellName>
+                                    <WellSegmentNumber>True </WellSegmentNumber>
+                                    <WellCompletionNumber>True </WellCompletionNumber>
+                                    <LgrName>True </LgrName>
+                                    <Completion>True </Completion>
+                                    <Aquifer>True </Aquifer>
+                                    <CaseName>True </CaseName>
+                                </SummaryCurveAutoName>
+                            </SummaryCurveNameConfig>
+                            <isTopZWithinCategory>False </isTopZWithinCategory>
+                        </SummaryCurve>
+                    </CollectionCurves>
+                    <IsActive>True </IsActive>
+                </RimSummaryCurveCollection>
+            </SummaryCurveCollection>
+            <EnsembleCurveSetCollection>
+                <RimEnsembleCurveSetCollection>
+                    <EnsembleCurveSets/>
+                    <IsActive>True </IsActive>
+                </RimEnsembleCurveSetCollection>
+            </EnsembleCurveSetCollection>
+            <GridTimeHistoryCurves/>
+            <AsciiDataCurves/>
+            <AxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>FPR </Name>
+                    <AxisTitle>Pressão Média [psia]</AxisTitle>
+                    <AutoTitle>False </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle>Pressão Média [psia]</CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">7000</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">5000</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_LEFT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>Unused PLOT_AXIS_RIGHT</Name>
+                    <AxisTitle>Right</AxisTitle>
+                    <AutoTitle>True </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle></CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">1000</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">0</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_RIGHT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryTimeAxisProperties>
+                    <Active>True </Active>
+                    <ShowTitle>True </ShowTitle>
+                    <Title>Ano</Title>
+                    <ShowLabels>True </ShowLabels>
+                    <AutoZoom>False </AutoZoom>
+                    <TimeMode>DATE</TimeMode>
+                    <TimeUnit>YEARS</TimeUnit>
+                    <VisibleDateRangeMax>2036_01_01</VisibleDateRangeMax>
+                    <VisibleDateRangeMin>2026_01_01</VisibleDateRangeMin>
+                    <VisibleTimeRangeMax>00:00:00</VisibleTimeRangeMax>
+                    <VisibleTimeRangeMin>00:00:00</VisibleTimeRangeMin>
+                    <VisibleTimeModeRangeMax>9.99793288020972</VisibleTimeModeRangeMax>
+                    <VisibleTimeModeRangeMin>-0.000903509312306208</VisibleTimeModeRangeMin>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <FontSize>Medium</FontSize>
+                    <ValuesFontSize>Medium</ValuesFontSize>
+                    <AutoDate>True </AutoDate>
+                    <DateComponents>YEAR_MONTH_DAY</DateComponents>
+                    <TimeComponents>NO_TIME</TimeComponents>
+                    <DateFormat>yyyy;yyyy-MM;yyyy-MM-dd</DateFormat>
+                    <TimeFormat>HH;HH:mm;HH:mm:ss;HH:mm:ss.zzz</TimeFormat>
+                    <TickmarkType autoValueSupported="true">COUNT</TickmarkType>
+                    <TickmarkInterval autoValueSupported="true">YEARS</TickmarkInterval>
+                    <TickmarkIntervalStep>1</TickmarkIntervalStep>
+                    <MajorTickmarkCount autoValueEnabled="true" autoValueSupported="true">Default</MajorTickmarkCount>
+                    <Annotations/>
+                </SummaryTimeAxisProperties>
+            </AxisProperties>
+        </SummaryPlot>
+        <SummaryPlot>
+            <WindowController/>
+            <ShowWindow>True </ShowWindow>
+            <Id>-1</Id>
+            <ShowPlotTitle>True </ShowPlotTitle>
+            <ShowTrackLegends>True </ShowTrackLegends>
+            <TrackLegendsHorizontal>True </TrackLegendsHorizontal>
+            <LegendItemsClickable>True </LegendItemsClickable>
+            <TitleFontSize>XX_Large</TitleFontSize>
+            <LegendDeltaFontSize>Large</LegendDeltaFontSize>
+            <LegendPosition>ABOVE</LegendPosition>
+            <RowSpan>ONE</RowSpan>
+            <ColSpan>ONE</ColSpan>
+            <IsUsingAutoName>False </IsUsingAutoName>
+            <PlotDescription>Vazão de Produção de Óleo  ao longo dos anos</PlotDescription>
+            <normalizeCurveYValues>False </normalizeCurveYValues>
+            <useQtChartsPlot>False </useQtChartsPlot>
+            <SummaryCurveCollection>
+                <RimSummaryCurveCollection>
+                    <CollectionCurves>
+                        <SummaryCurve>
+                            <Show>True </Show>
+                            <AutoCheckStateBasedOnCurveData>False </AutoCheckStateBasedOnCurveData>
+                            <CurveName>FOPR</CurveName>
+                            <TemplateText>$CASE, $RESULT_NAME</TemplateText>
+                            <CurveNamingMethod>AUTO</CurveNamingMethod>
+                            <LegendDescription></LegendDescription>
+                            <ShowLegend>True </ShowLegend>
+                            <ShowErrorBars>True </ShowErrorBars>
+                            <PlotCurveAppearance>
+                                <PlotCurveAppearance>
+                                    <Color>0 0 0</Color>
+                                    <FillColor>0 0 0</FillColor>
+                                    <Thickness>2</Thickness>
+                                    <CurveInterpolation>INTERPOLATION_STEP_LEFT</CurveInterpolation>
+                                    <LineStyle>STYLE_SOLID</LineStyle>
+                                    <FillStyle>NO_FILL</FillStyle>
+                                    <PointSymbol>SYMBOL_NONE</PointSymbol>
+                                    <SymbolEdgeColor>0.0784313753247261 0.0901960805058479 0.0980392172932625</SymbolEdgeColor>
+                                    <SymbolSkipPxDist>10</SymbolSkipPxDist>
+                                    <CurveFittingTolerance>1</CurveFittingTolerance>
+                                    <SymbolLabel></SymbolLabel>
+                                    <SymbolSize>6</SymbolSize>
+                                    <SymbolLabelPosition>LABEL_ABOVE_SYMBOL</SymbolLabelPosition>
+                                </PlotCurveAppearance>
+                            </PlotCurveAppearance>
+                            <AdditionalDataSources></AdditionalDataSources>
+                            <RectAnnotation/>
+                            <StackCurve>False </StackCurve>
+                            <StackPhaseColors>False </StackPhaseColors>
+                            <SummaryCase>__CASE_NAME__ 0</SummaryCase>
+                            <SummaryAddress>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName>FOPR</SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddress>
+                            <Resampling>NONE</Resampling>
+                            <CurveTypeMode>AUTO</CurveTypeMode>
+                            <CurveType>RATE</CurveType>
+                            <HorizontalAxisType>TIME</HorizontalAxisType>
+                            <SummaryCaseX></SummaryCaseX>
+                            <SummaryAddressX>
+                                <SummaryAddress>
+                                    <SummaryVarType>SUMMARY_FIELD</SummaryVarType>
+                                    <SummaryQuantityName></SummaryQuantityName>
+                                    <SummaryRegion>-1</SummaryRegion>
+                                    <SummaryRegion2>-1</SummaryRegion2>
+                                    <SummaryWellGroup></SummaryWellGroup>
+                                    <SummaryNetworkGroup></SummaryNetworkGroup>
+                                    <SummaryWell></SummaryWell>
+                                    <SummaryWellSegment>-1</SummaryWellSegment>
+                                    <SummaryLgr></SummaryLgr>
+                                    <SummaryCellI>-1</SummaryCellI>
+                                    <SummaryCellJ>-1</SummaryCellJ>
+                                    <SummaryCellK>-1</SummaryCellK>
+                                    <SummaryAquifer>-1</SummaryAquifer>
+                                    <SummaryWellCompletionNumber>-1</SummaryWellCompletionNumber>
+                                    <IsErrorResult>False </IsErrorResult>
+                                    <CalculationId>-1</CalculationId>
+                                    <CaseId>-1</CaseId>
+                                    <EnsembleId>-1</EnsembleId>
+                                </SummaryAddress>
+                            </SummaryAddressX>
+                            <Axis>.. .. AxisProperties 0</Axis>
+                            <XAxis>.. .. AxisProperties 2</XAxis>
+                            <SummaryCurveNameConfig>
+                                <SummaryCurveAutoName>
+                                    <LongVectorName>True </LongVectorName>
+                                    <VectorName>False </VectorName>
+                                    <Unit>False </Unit>
+                                    <RegionNumber>True </RegionNumber>
+                                    <WellGroupName>True </WellGroupName>
+                                    <WellName>True </WellName>
+                                    <WellSegmentNumber>True </WellSegmentNumber>
+                                    <WellCompletionNumber>True </WellCompletionNumber>
+                                    <LgrName>True </LgrName>
+                                    <Completion>True </Completion>
+                                    <Aquifer>True </Aquifer>
+                                    <CaseName>True </CaseName>
+                                </SummaryCurveAutoName>
+                            </SummaryCurveNameConfig>
+                            <isTopZWithinCategory>False </isTopZWithinCategory>
+                        </SummaryCurve>
+                    </CollectionCurves>
+                    <IsActive>True </IsActive>
+                </RimSummaryCurveCollection>
+            </SummaryCurveCollection>
+            <EnsembleCurveSetCollection>
+                <RimEnsembleCurveSetCollection>
+                    <EnsembleCurveSets/>
+                    <IsActive>True </IsActive>
+                </RimEnsembleCurveSetCollection>
+            </EnsembleCurveSetCollection>
+            <GridTimeHistoryCurves/>
+            <AsciiDataCurves/>
+            <AxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>FOPR </Name>
+                    <AxisTitle>Taxa de produção de petróleo [STB/dia]</AxisTitle>
+                    <AutoTitle>False </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle>Taxa de produção de petróleo [STB/dia]</CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">80000</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">0</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_LEFT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryYAxisProperties>
+                    <Active>True </Active>
+                    <Name>Unused PLOT_AXIS_RIGHT</Name>
+                    <AxisTitle>Right</AxisTitle>
+                    <AutoTitle>True </AutoTitle>
+                    <DisplayLongName autoValueSupported="true">True </DisplayLongName>
+                    <DisplayShortName>False </DisplayShortName>
+                    <DisplayUnitText>True </DisplayUnitText>
+                    <CustomTitle></CustomTitle>
+                    <VisibleRangeMax autoValueEnabled="true">1000</VisibleRangeMax>
+                    <VisibleRangeMin autoValueEnabled="true">0</VisibleRangeMin>
+                    <NumberFormat>NUMBER_FORMAT_AUTO</NumberFormat>
+                    <Decimals>2</Decimals>
+                    <ScaleFactor autoValueEnabled="true">1</ScaleFactor>
+                    <AutoZoom>True </AutoZoom>
+                    <LogarithmicScale>False </LogarithmicScale>
+                    <AxisInverted>False </AxisInverted>
+                    <ShowNumbers>True </ShowNumbers>
+                    <PlotAxis>PLOT_AXIS_RIGHT</PlotAxis>
+                    <PlotAxisIndex>0</PlotAxisIndex>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <TitleDeltaFontSize>Medium</TitleDeltaFontSize>
+                    <ValueDeltaFontSize>Medium</ValueDeltaFontSize>
+                    <Annotations/>
+                    <MajorTickmarkCount autoValueEnabled="true">Few</MajorTickmarkCount>
+                </SummaryYAxisProperties>
+                <SummaryTimeAxisProperties>
+                    <Active>True </Active>
+                    <ShowTitle>True </ShowTitle>
+                    <Title>Ano</Title>
+                    <ShowLabels>True </ShowLabels>
+                    <AutoZoom>False </AutoZoom>
+                    <TimeMode>DATE</TimeMode>
+                    <TimeUnit>YEARS</TimeUnit>
+                    <VisibleDateRangeMax>2036_01_01</VisibleDateRangeMax>
+                    <VisibleDateRangeMin>2026_01_01</VisibleDateRangeMin>
+                    <VisibleTimeRangeMax>00:00:00</VisibleTimeRangeMax>
+                    <VisibleTimeRangeMin>00:00:00</VisibleTimeRangeMin>
+                    <VisibleTimeModeRangeMax>9.99793288020972</VisibleTimeModeRangeMax>
+                    <VisibleTimeModeRangeMin>-0.000903509312306208</VisibleTimeModeRangeMin>
+                    <TitlePosition>AXIS_TITLE_CENTER</TitlePosition>
+                    <FontSize>Medium</FontSize>
+                    <ValuesFontSize>Medium</ValuesFontSize>
+                    <AutoDate>True </AutoDate>
+                    <DateComponents>YEAR_MONTH_DAY</DateComponents>
+                    <TimeComponents>NO_TIME</TimeComponents>
+                    <DateFormat>yyyy;yyyy-MM;yyyy-MM-dd</DateFormat>
+                    <TimeFormat>HH;HH:mm;HH:mm:ss;HH:mm:ss.zzz</TimeFormat>
+                    <TickmarkType autoValueSupported="true">COUNT</TickmarkType>
+                    <TickmarkInterval autoValueSupported="true">YEARS</TickmarkInterval>
+                    <TickmarkIntervalStep>1</TickmarkIntervalStep>
+                    <MajorTickmarkCount autoValueEnabled="true" autoValueSupported="true">Default</MajorTickmarkCount>
+                    <Annotations/>
+                </SummaryTimeAxisProperties>
+            </AxisProperties>
+        </SummaryPlot>
+    </Plots>
+    <NumberOfColumns>2</NumberOfColumns>
+    <RowsPerPage>2</RowsPerPage>
+    <ShowPlotTitles>True </ShowPlotTitles>
+    <MajorTickmarkCount>Default</MajorTickmarkCount>
+    <SubTitleFontSize>Large</SubTitleFontSize>
+    <PagePreviewMode>False </PagePreviewMode>
+    <AutoPlotTitle>True </AutoPlotTitle>
+    <AutoSubPlotTitle>False </AutoSubPlotTitle>
+    <LinkSubPlotAxes>False </LinkSubPlotAxes>
+    <LinkTimeAxis>True </LinkTimeAxis>
+    <AutoAdjustAppearance>True </AutoAdjustAppearance>
+    <Allow3DSelectionLink>True </Allow3DSelectionLink>
+    <ReadOutSettings>
+        <RimSummaryPlotReadOut>
+            <ReadOutType>SNAP_TO_POINT</ReadOutType>
+            <LineAppearance>
+                <RimAnnotationLineAppearance>
+                    <LineFieldsHidden>False </LineFieldsHidden>
+                    <Color>0.250980406999588 0.250980406999588 0.250980406999588</Color>
+                    <Thickness>2</Thickness>
+                    <Style>STYLE_DASH</Style>
+                </RimAnnotationLineAppearance>
+            </LineAppearance>
+            <VerticalLineLabelAlignment>LEFT</VerticalLineLabelAlignment>
+            <HorizontalLineLabelAlignment>LEFT</HorizontalLineLabelAlignment>
+        </RimSummaryPlotReadOut>
+    </ReadOutSettings>
+    <AxisRangeAggregation>NONE</AxisRangeAggregation>
+    <PlotFilterYAxisThreshold>0</PlotFilterYAxisThreshold>
+    <DefaultStepDimension>VECTOR</DefaultStepDimension>
+</MultiSummaryPlot>
